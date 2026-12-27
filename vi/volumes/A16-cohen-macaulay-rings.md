@@ -27,7 +27,7 @@ Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 
 ## Các chương trong kế hoạch
 
-1 Regular sequences and depth; 2 Koszul complexes; 3 Projective dimension and the Auslander-Buchsbaum formula; 4 Regular local rings and Serre's theorem; 5 Cohen-Macaulay rings and modules; 6 Gorenstein rings and injective resolutions; 7 Canonical modules; 8 Local cohomology; 9 Local duality; 10 Hilbert functions and multiplicity; 11 Stanley-Reisner rings and the upper bound theorem; 12 Rings of invariants and the Hochster-Roberts theorem.
+1 Regular sequences and depth; 2 Koszul complexes; 3 Projective dimension and the Auslander-Buchsbaum formula; 4 Regular local rings: Serre's theorem, and the Auslander-Buchsbaum theorem that they are unique factorization domains; 5 Cohen-Macaulay rings and modules; 6 Gorenstein rings and injective resolutions; 7 Canonical modules; 8 Local cohomology; 9 Local duality; 10 Hilbert functions and multiplicity; 11 Stanley-Reisner rings and the upper bound theorem; 12 Rings of invariants and the Hochster-Roberts theorem.
 
 ## Thêm tài liệu
 
@@ -54,4 +54,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `87d30a7`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.60. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

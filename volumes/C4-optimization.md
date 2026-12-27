@@ -311,7 +311,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Yurii Nesterov** - Volumes: [C4](../volumes/C4-optimization.md). Cited works: 5.
 - **Jorge Nocedal** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [C4](../volumes/C4-optimization.md). Cited works: 4.
 - **Chi Jin** - Volumes: [C4](../volumes/C4-optimization.md). Cited works: 3.
-- **Harold W. Kuhn** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [C4](../volumes/C4-optimization.md). Cited works: 3.
+- **Harold W. Kuhn** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [C4](../volumes/C4-optimization.md), [C7](../volumes/C7-combinatorial-optimization.md). Cited works: 4.
 - **Jason D. Lee** - Volumes: [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md). Cited works: 3.
 - **Michael I. Jordan** - Volumes: [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md). Cited works: 4.
 - **Philip Wolfe** - Volumes: [C4](../volumes/C4-optimization.md). Cited works: 3.
@@ -332,4 +332,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

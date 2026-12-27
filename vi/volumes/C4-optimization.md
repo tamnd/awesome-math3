@@ -311,7 +311,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 - **Yurii Nesterov** - Các tập: [C4](../volumes/C4-optimization.md). Số công trình được trích dẫn: 5.
 - **Jorge Nocedal** - Các tập: [N2](../volumes/N2-multivariable-calculus.md), [C4](../volumes/C4-optimization.md). Số công trình được trích dẫn: 4.
 - **Chi Jin** - Các tập: [C4](../volumes/C4-optimization.md). Số công trình được trích dẫn: 3.
-- **Harold W. Kuhn** - Các tập: [N2](../volumes/N2-multivariable-calculus.md), [C4](../volumes/C4-optimization.md). Số công trình được trích dẫn: 3.
+- **Harold W. Kuhn** - Các tập: [N2](../volumes/N2-multivariable-calculus.md), [C4](../volumes/C4-optimization.md), [C7](../volumes/C7-combinatorial-optimization.md). Số công trình được trích dẫn: 4.
 - **Jason D. Lee** - Các tập: [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md). Số công trình được trích dẫn: 3.
 - **Michael I. Jordan** - Các tập: [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md). Số công trình được trích dẫn: 4.
 - **Philip Wolfe** - Các tập: [C4](../volumes/C4-optimization.md). Số công trình được trích dẫn: 3.
@@ -332,4 +332,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `87d30a7`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.60. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

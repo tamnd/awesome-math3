@@ -281,14 +281,14 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 - [Évariste Galois](https://mathshistory.st-andrews.ac.uk/Biographies/Galois/) - 1811 đến 1832, Algebra. Linked the solution of equations by radicals to groups of permutations, and studied the finite fields and periodic continued fractions that the volumes treat. Các tập: [A5](../volumes/A5-galois-theory.md), [T1](../volumes/T1-elementary-number-theory.md), [D5](../volumes/D5-coding-theory.md). Số công trình được trích dẫn: 3.
 - **Neil J. A. Sloane** - Các tập: [D2](../volumes/D2-combinatorics.md), [D5](../volumes/D5-coding-theory.md). Số công trình được trích dẫn: 6.
 - **Alexander Vardy** - Các tập: [D5](../volumes/D5-coding-theory.md). Số công trình được trích dẫn: 3.
-- **Elwyn R. Berlekamp** - Các tập: [A4](../volumes/A4-rings.md), [D5](../volumes/D5-coding-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md). Số công trình được trích dẫn: 6.
-- **Madhu Sudan** - Các tập: [D5](../volumes/D5-coding-theory.md), [P19](../volumes/P19-modern-coding-theory.md). Số công trình được trích dẫn: 4.
-- **Robert J. McEliece** - Các tập: [D5](../volumes/D5-coding-theory.md). Số công trình được trích dẫn: 3.
+- **Elwyn R. Berlekamp** - Các tập: [A4](../volumes/A4-rings.md), [D5](../volumes/D5-coding-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md), [P5](../volumes/P5-information-theory.md). Số công trình được trích dẫn: 7.
+- **Madhu Sudan** - Các tập: [D5](../volumes/D5-coding-theory.md), [D14](../volumes/D14-computational-complexity.md), [P19](../volumes/P19-modern-coding-theory.md). Số công trình được trích dẫn: 8.
+- **Robert J. McEliece** - Các tập: [D5](../volumes/D5-coding-theory.md), [C9](../volumes/C9-cryptography.md). Số công trình được trích dẫn: 3.
 - **Venkatesan Guruswami** - Các tập: [D5](../volumes/D5-coding-theory.md), [P19](../volumes/P19-modern-coding-theory.md). Số công trình được trích dẫn: 4.
 - **Vera Pless** - Các tập: [D5](../volumes/D5-coding-theory.md). Số công trình được trích dẫn: 3.
 - **W. Wesley Peterson** - Các tập: [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md). Số công trình được trích dẫn: 4.
-- **Alexander Barg** - Các tập: [D5](../volumes/D5-coding-theory.md). Số công trình được trích dẫn: 2.
-- **Avi Wigderson** - Các tập: [G17](../volumes/G17-geometric-group-theory.md), [D5](../volumes/D5-coding-theory.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Số công trình được trích dẫn: 5.
+- **Alexander Barg** - Các tập: [D5](../volumes/D5-coding-theory.md), [P5](../volumes/P5-information-theory.md). Số công trình được trích dẫn: 3.
+- **Avi Wigderson** - Các tập: [G17](../volumes/G17-geometric-group-theory.md), [D5](../volumes/D5-coding-theory.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Số công trình được trích dẫn: 7.
 
 ## Kết quả gần đây
 
@@ -315,4 +315,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `87d30a7`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.60. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

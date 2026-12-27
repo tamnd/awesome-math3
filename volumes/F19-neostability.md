@@ -21,7 +21,7 @@ Shelah's dividing lines sort first-order theories by how wild their definable se
 The books that most chapters of this volume cite.
 
 - [A Guide to NIP Theories](https://doi.org/10.1017/CBO9781107415133) - Pierre Simon, 2015, book (free), Cambridge University Press. An introduction to NIP (dependent) theories, with indiscernible sequences, honest definitions, invariant types, dp-rank and distal theories; the arXiv preprint is free.
-- [A Course in Model Theory](https://doi.org/10.1017/CBO9781139015417) - Katrin Tent and Martin Ziegler, 2012, book, Cambridge University Press. A short graduate course that covers the basics of model theory and then goes on to stability, forking and Morley rank, for both F8 and F19.
+- [A Course in Model Theory](https://doi.org/10.1017/CBO9781139015417) - Katrin Tent and Martin Ziegler, 2012, book, Cambridge University Press. A short graduate text from the basic notions to categoricity, Morley rank and stability. Section 8.4 treats elimination of imaginaries.
 - [Geometric Stability Theory](https://doi.org/10.1093/oso/9780198534372.001.0001) - Anand Pillay, 1996, book, Oxford University Press. A monograph on stable theories after Shelah, with forking, stable groups, regular types and the geometry of minimal types in the sense of Zilber and Hrushovski.
 
 ## Chapters in the plan
@@ -34,8 +34,8 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 - [A Guide to NIP Theories](https://doi.org/10.1017/CBO9781107415133) - Pierre Simon, 2015, book (free), Cambridge University Press. An introduction to NIP (dependent) theories, with indiscernible sequences, honest definitions, invariant types, dp-rank and distal theories; the arXiv preprint is free.
 - [Geometric Stability Theory](https://doi.org/10.1093/oso/9780198534372.001.0001) - Anand Pillay, 1996, book, Oxford University Press. A monograph on stable theories after Shelah, with forking, stable groups, regular types and the geometry of minimal types in the sense of Zilber and Hrushovski.
-- [A Course in Model Theory](https://doi.org/10.1017/CBO9781139015417) - Katrin Tent and Martin Ziegler, 2012, book, Cambridge University Press. A short graduate course that covers the basics of model theory and then goes on to stability, forking and Morley rank, for both F8 and F19.
-- [Stable group theory and approximate subgroups](https://doi.org/10.1090/S0894-0347-2011-00708-X) - Ehud Hrushovski, 2012, article (free), Journal of the American Mathematical Society. Proves the stabilizer theorem in a general first-order setting and uses it to show that approximate subgroups are close to finite subgroups or nilpotent-by-finite groups.
+- [A Course in Model Theory](https://doi.org/10.1017/CBO9781139015417) - Katrin Tent and Martin Ziegler, 2012, book, Cambridge University Press. A short graduate text from the basic notions to categoricity, Morley rank and stability. Section 8.4 treats elimination of imaginaries.
+- [Stable group theory and approximate subgroups](https://doi.org/10.1090/S0894-0347-2011-00708-X) - Ehud Hrushovski, 2012, article (free), Journal of the American Mathematical Society. Uses ultraproducts and ideas of stability theory for finite subsets of groups with small doubling. Preprint arXiv:0909.2190.
 
 ## Sources in the plan
 
@@ -53,4 +53,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

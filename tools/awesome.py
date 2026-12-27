@@ -780,8 +780,13 @@ class Model:
         self.assets = set(data.lock.get("assets") or [])
         self.works: dict[str, dict] = dict(hb.refs)
         self.extra_keys = set()
+        # curated volumes of each curated work; a curated key that the handbook also has keeps the handbook record
+        self.extra_volumes: dict[str, set[str]] = {}
         for _, w in data.works:
-            if "key" in w and w["key"] not in hb.refs:
+            if "key" not in w:
+                continue
+            self.extra_volumes[w["key"]] = set(w.get("volumes") or [])
+            if w["key"] not in hb.refs:
                 self.works[w["key"]] = w
                 self.extra_keys.add(w["key"])
 
@@ -794,9 +799,7 @@ class Model:
                         self.cited[k].append((code, ch["folder"]))
         self.work_volumes: dict[str, list[str]] = {}
         for k in self.works:
-            vols = {v for v, _ in self.cited.get(k, [])}
-            if k in self.extra_keys:
-                vols |= set(self.works[k].get("volumes") or [])
+            vols = {v for v, _ in self.cited.get(k, [])} | self.extra_volumes.get(k, set())
             self.work_volumes[k] = sorted(vols, key=self.vol_index)
         self.volume_works: dict[str, list[str]] = collections.defaultdict(list)
         for k, vols in self.work_volumes.items():
@@ -1445,7 +1448,7 @@ class Pages:
                 L.append("")
         elif plan.get("Chapters") and not plan["Chapters"].startswith("See "):
             L += ["## " + self.t("vol.plan_chapters"), "", plan["Chapters"], ""]
-        extra = [k for k in works if k in m.extra_keys]
+        extra = [k for k in works if code in m.extra_volumes.get(k, ()) and all(v != code for v, _ in m.cited.get(k, []))]
         if extra:
             L += ["## " + self.t("vol.more_works"), "", self.t("vol.more_works_text"), ""]
             L += [work_line(m, k, lang=lang) for k in sort_works(m, extra)]
@@ -1641,6 +1644,10 @@ class Checker:
     def warn(self, where, msg):
         self.warnings.append(f"{where}: {msg}")
 
+    def cited_volumes(self, key: str) -> set[str]:
+        """The volumes whose written chapters cite the key."""
+        return {code for code, wv in self.hb.written.items() for ch in wv["chapters"] if key in ch["sources"]}
+
     def note(self, where, text):
         t = one_line(text)
         if not t:
@@ -1807,8 +1814,8 @@ class Checker:
             w = f"{f}:{wk.get('key', '?')}"
             for fld in WORK_REQ - set(wk):
                 self.fault(w, f"missing field {fld}")
-            if wk.get("key") in hb.refs:
-                self.fault(w, "key exists in the handbook refs; the list prints the handbook record")
+            if wk.get("key") in hb.refs and set(wk.get("volumes") or []) <= self.cited_volumes(wk["key"]):
+                self.fault(w, "the handbook cites this key in all its volumes; remove the record")
             if wk.get("key") in ids:
                 self.fault(w, f"key also in {ids[wk['key']]}")
             ids[wk.get("key")] = f

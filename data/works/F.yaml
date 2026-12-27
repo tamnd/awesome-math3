@@ -1,15 +1,3 @@
-- key: marker2002
-  type: book
-  authors: [David Marker]
-  title: "Model Theory: An Introduction"
-  series: Graduate Texts in Mathematics
-  publisher: Springer
-  year: 2002
-  doi: 10.1007/b98860
-  open: false
-  volumes: [F8]
-  note: A first graduate text that goes from compactness and quantifier elimination for algebraically closed and real closed fields to types, countable models and Morley's categoricity theorem.
-  checked: 2026-12-27
 - key: tentziegler2012
   type: book
   authors: [Katrin Tent, Martin Ziegler]
@@ -21,18 +9,6 @@
   open: false
   volumes: [F8, F19]
   note: A short graduate course that covers the basics of model theory and then goes on to stability, forking and Morley rank, for both F8 and F19.
-  checked: 2026-12-27
-- key: hodges1993
-  type: book
-  authors: [Wilfrid Hodges]
-  title: Model Theory
-  series: Encyclopedia of Mathematics and its Applications 42
-  publisher: Cambridge University Press
-  year: 1993
-  doi: 10.1017/CBO9780511551574
-  open: false
-  volumes: [F8]
-  note: A large reference book on model theory, with full proofs of the constructions of models such as ultraproducts, back and forth, and saturated models.
   checked: 2026-12-27
 - key: johnstone2002
   type: book
@@ -184,19 +160,6 @@
   open: false
   volumes: [F12]
   note: A history of Greek mathematics from its start to late antiquity, which reads the works of Euclid, Archimedes and Apollonius in the culture of their time.
-  checked: 2026-12-27
-- key: takeuti1987
-  type: book
-  authors: [Gaisi Takeuti]
-  title: Proof Theory
-  edition: 2
-  series: Studies in Logic and the Foundations of Mathematics 81
-  publisher: North-Holland
-  year: 1987
-  isbn: "9780444879431"
-  open: false
-  volumes: [F13]
-  note: A text on Gentzen's sequent calculus, cut elimination and the consistency proof of arithmetic with ordinals, with appendices by Kreisel, Pohlers, Simpson and Feferman.
   checked: 2026-12-27
 - key: pohlers2009
   type: book

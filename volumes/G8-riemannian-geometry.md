@@ -295,7 +295,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Salomon Bochner** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [G8](../volumes/G8-riemannian-geometry.md), [P3](../volumes/P3-probability-theory.md), [C5](../volumes/C5-data-analysis.md). Cited works: 4.
 - **Sumner Byron Myers** - Volumes: [G8](../volumes/G8-riemannian-geometry.md). Cited works: 3.
 - **Barrett O'Neill** - Volumes: [G8](../volumes/G8-riemannian-geometry.md). Cited works: 2.
-- [Carl Friedrich Gauss](https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/) - 1777 to 1855, Number theory, analysis and geometry. Proved the fundamental theorem of algebra, studied the hypergeometric series and the potential, and gave the method of least squares with the normal law of errors. Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S14](../volumes/S14-linear-functions.md), [S16](../volumes/S16-euclidean-geometry.md), [S20](../volumes/S20-sequences-and-series.md), [S22](../volumes/S22-statistics.md), [S23](../volumes/S23-vectors-and-complex-numbers.md), [S24](../volumes/S24-precalculus.md), [F1](../volumes/F1-proofs.md) and 23 more. Cited works: 14.
+- [Carl Friedrich Gauss](https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/) - 1777 to 1855, Number theory, analysis and geometry. Proved the fundamental theorem of algebra, studied the hypergeometric series and the potential, and gave the method of least squares with the normal law of errors. Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S14](../volumes/S14-linear-functions.md), [S16](../volumes/S16-euclidean-geometry.md), [S20](../volumes/S20-sequences-and-series.md), [S22](../volumes/S22-statistics.md), [S23](../volumes/S23-vectors-and-complex-numbers.md), [S24](../volumes/S24-precalculus.md), [F1](../volumes/F1-proofs.md) and 24 more. Cited works: 15.
 - **Daniel Meyer** - Volumes: [G8](../volumes/G8-riemannian-geometry.md). Cited works: 2.
 - **Detlef Gromoll** - Volumes: [G8](../volumes/G8-riemannian-geometry.md), [G9](../volumes/G9-differential-topology.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
 - **Herbert Seifert** - Volumes: [G5](../volumes/G5-algebraic-topology.md), [G8](../volumes/G8-riemannian-geometry.md). Cited works: 3.
@@ -323,4 +323,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

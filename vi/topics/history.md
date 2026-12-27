@@ -140,6 +140,7 @@ Tiểu sử và lịch sử từ [Kho lưu trữ Lịch sử Toán học MacTuto
 ## Giải tích
 
 - [Augustin-Louis Cauchy](https://mathshistory.st-andrews.ac.uk/Biographies/Cauchy/) - John J. O'Connor và Edmund F. Robertson, 1997, trang web (miễn phí). A biography of Cauchy, with his Cours d'analyse of 1821 and its rigorous treatment of limits, continuity and series. Được trích dẫn trong [N1](../volumes/N1-calculus.md).
+- [Niels Henrik Abel](https://mathshistory.st-andrews.ac.uk/Biographies/Abel/) - John J. O'Connor và Edmund F. Robertson, 1998, trang web (miễn phí). A biography of Abel. In 1823 he published papers in the new journal of Christopher Hansteen, and the third of them solves an integral equation. Được trích dẫn trong [N24](../volumes/N24-integral-equations.md).
 - [Bernhard Riemann](https://mathshistory.st-andrews.ac.uk/Biographies/Riemann/) - John J. O'Connor và Edmund F. Robertson, 1998, trang web (miễn phí). A biography of Riemann, with his Habilitation thesis of 1854 on the representation of functions by trigonometric series. Được trích dẫn trong [N1](../volumes/N1-calculus.md).
 - [Karl Theodor Wilhelm Weierstrass](https://mathshistory.st-andrews.ac.uk/Biographies/Weierstrass/) - John J. O'Connor và Edmund F. Robertson, 1998, trang web (miễn phí). A biography of Weierstrass, with his lectures at Berlin from 1856, the course on the foundations of analysis of 1859 to 1860, and his standards of rigour. Được trích dẫn trong [N1](../volumes/N1-calculus.md), [N3](../volumes/N3-real-analysis.md).
 - [Joseph-Louis Lagrange](https://mathshistory.st-andrews.ac.uk/Biographies/Lagrange/) - John J. O'Connor và Edmund F. Robertson, 1999, trang web (miễn phí). A biography of Lagrange. His Théorie des fonctions analytiques of 1797 tried to found the differential calculus on power series, free of infinitely small quantities, with too little attention to convergence. Được trích dẫn trong [N1](../volumes/N1-calculus.md).
@@ -173,4 +174,4 @@ Tiểu sử và lịch sử từ [Kho lưu trữ Lịch sử Toán học MacTuto
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `87d30a7`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.60. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

@@ -4,7 +4,7 @@ This page in Vietnamese: [Tiếng Việt](../vi/volumes/P6-stochastic-calculus.m
 
 [Awesome Math 3.0](../README.md) / [Probability and statistics](../shelves/P-probability-and-statistics.md) / P6
 
-Graduate. Status: being written. Size: 450 pages. 5 of 12 chapters written.
+Graduate. Status: being written. Size: 450 pages. 7 of 12 chapters written.
 
 ## Read it
 
@@ -30,11 +30,11 @@ Brownian paths have no derivative, so ordinary calculus fails on them. Itô's ca
 
 The books that most chapters of this volume cite.
 
-- [Brownian Motion, Martingales, and Stochastic Calculus](https://doi.org/10.1007/978-3-319-31089-3) - Jean-François Le Gall, 2016, book, Springer. A short graduate text on Brownian motion and stochastic calculus; Chapter 4 treats continuous local martingales, the quadratic variation and continuous semimartingales.
 - [Continuous Martingales and Brownian Motion](https://doi.org/10.1007/978-3-662-06400-9) - Daniel Revuz and Marc Yor, 1999, book, Springer. A graduate treatise on continuous martingales and Brownian motion; Chapter IV builds the bracket of continuous local martingales and the stochastic integral.
 - [Brownian Motion and Stochastic Calculus](https://doi.org/10.1007/978-1-4612-0949-2) - Ioannis Karatzas and Steven E. Shreve, 1991, book, Springer. A graduate text on continuous martingales, the stochastic integral, Brownian motion and stochastic differential equations; Chapter 1 treats the Doob-Meyer decomposition and continuous square-integrable martingales.
-- **Stochastic Processes** - Joseph L. Doob, 1953, book, Wiley. Builds the theory of stochastic processes and martingales on the conditional expectation given a σ-algebra. The ISBN is that of the Wiley Classics reprint of 1990.
-- **Processus stochastiques et mouvement brownien** - Paul Lévy, 1948, book, Gauthier-Villars. In French. Studies Brownian motion through its paths, with the midpoint construction, the law of the maximum, local behaviour and the arcsine laws.
+- [Brownian Motion, Martingales, and Stochastic Calculus](https://doi.org/10.1007/978-3-319-31089-3) - Jean-François Le Gall, 2016, book, Springer. A short graduate text on Brownian motion and stochastic calculus; Chapter 4 treats continuous local martingales, the quadratic variation and continuous semimartingales.
+- **Brownian Motion** - Peter Mörters and Yuval Peres, 2010, book, Cambridge University Press. A graduate text on Brownian motion through its paths, with Lévy's construction, nowhere differentiability, the reflection principle, Donsker's theorem and the fractal properties of the paths.
+- [Stochastic Differential Equations: An Introduction with Applications](https://doi.org/10.1007/978-3-642-14394-6) - Bernt Øksendal, 2003, book, Springer. An introduction to the Itô integral and stochastic differential equations with applications to filtering, stopping, control and finance; Chapter 5 proves existence and uniqueness for Lipschitz coefficients.
 
 ## Chapters
 
@@ -136,6 +136,50 @@ Key ideas: stochastic differential equation, strong solution, pathwise uniquenes
 - [A theory of the term structure of interest rates](https://doi.org/10.2307/1911242) - John C. Cox, Jonathan E. Ingersoll and others, 1985, article, Econometrica. Derives the term structure of interest rates from an equilibrium model; the short rate follows the equation dr = k(theta - r) dt + sigma sqrt(r) dB, now named after the three authors.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
+### 6. Weak solutions and the martingale problem
+
+[Read the chapter online](https://math3.tamnd.com/read/p6/martingale-problem/).
+
+Key ideas: weak solution, uniqueness in law, Yamada-Watanabe theorem, martingale problem, Stroock-Varadhan theorem.
+
+- **Studies in the Theory of Random Processes** - A. V. Skorokhod, 1965, book, Addison-Wesley. Translated by Scripta Technica from the Russian book of 1961 (Kiev University Press). Proves that a stochastic equation with bounded continuous coefficients has a solution on some probability space, by approximation, tightness and the representation of weak limits on one space.
+- **Multidimensional Diffusion Processes** - Daniel W. Stroock and S. R. S. Varadhan, 1979, book, Springer. The monograph on the martingale problem; it builds diffusions from their generators, proves existence by tightness and uniqueness by the backward equation, and gives the strong Markov property. Springer issued it again in 1997, and that edition was reprinted in 2006 in Classics in Mathematics.
+- [Markov Processes: Characterization and Convergence](https://doi.org/10.1002/9780470316658) - Stewart N. Ethier and Thomas G. Kurtz, 1986, book, Wiley. A treatise on Markov processes through their generators; Chapter 4 treats the martingale problem, its well posedness, the Markov property and its link with stochastic equations.
+- **Stochastic Differential Equations and Diffusion Processes** - Nobuyuki Ikeda and Shinzo Watanabe, 1989, book, North-Holland. Published jointly with Kodansha, Tokyo; xvi+555 pages. MR1011252. A graduate treatise on stochastic differential equations and diffusions. Chapter VI, Section 7 proves the approximation theorems of Wong-Zakai type for equations driven by piecewise linear approximations of Brownian motion. Crossref lists only the first edition of 1981, so this entry has no DOI.
+- [Brownian Motion and Stochastic Calculus](https://doi.org/10.1007/978-1-4612-0949-2) - Ioannis Karatzas and Steven E. Shreve, 1991, book, Springer. A graduate text on continuous martingales, the stochastic integral, Brownian motion and stochastic differential equations; Chapter 1 treats the Doob-Meyer decomposition and continuous square-integrable martingales.
+- [Continuous Martingales and Brownian Motion](https://doi.org/10.1007/978-3-662-06400-9) - Daniel Revuz and Marc Yor, 1999, book, Springer. A graduate treatise on continuous martingales and Brownian motion; Chapter IV builds the bracket of continuous local martingales and the stochastic integral.
+- [On the existence and uniqueness of solutions of stochastic diffusion equations](https://www.mathnet.ru/rus/smj4721) - A. V. Skorokhod, 1961, article (free), Sibirskii Matematicheskii Zhurnal. In Russian; an English translation is in Selected Translations in Mathematical Statistics and Probability 5 (1965), 191-200. Builds solutions of stochastic equations with continuous coefficients as limits in law of approximating processes.
+- [Note on continuous additive functional of the 1-dimensional Brownian path](https://doi.org/10.1007/BF00532497) - Hiroshi Tanaka, 1963, article, Zeitschrift für Wahrscheinlichkeitstheorie und Verwandte Gebiete. Studies additive functionals of Brownian motion; the formula for the absolute value of Brownian motion through local time, and with it the equation driven by the sign of the solution, go back to this paper.
+- [Diffusion processes with continuous coefficients, I](https://doi.org/10.1002/cpa.3160220304) - Daniel W. Stroock and S. R. S. Varadhan, 1969, article, Communications on Pure and Applied Mathematics. Poses the martingale problem for a second order operator and proves that it is well posed when the diffusion matrix is continuous and uniformly positive definite and the drift is bounded; part II, in volume 22, number 4, pages 479-530, carries on the study.
+- [On the uniqueness of solutions of stochastic differential equations](https://doi.org/10.1215/kjm/1250523691) - Toshio Yamada and Shinzo Watanabe, 1971, article, Journal of Mathematics of Kyoto University. Proves pathwise uniqueness in dimension one when the diffusion coefficient has a modulus h with the integral of 1/h^2 near 0 infinite, and shows that weak existence with pathwise uniqueness gives a strong solution.
+- [A transformation of the phase space of a diffusion process that removes the drift](https://doi.org/10.1070/SM1974v022n01ABEH001689) - A. K. Zvonkin, 1974, article, Mathematics of the USSR-Sbornik. Removes a bounded measurable drift from a one-dimensional equation by a change of the space variable, and so proves pathwise uniqueness and a strong solution for such drifts.
+- [On solutions of one-dimensional stochastic differential equations without drift](https://doi.org/10.1007/BF00532642) - H. J. Engelbert and W. Schmidt, 1985, article, Zeitschrift für Wahrscheinlichkeitstheorie und Verwandte Gebiete. Gives the exact condition on the zero set of the coefficient under which the equation dX = sigma(X) dB has a weak solution from every starting point, and the condition for uniqueness in law, through time change of Brownian motion.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### 7. Girsanov's theorem
+
+[Read the chapter online](https://math3.tamnd.com/read/p6/girsanov/).
+
+Key ideas: density process, Girsanov's theorem, Novikov's criterion, Kazamaki's criterion, Cameron-Martin space, Cameron-Martin theorem, inverse Gaussian distribution.
+
+- [Brownian Motion and Stochastic Calculus](https://doi.org/10.1007/978-1-4612-0949-2) - Ioannis Karatzas and Steven E. Shreve, 1991, book, Springer. A graduate text on continuous martingales, the stochastic integral, Brownian motion and stochastic differential equations; Chapter 1 treats the Doob-Meyer decomposition and continuous square-integrable martingales.
+- [Continuous Martingales and Brownian Motion](https://doi.org/10.1007/978-3-662-06400-9) - Daniel Revuz and Marc Yor, 1999, book, Springer. A graduate treatise on continuous martingales and Brownian motion; Chapter IV builds the bracket of continuous local martingales and the stochastic integral.
+- [Stochastic Differential Equations: An Introduction with Applications](https://doi.org/10.1007/978-3-642-14394-6) - Bernt Øksendal, 2003, book, Springer. An introduction to the Itô integral and stochastic differential equations with applications to filtering, stopping, control and finance; Chapter 5 proves existence and uniqueness for Lipschitz coefficients.
+- [Statistical Inference for Ergodic Diffusion Processes](https://doi.org/10.1007/978-1-4471-3866-2) - Yury A. Kutoyants, 2004, book, Springer. Estimation and testing for the drift of an ergodic diffusion seen on a long interval, built on the likelihood ratio of Girsanov's theorem.
+- **Brownian Motion** - Peter Mörters and Yuval Peres, 2010, book, Cambridge University Press. A graduate text on Brownian motion through its paths, with Lévy's construction, nowhere differentiability, the reflection principle, Donsker's theorem and the fractal properties of the paths.
+- [Brownian Motion, Martingales, and Stochastic Calculus](https://doi.org/10.1007/978-3-319-31089-3) - Jean-François Le Gall, 2016, book, Springer. A short graduate text on Brownian motion and stochastic calculus; Chapter 4 treats continuous local martingales, the quadratic variation and continuous semimartingales.
+- [Evaluation of various Wiener integrals by use of certain Sturm-Liouville differential equations](https://doi.org/10.1090/S0002-9904-1945-08275-5) - R. H. Cameron and W. T. Martin, 1945, article (free), Bulletin of the American Mathematical Society. Computes Wiener integrals of exponentials of quadratic functionals by Sturm-Liouville equations, among them the mean of the exponential of a multiple of the integral of the squared Brownian path.
+- [Transformations of Wiener integrals under translations](https://doi.org/10.2307/1969276) - R. H. Cameron and W. T. Martin, 1944, article, Annals of Mathematics. Shows that Wiener measure, shifted by a function with a square integrable derivative, has a density with respect to the unshifted measure, and computes the density.
+- [On transforming a certain class of stochastic processes by absolutely continuous substitution of measures](https://doi.org/10.1137/1105027) - I. V. Girsanov, 1960, article, Theory of Probability and Its Applications. Proves that a change of measure by a stochastic exponential turns a Brownian motion into a Brownian motion with a drift that may depend on the path.
+- [Existence of optimal stochastic control laws](https://doi.org/10.1137/0309034) - V. E. Beneš, 1971, article, SIAM Journal on Control. Builds controlled diffusions by a change of measure and proves that the stochastic exponential of a drift of linear growth is a martingale.
+- [On an identity for stochastic integrals](https://doi.org/10.1137/1117088) - A. A. Novikov, 1972, article, Theory of Probability and Its Applications. Proves that the stochastic exponential of a continuous local martingale is a uniformly integrable martingale when the exponential of half its bracket has a finite mean; the English translation is dated 1973 by its publisher.
+- [A transformation of the phase space of a diffusion process that removes the drift](https://doi.org/10.1070/SM1974v022n01ABEH001689) - A. K. Zvonkin, 1974, article, Mathematics of the USSR-Sbornik. Removes a bounded measurable drift from a one-dimensional equation by a change of the space variable, and so proves pathwise uniqueness and a strong solution for such drifts.
+- [On a problem of Girsanov](https://doi.org/10.2748/tmj/1178240496) - Norihiko Kazamaki, 1977, article, Tohoku Mathematical Journal. Proves that the stochastic exponential of a continuous local martingale L is a uniformly integrable martingale when exp(L/2) is a uniformly integrable submartingale.
+- [On strong solutions and explicit formulas for solutions of stochastic integral equations](https://doi.org/10.1070/SM1981v039n03ABEH001522) - A. Yu. Veretennikov, 1981, article, Mathematics of the USSR-Sbornik. Proves pathwise uniqueness and strong solutions in every dimension for equations with a bounded measurable drift and a nondegenerate diffusion coefficient.
+- [Formalization of Brownian motion in Lean](https://arxiv.org/abs/2511.20118) - Rémy Degenne, David Ledvinka and others, 2025, preprint (free). A preprint of November 25, 2025, revised on December 1, 2025. Builds Brownian motion in Lean on top of Mathlib, with the extension theorems of Carathéodory and Kolmogorov, Gaussian measures on Banach spaces and the theorem of Kolmogorov and Chentsov for continuous paths. Not refereed when the P6 plan was written.
+- [A Machine-Checked Itô Calculus for Brownian Motion](https://arxiv.org/abs/2606.15089) - Raphael Coelho, 2026, preprint (free). A preprint of June 13, 2026, revised on June 27, 2026. A Lean 4 development on Mathlib and the BrownianMotion package that builds the Itô integral against Brownian motion on [0, T] as an isometry, proves that it is a continuous martingale, proves Itô's formula for functions in C^3 with bounded derivatives, and extends the integral to a local martingale on [0, ∞). Not refereed when the P6 plan was written.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
 ## Courses
 
 - [15.070J Advanced Stochastic Processes](https://ocw.mit.edu/courses/15-070j-advanced-stochastic-processes-fall-2013/) - MIT OpenCourseWare, David Gamarnik, Fall 2013, exams, notes, problems, solutions (free). Lecture notes, problem sets and exams with solutions on martingales, large deviations, Brownian motion, the Ito integral and Ito formula, and functional limit theorems.
@@ -148,11 +192,16 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - [Kiyosi Itô](https://mathshistory.st-andrews.ac.uk/Biographies/Ito/) - 1915 to 2008, Stochastic analysis. Built the stochastic integral and stochastic differential equations, and proved the change of variables formula that the stochastic calculus volume calls Itô's formula. Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 5.
 - **Shinzo Watanabe** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 4.
+- **A. V. Skorokhod** - Volumes: [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md), [P6](../volumes/P6-stochastic-calculus.md). Cited works: 3.
 - **Burgess Davis** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 2.
 - **D. L. Burkholder** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 2.
+- **Daniel W. Stroock** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 2.
 - **Hiroshi Kunita** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 2.
-- [Norbert Wiener](https://mathshistory.st-andrews.ac.uk/Biographies/Wiener_Norbert/) - 1894 to 1964, Harmonic analysis, Brownian motion and cybernetics. Built Brownian motion as a measure on paths, proved the Tauberian theorems and the Paley-Wiener theorems, and used Fourier analysis in the theory of signals. Volumes: [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N12](../volumes/N12-spectral-theory.md), [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [N24](../volumes/N24-integral-equations.md) and 4 more. Cited works: 12.
+- [Norbert Wiener](https://mathshistory.st-andrews.ac.uk/Biographies/Wiener_Norbert/) - 1894 to 1964, Harmonic analysis, Brownian motion and cybernetics. Built Brownian motion as a measure on paths, proved the Tauberian theorems and the Paley-Wiener theorems, and used Fourier analysis in the theory of signals. Volumes: [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N12](../volumes/N12-spectral-theory.md), [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [N23](../volumes/N23-special-functions-asymptotics-approximation.md) and 5 more. Cited works: 13.
 - **Paul-André Meyer** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 2.
+- **R. H. Cameron** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 2.
+- **S. R. S. Varadhan** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 2.
+- **W. T. Martin** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 2.
 
 ## Recent results
 
@@ -174,4 +223,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

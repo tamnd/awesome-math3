@@ -160,7 +160,7 @@ Key ideas: overestimate, underestimate.
 The people whose works this volume cites most, and the people chosen for it.
 
 - [Hung-Hsi Wu](https://math.berkeley.edu/~wu/) - School mathematics for teachers. Berkeley mathematician who wrote the AMS books for teachers, from Understanding Numbers in Elementary School Mathematics to Pre-Calculus, Calculus, and Beyond, that the School volumes follow for whole numbers, fractions and algebra. Volumes: [S1](../volumes/S1-numbers-to-100.md), [S2](../volumes/S2-adding-and-subtracting.md), [S4](../volumes/S4-big-numbers.md), [S5](../volumes/S5-fractions.md), [S6](../volumes/S6-decimals-and-percent.md), [S8](../volumes/S8-patterns-rules-and-data.md), [S9](../volumes/S9-ratio-and-rate.md), [S10](../volumes/S10-integers-and-rational-numbers.md) and 4 more. Cited works: 4.
-- [Thomas L. Heath](https://mathshistory.st-andrews.ac.uk/Biographies/Heath/) - 1861 to 1940, History of Greek mathematics. Heath translated and edited Euclid's Elements and the works of Archimedes and wrote a history of Greek mathematics in two volumes, which the reader of G2 and G3 meets as sources for classical geometry. Volumes: [S4](../volumes/S4-big-numbers.md), [S6](../volumes/S6-decimals-and-percent.md), [S7](../volumes/S7-shapes-area-and-volume.md), [S9](../volumes/S9-ratio-and-rate.md), [S12](../volumes/S12-geometry-and-transformations.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S16](../volumes/S16-euclidean-geometry.md), [S18](../volumes/S18-exponentials-and-logarithms.md) and 10 more. Cited works: 4.
+- [Thomas L. Heath](https://mathshistory.st-andrews.ac.uk/Biographies/Heath/) - 1861 to 1940, History of Greek mathematics. Heath translated and edited Euclid's Elements and the works of Archimedes and wrote a history of Greek mathematics in two volumes, which the reader of G2 and G3 meets as sources for classical geometry. Volumes: [S4](../volumes/S4-big-numbers.md), [S6](../volumes/S6-decimals-and-percent.md), [S7](../volumes/S7-shapes-area-and-volume.md), [S9](../volumes/S9-ratio-and-rate.md), [S12](../volumes/S12-geometry-and-transformations.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S16](../volumes/S16-euclidean-geometry.md), [S18](../volumes/S18-exponentials-and-logarithms.md) and 11 more. Cited works: 4.
 
 ## Formal mathematics
 
@@ -170,4 +170,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

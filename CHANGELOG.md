@@ -8,6 +8,10 @@ All important changes to this list and its tools are in this file. The format fo
 
 - A course for F8 Model Theory: C1.1 Model Theory of the University of Oxford, with lecture notes and problem sheets. Now each volume that is released or being written has at least one course.
 
+### Changed
+
+- A curated work whose key the handbook now cites keeps its curated volumes. The list prints the handbook record of the work, and it shows the work under "More works" on each curated volume that does not cite it. The check fails only when the handbook cites the key in all the curated volumes, because then the record has no use. Three such records (marker2002, hodges1993 and takeuti1987) are removed.
+
 ### Fixed
 
 - The section "Recent research in the plan" of the volume pages has a level 2 heading. Before, it had a level 3 heading and showed as a part of the section above it, for example "Courses" or "People".

@@ -140,6 +140,7 @@ Biographies and histories from the [MacTutor History of Mathematics Archive](htt
 ## Analysis
 
 - [Augustin-Louis Cauchy](https://mathshistory.st-andrews.ac.uk/Biographies/Cauchy/) - John J. O'Connor and Edmund F. Robertson, 1997, web page (free). A biography of Cauchy, with his Cours d'analyse of 1821 and its rigorous treatment of limits, continuity and series. Cited in [N1](../volumes/N1-calculus.md).
+- [Niels Henrik Abel](https://mathshistory.st-andrews.ac.uk/Biographies/Abel/) - John J. O'Connor and Edmund F. Robertson, 1998, web page (free). A biography of Abel. In 1823 he published papers in the new journal of Christopher Hansteen, and the third of them solves an integral equation. Cited in [N24](../volumes/N24-integral-equations.md).
 - [Bernhard Riemann](https://mathshistory.st-andrews.ac.uk/Biographies/Riemann/) - John J. O'Connor and Edmund F. Robertson, 1998, web page (free). A biography of Riemann, with his Habilitation thesis of 1854 on the representation of functions by trigonometric series. Cited in [N1](../volumes/N1-calculus.md).
 - [Karl Theodor Wilhelm Weierstrass](https://mathshistory.st-andrews.ac.uk/Biographies/Weierstrass/) - John J. O'Connor and Edmund F. Robertson, 1998, web page (free). A biography of Weierstrass, with his lectures at Berlin from 1856, the course on the foundations of analysis of 1859 to 1860, and his standards of rigour. Cited in [N1](../volumes/N1-calculus.md), [N3](../volumes/N3-real-analysis.md).
 - [Joseph-Louis Lagrange](https://mathshistory.st-andrews.ac.uk/Biographies/Lagrange/) - John J. O'Connor and Edmund F. Robertson, 1999, web page (free). A biography of Lagrange. His Théorie des fonctions analytiques of 1797 tried to found the differential calculus on power series, free of infinitely small quantities, with too little attention to convergence. Cited in [N1](../volumes/N1-calculus.md).
@@ -173,4 +174,4 @@ Biographies and histories from the [MacTutor History of Mathematics Archive](htt
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

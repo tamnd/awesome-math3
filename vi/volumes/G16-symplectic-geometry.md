@@ -4,11 +4,13 @@ Trang này bằng tiếng Anh: [English](../../volumes/G16-symplectic-geometry.m
 
 [Awesome Math 3.0](../README.md) / [Hình học và tôpô](../shelves/G-geometry-and-topology.md) / G16
 
-Sau đại học. Trạng thái: đang viết. Độ dài: 450 trang. Đã viết 3 trong số 12 chương.
+Sau đại học. Trạng thái: đang viết. Độ dài: 450 trang. Đã viết 6 trong số 12 chương.
 
 ## Đọc tập này
 
 - [Đọc trực tuyến](https://math3.tamnd.com/vi/read/g16/) - Tập sách trên trang web, theo từng chương.
+- [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G16-symplectic-geometry-vi.pdf) - Bản tiếng Việt của tập sách trong một tệp PDF, từ bản phát hành mới nhất.
+- [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G16-symplectic-geometry-vi.epub) - Bản tiếng Việt của tập sách dưới dạng sách điện tử, từ bản phát hành mới nhất.
 - [PDF tiếng Anh](https://github.com/tamnd/math3-handbook/releases/latest/download/G16-symplectic-geometry.pdf) - Bản tiếng Anh trong một tệp PDF.
 - [EPUB tiếng Anh](https://github.com/tamnd/math3-handbook/releases/latest/download/G16-symplectic-geometry.epub) - Bản tiếng Anh dưới dạng sách điện tử.
 
@@ -30,8 +32,6 @@ Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 
 - [Introduction to Symplectic Topology](https://doi.org/10.1093/oso/9780198794899.001.0001) - Dusa McDuff và Dietmar Salamon, 2017, sách, Oxford University Press. The standard textbook of symplectic topology. Its second chapter is on linear symplectic geometry.
 - [Lectures on Symplectic Geometry](https://people.math.ethz.ch/~acannas/Papers/lsg.pdf) - Ana Cannas da Silva, 2001, sách (miễn phí), Springer. [doi](https://doi.org/10.1007/978-3-540-45330-7). Thirty short lectures with homework. The first is on symplectic vector spaces, and the twelfth and thirteenth are on complex structures. The DOI is that of the corrected printing of 2008.
-- **Theorie der Transformationsgruppen. Erster Abschnitt** - Sophus Lie và Friedrich Engel, 1888, sách (miễn phí), B. G. Teubner. In German. The first volume of the theory of continuous groups of transformations. Each one-parameter group comes from an infinitesimal transformation, a vector field, and the brackets of these fields describe the group.
-- [The Geometry of the Group of Symplectic Diffeomorphism](https://doi.org/10.1007/978-3-0348-8299-6) - Leonid Polterovich, 2001, sách, Birkhäuser. Lectures in Mathematics ETH Zürich. A short book on the Hamiltonian diffeomorphisms and their geometry.
 - [Introduction to Mechanics and Symmetry](https://doi.org/10.1007/978-0-387-21792-5) - Jerrold E. Marsden và Tudor S. Ratiu, 1999, sách, Springer. Mechanics on manifolds with symmetry, Hamiltonian systems on symplectic manifolds and cotangent bundles, Lagrangian mechanics and variational principles, Lie groups, Poisson manifolds, momentum maps, reduction and the free rigid body.
 
 ## Các chương
@@ -60,9 +60,9 @@ Khái niệm chính: vi phôi symplectic, đa tạp con symplectic, dạng Fubin
 - [Introduction to Symplectic Topology](https://doi.org/10.1093/oso/9780198794899.001.0001) - Dusa McDuff và Dietmar Salamon, 2017, sách, Oxford University Press. The standard textbook of symplectic topology. Its second chapter is on linear symplectic geometry.
 - [On the volume elements on a manifold](https://doi.org/10.1090/S0002-9947-1965-0182927-5) - Jürgen Moser, 1965, bài báo (miễn phí), Transactions of the American Mathematical Society. Two volume forms with the same integral on a compact manifold are equal up to a diffeomorphism, by a path of forms and a field that depends on the time.
 
-### Chương 3. Hamiltonian flows and Poisson brackets
+### Chương 3. Dòng Hamilton và móc Poisson
 
-[Đọc chương này trực tuyến bằng tiếng Anh](https://math3.tamnd.com/read/g16/hamiltonian-flows/).
+[Đọc chương này trực tuyến](https://math3.tamnd.com/vi/read/g16/hamiltonian-flows/).
 
 Khái niệm chính: trường vectơ symplectic, vi phôi Hamilton, nhóm các vi phôi Hamilton, đồng cấu thông lượng, phân lá đặc trưng của siêu mặt, đa tạp Poisson, móc Lie-Poisson.
 
@@ -78,9 +78,81 @@ Khái niệm chính: trường vectơ symplectic, vi phôi Hamilton, nhóm các 
 - [Better bounds for periodic solutions of differential equations in Banach spaces](https://doi.org/10.2307/2045716) - Stavros N. Busenberg, David C. Fisher và cs., 1986, bài báo, Proceedings of the American Mathematical Society. The period of a closed orbit of a field with the Lipschitz constant L is at least 6/L, and at least 2 pi/L in a Hilbert space. The authors give a short proof of the second bound.
 - [Floer-Novikov cohomology and the flux conjecture](https://doi.org/10.1007/s00039-006-0575-6) - Kaoru Ono, 2006, bài báo, Geometric and Functional Analysis. The flux group of a closed symplectic manifold is discrete.
 
+### Chương 4. Đa tạp con Lagrange và định lý lân cận của Weinstein
+
+[Đọc chương này trực tuyến](https://math3.tamnd.com/vi/read/g16/lagrangian-submanifolds/).
+
+Khái niệm chính: đa tạp con Lagrange, đa tạp con đẳng hướng, đa tạp con đối đẳng hướng, phân thớ đối pháp, định lý lân cận Weinstein, đa tạp con Lagrange khớp, mặt cầu Whitney, lớp Maslov và 1 khái niệm khác.
+
+- [Lectures on Symplectic Geometry](https://people.math.ethz.ch/~acannas/Papers/lsg.pdf) - Ana Cannas da Silva, 2001, sách (miễn phí), Springer. [doi](https://doi.org/10.1007/978-3-540-45330-7). Thirty short lectures with homework. The first is on symplectic vector spaces, and the twelfth and thirteenth are on complex structures. The DOI is that of the corrected printing of 2008.
+- [Introduction to Symplectic Topology](https://doi.org/10.1093/oso/9780198794899.001.0001) - Dusa McDuff và Dietmar Salamon, 2017, sách, Oxford University Press. The standard textbook of symplectic topology. Its second chapter is on linear symplectic geometry.
+- [Symplectic manifolds and their Lagrangian submanifolds](https://doi.org/10.1016/0001-8708(71)90020-X) - Alan Weinstein, 1971, bài báo (miễn phí), Advances in Mathematics. Moser's path method near a submanifold, and the normal form of a symplectic form near a Lagrangian submanifold.
+- [Lagrangian unknottedness in Stein surfaces](https://doi.org/10.4310/ajm.2012.v16.n1.a1) - Richard Hind, 2012, bài báo (miễn phí), Asian Journal of Mathematics. Proves that each Lagrangian sphere in the cotangent bundle of the 2-sphere is Hamiltonian isotopic to the zero section.
+- [Lagrangian isotopy of tori in S^2 x S^2 and CP^2](https://doi.org/10.1007/s00039-016-0388-1) - Georgios Dimitroglou Rizell, Elizabeth Goodman và cs., 2016, bài báo (miễn phí), Geometric and Functional Analysis. Proves the nearby Lagrangian conjecture for the cotangent bundle of the 2-torus.
+- [Punctured holomorphic curves and Lagrangian embeddings](https://doi.org/10.1007/s00222-017-0767-8) - Kai Cieliebak và Klaus Mohnke, 2018, bài báo (miễn phí), Inventiones mathematicae. Proves the conjecture of Audin on the Maslov class of Lagrangian tori in the standard symplectic space.
+- [A Lagrangian Klein bottle you can't squeeze](https://doi.org/10.1007/s11784-022-00945-w) - Jonathan David Evans, 2022, bài báo (miễn phí), Journal of Fixed Point Theory and Applications. Lagrangian Klein bottles in products of two spheres, and how large the first sphere can be compared with the second.
+- [The self-intersections of a smooth n-manifold in 2n-space](https://doi.org/10.2307/1969265) - Hassler Whitney, 1944, bài báo, Annals of Mathematics (2). Proves that each smooth n-manifold embeds in R^(2n), by removing the double points of a generic immersion with the trick that now carries Whitney's name.
+- [Characteristic class entering in quantization conditions](https://doi.org/10.1007/bf01075861) - Vladimir I. Arnold, 1967, bài báo, Functional Analysis and Its Applications. Describes the index of Maslov as an integer cohomology class on Lagrangian submanifolds, through the square of the determinant on the space of Lagrangian subspaces.
+- [Pseudo holomorphic curves in symplectic manifolds](https://doi.org/10.1007/bf01388806) - Mikhael Gromov, 1985, bài báo, Inventiones Mathematicae. Introduces holomorphic curves for almost complex structures into symplectic geometry and proves the non-squeezing theorem.
+- [Lagrangian imbeddings of surfaces and unfolded Whitney umbrella](https://doi.org/10.1007/bf01078471) - A. B. Givental, 1986, bài báo, Functional Analysis and Its Applications. Constructs Lagrangian embeddings in the 4-dimensional symplectic space for each nonorientable closed surface whose Euler characteristic is a negative multiple of 4.
+- [Lagrangian tori in a symplectic vector space and global symplectomorphisms](https://doi.org/10.1007/pl00004278) - Yu. V. Chekanov, 1996, bài báo, Mathematische Zeitschrift. Classifies the products of circles in the standard symplectic space up to symplectomorphisms of the space.
+- [Lagrangian embeddings of the Klein bottle and combinatorial properties of mapping class groups](https://doi.org/10.1070/im2009v073n04abeh002465) - Vsevolod V. Shevchishin, 2009, bài báo, Izvestiya: Mathematics. Proves that the Klein bottle has no Lagrangian embedding in the standard symplectic 4-space.
+- [Nearby Lagrangians in the cotangent bundle of the Klein bottle](https://arxiv.org/abs/2611.01506) - Yuan Gao, Weiwei Wu và cs., 2026, báo cáo (miễn phí), arXiv. Preprint of November 1, 2026. Claims the nearby Lagrangian conjecture for the cotangent bundle of the Klein bottle. Not refereed.
+- [A counterexample to the nearby Lagrangian conjecture](https://github.com/openai/math/tree/main/preprints/A-counterexample-to-the-nearby-Lagrangian-conjecture-September-23-2026) - OpenAI, 2026, báo cáo (miễn phí), OpenAI. Claims a closed exact Lagrangian submanifold of the cotangent bundle of a product of two spheres that is diffeomorphic to the base and not Hamiltonian isotopic to the zero section. Not refereed.
+
+### Chương 5. Ánh xạ mômen
+
+[Đọc chương này trực tuyến](https://math3.tamnd.com/vi/read/g16/moment-maps/).
+
+Khái niệm chính: ánh xạ mômen, tác động symplectic, tác động Hamilton của một nhóm, quỹ đạo đối phụ hợp, dạng Kirillov-Kostant-Souriau.
+
+- **The Works of Archimedes** - Thomas L. Heath, 1897, sách (miễn phí), Cambridge University Press. An English edition of the works of Archimedes. The Measurement of a Circle bounds pi between the perimeters of the regular 96-gons inside and outside the circle, with 3 10/71 < pi < 3 1/7. In the Quadrature of the Parabola, Proposition 23 shows that areas A, B, C, ..., Z, each four times the next, have the sum A + B + ... + Z + Z/3 = 4A/3, and Proposition 24 proves by a double argument of contradiction that a segment of a parabola is four thirds of the triangle with the same base and height (pp. 249 to 252). In On the Sphere and Cylinder, Book I, Proposition 33 shows that the surface of a sphere is four times its greatest circle, and Propositions 42 and 43 show that the surface of a segment of a sphere is a circle whose radius is the straight line from the vertex of the segment to the circle of its base.
+- [Lectures on Symplectic Geometry](https://people.math.ethz.ch/~acannas/Papers/lsg.pdf) - Ana Cannas da Silva, 2001, sách (miễn phí), Springer. [doi](https://doi.org/10.1007/978-3-540-45330-7). Thirty short lectures with homework. The first is on symplectic vector spaces, and the twelfth and thirteenth are on complex structures. The DOI is that of the corrected printing of 2008.
+- [Structure des systèmes dynamiques](https://zbmath.org/3297923) - Jean-Marie Souriau, 1970, sách, Dunod. Classical, statistical and quantum mechanics in the language of symplectic geometry. An English edition is Structure of Dynamical Systems (Birkhäuser, Progress in Mathematics 149, 1997).
+- [Introduction to Mechanics and Symmetry](https://doi.org/10.1007/978-0-387-21792-5) - Jerrold E. Marsden và Tudor S. Ratiu, 1999, sách, Springer. Mechanics on manifolds with symmetry, Hamiltonian systems on symplectic manifolds and cotangent bundles, Lagrangian mechanics and variational principles, Lie groups, Poisson manifolds, momentum maps, reduction and the free rigid body.
+- [Torus Actions on Symplectic Manifolds](https://doi.org/10.1007/978-3-0348-7960-6) - Michèle Audin, 2004, sách, Birkhäuser. Circle and torus actions on symplectic manifolds, with moment maps, their images and the topology of the manifolds.
+- [Introduction to Symplectic Topology](https://doi.org/10.1093/oso/9780198794899.001.0001) - Dusa McDuff và Dietmar Salamon, 2017, sách, Oxford University Press. The standard textbook of symplectic topology. Its second chapter is on linear symplectic geometry.
+- [Fixed points and torsion on Kähler manifolds](https://doi.org/10.2307/1969889) - Theodore Frankel, 1959, bài báo, Annals of Mathematics. Circle actions on compact Kähler manifolds. By the abstract of McDuff's paper of 1988 it proves that a complex symplectic circle action is Hamiltonian if and only if it has fixed points.
+- [Unitary representations of nilpotent Lie groups](https://doi.org/10.1070/rm1962v017n04abeh004118) - Alexandre A. Kirillov, 1962, bài báo, Russian Mathematical Surveys. The irreducible unitary representations of a connected simply connected nilpotent Lie group correspond to the orbits of the group in the dual of its Lie algebra.
+- [Quantization and unitary representations. Part I: Prequantization](https://doi.org/10.1007/BFb0079068) - Bertram Kostant, 1970, chương sách, Lectures in Modern Analysis and Applications III. Symplectic manifolds with a group action, line bundles with connection, and the orbits of a Lie group in the dual of its Lie algebra.
+- [The moment map for circle actions on symplectic manifolds](https://doi.org/10.1016/0393-0440(88)90001-0) - Dusa McDuff, 1988, bài báo, Journal of Geometry and Physics. A symplectic circle action with fixed points on a compact symplectic manifold of dimension 4 is Hamiltonian. The paper gives a counterexample in dimension 6.
+- [Hermitian flag manifolds and orbits of the Euclidean group](https://arxiv.org/abs/1804.09463) - Philip Arathoon và James Montaldi, 2018, bản thảo (miễn phí). Describes the adjoint and coadjoint orbits of the group of the motions of Euclidean space. For dimension 3, with reflections included, the coadjoint orbits are points, spheres, and one or two copies of the tangent bundle of a sphere.
+
+### Chương 6. Phép rút gọn symplectic
+
+[Đọc chương này trực tuyến](https://math3.tamnd.com/vi/read/g16/reduction/).
+
+Khái niệm chính: phép rút gọn symplectic, không gian rút gọn, không gian các đa giác, định lý Duistermaat-Heckman, phép cắt symplectic, phép nổ symplectic.
+
+- [Lectures on Symplectic Geometry](https://people.math.ethz.ch/~acannas/Papers/lsg.pdf) - Ana Cannas da Silva, 2001, sách (miễn phí), Springer. [doi](https://doi.org/10.1007/978-3-540-45330-7). Thirty short lectures with homework. The first is on symplectic vector spaces, and the twelfth and thirteenth are on complex structures. The DOI is that of the corrected printing of 2008.
+- [Introduction to Symplectic Topology](https://doi.org/10.1093/oso/9780198794899.001.0001) - Dusa McDuff và Dietmar Salamon, 2017, sách, Oxford University Press. The standard textbook of symplectic topology. Its second chapter is on linear symplectic geometry.
+- [A limit of toric symplectic forms that has no periodic Hamiltonians](https://doi.org/10.1007/PL00001629) - Jean-Claude Hausmann và Allen Knutson, 2000, bài báo (miễn phí), Geometric and Functional Analysis. The space of pentagons with five equal sides is diffeomorphic to a toric variety, but it has no symplectic circle action.
+- [Symmetries and integrals in mechanics](https://doi.org/10.1016/B978-0-12-550350-1.50025-4) - Kenneth R. Meyer, 1973, chương sách, Dynamical Systems. A chapter on symmetries and integrals of mechanical systems. The record has no abstract.
+- [Reduction of symplectic manifolds with symmetry](https://doi.org/10.1016/0034-4877(74)90021-4) - Jerrold Marsden và Alan Weinstein, 1974, bài báo, Reports on Mathematical Physics. The reduction of a symplectic manifold by a symmetry group with a moment map. The record has no abstract.
+- [On the variation in the cohomology of the symplectic form of the reduced phase space](https://doi.org/10.1007/BF01399506) - J. J. Duistermaat và G. J. Heckman, 1982, bài báo, Inventiones Mathematicae. The paper of the Duistermaat-Heckman theorem on the class of the reduced form. An addendum is in volume 72 (1983), pages 153-158.
+- [Stratified symplectic spaces and reduction](https://doi.org/10.2307/2944350) - Reyer Sjamaar và Eugene Lerman, 1991, bài báo, Annals of Mathematics. The reduced space at a singular value of the moment map, as a union of symplectic manifolds with one Poisson structure. Zbl 0759.58019.
+- [Symplectic cuts](https://doi.org/10.4310/MRL.1995.v2.n3.a2) - Eugene Lerman, 1995, bài báo, Mathematical Research Letters. The cut of a symplectic manifold with a circle action as a reduction of the product with the complex plane, with applications. Zbl 0835.53034.
+- [The symplectic geometry of polygons in Euclidean space](https://doi.org/10.4310/jdg/1214459218) - Michael Kapovich và John J. Millson, 1996, bài báo, Journal of Differential Geometry. The spaces of polygons in space with fixed side lengths as symplectic and complex analytic spaces, with commuting functions on them. Zbl 0889.58017.
+
 ## Khóa học
 
 - [18.966 Geometry of Manifolds](https://ocw.mit.edu/courses/18-966-geometry-of-manifolds-spring-2007/) - MIT OpenCourseWare, Denis Auroux, Spring 2007, bài giảng, bài tập (miễn phí). Graduate lecture notes and problem sets on symplectic manifolds, with long side trips into complex geometry and the topology of 4-manifolds.
+
+## Các nhà toán học
+
+Những người có công trình được tập này trích dẫn nhiều nhất, và những người được chọn cho tập này.
+
+- **Alan Weinstein** - Các tập: [G8](../volumes/G8-riemannian-geometry.md), [G16](../volumes/G16-symplectic-geometry.md). Số công trình được trích dẫn: 4.
+- **Dusa McDuff** - Các tập: [G16](../volumes/G16-symplectic-geometry.md), [G36](../volumes/G36-floer-theory.md). Số công trình được trích dẫn: 3.
+- **Eugene Lerman** - Các tập: [G16](../volumes/G16-symplectic-geometry.md). Số công trình được trích dẫn: 2.
+
+## Kết quả gần đây
+
+Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi chú “Not refereed” thì chưa được một tạp chí bình duyệt.
+
+- [Nearby Lagrangians in the cotangent bundle of the Klein bottle](https://arxiv.org/abs/2611.01506) - Yuan Gao, Weiwei Wu và cs., 2026, báo cáo (miễn phí), arXiv. Preprint of November 1, 2026. Claims the nearby Lagrangian conjecture for the cotangent bundle of the Klein bottle. Not refereed.
+- [A counterexample to the nearby Lagrangian conjecture](https://github.com/openai/math/tree/main/preprints/A-counterexample-to-the-nearby-Lagrangian-conjecture-September-23-2026) - OpenAI, 2026, báo cáo (miễn phí), OpenAI. Claims a closed exact Lagrangian submanifold of the cotangent bundle of a product of two spheres that is diffeomorphic to the base and not Hamiltonian isotopic to the zero section. Not refereed.
+- [A Lagrangian Klein bottle you can't squeeze](https://doi.org/10.1007/s11784-022-00945-w) - Jonathan David Evans, 2022, bài báo (miễn phí), Journal of Fixed Point Theory and Applications. Lagrangian Klein bottles in products of two spheres, and how large the first sphere can be compared with the second.
 
 ## Nghiên cứu gần đây trong kế hoạch
 
@@ -94,4 +166,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `87d30a7`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.60. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

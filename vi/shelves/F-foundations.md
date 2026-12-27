@@ -20,13 +20,13 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 
 ### Sau đại học
 
-- [F8 Lý thuyết mô hình](../volumes/F8-model-theory.md) - Sau đại học, đang viết; cần F2, F3, A5. Đọc: [Đọc trực tuyến](https://math3.tamnd.com/vi/read/f8/). 3 tài liệu, 1 khóa học.
+- [F8 Lý thuyết mô hình](../volumes/F8-model-theory.md) - Sau đại học, đang viết; cần F2, F3, A5. Đọc: [Đọc trực tuyến](https://math3.tamnd.com/vi/read/f8/), [PDF tiếng Anh](https://github.com/tamnd/math3-handbook/releases/latest/download/F8-model-theory.pdf), [EPUB tiếng Anh](https://github.com/tamnd/math3-handbook/releases/latest/download/F8-model-theory.epub). 60 tài liệu, 1 khóa học.
 - [F9 Phương pháp forcing](../volumes/F9-forcing.md) - Sau đại học, đã phát hành; cần F2, G1. Đọc: [Đọc trực tuyến](https://math3.tamnd.com/vi/read/f9/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing-vi.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing-vi.epub), [PDF tiếng Anh](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing.pdf), [EPUB tiếng Anh](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing.epub). 114 tài liệu, 3 khóa học.
 - [F10 Topos Theory](../volumes/F10-topos-theory.md) - Sau đại học, đã lên kế hoạch; cần F2, F6. 4 tài liệu.
 - [F11 Homotopy Type Theory](../volumes/F11-homotopy-type-theory.md) - Sau đại học, đã lên kế hoạch; cần F7, G5. 5 tài liệu.
 - [F12 History of Mathematics](../volumes/F12-history-of-mathematics.md) - Sau đại học, đã lên kế hoạch; cần A5, N5, G2. 5 tài liệu.
-- [F13 Proof Theory](../volumes/F13-proof-theory.md) - Sau đại học, đã lên kế hoạch; cần F3, F5, F7. 3 tài liệu.
-- [F14 Phạm trù monoidal](../volumes/F14-monoidal-categories.md) - Sau đại học, đang viết; cần F6, A8. Đọc: [Đọc trực tuyến](https://math3.tamnd.com/vi/read/f14/), [PDF tiếng Anh](https://github.com/tamnd/math3-handbook/releases/latest/download/F14-monoidal-categories.pdf), [EPUB tiếng Anh](https://github.com/tamnd/math3-handbook/releases/latest/download/F14-monoidal-categories.epub). 54 tài liệu, 3 khóa học.
+- [F13 Lý thuyết chứng minh](../volumes/F13-proof-theory.md) - Sau đại học, đang viết; cần F3, F5, F7. Đọc: [Đọc trực tuyến](https://math3.tamnd.com/vi/read/f13/), [PDF tiếng Anh](https://github.com/tamnd/math3-handbook/releases/latest/download/F13-proof-theory.pdf), [EPUB tiếng Anh](https://github.com/tamnd/math3-handbook/releases/latest/download/F13-proof-theory.epub). 26 tài liệu.
+- [F14 Phạm trù monoidal](../volumes/F14-monoidal-categories.md) - Sau đại học, đang viết; cần F6, A8. Đọc: [Đọc trực tuyến](https://math3.tamnd.com/vi/read/f14/), [PDF tiếng Anh](https://github.com/tamnd/math3-handbook/releases/latest/download/F14-monoidal-categories.pdf), [EPUB tiếng Anh](https://github.com/tamnd/math3-handbook/releases/latest/download/F14-monoidal-categories.epub). 67 tài liệu, 3 khóa học.
 
 ### Nghiên cứu
 
@@ -59,8 +59,8 @@ Những cuốn sách mà các chương của kệ này trích dẫn nhiều nh�
 - [Book of Proof](https://richardhammack.github.io/BookOfProof/) - Richard Hammack, 2018, sách (miễn phí), Richard Hammack. Free PDF from the author's site under a Creative Commons license. Chapter 1 treats sets, Chapter 2 logic, Chapters 4 to 6 direct proof, contrapositive proof and proof by contradiction, Chapter 8 proofs about sets, Chapter 11 relations and Chapter 12 functions. Được trích dẫn trong [S20](../volumes/S20-sequences-and-series.md), [F1](../volumes/F1-proofs.md).
 - **How to Prove It: A Structured Approach** - Daniel J. Velleman, 2019, sách, Cambridge University Press. A first course on proofs. Chapter 1 treats sentential logic with truth tables and sets, Chapter 2 quantifiers, Chapter 3 the strategies of proof, Chapter 4 relations and Chapter 5 functions. Được trích dẫn trong [F1](../volumes/F1-proofs.md).
 - **Introduction to Metamathematics** - S. C. Kleene, 1952, sách, North-Holland. The standard text of recursive function theory for decades. It treats the partial recursive functions, the T predicate and the normal form, and introduces the names Church's thesis and Turing's thesis. Được trích dẫn trong [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md).
+- [A Decision Method for Elementary Algebra and Geometry](https://doi.org/10.1525/9780520348097) - Alfred Tarski, 1951, sách, University of California Press. Second edition of a RAND report of 1948. Gives a procedure that decides every statement of elementary algebra and geometry over the real numbers. Được trích dẫn trong [S16](../volumes/S16-euclidean-geometry.md), [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md), [F8](../volumes/F8-model-theory.md).
 - [Begriffsschrift, eine der arithmetischen nachgebildete Formelsprache des reinen Denkens](https://archive.org/details/rcin.org.pl.WA35_20448_6464_Begriffsschrift_50430) - Gottlob Frege, 1879, sách (miễn phí), Louis Nebert. In German. The first formal language for logic with implication, negation and quantifiers, and rules of proof for it. Được trích dẫn trong [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md).
-- **Combinatory Logic, Volume I** - Haskell B. Curry và Robert Feys, 1958, sách, North-Holland. The treatise on combinatory logic and the λ-calculus. It gives the definition of substitution with renaming by cases that most later books use, and it states the standardization theorem. Được trích dẫn trong [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md).
 
 ## Khóa học
 
@@ -111,4 +111,4 @@ Các nhà toán học của kệ này có ở [trang các nhà toán học](../t
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `87d30a7`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.60. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

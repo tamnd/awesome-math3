@@ -281,14 +281,14 @@ The people whose works this volume cites most, and the people chosen for it.
 - [Évariste Galois](https://mathshistory.st-andrews.ac.uk/Biographies/Galois/) - 1811 to 1832, Algebra. Linked the solution of equations by radicals to groups of permutations, and studied the finite fields and periodic continued fractions that the volumes treat. Volumes: [A5](../volumes/A5-galois-theory.md), [T1](../volumes/T1-elementary-number-theory.md), [D5](../volumes/D5-coding-theory.md). Cited works: 3.
 - **Neil J. A. Sloane** - Volumes: [D2](../volumes/D2-combinatorics.md), [D5](../volumes/D5-coding-theory.md). Cited works: 6.
 - **Alexander Vardy** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 3.
-- **Elwyn R. Berlekamp** - Volumes: [A4](../volumes/A4-rings.md), [D5](../volumes/D5-coding-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 6.
-- **Madhu Sudan** - Volumes: [D5](../volumes/D5-coding-theory.md), [P19](../volumes/P19-modern-coding-theory.md). Cited works: 4.
-- **Robert J. McEliece** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 3.
+- **Elwyn R. Berlekamp** - Volumes: [A4](../volumes/A4-rings.md), [D5](../volumes/D5-coding-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md), [P5](../volumes/P5-information-theory.md). Cited works: 7.
+- **Madhu Sudan** - Volumes: [D5](../volumes/D5-coding-theory.md), [D14](../volumes/D14-computational-complexity.md), [P19](../volumes/P19-modern-coding-theory.md). Cited works: 8.
+- **Robert J. McEliece** - Volumes: [D5](../volumes/D5-coding-theory.md), [C9](../volumes/C9-cryptography.md). Cited works: 3.
 - **Venkatesan Guruswami** - Volumes: [D5](../volumes/D5-coding-theory.md), [P19](../volumes/P19-modern-coding-theory.md). Cited works: 4.
 - **Vera Pless** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 3.
 - **W. Wesley Peterson** - Volumes: [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md). Cited works: 4.
-- **Alexander Barg** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 2.
-- **Avi Wigderson** - Volumes: [G17](../volumes/G17-geometric-group-theory.md), [D5](../volumes/D5-coding-theory.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 5.
+- **Alexander Barg** - Volumes: [D5](../volumes/D5-coding-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 3.
+- **Avi Wigderson** - Volumes: [G17](../volumes/G17-geometric-group-theory.md), [D5](../volumes/D5-coding-theory.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 7.
 
 ## Recent results
 
@@ -315,4 +315,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

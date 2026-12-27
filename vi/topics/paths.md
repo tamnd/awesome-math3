@@ -162,7 +162,7 @@ The mathematics of classical mechanics, quantum mechanics, statistical mechanics
 
 ## 4. Computer scientist
 
-Dành cho: Computer scientist. Mục tiêu: [D14 Độ phức tạp tính toán](../volumes/D14-computational-complexity.md), [D15 Randomized Algorithms](../volumes/D15-randomized-algorithms.md), [F7 Lý thuyết kiểu](../volumes/F7-type-theory.md), [F5 Tính toán được](../volumes/F5-computability.md), [C9 Mật mã học](../volumes/C9-cryptography.md), [D4 Phương pháp xác suất](../volumes/D4-probabilistic-method.md), [C7 Tối ưu tổ hợp](../volumes/C7-combinatorial-optimization.md), [F6 Lý thuyết phạm trù](../volumes/F6-category-theory.md), [D5 Lý thuyết mã](../volumes/D5-coding-theory.md), [P5 Lý thuyết thông tin](../volumes/P5-information-theory.md). 35 tập, khoảng 14985 trang.
+Dành cho: Computer scientist. Mục tiêu: [D14 Độ phức tạp tính toán](../volumes/D14-computational-complexity.md), [D15 Randomized Algorithms](../volumes/D15-randomized-algorithms.md), [F7 Lý thuyết kiểu](../volumes/F7-type-theory.md), [F5 Tính toán được](../volumes/F5-computability.md), [C9 Mật mã học](../volumes/C9-cryptography.md), [D4 Phương pháp xác suất](../volumes/D4-probabilistic-method.md), [C7 Tối ưu tổ hợp](../volumes/C7-combinatorial-optimization.md), [F6 Lý thuyết phạm trù](../volumes/F6-category-theory.md), [D5 Lý thuyết mã](../volumes/D5-coding-theory.md), [P5 Lý thuyết thông tin](../volumes/P5-information-theory.md). 35 tập, khoảng 15103 trang.
 
 Logic, Lean and type theory, discrete mathematics to the probabilistic method, algorithms to complexity and randomized algorithms, algebra and number theory to cryptography and coding theory, information theory and combinatorial optimization. F4 Formal Mathematics comes early: a computer scientist often meets Lean before abstract algebra.
 
@@ -196,7 +196,7 @@ Logic, Lean and type theory, discrete mathematics to the probabilistic method, a
 28. [C4 Tối ưu hóa](../volumes/C4-optimization.md), đã phát hành.
 29. [D5 Lý thuyết mã](../volumes/D5-coding-theory.md), đã phát hành.
 30. [P4 Quá trình ngẫu nhiên](../volumes/P4-stochastic-processes.md), đã phát hành.
-31. [C9 Mật mã học](../volumes/C9-cryptography.md), đang viết.
+31. [C9 Mật mã học](../volumes/C9-cryptography.md), đã phát hành.
 32. [D14 Độ phức tạp tính toán](../volumes/D14-computational-complexity.md), đang viết.
 33. [D15 Randomized Algorithms](../volumes/D15-randomized-algorithms.md), đã lên kế hoạch.
 34. [P5 Lý thuyết thông tin](../volumes/P5-information-theory.md), đang viết.
@@ -237,7 +237,7 @@ Linear algebra, probability and statistics, numerical linear algebra, optimizati
 
 ## 6. Algebraic geometry
 
-Dành cho: Self-learner aiming at algebraic geometry. Mục tiêu: [G22 Birational Geometry](../volumes/G22-birational-geometry.md), [G23 Stacks and Moduli](../volumes/G23-stacks-and-moduli.md), [G19 Étale Cohomology](../volumes/G19-etale-cohomology.md), [G6 Mặt Riemann](../volumes/G6-riemann-surfaces.md). 39 tập, khoảng 17255 trang.
+Dành cho: Self-learner aiming at algebraic geometry. Mục tiêu: [G22 Birational Geometry](../volumes/G22-birational-geometry.md), [G23 Stacks and Moduli](../volumes/G23-stacks-and-moduli.md), [G19 Étale Cohomology](../volumes/G19-etale-cohomology.md), [G6 Mặt Riemann](../volumes/G6-riemann-surfaces.md). 39 tập, khoảng 17265 trang.
 
 The algebra line to schemes and their cohomology (A1 to A7, F6, A10, G7, G13, G14), the complex line to complex geometry (N5, G4, G5, G6, G8, G11, G15), then étale cohomology, birational geometry, and stacks and moduli. Stacks and moduli need A11 Algebraic Groups, which brings A8 and F14 Monoidal Categories. The shortest road to schemes, with nothing more, is the closure of G14: 17 volumes and 7,506 pages, with no analysis after N3.
 
@@ -313,7 +313,7 @@ Real, complex, measure, functional and Fourier analysis, then classical PDE, ell
 
 ## 8. The Langlands program
 
-Dành cho: Number theorist aiming at the Langlands program. Mục tiêu: [X3 The Langlands Program](../volumes/X3-langlands-program.md). 43 tập, khoảng 19138 trang.
+Dành cho: Number theorist aiming at the Langlands program. Mục tiêu: [X3 The Langlands Program](../volumes/X3-langlands-program.md). 43 tập, khoảng 19148 trang.
 
 It reaches X3 through both of its sides: automorphic forms (T7, G12, N12, A21, T11) and Galois representations (T5, T6, G19, T12), with A11 for the dual group; A11 brings A8 and F14. Adding X2 Derived Algebraic Geometry and A12 Geometric Representation Theory then gives X4 Geometric Langlands.
 
@@ -393,7 +393,7 @@ Measure-theoretic probability, stochastic processes and calculus, and high-dimen
 
 ## 10. Logician
 
-Dành cho: Logician. Mục tiêu: [F16 Large Cardinals and Inner Models](../volumes/F16-large-cardinals.md), [F19 Stability and Neostability](../volumes/F19-neostability.md), [F20 Reverse Mathematics](../volumes/F20-reverse-mathematics.md), [F13 Proof Theory](../volumes/F13-proof-theory.md), [F8 Lý thuyết mô hình](../volumes/F8-model-theory.md), [F9 Phương pháp forcing](../volumes/F9-forcing.md). 28 tập, khoảng 12233 trang.
+Dành cho: Logician. Mục tiêu: [F16 Large Cardinals and Inner Models](../volumes/F16-large-cardinals.md), [F19 Stability and Neostability](../volumes/F19-neostability.md), [F20 Reverse Mathematics](../volumes/F20-reverse-mathematics.md), [F13 Lý thuyết chứng minh](../volumes/F13-proof-theory.md), [F8 Lý thuyết mô hình](../volumes/F8-model-theory.md), [F9 Phương pháp forcing](../volumes/F9-forcing.md). 28 tập, khoảng 12233 trang.
 
 Logic, set theory, computability, type theory and proof theory, then model theory and forcing, then large cardinals, stability theory and reverse mathematics. Stability theory needs D7 Extremal Combinatorics, because neostability uses Ramsey-type results; that brings D4 and P3 into the path.
 
@@ -420,7 +420,7 @@ Logic, set theory, computability, type theory and proof theory, then model theor
 21. [D4 Phương pháp xác suất](../volumes/D4-probabilistic-method.md), đã phát hành.
 22. [F8 Lý thuyết mô hình](../volumes/F8-model-theory.md), đang viết.
 23. [F9 Phương pháp forcing](../volumes/F9-forcing.md), đã phát hành.
-24. [F13 Proof Theory](../volumes/F13-proof-theory.md), đã lên kế hoạch.
+24. [F13 Lý thuyết chứng minh](../volumes/F13-proof-theory.md), đang viết.
 25. [D7 Tổ hợp cực trị](../volumes/D7-extremal-combinatorics.md), đã phát hành.
 26. [F16 Large Cardinals and Inner Models](../volumes/F16-large-cardinals.md), đã lên kế hoạch.
 27. [F19 Stability and Neostability](../volumes/F19-neostability.md), đã lên kế hoạch.
@@ -530,4 +530,4 @@ For a strong student at the end of high school: olympiad geometry, then proofs, 
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `87d30a7`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.60. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
