@@ -1,5 +1,7 @@
 # C7 Combinatorial Optimization
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C7-combinatorial-optimization.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C7
 
 Graduate. Status: being written. Size: 450 pages. 3 of 12 chapters written.

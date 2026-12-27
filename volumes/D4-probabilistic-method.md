@@ -1,5 +1,7 @@
 # D4 Probabilistic Method
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/D4-probabilistic-method.md).
+
 [Awesome Math 3.0](../README.md) / [Discrete mathematics](../shelves/D-discrete-mathematics.md) / D4
 
 Undergraduate, year 3. Status: released. Size: 400 pages.

@@ -1,5 +1,7 @@
 # S13 Data and Chance
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/S13-data-and-chance.md).
+
 [Awesome Math 3.0](../README.md) / [School](../shelves/S-school.md) / S13
 
 Middle school, grades 6 to 8. Status: released. Size: 240 pages.

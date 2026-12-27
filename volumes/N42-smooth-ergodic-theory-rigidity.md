@@ -1,5 +1,7 @@
 # N42 Smooth Ergodic Theory and Rigidity
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N42-smooth-ergodic-theory-rigidity.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N42
 
 Research. Status: planned. Size: 400 pages.

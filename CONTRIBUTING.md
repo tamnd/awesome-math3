@@ -4,10 +4,32 @@ Thank you for your help. This guide tells you how to add an entry, how to correc
 
 ## How the list is made
 
-The pages in `README.md`, `shelves/`, `volumes/` and `topics/` are generated. Do not edit them by hand. The generator `tools/awesome.py` reads two sources:
+The pages in `README.md`, `shelves/`, `volumes/`, `topics/` and `vi/` are generated. Do not edit them by hand. The generator `tools/awesome.py` reads two sources:
 
 - The data of [math3-handbook](https://github.com/tamnd/math3-handbook) at the commit in `data/handbook.lock`: the shelves, the levels, the volumes and their prerequisites, the chapters, the concepts, the reading paths and the references. To change one of these, open a pull request in math3-handbook.
 - The curated data in `data/`: courses, people, extra works and general resources. To change one of these, open a pull request here.
+
+## The Vietnamese edition
+
+The folder `vi/` has the Vietnamese edition.
+It has the same pages and the same file names as the English edition.
+The generator makes both editions from the same data.
+Do not edit the pages in `vi/` by hand.
+
+- The fixed text of the pages is in the table `STRINGS` in `tools/awesome.py`, with one dictionary for each language.
+  To change a sentence, change it in the table.
+  To add a sentence, add the same key to each language.
+- The volume titles and the chapter titles come from `i18n/vi/` in math3-handbook.
+  When a volume or a chapter has no Vietnamese file, the page shows the English title.
+- The terms after "Khái niệm chính" come from the `vi` field of `concepts/*.yaml` in math3-handbook.
+  When a concept has no `vi` field, the page shows the English term.
+- A volume page links the files `<dir>-vi.pdf` and `<dir>-vi.epub` only when `data/handbook.lock` lists them.
+  It links the Vietnamese site, `https://math3.tamnd.com/vi/read/<code>/`, only when the handbook has the volume in Vietnamese.
+  For a chapter with no Vietnamese file, it links the English chapter.
+- The notes of works, courses and people stay in English.
+  Write them in English only.
+- Use the Vietnamese terms of the handbook, as in `docs/vi-terms-audit.md` and `docs/languages.md` of math3-handbook.
+  For example, a volume is "tập", a shelf is "kệ sách", and topology is "tôpô".
 
 ## Set up
 

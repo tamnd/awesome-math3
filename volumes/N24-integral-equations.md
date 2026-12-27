@@ -1,5 +1,7 @@
 # N24 Integral Equations
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N24-integral-equations.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N24
 
 Graduate. Status: being written. Size: 400 pages. 1 of 12 chapters written.

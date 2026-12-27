@@ -1,5 +1,7 @@
 # A16 Cohen-Macaulay Rings
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/A16-cohen-macaulay-rings.md).
+
 [Awesome Math 3.0](../README.md) / [Algebra](../shelves/A-algebra.md) / A16
 
 Graduate. Status: planned. Size: 400 pages.

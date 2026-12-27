@@ -1,5 +1,7 @@
 # P5 Information Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/P5-information-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Probability and statistics](../shelves/P-probability-and-statistics.md) / P5
 
 Graduate. Status: being written. Size: 475 pages. 7 of 12 chapters written.

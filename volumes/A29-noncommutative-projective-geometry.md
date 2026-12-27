@@ -1,5 +1,7 @@
 # A29 Noncommutative Projective Geometry
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/A29-noncommutative-projective-geometry.md).
+
 [Awesome Math 3.0](../README.md) / [Algebra](../shelves/A-algebra.md) / A29
 
 Research. Status: planned. Size: 400 pages.

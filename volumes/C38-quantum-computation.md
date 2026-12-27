@@ -1,5 +1,7 @@
 # C38 Quantum Computation
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C38-quantum-computation.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C38
 
 Research. Status: planned. Size: 450 pages.

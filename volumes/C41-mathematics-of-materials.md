@@ -1,5 +1,7 @@
 # C41 Mathematics of Materials
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C41-mathematics-of-materials.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C41
 
 Research. Status: planned. Size: 400 pages.

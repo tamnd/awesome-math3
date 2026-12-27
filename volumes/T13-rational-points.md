@@ -1,5 +1,7 @@
 # T13 Rational Points
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/T13-rational-points.md).
+
 [Awesome Math 3.0](../README.md) / [Number theory](../shelves/T-number-theory.md) / T13
 
 Research. Status: planned. Size: 450 pages.

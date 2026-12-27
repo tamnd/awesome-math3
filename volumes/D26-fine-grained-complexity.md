@@ -1,5 +1,7 @@
 # D26 Fine-Grained Complexity
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/D26-fine-grained-complexity.md).
+
 [Awesome Math 3.0](../README.md) / [Discrete mathematics](../shelves/D-discrete-mathematics.md) / D26
 
 Research. Status: planned. Size: 350 pages.

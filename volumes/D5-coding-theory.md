@@ -1,5 +1,7 @@
 # D5 Coding Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/D5-coding-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Discrete mathematics](../shelves/D-discrete-mathematics.md) / D5
 
 Undergraduate, year 4. Status: released. Size: 350 pages.

@@ -1,5 +1,7 @@
 # N30 Mathematical Fluid Dynamics
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N30-mathematical-fluid-dynamics.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N30
 
 Research. Status: planned. Size: 450 pages.

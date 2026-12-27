@@ -1,5 +1,7 @@
 # N37 Pointwise Convergence and Time-Frequency Analysis
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N37-pointwise-convergence-time-frequency.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N37
 
 Research. Status: planned. Size: 400 pages.

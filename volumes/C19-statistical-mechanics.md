@@ -1,5 +1,7 @@
 # C19 Statistical Mechanics
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C19-statistical-mechanics.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C19
 
 Graduate. Status: planned. Size: 450 pages.

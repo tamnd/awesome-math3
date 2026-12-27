@@ -1,5 +1,7 @@
 # S24 Precalculus
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/S24-precalculus.md).
+
 [Awesome Math 3.0](../README.md) / [School](../shelves/S-school.md) / S24
 
 High school, grade 12. Status: released. Size: 340 pages.

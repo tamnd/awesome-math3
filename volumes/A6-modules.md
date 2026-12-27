@@ -1,5 +1,7 @@
 # A6 Modules
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/A6-modules.md).
+
 [Awesome Math 3.0](../README.md) / [Algebra](../shelves/A-algebra.md) / A6
 
 Undergraduate, year 3. Status: released. Size: 400 pages.

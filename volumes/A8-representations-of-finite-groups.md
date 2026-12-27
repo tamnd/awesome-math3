@@ -1,5 +1,7 @@
 # A8 Representations of Finite Groups
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/A8-representations-of-finite-groups.md).
+
 [Awesome Math 3.0](../README.md) / [Algebra](../shelves/A-algebra.md) / A8
 
 Undergraduate, year 3. Status: released. Size: 350 pages.

@@ -1,5 +1,7 @@
 # S9 Ratio and Rate
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/S9-ratio-and-rate.md).
+
 [Awesome Math 3.0](../README.md) / [School](../shelves/S-school.md) / S9
 
 Middle school, grades 6 to 7. Status: released. Size: 260 pages.

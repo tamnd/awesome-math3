@@ -1,5 +1,7 @@
 # G30 Lattices and Rigidity
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/G30-lattices-and-rigidity.md).
+
 [Awesome Math 3.0](../README.md) / [Geometry and topology](../shelves/G-geometry-and-topology.md) / G30
 
 Research. Status: planned. Size: 450 pages.

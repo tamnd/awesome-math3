@@ -1,5 +1,7 @@
 # Free works
 
+This page in Vietnamese: [Tiếng Việt](../vi/topics/free.md).
+
 [Awesome Math 3.0](../README.md) / Free works
 
 The 2,277 cited works that you can read for free: books with a free edition from the author or the publisher, open access papers, lecture notes and web pages.

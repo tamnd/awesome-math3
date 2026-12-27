@@ -1,5 +1,7 @@
 # N27 Smooth Dynamical Systems
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N27-smooth-dynamical-systems.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N27
 
 Graduate. Status: planned. Size: 450 pages.

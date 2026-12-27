@@ -1,5 +1,7 @@
 # C27 Uncertainty Quantification
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C27-uncertainty-quantification.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C27
 
 Research. Status: planned. Size: 400 pages.

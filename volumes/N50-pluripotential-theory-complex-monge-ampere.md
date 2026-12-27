@@ -1,5 +1,7 @@
 # N50 Pluripotential Theory and Complex Monge-Ampère Equations
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N50-pluripotential-theory-complex-monge-ampere.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N50
 
 Research. Status: planned. Size: 400 pages.

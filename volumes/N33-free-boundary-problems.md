@@ -1,5 +1,7 @@
 # N33 Free Boundary Problems
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N33-free-boundary-problems.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N33
 
 Research. Status: planned. Size: 400 pages.

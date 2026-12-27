@@ -1,5 +1,7 @@
 # F22 Proof Mining
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/F22-proof-mining.md).
+
 [Awesome Math 3.0](../README.md) / [Foundations](../shelves/F-foundations.md) / F22
 
 Research. Status: planned. Size: 350 pages.

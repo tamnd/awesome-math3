@@ -1,5 +1,7 @@
 # T14 p-adic Hodge Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/T14-p-adic-hodge-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Number theory](../shelves/T-number-theory.md) / T14
 
 Research. Status: planned. Size: 450 pages.

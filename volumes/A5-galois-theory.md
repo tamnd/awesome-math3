@@ -1,5 +1,7 @@
 # A5 Galois Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/A5-galois-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Algebra](../shelves/A-algebra.md) / A5
 
 Undergraduate, year 3. Status: released. Size: 400 pages.

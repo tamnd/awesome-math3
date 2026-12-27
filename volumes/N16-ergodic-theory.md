@@ -1,5 +1,7 @@
 # N16 Ergodic Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N16-ergodic-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N16
 
 Graduate. Status: released. Size: 400 pages.

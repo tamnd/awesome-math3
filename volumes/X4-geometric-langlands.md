@@ -1,5 +1,7 @@
 # X4 Geometric Langlands
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/X4-geometric-langlands.md).
+
 [Awesome Math 3.0](../README.md) / [Frontiers](../shelves/X-frontiers.md) / X4
 
 Research. Status: planned. Size: 450 pages.

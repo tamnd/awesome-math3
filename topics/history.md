@@ -1,5 +1,7 @@
 # History
 
+This page in Vietnamese: [Tiếng Việt](../vi/topics/history.md).
+
 [Awesome Math 3.0](../README.md) / History
 
 Biographies and histories from the [MacTutor History of Mathematics Archive](https://mathshistory.st-andrews.ac.uk/) of the University of St Andrews that the handbook cites, by shelf.

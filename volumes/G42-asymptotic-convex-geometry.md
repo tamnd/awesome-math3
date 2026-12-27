@@ -1,5 +1,7 @@
 # G42 Asymptotic Convex Geometry
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/G42-asymptotic-convex-geometry.md).
+
 [Awesome Math 3.0](../README.md) / [Geometry and topology](../shelves/G-geometry-and-topology.md) / G42
 
 Research. Status: planned. Size: 400 pages.

@@ -1,5 +1,7 @@
 # N34 Minimal Surfaces and Min-Max Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N34-minimal-surfaces-min-max.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N34
 
 Research. Status: planned. Size: 400 pages.

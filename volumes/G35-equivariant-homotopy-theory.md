@@ -1,5 +1,7 @@
 # G35 Equivariant Homotopy Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/G35-equivariant-homotopy-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Geometry and topology](../shelves/G-geometry-and-topology.md) / G35
 
 Research. Status: planned. Size: 400 pages.

@@ -1,5 +1,7 @@
 # P3 Probability Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/P3-probability-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Probability and statistics](../shelves/P-probability-and-statistics.md) / P3
 
 Undergraduate, year 3. Status: released. Size: 466 pages.

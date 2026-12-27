@@ -1,5 +1,7 @@
 # N47 Random and Quasi-Periodic Schrödinger Operators
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N47-random-quasi-periodic-schrodinger.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N47
 
 Research. Status: planned. Size: 400 pages.

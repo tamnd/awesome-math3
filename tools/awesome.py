@@ -8,6 +8,7 @@ Usage:
   uv run tools/awesome.py links [--all] [--handbook DIR]
   uv run tools/awesome.py sync [--ref main]
 
+The build writes the English pages at the root and the Vietnamese pages in vi/.
 The spec of the list is in the notes of the project (Spec/2148-math/awesome).
 """
 
@@ -20,6 +21,7 @@ import datetime as dt
 import glob
 import json
 import os
+import posixpath
 import re
 import subprocess
 import sys
@@ -36,26 +38,26 @@ SITE = "https://math3.tamnd.com"
 RELEASE_DOWNLOAD = f"https://github.com/{HANDBOOK_REPO}/releases/latest/download"
 LIST_REPO = "https://github.com/tamnd/awesome-math3"
 BLOB = f"{LIST_REPO}/blob/main/"
-GENERATED_DIRS = ["shelves", "volumes", "topics"]
+LANGS = ["en", "vi"]
+# the folder of the pages of each language, and the suffix of its PDF and EPUB in the release
+LANG_ROOT = {"en": "", "vi": "vi/"}
+LANG_ASSET = {"en": "", "vi": "-vi"}
+# the other edition of a page: English links to Vietnamese, Vietnamese links back to English
+OTHER_LANG = {"en": "vi", "vi": "en"}
+BASE_DIRS = ["shelves", "volumes", "topics"]
+GENERATED_DIRS = BASE_DIRS + ["vi"] + [f"vi/{d}" for d in BASE_DIRS]
 USER_AGENT = f"awesome-math3-linkcheck/1.0 (+{LIST_REPO})"
-SPARSE = ["/roadmap.yaml", "/docs/plan/roadmap/", "/content/*/volume.yaml", "/content/*/*/chapter.yaml", "/refs/", "/concepts/", "/style/banned.yaml"]
-
-READ_NOTE = {
-    "Read online": "The handbook volume on the website, chapter by chapter.",
-    "PDF": "The handbook volume as one PDF, from the latest release.",
-    "EPUB": "The handbook volume as an e-book, from the latest release.",
-    "PDF in Vietnamese": "The Vietnamese edition as one PDF.",
-    "EPUB in Vietnamese": "The Vietnamese edition as an e-book.",
-}
-LEVEL_NAMES = {
-    "elementary": "Elementary school",
-    "middle": "Middle school",
-    "high": "High school",
-    "undergraduate": "Undergraduate",
-    "graduate": "Graduate",
-    "research": "Research",
-}
-STATUS_NAMES = {"released": "released", "writing": "being written", "planned": "planned"}
+SPARSE = [
+    "/roadmap.yaml",
+    "/docs/plan/roadmap/",
+    "/content/*/volume.yaml",
+    "/content/*/*/chapter.yaml",
+    "/refs/",
+    "/concepts/",
+    "/style/banned.yaml",
+    "/i18n/vi/*/volume.yaml",
+    "/i18n/vi/*/*/chapter.yaml",
+]
 
 KIND = {
     "book": "book",
@@ -83,20 +85,399 @@ KIND_GROUP = {
     "web": 3,
     "software": 3,
 }
-GROUP_TITLES = ["Books", "Articles and chapters", "Reports, preprints and theses", "Notes, web pages and software"]
 
 COURSE_MATERIALS = {"video", "notes", "problems", "solutions", "exams", "book", "code"}
-RESOURCE_GROUPS = [
-    ("search", "Search the literature"),
-    ("reference", "Reference works and databases"),
-    ("questions", "Ask questions"),
-    ("history", "History"),
-    ("formal", "Formal mathematics"),
-    ("software", "Software"),
-    ("texts", "Open textbooks"),
-    ("courses", "Open courses"),
-]
+RESOURCE_GROUPS = ["search", "reference", "questions", "history", "formal", "software", "texts", "courses"]
 PERSON_LINK_ORDER = ["homepage", "mactutor", "institution", "wikipedia", "blog", "genealogy", "orcid"]
+
+# The fixed words of the pages, one table for each language. The keys of all languages are the same
+# (the check of the data compares them). A value with {name} is filled with str.format; a pair is the
+# singular and the plural form. The Vietnamese words follow the handbook: "tập" for a volume and
+# "kệ sách" for a shelf (the site and the strings of math3-agent), "Chương" for a chapter, the levels
+# and the shelves of mhb/i18n/vi/strings.yaml, and the terms of docs/vi-terms-audit.md ("tôpô").
+STRINGS: dict[str, dict] = {
+    "en": {
+        "level": {
+            "elementary": "Elementary school",
+            "middle": "Middle school",
+            "high": "High school",
+            "undergraduate": "Undergraduate",
+            "graduate": "Graduate",
+            "research": "Research",
+        },
+        "status": {"released": "released", "writing": "being written", "planned": "planned"},
+        "kind": KIND,
+        "material": {m: m for m in COURSE_MATERIALS},
+        "resource_group": {
+            "search": "Search the literature",
+            "reference": "Reference works and databases",
+            "questions": "Ask questions",
+            "history": "History",
+            "formal": "Formal mathematics",
+            "software": "Software",
+            "texts": "Open textbooks",
+            "courses": "Open courses",
+        },
+        # the names of the shelves come from roadmap.yaml in English
+        "shelf": {},
+        "read": {
+            "online": "Read online",
+            "online_en": "Read online",
+            "pdf": "PDF",
+            "epub": "EPUB",
+            "pdf_other": "PDF in Vietnamese",
+            "epub_other": "EPUB in Vietnamese",
+        },
+        "read_short": {"online": "online", "online_en": "online"},
+        "read_note": {
+            "online": "The handbook volume on the website, chapter by chapter.",
+            "online_en": "The handbook volume on the website, chapter by chapter.",
+            "pdf": "The handbook volume as one PDF, from the latest release.",
+            "epub": "The handbook volume as an e-book, from the latest release.",
+            "pdf_other": "The Vietnamese edition as one PDF.",
+            "epub_other": "The Vietnamese edition as an e-book.",
+        },
+        "edition": "This page in Vietnamese: [Tiếng Việt]({link}).",
+        "number_sep": ",",
+        "and": "{a} and {b}",
+        "and_others": "{a}, {b} and others",
+        "free": "(free)",
+        "free_sentence": "Free.",
+        "more": "{shown} and {n} more",
+        "cited_in": "Cited in {shown}.",
+        "course_for": "For {shown}.",
+        "years": "{born} to {died}",
+        "born": "born {born}",
+        "person_volumes": "Volumes: {shown}.",
+        "person_works": "Cited works: {n}.",
+        "person_mactutor": "Cited through the MacTutor biography.",
+        "person_cited": "Cited in the handbook.",
+        "level_year": "{level}, year {year}",
+        "level_grade": "{level}, grade {grade}",
+        "level_grades": "{level}, grades {first} to {last}",
+        "n_volumes": ("{n} volume", "{n} volumes"),
+        "n_works": ("{n} work", "{n} works"),
+        "n_courses": ("{n} course", "{n} courses"),
+        "n_pages": "{n} pages",
+        "footer": "Generated from {source} at commit `{commit}`{day}{release}. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.",
+        "footer_day": ", {day} {month} {year}",
+        "footer_release": ", release {release}",
+        "months": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+        "readme.title": "Awesome Math 3.0 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
+        "readme.tagline": "> Courses, books, papers, notes and people for learning mathematics alone, from counting to research, in the order of the [Math 3.0 handbook](https://math3.tamnd.com).",
+        "readme.intro": (
+            "The list follows the map of Math 3.0: ten shelves, six levels and {nvol} volumes, each with the volumes it needs. "
+            "For the {nrel} released volumes and the volumes being written, it lists the sources of each of their {nch} chapters: "
+            "{nworks} books, papers and notes, {nfree} of them free, each with one sentence that says what it gives you. "
+            "Courses, people and general resources are added by hand, and every link is checked."
+        ),
+        "readme.contents": "Contents",
+        "readme.how": "How to use this list",
+        "readme.paths": "Reading paths",
+        "readme.across": "Across the shelves",
+        "readme.resources": "General resources",
+        "readme.contributing": "Contributing",
+        "readme.how_text": [
+            "First, pick the reading path below that fits your goal, or the volume you want to reach. Skip a volume whose subject you know. Each volume page says what it needs.",
+            'Then open the volume page. It links the handbook volume, then the books, papers, courses and people for each chapter. Read the handbook volume, and keep one of the books under "Start here" open for a second view.',
+            "Use a course for practice. The courses give lectures, problem sets and exams with solutions.",
+        ],
+        "readme.paths_text": "Each path is the list of volumes that a reader needs for a goal, in an order where each volume comes after the volumes it needs. Paths 1 to 13 assume path 0, or the same school knowledge.",
+        "readme.path_line": "- [{reader}]({link}) - {volumes}, about {pages} pages, ending at {goals}.",
+        "readme.shelf_text": "{intro} The [shelf page]({link}) has the most cited books, the people and the courses of the shelf.",
+        "readme.shelf_intro": True,
+        "readme.across_items": [
+            ("books", "Books", "Every book that the handbook cites, by shelf, the most cited first."),
+            ("free", "Free works", "Every cited work that you can read for free, by shelf."),
+            ("recent", "Recent results", "Papers, preprints and reports from 2020 on, by shelf, with the ones that are not refereed marked."),
+            ("history", "History", "Biographies and histories from the MacTutor archive, by shelf."),
+            ("people", "People", "The mathematicians behind each shelf, with their cited works."),
+            ("courses", "Courses", "Open university courses, by shelf and level."),
+        ],
+        "readme.resources_more": "The full list is on the [resources page]({link}).",
+        "readme.resources_none": "The [resources page]({link}) lists search engines, reference works, question sites, formal mathematics and software.",
+        "readme.contributing_text": [
+            "Additions are welcome. Read the [contributing guide]({guide}) first: each entry is a record in `data/`, its link must be opened and checked, and the pages are generated. The structure and the references come from [math3-handbook](https://github.com/tamnd/math3-handbook); a change to them goes there.",
+            "The list and its data are under [CC0 1.0]({license}). The tools are under the [MIT license]({license_code}).",
+        ],
+        "line.needs": "needs {codes}",
+        "line.read": "Read: {links}.",
+        "shelf.volumes": "Volumes",
+        "shelf.books": "Most cited books",
+        "shelf.books_text": "The books that the chapters of this shelf cite most often.",
+        "shelf.courses": "Courses",
+        "shelf.resources": "Resources",
+        "shelf.resources_text": "The general resources that are most useful for this shelf. All resources are on the [resources page]({link}).",
+        "shelf.people": "People",
+        "shelf.people_text": "The people of this shelf are on the [people page]({link}).",
+        "vol.status": "{level}. Status: {status}.",
+        "vol.status_size": "{level}. Status: {status}. Size: {size}.",
+        "vol.written": "{n} of {total} chapters written.",
+        "vol.read": "Read it",
+        "vol.before_after": "Before and after",
+        "vol.read_first": "Read first: {links}.",
+        "vol.read_next": "Read next: {links}.",
+        "vol.why": "Why read it",
+        "vol.milestone": "**Milestone.** {text}",
+        "vol.start": "Start here",
+        "vol.start_text": "The books that most chapters of this volume cite.",
+        "vol.chapters": "Chapters",
+        "vol.chapter": "{n}. {title}",
+        "vol.chapter_online": "[Read the chapter online]({link}).",
+        "vol.chapter_online_en": "[Read the chapter online]({link}).",
+        "vol.key_ideas": "Key ideas: {shown}.",
+        "vol.more_ideas": "{shown} and {n} more",
+        "vol.plan_chapters": "Chapters in the plan",
+        "vol.more_works": "More works",
+        "vol.more_works_text": "Works that the handbook does not cite yet, chosen for this volume.",
+        "vol.plan_sources": "Sources in the plan",
+        "vol.courses": "Courses",
+        "vol.people": "People",
+        "vol.people_text": "The people whose works this volume cites most, and the people chosen for it.",
+        "vol.recent": "Recent results",
+        "vol.recent_text": "Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.",
+        "vol.plan_recent": "Recent research in the plan",
+        "vol.formal": "Formal mathematics",
+        "vol.formal_text": "Where the subject stands in [Mathlib](https://leanprover-community.github.io/mathlib4_docs/), the library of formal mathematics in Lean, as the plan of the volume says:",
+        "paths.title": "Reading paths",
+        "paths.intro": "A reading path is the list of volumes that one kind of reader needs, in an order where each volume comes after the volumes it needs. Drop a volume whose subject you know. The paths come from the roadmap of the handbook.",
+        "paths.head": "For: {reader}. Goals: {goals}. {volumes}, about {pages} pages.",
+        "paths.item": "{i}. {link}, {status}.",
+        "books.title": "Books",
+        "books.intro": "The {n} books that the handbook cites, each under the shelf of the first volume that cites it, the most cited first.",
+        "books.count": "{n} books.",
+        "free.title": "Free works",
+        "free.intro": "The {n} cited works that you can read for free: books with a free edition from the author or the publisher, open access papers, lecture notes and web pages.",
+        "free.count": "{n} free works.",
+        "recent.title": "Recent results",
+        "recent.intro": "The {n} cited papers, preprints and reports from 2020 on, the newest first. A note that says the work is not refereed means that no journal has yet checked it; read it with care.",
+        "recent.count": "{n} works.",
+        "history.title": "History",
+        "history.intro": "Biographies and histories from the [MacTutor History of Mathematics Archive](https://mathshistory.st-andrews.ac.uk/) of the University of St Andrews that the handbook cites, by shelf.",
+        "people.title": "People",
+        "people.intro": "The mathematicians behind each shelf: the people that the handbook cites in at least three works, the people with a MacTutor biography in the handbook, and the people chosen by hand. Each person is under the shelf where most of their cited work is. A link goes to the person's own page or to their MacTutor biography.",
+        "people.organizations": "Organizations",
+        "courses.title": "Courses",
+        "courses.intro": "University courses with open materials: lecture notes, videos, problem sets and exams. Each course says which volumes it covers. Every link was opened and checked on the date in its record.",
+        "courses.none": "The courses are being added. See the [contributing guide]({guide}) to add one.",
+        "resources.title": "General resources",
+        "resources.intro": "Places to search, look up, ask and compute, for all of mathematics.",
+        "resources.none": "The resources are being added.",
+    },
+    "vi": {
+        "level": {
+            "elementary": "Tiểu học",
+            "middle": "Trung học cơ sở",
+            "high": "Trung học phổ thông",
+            "undergraduate": "Đại học",
+            "graduate": "Sau đại học",
+            "research": "Nghiên cứu",
+        },
+        "status": {"released": "đã phát hành", "writing": "đang viết", "planned": "đã lên kế hoạch"},
+        "kind": {
+            "book": "sách",
+            "article": "bài báo",
+            "inproceedings": "bài báo hội nghị",
+            "incollection": "chương sách",
+            "chapter": "chương sách",
+            "report": "báo cáo",
+            "preprint": "bản thảo",
+            "thesis": "luận án",
+            "notes": "bài giảng",
+            "web": "trang web",
+            "software": "phần mềm",
+        },
+        "material": {
+            "video": "video",
+            "notes": "bài giảng",
+            "problems": "bài tập",
+            "solutions": "lời giải",
+            "exams": "đề thi",
+            "book": "sách",
+            "code": "mã nguồn",
+        },
+        "resource_group": {
+            "search": "Tìm tài liệu",
+            "reference": "Tài liệu tra cứu và cơ sở dữ liệu",
+            "questions": "Đặt câu hỏi",
+            "history": "Lịch sử",
+            "formal": "Toán học hình thức",
+            "software": "Phần mềm",
+            "texts": "Sách giáo khoa mở",
+            "courses": "Khóa học mở",
+        },
+        "shelf": {
+            "S": "Trường phổ thông",
+            "F": "Nền tảng",
+            "A": "Đại số",
+            "N": "Giải tích",
+            "G": "Hình học và tôpô",
+            "T": "Lý thuyết số",
+            "D": "Toán rời rạc",
+            "P": "Xác suất và thống kê",
+            "C": "Tính toán và ứng dụng",
+            "X": "Hướng nghiên cứu mới",
+        },
+        "read": {
+            "online": "Đọc trực tuyến",
+            "online_en": "Đọc trực tuyến bằng tiếng Anh",
+            "pdf": "PDF",
+            "epub": "EPUB",
+            "pdf_other": "PDF tiếng Anh",
+            "epub_other": "EPUB tiếng Anh",
+        },
+        "read_short": {"online": "trực tuyến", "online_en": "trực tuyến (tiếng Anh)"},
+        "read_note": {
+            "online": "Tập sách trên trang web, theo từng chương.",
+            "online_en": "Tập sách trên trang web, theo từng chương. Trang web chưa có tập này bằng tiếng Việt.",
+            "pdf": "Bản tiếng Việt của tập sách trong một tệp PDF, từ bản phát hành mới nhất.",
+            "epub": "Bản tiếng Việt của tập sách dưới dạng sách điện tử, từ bản phát hành mới nhất.",
+            "pdf_other": "Bản tiếng Anh trong một tệp PDF.",
+            "epub_other": "Bản tiếng Anh dưới dạng sách điện tử.",
+        },
+        "edition": "Trang này bằng tiếng Anh: [English]({link}).",
+        "number_sep": "",
+        "and": "{a} và {b}",
+        "and_others": "{a}, {b} và cs.",
+        "free": "(miễn phí)",
+        "free_sentence": "Miễn phí.",
+        "more": "{shown} và {n} tập khác",
+        "cited_in": "Được trích dẫn trong {shown}.",
+        "course_for": "Dùng cho {shown}.",
+        "years": "{born} đến {died}",
+        "born": "sinh năm {born}",
+        "person_volumes": "Các tập: {shown}.",
+        "person_works": "Số công trình được trích dẫn: {n}.",
+        "person_mactutor": "Được trích dẫn qua tiểu sử trên MacTutor.",
+        "person_cited": "Được trích dẫn trong bộ sách.",
+        "level_year": "{level}, năm {year}",
+        "level_grade": "{level}, lớp {grade}",
+        "level_grades": "{level}, lớp {first} đến {last}",
+        "n_volumes": "{n} tập",
+        "n_works": "{n} tài liệu",
+        "n_courses": "{n} khóa học",
+        "n_pages": "{n} trang",
+        "footer": "Được tạo từ {source} tại commit `{commit}`{day}{release}. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.",
+        "footer_day": ", ngày {day} tháng {month} năm {year}",
+        "footer_release": ", bản phát hành {release}",
+        "months": [str(i) for i in range(1, 13)],
+        "readme.title": "Awesome Math 3.0 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
+        "readme.tagline": "> Khóa học, sách, bài báo, bài giảng và các nhà toán học cho người tự học toán, từ đếm số đến nghiên cứu, theo thứ tự của [bộ sách Math 3.0](https://math3.tamnd.com/vi/).",
+        "readme.intro": (
+            "Danh sách đi theo bản đồ của Math 3.0: mười kệ sách, sáu cấp độ và {nvol} tập, mỗi tập kèm các tập mà nó cần. "
+            "Với {nrel} tập đã phát hành và các tập đang viết, danh sách nêu các nguồn của từng chương trong {nch} chương của chúng: "
+            "{nworks} sách, bài báo và bài giảng, trong đó {nfree} tài liệu miễn phí, mỗi tài liệu có một câu cho biết nó mang lại gì cho bạn. "
+            "Khóa học, các nhà toán học và tài nguyên chung được thêm bằng tay, và mọi liên kết đều được kiểm tra. "
+            "Các ghi chú về tài liệu, khóa học và các nhà toán học vẫn bằng tiếng Anh."
+        ),
+        "readme.contents": "Mục lục",
+        "readme.how": "Cách dùng danh sách này",
+        "readme.paths": "Lộ trình đọc",
+        "readme.across": "Trên mọi kệ sách",
+        "readme.resources": "Tài nguyên chung",
+        "readme.contributing": "Đóng góp",
+        "readme.how_text": [
+            "Trước hết, hãy chọn một lộ trình đọc ở dưới hợp với mục tiêu của bạn, hoặc chọn tập mà bạn muốn đạt tới. Hãy bỏ qua một tập nếu bạn đã biết nội dung của nó. Trang của mỗi tập cho biết tập đó cần gì.",
+            "Sau đó hãy mở trang của tập. Trang này dẫn đến tập sách, rồi đến các sách, bài báo, khóa học và các nhà toán học của từng chương. Hãy đọc tập sách, và mở thêm một cuốn trong mục “Bắt đầu từ đây” để có một cách nhìn thứ hai.",
+            "Hãy dùng một khóa học để luyện tập. Các khóa học có bài giảng, bài tập và đề thi kèm lời giải.",
+        ],
+        "readme.paths_text": "Mỗi lộ trình là danh sách các tập mà một người đọc cần cho một mục tiêu, theo một thứ tự trong đó mỗi tập đứng sau các tập mà nó cần. Các lộ trình 1 đến 13 giả định lộ trình 0, hoặc cùng kiến thức phổ thông như vậy. Tên của các lộ trình vẫn bằng tiếng Anh.",
+        "readme.path_line": "- [{reader}]({link}) - {volumes}, khoảng {pages} trang, kết thúc ở {goals}.",
+        "readme.shelf_text": "[Trang kệ sách]({link}) có các sách được trích dẫn nhiều nhất, các nhà toán học và các khóa học của kệ này.",
+        "readme.shelf_intro": False,
+        "readme.across_items": [
+            ("books", "Sách", "Mọi cuốn sách mà bộ sách trích dẫn, theo kệ sách, cuốn được trích dẫn nhiều nhất đứng trước."),
+            ("free", "Tài liệu miễn phí", "Mọi tài liệu được trích dẫn mà bạn đọc được miễn phí, theo kệ sách."),
+            ("recent", "Kết quả gần đây", "Bài báo, bản thảo và báo cáo từ năm 2020, theo kệ sách, có đánh dấu những tài liệu chưa được bình duyệt."),
+            ("history", "Lịch sử", "Tiểu sử và lịch sử từ kho lưu trữ MacTutor, theo kệ sách."),
+            ("people", "Các nhà toán học", "Những nhà toán học đứng sau mỗi kệ sách, cùng các công trình được trích dẫn của họ."),
+            ("courses", "Khóa học", "Các khóa học đại học mở, theo kệ sách và cấp độ."),
+        ],
+        "readme.resources_more": "Danh sách đầy đủ có ở [trang tài nguyên]({link}).",
+        "readme.resources_none": "[Trang tài nguyên]({link}) liệt kê các công cụ tìm kiếm, tài liệu tra cứu, trang hỏi đáp, toán học hình thức và phần mềm.",
+        "readme.contributing_text": [
+            "Mọi đóng góp đều được hoan nghênh. Hãy đọc [hướng dẫn đóng góp]({guide}) trước: mỗi mục là một bản ghi trong `data/`, liên kết của nó phải được mở và kiểm tra, và các trang được sinh tự động. Cấu trúc và tài liệu tham khảo đến từ [math3-handbook](https://github.com/tamnd/math3-handbook); mọi thay đổi về chúng được gửi tới đó. Hướng dẫn đóng góp viết bằng tiếng Anh.",
+            "Danh sách và dữ liệu của nó theo giấy phép [CC0 1.0]({license}). Các công cụ theo [giấy phép MIT]({license_code}).",
+        ],
+        "line.needs": "cần {codes}",
+        "line.read": "Đọc: {links}.",
+        "shelf.volumes": "Các tập",
+        "shelf.books": "Sách được trích dẫn nhiều nhất",
+        "shelf.books_text": "Những cuốn sách mà các chương của kệ này trích dẫn nhiều nhất.",
+        "shelf.courses": "Khóa học",
+        "shelf.resources": "Tài nguyên",
+        "shelf.resources_text": "Những tài nguyên chung có ích nhất cho kệ này. Mọi tài nguyên có ở [trang tài nguyên]({link}).",
+        "shelf.people": "Các nhà toán học",
+        "shelf.people_text": "Các nhà toán học của kệ này có ở [trang các nhà toán học]({link}).",
+        "vol.status": "{level}. Trạng thái: {status}.",
+        "vol.status_size": "{level}. Trạng thái: {status}. Độ dài: {size}.",
+        "vol.written": "Đã viết {n} trong số {total} chương.",
+        "vol.read": "Đọc tập này",
+        "vol.before_after": "Trước và sau",
+        "vol.read_first": "Đọc trước: {links}.",
+        "vol.read_next": "Đọc tiếp: {links}.",
+        "vol.why": "Vì sao nên đọc",
+        "vol.milestone": "**Cột mốc.** {text}",
+        "vol.start": "Bắt đầu từ đây",
+        "vol.start_text": "Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.",
+        "vol.chapters": "Các chương",
+        "vol.chapter": "Chương {n}. {title}",
+        "vol.chapter_online": "[Đọc chương này trực tuyến]({link}).",
+        "vol.chapter_online_en": "[Đọc chương này trực tuyến bằng tiếng Anh]({link}).",
+        "vol.key_ideas": "Khái niệm chính: {shown}.",
+        "vol.more_ideas": "{shown} và {n} khái niệm khác",
+        "vol.plan_chapters": "Các chương trong kế hoạch",
+        "vol.more_works": "Thêm tài liệu",
+        "vol.more_works_text": "Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập này.",
+        "vol.plan_sources": "Nguồn trong kế hoạch",
+        "vol.courses": "Khóa học",
+        "vol.people": "Các nhà toán học",
+        "vol.people_text": "Những người có công trình được tập này trích dẫn nhiều nhất, và những người được chọn cho tập này.",
+        "vol.recent": "Kết quả gần đây",
+        "vol.recent_text": "Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi chú “Not refereed” thì chưa được một tạp chí bình duyệt.",
+        "vol.plan_recent": "Nghiên cứu gần đây trong kế hoạch",
+        "vol.formal": "Toán học hình thức",
+        "vol.formal_text": "Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.github.io/mathlib4_docs/), thư viện toán học hình thức trong Lean, theo kế hoạch của tập:",
+        "paths.title": "Lộ trình đọc",
+        "paths.intro": "Một lộ trình đọc là danh sách các tập mà một kiểu người đọc cần, theo một thứ tự trong đó mỗi tập đứng sau các tập mà nó cần. Hãy bỏ qua một tập nếu bạn đã biết nội dung của nó. Các lộ trình lấy từ bản kế hoạch của bộ sách, và tên cùng ghi chú của chúng vẫn bằng tiếng Anh.",
+        "paths.head": "Dành cho: {reader}. Mục tiêu: {goals}. {volumes}, khoảng {pages} trang.",
+        "paths.item": "{i}. {link}, {status}.",
+        "books.title": "Sách",
+        "books.intro": "Bộ sách trích dẫn {n} cuốn sách. Mỗi cuốn nằm dưới kệ sách của tập đầu tiên trích dẫn nó, và cuốn được trích dẫn nhiều nhất đứng trước.",
+        "books.count": "{n} cuốn sách.",
+        "free.title": "Tài liệu miễn phí",
+        "free.intro": "{n} tài liệu được trích dẫn mà bạn đọc được miễn phí: sách có bản miễn phí của tác giả hoặc nhà xuất bản, bài báo truy cập mở, bài giảng và trang web.",
+        "free.count": "{n} tài liệu miễn phí.",
+        "recent.title": "Kết quả gần đây",
+        "recent.intro": "{n} bài báo, bản thảo và báo cáo được trích dẫn từ năm 2020, mới nhất đứng trước. Ghi chú “Not refereed” nghĩa là chưa có tạp chí nào kiểm tra tài liệu đó; hãy đọc nó cẩn thận.",
+        "recent.count": "{n} tài liệu.",
+        "history.title": "Lịch sử",
+        "history.intro": "Tiểu sử và lịch sử từ [Kho lưu trữ Lịch sử Toán học MacTutor](https://mathshistory.st-andrews.ac.uk/) của Đại học St Andrews mà bộ sách trích dẫn, theo kệ sách.",
+        "people.title": "Các nhà toán học",
+        "people.intro": "Những nhà toán học đứng sau mỗi kệ sách: những người mà bộ sách trích dẫn trong ít nhất ba công trình, những người có tiểu sử MacTutor trong bộ sách, và những người được chọn bằng tay. Mỗi người nằm dưới kệ sách có nhiều công trình được trích dẫn nhất của họ. Một liên kết dẫn đến trang riêng của người đó hoặc đến tiểu sử MacTutor của họ.",
+        "people.organizations": "Tổ chức",
+        "courses.title": "Khóa học",
+        "courses.intro": "Các khóa học đại học có tài liệu mở: bài giảng, video, bài tập và đề thi. Mỗi khóa học cho biết nó dùng cho những tập nào. Mọi liên kết đã được mở và kiểm tra vào ngày ghi trong bản ghi của nó.",
+        "courses.none": "Các khóa học đang được bổ sung. Xem [hướng dẫn đóng góp]({guide}) để thêm một khóa học.",
+        "resources.title": "Tài nguyên chung",
+        "resources.intro": "Những nơi để tìm kiếm, tra cứu, đặt câu hỏi và tính toán, cho mọi ngành toán học.",
+        "resources.none": "Các tài nguyên đang được bổ sung.",
+    },
+}
+
+
+def tr(lang: str, key: str, **kw) -> str:
+    """A fixed string of a language, filled with the values in kw. A pair picks the form for kw["n"]."""
+    s = STRINGS[lang][key]
+    if isinstance(s, tuple):
+        s = s[0] if kw.get("n") == 1 else s[1]
+    return s.format(**kw) if kw else s
+
+
+def num(lang: str, n: int) -> str:
+    """A count in the prose: 5,921 in English; 5921 in Vietnamese, as the handbook writes it."""
+    return f"{n:,}".replace(",", STRINGS[lang]["number_sep"])
+
 
 # ---------------------------------------------------------------- utilities
 
@@ -148,15 +529,15 @@ def anchor(heading: str) -> str:
     return s.replace(" ", "-")
 
 
-def join_names(names: list[str], short: bool = True) -> str:
+def join_names(names: list[str], short: bool = True, lang: str = "en") -> str:
     names = [n for n in names if n]
     if not names:
         return ""
     if short and len(names) >= 3:
-        return f"{names[0]}, {names[1]} and others"
+        return tr(lang, "and_others", a=names[0], b=names[1])
     if len(names) == 1:
         return names[0]
-    return ", ".join(names[:-1]) + " and " + names[-1]
+    return tr(lang, "and", a=", ".join(names[:-1]), b=names[-1])
 
 
 def code_key(code: str):
@@ -224,6 +605,7 @@ class Handbook:
         self._load_content()
         self._load_refs()
         self._load_concepts()
+        self._load_translations()
         self.banned = self._load_banned()
 
     # the plan prose of each volume, from the shelf files of the roadmap
@@ -310,11 +692,36 @@ class Handbook:
 
     def _load_concepts(self):
         self.concepts: dict[str, str] = {}
+        # the terms in the other languages, where the registry has them: lang -> id -> term
+        self.terms: dict[str, dict[str, str]] = {lang: {} for lang in LANGS}
         for f in sorted(glob.glob(os.path.join(self.root, "concepts/*.yaml"))):
             for c in load_yaml(f) or []:
                 if isinstance(c, dict) and "id" in c:
                     t = c.get("term") or {}
                     self.concepts[c["id"]] = t.get("en") if isinstance(t, dict) else str(t)
+                    if isinstance(t, dict):
+                        for lang in LANGS:
+                            if t.get(lang):
+                                self.terms[lang][c["id"]] = str(t[lang])
+
+    def _load_translations(self):
+        """The translated titles: i18n/<lang>/<volume dir>/volume.yaml and the chapter.yaml files below it."""
+        self.translated: dict[str, dict[str, dict]] = {lang: {} for lang in LANGS}
+        for lang in LANGS[1:]:
+            for code, wv in self.written.items():
+                vdir = os.path.join(self.root, "i18n", lang, wv["dir"])
+                vy = os.path.join(vdir, "volume.yaml")
+                if not os.path.exists(vy):
+                    continue
+                v = load_yaml(vy) or {}
+                chapters = {}
+                for ch in wv["chapters"]:
+                    cy = os.path.join(vdir, ch["folder"], "chapter.yaml")
+                    if os.path.exists(cy):
+                        c = load_yaml(cy) or {}
+                        if c.get("title"):
+                            chapters[ch["folder"]] = one_line(c["title"])
+                self.translated[lang][code] = {"title": one_line(v.get("title")), "description": one_line(v.get("description")), "chapters": chapters}
 
     def _load_banned(self) -> list[str]:
         p = os.path.join(self.root, "style/banned.yaml")
@@ -564,20 +971,20 @@ def venue(r: dict) -> str:
     return one_line(v)
 
 
-def work_line(m: Model, key: str, show_volumes: bool = False) -> str:
+def work_line(m: Model, key: str, show_volumes: bool = False, lang: str = "en") -> str:
     r = m.works[key]
     title = label(r.get("title", key)).strip('"')
     main, extra = work_link(r)
     head = f"[{title}]({main})" if main else f"**{title}**"
     parts = []
-    names = join_names(authors_of(r))
+    names = join_names(authors_of(r), lang=lang)
     if names:
         parts.append(names)
     if r.get("year"):
         parts.append(str(r["year"]))
-    kind = KIND.get(r.get("type"), r.get("type") or "work")
+    kind = STRINGS[lang]["kind"].get(r.get("type"), r.get("type") or "work")
     if r.get("open"):
-        kind += " (free)"
+        kind += " " + tr(lang, "free")
     parts.append(kind)
     v = venue(r)
     if v and not (r.get("type") == "web" and "MacTutor" in v):
@@ -592,8 +999,8 @@ def work_line(m: Model, key: str, show_volumes: bool = False) -> str:
         vols = m.work_volumes[key]
         shown = ", ".join(vol_ref(m, v) for v in vols[:6])
         if len(vols) > 6:
-            shown += f" and {len(vols) - 6} more"
-        desc += f" Cited in {shown}."
+            shown = tr(lang, "more", shown=shown, n=len(vols) - 6)
+        desc += " " + tr(lang, "cited_in", shown=shown)
     return f"- {head} - {desc}"
 
 
@@ -616,47 +1023,89 @@ def vol_ref(m: Model, code: str, prefix: str = "../volumes/") -> str:
     return f"[{code}]({prefix}{vol_file(m, code)})"
 
 
-def vol_title_link(m: Model, code: str, prefix: str = "../volumes/") -> str:
-    v = m.hb.volumes[code]
-    return f"[{code} {label(v['title'])}]({prefix}{vol_file(m, code)})"
+def vol_title(m: Model, code: str, lang: str = "en") -> str:
+    """The title of a volume in a language: the translated volume.yaml where it exists, else English."""
+    t = m.hb.translated.get(lang, {}).get(code, {}).get("title")
+    return t or m.hb.volumes[code]["title"]
+
+
+def chapter_title(m: Model, code: str, ch: dict, lang: str = "en") -> str:
+    t = m.hb.translated.get(lang, {}).get(code, {}).get("chapters", {}).get(ch["folder"])
+    return t or ch["title"]
+
+
+def concept_term(m: Model, cid: str, lang: str = "en") -> str:
+    """The term of a concept: the `vi` field of the registry for Vietnamese where it exists, else English."""
+    return m.hb.terms.get(lang, {}).get(cid) or m.hb.concepts.get(cid) or cid.replace("-", " ")
+
+
+def vol_title_link(m: Model, code: str, prefix: str = "../volumes/", lang: str = "en") -> str:
+    return f"[{code} {label(vol_title(m, code, lang))}]({prefix}{vol_file(m, code)})"
 
 
 def shelf_file(m: Model, letter: str) -> str:
     return f"{letter}-{anchor(m.hb.shelves[letter])}.md"
 
 
-def level_text(v: dict) -> str:
-    lv = LEVEL_NAMES.get(v["level"], v["level"])
+def shelf_name(m: Model, letter: str, lang: str = "en") -> str:
+    return STRINGS[lang]["shelf"].get(letter) or m.hb.shelves[letter]
+
+
+def level_text(v: dict, lang: str = "en") -> str:
+    lv = STRINGS[lang]["level"].get(v["level"], v["level"])
     if v.get("year"):
-        return f"{lv}, year {v['year']}"
+        return tr(lang, "level_year", level=lv, year=v["year"])
     if v.get("grades"):
         g = v["grades"]
-        return f"{lv}, grade {g[0]}" if len(g) == 1 else f"{lv}, grades {g[0]} to {g[-1]}"
+        return tr(lang, "level_grade", level=lv, grade=g[0]) if len(g) == 1 else tr(lang, "level_grades", level=lv, first=g[0], last=g[-1])
     return lv
 
 
-def read_links(m: Model, code: str) -> list[str]:
+def status_text(v: dict, lang: str = "en") -> str:
+    return STRINGS[lang]["status"].get(v.get("status"), v.get("status", ""))
+
+
+def site_root(lang: str) -> str:
+    return SITE + "/" + LANG_ROOT[lang].rstrip("/") if LANG_ROOT[lang] else SITE
+
+
+def online_url(m: Model, code: str, lang: str = "en", ch: dict | None = None) -> tuple[str, bool]:
+    """The page of a volume or a chapter on the site, and whether it is in the language.
+
+    The site serves a translated volume under /<lang>/read/<code>/ (for example /vi/read/a1/vectors/).
+    The handbook has the volume in the language when it has i18n/<lang>/<dir>/volume.yaml, and the chapter
+    when it has the chapter.yaml of the chapter there. Otherwise the link goes to the English page."""
+    t = m.hb.translated.get(lang, {}).get(code) if lang != "en" else None
+    ok = lang == "en" or (t is not None and (ch is None or ch["folder"] in t["chapters"]))
+    root = site_root(lang) if ok else SITE
+    path = f"/read/{code.lower()}/" + (f"{ch['slug']}/" if ch else "")
+    return root + path, ok
+
+
+def read_links(m: Model, code: str, lang: str = "en") -> list[tuple[str, str]]:
+    """The links to the handbook volume, as (kind, URL): online, then the PDF and EPUB of the language, then of the other edition."""
     v = m.hb.volumes[code]
     out = []
     if v.get("status") in ("released", "writing") and code in m.hb.written:
-        out.append(f"[Read online]({SITE}/read/{code.lower()}/)")
+        url, ok = online_url(m, code, lang)
+        out.append(("online" if ok else "online_en", url))
         d = m.hb.written[code]["dir"]
-        for ext, name in (("pdf", "PDF"), ("epub", "EPUB")):
-            if f"{d}.{ext}" in m.assets:
-                out.append(f"[{name}]({RELEASE_DOWNLOAD}/{d}.{ext})")
-        for ext, name in (("pdf", "PDF in Vietnamese"), ("epub", "EPUB in Vietnamese")):
-            if f"{d}-vi.{ext}" in m.assets:
-                out.append(f"[{name}]({RELEASE_DOWNLOAD}/{d}-vi.{ext})")
+        for suffix, other in ((LANG_ASSET[lang], ""), (LANG_ASSET[OTHER_LANG[lang]], "_other")):
+            for ext in ("pdf", "epub"):
+                name = f"{d}{suffix}.{ext}"
+                if name in m.assets:
+                    out.append((ext + other, f"{RELEASE_DOWNLOAD}/{name}"))
     return out
 
 
-def course_line(c: dict, prefix: str = "../volumes/", m: Model | None = None) -> str:
+def course_line(c: dict, prefix: str = "../volumes/", m: Model | None = None, lang: str = "en") -> str:
     who = [c.get("institution", "")]
     if c.get("instructors"):
-        who.append(join_names(c["instructors"]))
+        who.append(join_names(c["instructors"], lang=lang))
     if c.get("term"):
         who.append(str(c["term"]))
-    mats = ", ".join(sorted(c.get("materials") or []))
+    words = STRINGS[lang]["material"]
+    mats = ", ".join(words.get(x, x) for x in sorted(c.get("materials") or []))
     if mats:
         who.append(mats)
     title = label(c["title"])
@@ -664,27 +1113,27 @@ def course_line(c: dict, prefix: str = "../volumes/", m: Model | None = None) ->
         title = f"{label(str(c['number']))} {title}"
     desc = ", ".join(x for x in who if x)
     if c.get("free"):
-        desc += " (free)"
+        desc += " " + tr(lang, "free")
     desc += ". " + sentence(c.get("note"))
     if m is not None and c.get("volumes"):
-        desc += " For " + ", ".join(vol_ref(m, v, prefix) for v in c["volumes"]) + "."
+        desc += " " + tr(lang, "course_for", shown=", ".join(vol_ref(m, v, prefix) for v in c["volumes"]))
     return f"- [{title}]({c['url']}) - {desc}"
 
 
-def person_years(rec: dict) -> str:
+def person_years(rec: dict, lang: str = "en") -> str:
     if rec.get("born") and rec.get("died"):
-        return f"{rec['born']} to {rec['died']}"
+        return tr(lang, "years", born=rec["born"], died=rec["died"])
     if rec.get("born"):
-        return f"born {rec['born']}"
+        return tr(lang, "born", born=rec["born"])
     return ""
 
 
-def person_line(m: Model, pid: str, prefix: str = "../volumes/") -> str:
+def person_line(m: Model, pid: str, prefix: str = "../volumes/", lang: str = "en") -> str:
     name = m.person_name[pid]
     link = m.person_link(pid)
     head = f"[{label(name)}]({link})" if link else f"**{label(name)}**"
     rec = m.person_records.get(pid, {})
-    parts = [x for x in (person_years(rec), one_line(rec.get("field"))) if x]
+    parts = [x for x in (person_years(rec, lang), one_line(rec.get("field"))) if x]
     desc = (", ".join(parts) + ". ") if parts else ""
     if rec.get("note"):
         desc += sentence(rec["note"]) + " "
@@ -693,23 +1142,23 @@ def person_line(m: Model, pid: str, prefix: str = "../volumes/") -> str:
     if vols:
         shown = ", ".join(vol_ref(m, v, prefix) for v in vols[:8])
         if len(vols) > 8:
-            shown += f" and {len(vols) - 8} more"
-        desc += f"Volumes: {shown}."
+            shown = tr(lang, "more", shown=shown, n=len(vols) - 8)
+        desc += tr(lang, "person_volumes", shown=shown)
     if nw:
-        desc += f" Cited works: {nw}."
+        desc += " " + tr(lang, "person_works", n=nw)
     elif pid in m.mactutor and not rec:
-        desc += " Cited through the MacTutor biography."
+        desc += " " + tr(lang, "person_mactutor")
     desc = desc.strip()
     if not desc:
-        desc = "Cited in the handbook."
+        desc = tr(lang, "person_cited")
     desc = desc[0].upper() + desc[1:]
     return f"- {head} - {desc}"
 
 
-def resource_line(r: dict) -> str:
+def resource_line(r: dict, lang: str = "en") -> str:
     desc = sentence(r.get("note"))
     if r.get("free"):
-        desc = "Free. " + desc
+        desc = tr(lang, "free_sentence") + " " + desc
     return f"- [{label(r['title'])}]({r['url']}) - {desc}"
 
 
@@ -717,15 +1166,39 @@ def resource_line(r: dict) -> str:
 
 
 class Pages:
-    def __init__(self, m: Model):
+    """The pages of one edition. English pages are at the root, the pages of another language under its folder (vi/)."""
+
+    def __init__(self, m: Model, lang: str = "en"):
         self.m = m
         self.hb = m.hb
+        self.lang = lang
         self.files: dict[str, str] = {}
+        # the root of the repository, seen from the README of the edition
+        self.up = "../" * LANG_ROOT[lang].count("/")
+
+    def t(self, key: str, **kw) -> str:
+        return tr(self.lang, key, **kw)
+
+    def num(self, n: int) -> str:
+        return num(self.lang, n)
+
+    def shelf_name(self, letter: str) -> str:
+        return shelf_name(self.m, letter, self.lang)
+
+    def level_name(self, lv: str) -> str:
+        return STRINGS[self.lang]["level"][lv]
+
+    def edition_line(self, path: str) -> str:
+        """One line at the top of a page that links the same page in the other edition."""
+        other = OTHER_LANG[self.lang]
+        here = LANG_ROOT[self.lang] + path
+        there = LANG_ROOT[other] + path
+        return self.t("edition", link=posixpath.relpath(there, posixpath.dirname(here) or "."))
 
     def put(self, path: str, lines: list[str]):
         text = "\n".join(lines).rstrip() + "\n"
         text = re.sub(r"\n{3,}", "\n\n", text)
-        self.files[path] = text
+        self.files[LANG_ROOT[self.lang] + path] = text
 
     def footer(self, link: bool = True) -> list[str]:
         lock = self.m.data.lock
@@ -735,17 +1208,12 @@ class Pages:
         if when:
             try:
                 d = dt.datetime.fromisoformat(str(when).replace("Z", "+00:00"))
-                day = f", {d.day} {d.strftime('%B %Y')}"
+                day = self.t("footer_day", day=d.day, month=STRINGS[self.lang]["months"][d.month - 1], year=d.year)
             except ValueError:
                 day = ""
-        rel = f", release {lock['release']}" if lock.get("release") else ""
+        rel = self.t("footer_release", release=lock["release"]) if lock.get("release") else ""
         source = f"[math3-handbook](https://github.com/{HANDBOOK_REPO})" if link else "math3-handbook"
-        return [
-            "",
-            "---",
-            "",
-            f"Generated from {source} at commit `{commit}`{day}{rel}. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.",
-        ]
+        return ["", "---", "", self.t("footer", source=source, commit=commit, day=day, release=rel)]
 
     def build(self):
         self.readme()
@@ -765,136 +1233,116 @@ class Pages:
 
     # README
     def readme(self):
-        m, hb = self.m, self.hb
+        m, hb, lang = self.m, self.hb, self.lang
         nvol = len(hb.order)
         nrel = sum(1 for c in hb.order if hb.volumes[c].get("status") == "released")
         nch = sum(len(w["chapters"]) for w in hb.written.values())
         nworks = sum(1 for k in m.works if m.work_volumes.get(k))
         nfree = sum(1 for k in m.works if m.work_volumes.get(k) and m.works[k].get("open"))
         L = [
-            "# Awesome Math 3.0 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
+            "# " + self.t("readme.title"),
             "",
-            "> Courses, books, papers, notes and people for learning mathematics alone, from counting to research, in the order of the [Math 3.0 handbook](https://math3.tamnd.com).",
+            self.edition_line("README.md"),
             "",
-            f"The list follows the map of Math 3.0: ten shelves, six levels and {nvol} volumes, each with the volumes it needs. "
-            f"For the {nrel} released volumes and the volumes being written, it lists the sources of each of their {nch} chapters: "
-            f"{nworks:,} books, papers and notes, {nfree:,} of them free, each with one sentence that says what it gives you. "
-            "Courses, people and general resources are added by hand, and every link is checked.",
+            self.t("readme.tagline"),
             "",
-            "## Contents",
+            self.t("readme.intro", nvol=nvol, nrel=nrel, nch=nch, nworks=self.num(nworks), nfree=self.num(nfree)),
             "",
-            "- [How to use this list](#how-to-use-this-list)",
-            "- [Reading paths](#reading-paths)",
+            "## " + self.t("readme.contents"),
+            "",
         ]
-        for name in hb.shelves.values():
+        for key in ("readme.how", "readme.paths"):
+            L.append(f"- [{self.t(key)}](#{anchor(self.t(key))})")
+        for letter in hb.shelves:
+            name = self.shelf_name(letter)
             L.append(f"- [{name}](#{anchor(name)})")
-        L += [
-            "- [Across the shelves](#across-the-shelves)",
-            "- [General resources](#general-resources)",
-            "",
-            "## How to use this list",
-            "",
-            "First, pick the reading path below that fits your goal, or the volume you want to reach. Skip a volume whose subject you know. Each volume page says what it needs.",
-            "",
-            'Then open the volume page. It links the handbook volume, then the books, papers, courses and people for each chapter. Read the handbook volume, and keep one of the books under "Start here" open for a second view.',
-            "",
-            "Use a course for practice. The courses give lectures, problem sets and exams with solutions.",
-            "",
-            "## Reading paths",
-            "",
-            "Each path is the list of volumes that a reader needs for a goal, in an order where each volume comes after the volumes it needs. Paths 1 to 13 assume path 0, or the same school knowledge.",
-            "",
-        ]
+        for key in ("readme.across", "readme.resources"):
+            L.append(f"- [{self.t(key)}](#{anchor(self.t(key))})")
+        L += ["", "## " + self.t("readme.how"), ""]
+        for para in STRINGS[lang]["readme.how_text"]:
+            L += [para, ""]
+        L += ["## " + self.t("readme.paths"), "", self.t("readme.paths_text"), ""]
         for p in hb.paths:
-            L.append(
-                f"- [{p['reader'][0].upper() + p['reader'][1:]}](topics/paths.md#{anchor(path_heading(p))}) - {plural(len(p['codes']), 'volume')}, about {p['pages']:,} pages, ending at {', '.join(p['goals'])}."
-            )
-        for letter, name in hb.shelves.items():
+            reader = p["reader"][0].upper() + p["reader"][1:]
+            link = f"topics/paths.md#{anchor(path_heading(p))}"
+            vols = self.t("n_volumes", n=len(p["codes"]))
+            L.append(self.t("readme.path_line", reader=reader, link=link, volumes=vols, pages=self.num(p["pages"]), goals=", ".join(p["goals"])))
+        for letter in hb.shelves:
+            name = self.shelf_name(letter)
             L += ["", f"## {name}", ""]
-            intro = hb.shelf_intro.get(letter, "")
+            intro = hb.shelf_intro.get(letter, "") if STRINGS[lang]["readme.shelf_intro"] else ""
             first = re.split(r"(?<=\.) ", intro)[0] if intro else ""
-            L.append(f"{first} The [shelf page](shelves/{shelf_file(m, letter)}) has the most cited books, the people and the courses of the shelf.".strip())
+            L.append(self.t("readme.shelf_text", intro=first, link=f"shelves/{shelf_file(m, letter)}").strip())
             codes = [c for c in hb.order if hb.volumes[c]["shelf"] == letter]
             for lv in hb.levels:
                 group = [c for c in codes if hb.volumes[c]["level"] == lv]
                 if not group:
                     continue
-                L += ["", f"### {LEVEL_NAMES[lv]} ({letter})", ""]
+                L += ["", f"### {self.level_name(lv)} ({letter})", ""]
                 for c in group:
                     L.append(self.volume_line(c, "volumes/", short=True))
-        L += [
-            "",
-            "## Across the shelves",
-            "",
-            "- [Books](topics/books.md) - Every book that the handbook cites, by shelf, the most cited first.",
-            "- [Free works](topics/free.md) - Every cited work that you can read for free, by shelf.",
-            "- [Recent results](topics/recent.md) - Papers, preprints and reports from 2020 on, by shelf, with the ones that are not refereed marked.",
-            "- [History](topics/history.md) - Biographies and histories from the MacTutor archive, by shelf.",
-            "- [People](topics/people.md) - The mathematicians behind each shelf, with their cited works.",
-            "- [Courses](topics/courses.md) - Open university courses, by shelf and level.",
-            "",
-            "## General resources",
-            "",
-        ]
+        L += ["", "## " + self.t("readme.across"), ""]
+        for page, title, text in STRINGS[lang]["readme.across_items"]:
+            L.append(f"- [{title}](topics/{page}.md) - {text}")
+        L += ["", "## " + self.t("readme.resources"), ""]
         if m.resources:
-            for gid, gname in RESOURCE_GROUPS:
+            for gid in RESOURCE_GROUPS:
                 items = [r for r in m.resources if r.get("group") == gid]
                 if items:
-                    L += ["", f"### {gname}", ""]
-                    L += [resource_line(r) for r in sorted(items, key=lambda r: r["title"].lower())]
-            L += ["", "The full list is on the [resources page](topics/resources.md)."]
+                    L += ["", f"### {STRINGS[lang]['resource_group'][gid]}", ""]
+                    L += [resource_line(r, lang) for r in sorted(items, key=lambda r: r["title"].lower())]
+            L += ["", self.t("readme.resources_more", link="topics/resources.md")]
         else:
-            L.append("The [resources page](topics/resources.md) lists search engines, reference works, question sites, formal mathematics and software.")
-        L += [
-            "",
-            "## Contributing",
-            "",
-            "Additions are welcome. Read the [contributing guide](CONTRIBUTING.md) first: each entry is a record in `data/`, its link must be opened and checked, and the pages are generated. The structure and the references come from [math3-handbook](https://github.com/tamnd/math3-handbook); a change to them goes there.",
-            "",
-            "The list and its data are under [CC0 1.0](LICENSE). The tools are under the [MIT license](LICENSE-CODE).",
-        ]
+            L.append(self.t("readme.resources_none", link="topics/resources.md"))
+        L += ["", "## " + self.t("readme.contributing"), ""]
+        for para in STRINGS[lang]["readme.contributing_text"]:
+            L += [para.format(guide=self.up + "CONTRIBUTING.md", license=self.up + "LICENSE", license_code=self.up + "LICENSE-CODE"), ""]
         L += self.footer(link=False)
-        # awesome-lint asks for full URLs in the list items of the README
-        L = [re.sub(r"\]\((?![a-z]+:|#)([^)]+)\)", lambda mm: f"]({BLOB}{mm.group(1)})", line) for line in L]
+        if lang == "en":
+            # awesome-lint asks for full URLs in the list items of the README
+            L = [re.sub(r"\]\((?![a-z]+:|#)([^)]+)\)", lambda mm: f"]({BLOB}{mm.group(1)})", line) for line in L]
         self.put("README.md", L)
 
     def volume_line(self, code: str, prefix: str, short: bool = False) -> str:
-        m, v = self.m, self.hb.volumes[code]
-        bits = [level_text(v) + ", " + STATUS_NAMES.get(v.get("status"), v.get("status", ""))]
+        m, v, lang = self.m, self.hb.volumes[code], self.lang
+        bits = [level_text(v, lang) + ", " + status_text(v, lang)]
         prereq = v.get("prerequisites") or []
         if prereq:
-            bits.append("needs " + ", ".join(prereq))
+            bits.append(self.t("line.needs", codes=", ".join(prereq)))
         desc = "; ".join(bits) + "."
-        links = read_links(m, code)
+        links = read_links(m, code, lang)
         if short:
-            links = [l.replace("[Read online]", "[online]") for l in links if "Vietnamese" not in l]
-        if links:
-            desc += " Read: " + ", ".join(links) + "."
+            links = [(k, u) for k, u in links if not k.endswith("_other")]
+        names = STRINGS[lang]["read_short"] if short else {}
+        shown = [f"[{names.get(k) or STRINGS[lang]['read'][k]}]({u})" for k, u in links]
+        if shown:
+            desc += " " + self.t("line.read", links=", ".join(shown))
         counts = []
         nw = len(m.volume_works.get(code, []))
         if nw:
-            counts.append(plural(nw, "work"))
+            counts.append(self.t("n_works", n=nw))
         nc = len(m.course_by_volume.get(code, []))
         if nc:
-            counts.append(plural(nc, "course"))
+            counts.append(self.t("n_courses", n=nc))
         if counts:
             t = ", ".join(counts)
             desc += " " + t[0].upper() + t[1:] + "."
-        return f"- [{code} {label(v['title'])}]({prefix}{vol_file(m, code)}) - {desc[0].upper() + desc[1:]}"
+        return f"- {vol_title_link(m, code, prefix, lang)} - {desc[0].upper() + desc[1:]}"
 
     # shelf page
     def shelf(self, letter: str):
-        m, hb = self.m, self.hb
-        name = hb.shelves[letter]
-        L = [f"# {name}", "", f"[Awesome Math 3.0](../README.md) / {name}", ""]
+        m, hb, lang = self.m, self.hb, self.lang
+        name = self.shelf_name(letter)
+        path = f"shelves/{shelf_file(m, letter)}"
+        L = [f"# {name}", "", self.edition_line(path), "", f"[Awesome Math 3.0](../README.md) / {name}", ""]
         if hb.shelf_intro.get(letter):
             L += [hb.shelf_intro[letter], ""]
         codes = [c for c in hb.order if hb.volumes[c]["shelf"] == letter]
-        L += ["## Volumes", ""]
+        L += ["## " + self.t("shelf.volumes"), ""]
         for lv in hb.levels:
             group = [c for c in codes if hb.volumes[c]["level"] == lv]
             if group:
-                L += [f"### {LEVEL_NAMES[lv]}", ""]
+                L += [f"### {self.level_name(lv)}", ""]
                 L += [self.volume_line(c, "../volumes/") for c in group]
                 L.append("")
         # most cited books of the shelf
@@ -905,60 +1353,69 @@ class Pages:
                     cnt[k] += sum(1 for v, _ in m.cited.get(k, []) if m.shelf_of(v) == letter) or 1
         top = sorted(cnt, key=lambda k: (-cnt[k], 0 if m.works[k].get("open") else 1, k))[:15]
         if top:
-            L += ["## Most cited books", "", "The books that the chapters of this shelf cite most often.", ""]
-            L += [work_line(m, k, show_volumes=True) for k in top]
+            L += ["## " + self.t("shelf.books"), "", self.t("shelf.books_text"), ""]
+            L += [work_line(m, k, show_volumes=True, lang=lang) for k in top]
             L.append("")
         courses = [c for c in m.courses if any(m.shelf_of(v) == letter for v in c.get("volumes") or [])]
         if courses:
-            L += ["## Courses", ""]
+            L += ["## " + self.t("shelf.courses"), ""]
             for lv in hb.levels:
                 group = [c for c in courses if c.get("level") == lv]
                 if group:
-                    L += [f"### {LEVEL_NAMES[lv]}", ""]
-                    L += [course_line(c, "../volumes/", m) for c in sorted(group, key=lambda c: (c.get("institution", ""), c["title"]))]
+                    L += [f"### {self.level_name(lv)}", ""]
+                    L += [course_line(c, "../volumes/", m, lang) for c in sorted(group, key=lambda c: (c.get("institution", ""), c["title"]))]
                     L.append("")
         tools = sorted((r for r in m.resources if letter in (r.get("shelves") or [])), key=lambda r: label(r["title"]).lower())
         if tools:
-            L += ["## Resources", "", "The general resources that are most useful for this shelf. All resources are on the [resources page](../topics/resources.md).", ""]
-            L += [resource_line(r) for r in tools] + [""]
+            L += ["## " + self.t("shelf.resources"), "", self.t("shelf.resources_text", link="../topics/resources.md"), ""]
+            L += [resource_line(r, lang) for r in tools] + [""]
         if any(m.person_shelves(p)[:1] == [letter] for p in m.people_on_page()):
-            L += ["## People", "", f"The people of this shelf are on the [people page](../topics/people.md#{anchor(name)})."]
+            L += ["## " + self.t("shelf.people"), "", self.t("shelf.people_text", link=f"../topics/people.md#{anchor(name)}")]
         L += self.footer()
-        self.put(f"shelves/{shelf_file(m, letter)}", L)
+        self.put(path, L)
 
     # volume page
     def volume(self, code: str):
-        m, hb = self.m, self.hb
+        m, hb, lang = self.m, self.hb, self.lang
         v = hb.volumes[code]
-        shelf = hb.shelves[v["shelf"]]
+        shelf = self.shelf_name(v["shelf"])
         plan = hb.plans.get(code, {})
         written = hb.written.get(code)
-        L = [f"# {code} {v['title']}", "", f"[Awesome Math 3.0](../README.md) / [{shelf}](../shelves/{shelf_file(m, v['shelf'])}) / {code}", ""]
-        status = STATUS_NAMES.get(v.get("status"), v.get("status", ""))
-        size = f"{v['budget']:,} pages" if v.get("budget") else ""
-        L.append(f"{level_text(v)}. Status: {status}. Size: {size}." if size else f"{level_text(v)}. Status: {status}.")
+        path = f"volumes/{vol_file(m, code)}"
+        L = [
+            f"# {code} {vol_title(m, code, lang)}",
+            "",
+            self.edition_line(path),
+            "",
+            f"[Awesome Math 3.0](../README.md) / [{shelf}](../shelves/{shelf_file(m, v['shelf'])}) / {code}",
+            "",
+        ]
+        status = status_text(v, lang)
+        size = self.t("n_pages", n=self.num(v["budget"])) if v.get("budget") else ""
+        L.append(self.t("vol.status_size", level=level_text(v, lang), status=status, size=size) if size else self.t("vol.status", level=level_text(v, lang), status=status))
         if written and v.get("status") == "writing":
-            L[-1] += f" {len(written['chapters'])} of {written['planned_chapters']} chapters written."
+            L[-1] += " " + self.t("vol.written", n=len(written["chapters"]), total=written["planned_chapters"])
         L.append("")
-        links = read_links(m, code)
+        links = read_links(m, code, lang)
         if links:
-            L += ["## Read it", ""] + [f"- {l} - {READ_NOTE[l.split('](')[0][1:]]}" for l in links] + [""]
+            L += ["## " + self.t("vol.read"), ""]
+            L += [f"- [{STRINGS[lang]['read'][k]}]({u}) - {STRINGS[lang]['read_note'][k]}" for k, u in links] + [""]
         pre = v.get("prerequisites") or []
         nb = m.needed_by.get(code, [])
         if pre or nb:
-            L += ["## Before and after", ""]
+            L += ["## " + self.t("vol.before_after"), ""]
             if pre:
-                L.append("Read first: " + ", ".join(vol_title_link(m, c) for c in pre) + ".")
-                L.append("")
+                L += [self.t("vol.read_first", links=", ".join(vol_title_link(m, c, lang=lang) for c in pre)), ""]
             if nb:
-                L.append("Read next: " + ", ".join(vol_title_link(m, c) for c in nb) + ".")
-                L.append("")
-        if plan.get("Why read it") or plan.get("Milestone"):
-            L += ["## Why read it", ""]
-            if plan.get("Why read it"):
-                L += [plan["Why read it"], ""]
+                L += [self.t("vol.read_next", links=", ".join(vol_title_link(m, c, lang=lang) for c in nb)), ""]
+        # the translated volume.yaml can have a description: the paragraph "Why read it" in the language
+        why = hb.translated.get(lang, {}).get(code, {}).get("description") or plan.get("Why read it")
+        if why or plan.get("Milestone"):
+            L += ["## " + self.t("vol.why"), ""]
+            if why:
+                L += [why, ""]
             if plan.get("Milestone"):
-                L += [f"**Milestone.** {plan['Milestone']}", ""]
+                L += [self.t("vol.milestone", text=plan["Milestone"]), ""]
         works = m.volume_works.get(code, [])
         books = [k for k in works if m.works[k].get("type") == "book"]
         if books:
@@ -966,38 +1423,39 @@ class Pages:
             start = sorted(books, key=lambda k: (-cnt[k], 0 if m.works[k].get("open") else 1, -int(m.works[k].get("year") or 0), k))[:5]
             if sum(1 for k in start if cnt[k] >= 2) >= 3:
                 start = [k for k in start if cnt[k] >= 2]
-            L += ["## Start here", "", "The books that most chapters of this volume cite.", ""]
-            L += [work_line(m, k) for k in start]
+            L += ["## " + self.t("vol.start"), "", self.t("vol.start_text"), ""]
+            L += [work_line(m, k, lang=lang) for k in start]
             L.append("")
         if written and written["chapters"]:
-            L += ["## Chapters", ""]
+            L += ["## " + self.t("vol.chapters"), ""]
             online = v.get("status") in ("released", "writing")
             for ch in written["chapters"]:
-                L += [f"### {ch['number']}. {detex(ch['title'])}", ""]
+                L += ["### " + self.t("vol.chapter", n=ch["number"], title=detex(chapter_title(m, code, ch, lang))), ""]
                 if online:
-                    L += [f"[Read the chapter online]({SITE}/read/{code.lower()}/{ch['slug']}/).", ""]
-                terms = [hb.concepts.get(c, c.replace("-", " ")) for c in ch["concepts"]]
+                    url, ok = online_url(m, code, lang, ch)
+                    L += [self.t("vol.chapter_online" if ok else "vol.chapter_online_en", link=url), ""]
+                terms = [concept_term(m, c, lang) for c in ch["concepts"]]
                 if terms:
                     shown = ", ".join(detex(t) for t in terms[:8])
                     if len(terms) > 8:
-                        shown += f" and {len(terms) - 8} more"
-                    L += [f"Key ideas: {shown}.", ""]
+                        shown = self.t("vol.more_ideas", shown=shown, n=len(terms) - 8)
+                    L += [self.t("vol.key_ideas", shown=shown), ""]
                 keys = [k for k in dict.fromkeys(ch["sources"]) if k in m.works]
-                L += [work_line(m, k) for k in sort_works(m, keys)]
+                L += [work_line(m, k, lang=lang) for k in sort_works(m, keys)]
                 L.append("")
         elif plan.get("Chapters") and not plan["Chapters"].startswith("See "):
-            L += ["## Chapters in the plan", "", plan["Chapters"], ""]
+            L += ["## " + self.t("vol.plan_chapters"), "", plan["Chapters"], ""]
         extra = [k for k in works if k in m.extra_keys]
         if extra:
-            L += ["## More works", "", "Works that the handbook does not cite yet, chosen for this volume.", ""]
-            L += [work_line(m, k) for k in sort_works(m, extra)]
+            L += ["## " + self.t("vol.more_works"), "", self.t("vol.more_works_text"), ""]
+            L += [work_line(m, k, lang=lang) for k in sort_works(m, extra)]
             L.append("")
         if plan.get("Sources") and not (written and written["chapters"]):
-            L += ["## Sources in the plan", "", plan["Sources"], ""]
+            L += ["## " + self.t("vol.plan_sources"), "", plan["Sources"], ""]
         courses = m.course_by_volume.get(code, [])
         if courses:
-            L += ["## Courses", ""]
-            L += [course_line(c) for c in sorted(courses, key=lambda c: (c.get("institution", ""), c["title"]))]
+            L += ["## " + self.t("vol.courses"), ""]
+            L += [course_line(c, lang=lang) for c in sorted(courses, key=lambda c: (c.get("institution", ""), c["title"]))]
             L.append("")
         # people
         pc = collections.Counter()
@@ -1013,36 +1471,31 @@ class Pages:
                 pc[pid] += 100
         people = [p for p in sorted(pc, key=lambda p: (-pc[p], m.person_name[p])) if pc[p] >= 2][:12]
         if people:
-            L += ["## People", "", "The people whose works this volume cites most, and the people chosen for it.", ""]
-            L += [person_line(m, p) for p in people]
+            L += ["## " + self.t("vol.people"), "", self.t("vol.people_text"), ""]
+            L += [person_line(m, p, lang=lang) for p in people]
             L.append("")
         recent = [k for k in works if int(m.works[k].get("year") or 0) >= 2020 and m.works[k].get("type") != "book"]
         if recent:
-            L += ["## Recent results", "", "Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.", ""]
+            L += ["## " + self.t("vol.recent"), "", self.t("vol.recent_text"), ""]
             recent.sort(key=lambda k: (-int(m.works[k].get("year") or 0), k))
-            L += [work_line(m, k) for k in recent]
+            L += [work_line(m, k, lang=lang) for k in recent]
             L.append("")
         if plan.get("Recent research"):
-            L += ["### Recent research in the plan", "", plan["Recent research"], ""]
+            L += ["### " + self.t("vol.plan_recent"), "", plan["Recent research"], ""]
         if plan.get("Mathlib"):
-            L += [
-                "## Formal mathematics",
-                "",
-                "Where the subject stands in [Mathlib](https://leanprover-community.github.io/mathlib4_docs/), the library of formal mathematics in Lean, as the plan of the volume says:",
-                "",
-                plan["Mathlib"],
-                "",
-            ]
-        L += self.footer()
-        self.put(f"volumes/{vol_file(m, code)}", L)
-
-    # topic pages
-    def topic(self, path: str, title: str, intro: str, body: list[str]):
-        L = [f"# {title}", "", f"[Awesome Math 3.0](../README.md) / {title}", "", intro, ""] + body
+            L += ["## " + self.t("vol.formal"), "", self.t("vol.formal_text"), "", plan["Mathlib"], ""]
         L += self.footer()
         self.put(path, L)
 
-    def by_shelf(self, keys, header_note: str = "", show_volumes=True, order=None) -> list[str]:
+    # topic pages
+    def topic(self, name: str, intro: str, body: list[str]):
+        path = f"topics/{name}.md"
+        title = self.t(f"{name}.title")
+        L = [f"# {title}", "", self.edition_line(path), "", f"[Awesome Math 3.0](../README.md) / {title}", "", intro, ""] + body
+        L += self.footer()
+        self.put(path, L)
+
+    def by_shelf(self, keys, count_key: str = "", show_volumes=True, order=None) -> list[str]:
         """Works grouped by their first shelf (the shelf of the first volume that cites them)."""
         m, hb = self.m, self.hb
         groups = collections.defaultdict(list)
@@ -1051,41 +1504,31 @@ class Pages:
             if vols:
                 groups[m.shelf_of(vols[0])].append(k)
         L = []
-        for letter, name in hb.shelves.items():
+        for letter in hb.shelves:
             ks = groups.get(letter)
             if not ks:
                 continue
-            L += [f"## {name}", ""]
-            if header_note:
-                L += [header_note.format(n=len(ks)), ""]
+            L += [f"## {self.shelf_name(letter)}", ""]
+            if count_key:
+                L += [self.t(count_key, n=self.num(len(ks))), ""]
             ks = order(ks) if order else sort_works(m, ks)
-            L += [work_line(m, k, show_volumes=show_volumes) for k in ks]
+            L += [work_line(m, k, show_volumes=show_volumes, lang=self.lang) for k in ks]
             L.append("")
         return L
 
     def paths(self):
-        m, hb = self.m, self.hb
+        m, hb, lang = self.m, self.hb, self.lang
         body = []
         for p in hb.paths:
-            body += [
-                f"## {path_heading(p)}",
-                "",
-                f"For: {p['reader']}. Goals: {', '.join(vol_title_link(m, c) for c in p['goals'] if c in hb.volumes)}. {plural(len(p['codes']), 'volume')}, about {p['pages']:,} pages.",
-                "",
-            ]
+            goals = ", ".join(vol_title_link(m, c, lang=lang) for c in p["goals"] if c in hb.volumes)
+            body += [f"## {path_heading(p)}", "", self.t("paths.head", reader=p["reader"], goals=goals, volumes=self.t("n_volumes", n=len(p["codes"])), pages=self.num(p["pages"])), ""]
             if p["note"]:
                 body += [p["note"], ""]
             for i, c in enumerate(p["codes"], 1):
                 if c in hb.volumes:
-                    v = hb.volumes[c]
-                    body.append(f"{i}. {vol_title_link(m, c)}, {STATUS_NAMES.get(v.get('status'), '')}.")
+                    body.append(self.t("paths.item", i=i, link=vol_title_link(m, c, lang=lang), status=status_text(hb.volumes[c], lang)))
             body.append("")
-        self.topic(
-            "topics/paths.md",
-            "Reading paths",
-            "A reading path is the list of volumes that one kind of reader needs, in an order where each volume comes after the volumes it needs. Drop a volume whose subject you know. The paths come from the roadmap of the handbook.",
-            body,
-        )
+        self.topic("paths", self.t("paths.intro"), body)
 
     def books(self):
         m = self.m
@@ -1094,22 +1537,12 @@ class Pages:
         def order(ks):
             return sorted(ks, key=lambda k: (-len(m.cited.get(k, [])), 0 if m.works[k].get("open") else 1, k))
 
-        self.topic(
-            "topics/books.md",
-            "Books",
-            f"The {len(keys):,} books that the handbook cites, each under the shelf of the first volume that cites it, the most cited first.",
-            self.by_shelf(keys, "{n} books.", order=order),
-        )
+        self.topic("books", self.t("books.intro", n=self.num(len(keys))), self.by_shelf(keys, "books.count", order=order))
 
     def free(self):
         m = self.m
         keys = [k for k in m.works if m.works[k].get("open") and m.work_volumes.get(k)]
-        self.topic(
-            "topics/free.md",
-            "Free works",
-            f"The {len(keys):,} cited works that you can read for free: books with a free edition from the author or the publisher, open access papers, lecture notes and web pages.",
-            self.by_shelf(keys, "{n} free works."),
-        )
+        self.topic("free", self.t("free.intro", n=self.num(len(keys))), self.by_shelf(keys, "free.count"))
 
     def recent(self):
         m = self.m
@@ -1118,25 +1551,15 @@ class Pages:
         def order(ks):
             return sorted(ks, key=lambda k: (-int(m.works[k].get("year") or 0), k))
 
-        self.topic(
-            "topics/recent.md",
-            "Recent results",
-            f"The {len(keys):,} cited papers, preprints and reports from 2020 on, the newest first. A note that says the work is not refereed means that no journal has yet checked it; read it with care.",
-            self.by_shelf(keys, "{n} works.", order=order),
-        )
+        self.topic("recent", self.t("recent.intro", n=self.num(len(keys))), self.by_shelf(keys, "recent.count", order=order))
 
     def history(self):
         m = self.m
         keys = [k for k in m.works if "mathshistory.st-andrews.ac.uk" in (m.works[k].get("url") or "") and m.work_volumes.get(k)]
-        self.topic(
-            "topics/history.md",
-            "History",
-            "Biographies and histories from the [MacTutor History of Mathematics Archive](https://mathshistory.st-andrews.ac.uk/) of the University of St Andrews that the handbook cites, by shelf.",
-            self.by_shelf(keys),
-        )
+        self.topic("history", self.t("history.intro"), self.by_shelf(keys))
 
     def people(self):
-        m, hb = self.m, self.hb
+        m, hb, lang = self.m, self.hb, self.lang
         ids = m.people_on_page()
         groups = collections.defaultdict(list)
         for pid in ids:
@@ -1144,57 +1567,47 @@ class Pages:
             if sh:
                 groups[sh[0]].append(pid)
         body = []
-        for letter, name in hb.shelves.items():
+        for letter in hb.shelves:
             ps = groups.get(letter)
             if not ps:
                 continue
             ps.sort(key=lambda p: (-len(m.person_volumes.get(p, [])), -len(m.person_works.get(p, [])), m.person_name[p].split()[-1], m.person_name[p]))
-            body += [f"## {name}", ""]
-            body += [person_line(m, p) for p in ps]
+            body += [f"## {self.shelf_name(letter)}", ""]
+            body += [person_line(m, p, lang=lang) for p in ps]
             body.append("")
         orgs = [pid for pid in m.person_records if m.person_records[pid].get("kind") == "organization"]
         if orgs:
-            body += ["## Organizations", ""] + [person_line(m, p) for p in sorted(orgs)] + [""]
-        self.topic(
-            "topics/people.md",
-            "People",
-            "The mathematicians behind each shelf: the people that the handbook cites in at least three works, the people with a MacTutor biography in the handbook, and the people chosen by hand. Each person is under the shelf where most of their cited work is. A link goes to the person's own page or to their MacTutor biography.",
-            body,
-        )
+            body += ["## " + self.t("people.organizations"), ""] + [person_line(m, p, lang=lang) for p in sorted(orgs)] + [""]
+        self.topic("people", self.t("people.intro"), body)
 
     def courses(self):
-        m, hb = self.m, self.hb
+        m, hb, lang = self.m, self.hb, self.lang
         body = []
-        for letter, name in hb.shelves.items():
+        for letter in hb.shelves:
             cs = [c for c in m.courses if c.get("volumes") and m.shelf_of(c["volumes"][0]) == letter]
             if not cs:
                 continue
-            body += [f"## {name}", ""]
+            body += [f"## {self.shelf_name(letter)}", ""]
             for lv in hb.levels:
                 group = [c for c in cs if c.get("level") == lv]
                 if group:
-                    body += [f"### {LEVEL_NAMES[lv]} ({letter})", ""]
-                    body += [course_line(c, "../volumes/", m) for c in sorted(group, key=lambda c: (c.get("institution", ""), c["title"]))]
+                    body += [f"### {self.level_name(lv)} ({letter})", ""]
+                    body += [course_line(c, "../volumes/", m, lang) for c in sorted(group, key=lambda c: (c.get("institution", ""), c["title"]))]
                     body.append("")
         if not body:
-            body = ["The courses are being added. See the [contributing guide](../CONTRIBUTING.md) to add one.", ""]
-        self.topic(
-            "topics/courses.md",
-            "Courses",
-            "University courses with open materials: lecture notes, videos, problem sets and exams. Each course says which volumes it covers. Every link was opened and checked on the date in its record.",
-            body,
-        )
+            body = [self.t("courses.none", guide="../" + self.up + "CONTRIBUTING.md"), ""]
+        self.topic("courses", self.t("courses.intro"), body)
 
     def resources(self):
-        m = self.m
+        m, lang = self.m, self.lang
         body = []
-        for gid, gname in RESOURCE_GROUPS:
+        for gid in RESOURCE_GROUPS:
             items = [r for r in m.resources if r.get("group") == gid]
             if items:
-                body += [f"## {gname}", ""] + [resource_line(r) for r in sorted(items, key=lambda r: r["title"].lower())] + [""]
+                body += [f"## {STRINGS[lang]['resource_group'][gid]}", ""] + [resource_line(r, lang) for r in sorted(items, key=lambda r: r["title"].lower())] + [""]
         if not body:
-            body = ["The resources are being added.", ""]
-        self.topic("topics/resources.md", "General resources", "Places to search, look up, ask and compute, for all of mathematics.", body)
+            body = [self.t("resources.none"), ""]
+        self.topic("resources", self.t("resources.intro"), body)
 
 
 def path_heading(p: dict) -> str:
@@ -1310,11 +1723,32 @@ class Checker:
         for n in sorted(both):
             self.fault(w, f"{n!r} is in organizations and in not_organizations")
 
+    def strings(self):
+        """The table of fixed strings: the same keys in each language, and no em dash or en dash."""
+        w = "tools/awesome.py:STRINGS"
+        base = STRINGS["en"]
+        for lang in LANGS:
+            table = STRINGS.get(lang)
+            if table is None:
+                self.fault(w, f"no strings for {lang!r}")
+                continue
+            for k in sorted(set(base) ^ set(table)):
+                self.fault(w, f"key {k!r} is not in both en and {lang}")
+            for k in sorted(set(base) & set(table)):
+                a, b = base[k], table[k]
+                if isinstance(a, dict) and isinstance(b, dict) and lang != "en" and k != "shelf":
+                    for kk in sorted(set(a) ^ set(b)):
+                        self.fault(w, f"{k}.{kk} is not in both en and {lang}")
+            for k, text in flat_strings(table):
+                if any(d in text for d in DASHES):
+                    self.fault(w, f"{lang}.{k} has an em dash or an en dash")
+
     def run(self):
         hb = self.hb
         ids = {}
         urls = {}
         self.aliases()
+        self.strings()
         for f, c in self.data.courses:
             w = f"{f}:{c.get('id', '?')}"
             self.fields(w, c, COURSE_FIELDS, COURSE_REQ)
@@ -1392,7 +1826,7 @@ class Checker:
             self.note(w, wk.get("note"))
             self.checked(w, wk.get("checked"))
         urls = {}
-        groups = {g for g, _ in RESOURCE_GROUPS}
+        groups = set(RESOURCE_GROUPS)
         for f, r in self.data.resources:
             w = f"{f}:{r.get('id', '?')}"
             self.fields(w, r, RESOURCE_FIELDS, RESOURCE_REQ)
@@ -1408,6 +1842,26 @@ class Checker:
             self.note(w, r.get("note"))
             self.checked(w, r.get("checked"))
         return self
+
+
+def flat_strings(table, prefix: str = ""):
+    """Every text in a string table, as (key, text)."""
+    items = table.items() if isinstance(table, dict) else enumerate(table)
+    for k, v in items:
+        key = f"{prefix}{k}"
+        if isinstance(v, str):
+            yield key, v
+        elif isinstance(v, (dict, list, tuple)):
+            yield from flat_strings(v, key + ".")
+
+
+def check_pages(files: dict[str, str]) -> list[str]:
+    """The pages of every edition: the internal links, and no em dash in the text that the generator writes."""
+    faults = check_internal_links(files)
+    for path, text in sorted(files.items()):
+        if "\u2014" in text:
+            faults.append(f"{path}: has an em dash")
+    return faults
 
 
 def check_internal_links(files: dict[str, str]) -> list[str]:
@@ -1451,12 +1905,15 @@ def generate(hb_dir: str):
     hb = Handbook(hb_dir)
     data = Data()
     m = Model(hb, data)
-    return hb, data, m, Pages(m).build()
+    files = {}
+    for lang in LANGS:
+        files.update(Pages(m, lang).build())
+    return hb, data, m, files
 
 
 def cmd_build(args) -> int:
     hb, data, m, files = generate(handbook_dir(args.handbook))
-    problems = check_internal_links(files)
+    problems = check_pages(files)
     if args.check:
         stale = []
         for path, text in files.items():
@@ -1618,6 +2075,8 @@ def cmd_sync(args) -> int:
         subprocess.run(["git", "-C", dest, "sparse-checkout", "set", "--no-cone", *SPARSE], check=True)
         subprocess.run(["git", "-C", dest, "checkout", "--quiet", args.ref], check=True)
     else:
+        # set the sparse patterns again: a clone made by an older version can miss some of them
+        subprocess.run(["git", "-C", dest, "sparse-checkout", "set", "--no-cone", *SPARSE], check=True)
         subprocess.run(["git", "-C", dest, "fetch", "--quiet", "--depth", "1", "origin", args.ref], check=True)
         subprocess.run(["git", "-C", dest, "checkout", "--quiet", "--force", "FETCH_HEAD"], check=True)
     commit = subprocess.run(["git", "-C", dest, "rev-parse", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
@@ -1638,6 +2097,13 @@ def cmd_sync(args) -> int:
         if code:
             ch = hb.written[code]["chapters"][0]["slug"]
             probes += [f"{SITE}/read/{code.lower()}/", f"{SITE}/read/{code.lower()}/{ch}/"]
+    for lang in LANGS[1:]:
+        code = next((c for c in hb.order if c in hb.translated.get(lang, {}) and hb.written.get(c, {}).get("chapters")), None)
+        if code:
+            ch = hb.written[code]["chapters"][0]
+            probes.append(f"{site_root(lang)}/read/{code.lower()}/")
+            if ch["folder"] in hb.translated[lang][code]["chapters"]:
+                probes.append(f"{site_root(lang)}/read/{code.lower()}/{ch['slug']}/")
     for u in probes:
         _, st = fetch_status(u)
         if not (isinstance(st, int) and st < 400):

@@ -1,5 +1,7 @@
 # X5 Mirror Symmetry
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/X5-mirror-symmetry.md).
+
 [Awesome Math 3.0](../README.md) / [Frontiers](../shelves/X-frontiers.md) / X5
 
 Research. Status: planned. Size: 450 pages.

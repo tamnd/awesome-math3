@@ -1,5 +1,7 @@
 # D18 Random Graphs
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/D18-random-graphs.md).
+
 [Awesome Math 3.0](../README.md) / [Discrete mathematics](../shelves/D-discrete-mathematics.md) / D18
 
 Research. Status: planned. Size: 400 pages.

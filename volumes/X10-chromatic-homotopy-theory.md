@@ -1,5 +1,7 @@
 # X10 Chromatic Homotopy Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/X10-chromatic-homotopy-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Frontiers](../shelves/X-frontiers.md) / X10
 
 Research. Status: planned. Size: 400 pages.

@@ -1,5 +1,7 @@
 # A24 Asymptotic Group Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/A24-asymptotic-group-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Algebra](../shelves/A-algebra.md) / A24
 
 Research. Status: planned. Size: 400 pages.

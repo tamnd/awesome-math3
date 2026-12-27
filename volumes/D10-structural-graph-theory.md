@@ -1,5 +1,7 @@
 # D10 Structural Graph Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/D10-structural-graph-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Discrete mathematics](../shelves/D-discrete-mathematics.md) / D10
 
 Research. Status: planned. Size: 400 pages.

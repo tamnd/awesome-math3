@@ -1,5 +1,7 @@
 # D9 Boolean Functions
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/D9-boolean-functions.md).
+
 [Awesome Math 3.0](../README.md) / [Discrete mathematics](../shelves/D-discrete-mathematics.md) / D9
 
 Graduate. Status: planned. Size: 350 pages.

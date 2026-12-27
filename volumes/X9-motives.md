@@ -1,5 +1,7 @@
 # X9 Motives
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/X9-motives.md).
+
 [Awesome Math 3.0](../README.md) / [Frontiers](../shelves/X-frontiers.md) / X9
 
 Research. Status: planned. Size: 400 pages.

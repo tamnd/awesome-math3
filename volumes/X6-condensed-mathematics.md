@@ -1,5 +1,7 @@
 # X6 Condensed Mathematics
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/X6-condensed-mathematics.md).
+
 [Awesome Math 3.0](../README.md) / [Frontiers](../shelves/X-frontiers.md) / X6
 
 Research. Status: planned. Size: 400 pages.

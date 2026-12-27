@@ -1,5 +1,7 @@
 # N17 Calculus of Variations
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N17-calculus-of-variations.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N17
 
 Graduate. Status: planned. Size: 400 pages.

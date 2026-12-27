@@ -1,5 +1,7 @@
 # School
 
+This page in Vietnamese: [Tiếng Việt](../vi/shelves/S-school.md).
+
 [Awesome Math 3.0](../README.md) / School
 
 Shelf S holds the mathematics of school, from counting to precalculus, as one sequence of 24 volumes: 8 elementary volumes for school years 1 to 5, 6 middle volumes for years 6 to 8, and 10 high volumes for years 9 to 12. The codes follow the order of reading: a learner who reads S1, S2, S3 and so on always meets a volume after all of its prerequisites. Each volume has one milestone that the learner can feel at the end ("I can solve any linear equation"). The shelf ends at precalculus: the derivative and the integral have their home in N1 Calculus, and olympiad enrichment lives on the shelves G, T and D. This file decides the volumes, their prerequisites, budgets and chapters, how a learner finds the first volume, how the shelf maps to four national curricula, and the two anchors SCHOOL_MIDDLE and SCHOOL_HIGH that the other shelves use.

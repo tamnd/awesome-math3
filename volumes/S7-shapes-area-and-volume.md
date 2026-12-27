@@ -1,5 +1,7 @@
 # S7 Shapes, Area and Volume
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/S7-shapes-area-and-volume.md).
+
 [Awesome Math 3.0](../README.md) / [School](../shelves/S-school.md) / S7
 
 Elementary school, grades 3 to 5. Status: released. Size: 226 pages.

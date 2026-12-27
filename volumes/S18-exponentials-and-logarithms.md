@@ -1,5 +1,7 @@
 # S18 Exponentials and Logarithms
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/S18-exponentials-and-logarithms.md).
+
 [Awesome Math 3.0](../README.md) / [School](../shelves/S-school.md) / S18
 
 High school, grades 10 to 11. Status: released. Size: 280 pages.

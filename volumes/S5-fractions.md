@@ -1,5 +1,7 @@
 # S5 Fractions
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/S5-fractions.md).
+
 [Awesome Math 3.0](../README.md) / [School](../shelves/S-school.md) / S5
 
 Elementary school, grades 3 to 5. Status: released. Size: 220 pages.

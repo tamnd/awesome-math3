@@ -1,5 +1,7 @@
 # D6 Algebraic Combinatorics
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/D6-algebraic-combinatorics.md).
+
 [Awesome Math 3.0](../README.md) / [Discrete mathematics](../shelves/D-discrete-mathematics.md) / D6
 
 Graduate. Status: planned. Size: 400 pages.

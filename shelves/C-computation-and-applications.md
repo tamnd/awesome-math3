@@ -1,5 +1,7 @@
 # Computation and applications
 
+This page in Vietnamese: [Tiếng Việt](../vi/shelves/C-computation-and-applications.md).
+
 [Awesome Math 3.0](../README.md) / Computation and applications
 
 Shelf C holds the mathematics that computes and the mathematics of the sciences: numerical analysis, optimization, data and learning, signal processing, cryptography, mechanics and physics, and the mathematics of biology, economics, finance and control. It is ordered by level. Seven undergraduate volumes give the computational core of years 2 to 4 (numerical analysis, numerical linear algebra, optimization, data analysis, signals, mechanics, cryptography). Fourteen graduate volumes give a graduate home to each MSC2020 class of the shelf. Twenty-one research volumes each treat one active field, from finite element exterior calculus and the theory of deep learning to good quantum codes and the stability of black holes. Codes C1, C3 to C10 and C12 to C16 come from the first roadmap; C17 to C44 are new. Old C2 and C11 now live on shelf D as D12 and D14.

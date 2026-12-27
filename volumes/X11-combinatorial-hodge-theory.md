@@ -1,5 +1,7 @@
 # X11 Combinatorial Hodge Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/X11-combinatorial-hodge-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Frontiers](../shelves/X-frontiers.md) / X11
 
 Research. Status: planned. Size: 400 pages.

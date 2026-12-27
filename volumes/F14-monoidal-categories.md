@@ -1,5 +1,7 @@
 # F14 Monoidal Categories
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/F14-monoidal-categories.md).
+
 [Awesome Math 3.0](../README.md) / [Foundations](../shelves/F-foundations.md) / F14
 
 Graduate. Status: being written. Size: 459 pages. 8 of 12 chapters written.

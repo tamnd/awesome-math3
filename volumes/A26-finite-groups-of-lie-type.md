@@ -1,5 +1,7 @@
 # A26 Representations of Finite Groups of Lie Type
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/A26-finite-groups-of-lie-type.md).
+
 [Awesome Math 3.0](../README.md) / [Algebra](../shelves/A-algebra.md) / A26
 
 Research. Status: planned. Size: 450 pages.

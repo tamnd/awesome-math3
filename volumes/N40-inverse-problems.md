@@ -1,5 +1,7 @@
 # N40 Inverse Problems
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N40-inverse-problems.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N40
 
 Research. Status: planned. Size: 400 pages.

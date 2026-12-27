@@ -1,5 +1,7 @@
 # G13 Schemes
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/G13-schemes.md).
+
 [Awesome Math 3.0](../README.md) / [Geometry and topology](../shelves/G-geometry-and-topology.md) / G13
 
 Graduate. Status: released. Size: 502 pages.

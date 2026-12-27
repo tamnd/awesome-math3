@@ -4,6 +4,15 @@ All important changes to this list and its tools are in this file. The format fo
 
 ## [Unreleased]
 
+### Added
+
+- A Vietnamese edition in `vi/`.
+  The generator writes it from the same data as the English pages, with the same file names.
+  The volume and chapter titles come from the Vietnamese files of the handbook, and the concept terms come from the `vi` field of the concept registry.
+  Each volume page links the Vietnamese PDF and EPUB when the release in `data/handbook.lock` has them, and the Vietnamese site when the handbook has the volume in Vietnamese.
+  The notes of works, courses and people stay in English.
+  Each English page links its Vietnamese page, and each Vietnamese page links back.
+
 ## [0.4.0] - 2026-12-27
 
 This release closes milestone M4, the link check and the sync. The two workflows came out in v0.2.1, and both ran on main with success. The weekly link check found no dead links, and the daily sync opened and merged its first pull request (#15).

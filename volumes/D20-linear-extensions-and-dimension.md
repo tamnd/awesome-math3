@@ -1,5 +1,7 @@
 # D20 Linear Extensions and Order Dimension
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/D20-linear-extensions-and-dimension.md).
+
 [Awesome Math 3.0](../README.md) / [Discrete mathematics](../shelves/D-discrete-mathematics.md) / D20
 
 Research. Status: planned. Size: 350 pages.

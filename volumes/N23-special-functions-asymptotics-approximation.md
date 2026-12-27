@@ -1,5 +1,7 @@
 # N23 Special Functions, Asymptotics and Approximation
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N23-special-functions-asymptotics-approximation.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N23
 
 Graduate. Status: being written. Size: 595 pages. 3 of 13 chapters written.

@@ -1,5 +1,7 @@
 # C43 Celestial Mechanics
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C43-celestial-mechanics.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C43
 
 Research. Status: planned. Size: 400 pages.

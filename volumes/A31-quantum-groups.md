@@ -1,5 +1,7 @@
 # A31 Quantum Groups
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/A31-quantum-groups.md).
+
 [Awesome Math 3.0](../README.md) / [Algebra](../shelves/A-algebra.md) / A31
 
 Research. Status: planned. Size: 450 pages.

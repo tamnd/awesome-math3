@@ -1,5 +1,7 @@
 # T22 Transcendence and Periods
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/T22-transcendence-and-periods.md).
+
 [Awesome Math 3.0](../README.md) / [Number theory](../shelves/T-number-theory.md) / T22
 
 Research. Status: planned. Size: 400 pages.

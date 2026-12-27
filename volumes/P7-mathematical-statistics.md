@@ -1,5 +1,7 @@
 # P7 Mathematical Statistics
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/P7-mathematical-statistics.md).
+
 [Awesome Math 3.0](../README.md) / [Probability and statistics](../shelves/P-probability-and-statistics.md) / P7
 
 Graduate. Status: being written. Size: 450 pages. 4 of 12 chapters written.

@@ -1,5 +1,7 @@
 # Algebra
 
+This page in Vietnamese: [Tiếng Việt](../vi/shelves/A-algebra.md).
+
 [Awesome Math 3.0](../README.md) / Algebra
 
 Shelf A holds linear algebra, groups, rings, fields, modules, Lie algebras, representations, homological algebra, K-theory, lattices and universal algebra. It is ordered by level. The undergraduate volumes (A1 to A9) are the algebra that every mathematician uses: linear algebra in year 1, groups and rings in year 2, Galois theory, modules and the representations of finite groups in year 3, commutative algebra and Lie algebras in year 4. The graduate volumes (A10, A11, A13 to A21) are the core of each branch: homological algebra, algebraic groups, K-theory, lattices and universal algebra, finite groups, Cohen-Macaulay rings, matrix analysis, noncommutative rings, quivers, Kac-Moody algebras and the representations of p-adic groups. The research volumes (A12, A22 to A33) are research fields as they stand in 2026, from geometric representation theory and cluster algebras to the dichotomy theorem for constraint satisfaction and the trace methods of algebraic K-theory. Galois theory (A5) is the home of field theory for shelf T; the arithmetic of fields is on shelf T. Tensor categories are on shelf F, motives on shelf X.

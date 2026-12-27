@@ -1,5 +1,7 @@
 # N43 Ergodic Ramsey Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N43-ergodic-ramsey-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N43
 
 Research. Status: planned. Size: 400 pages.

@@ -1,5 +1,7 @@
 # P14 Mixing Times
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/P14-mixing-times.md).
+
 [Awesome Math 3.0](../README.md) / [Probability and statistics](../shelves/P-probability-and-statistics.md) / P14
 
 Research. Status: planned. Size: 350 pages.

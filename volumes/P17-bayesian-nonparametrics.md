@@ -1,5 +1,7 @@
 # P17 Bayesian Nonparametrics
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/P17-bayesian-nonparametrics.md).
+
 [Awesome Math 3.0](../README.md) / [Probability and statistics](../shelves/P-probability-and-statistics.md) / P17
 
 Research. Status: planned. Size: 400 pages.

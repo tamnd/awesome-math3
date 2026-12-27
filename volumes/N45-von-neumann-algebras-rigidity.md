@@ -1,5 +1,7 @@
 # N45 Von Neumann Algebras and Rigidity
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N45-von-neumann-algebras-rigidity.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N45
 
 Research. Status: planned. Size: 400 pages.

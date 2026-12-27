@@ -1,5 +1,7 @@
 # C28 Scientific Machine Learning
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C28-scientific-machine-learning.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C28
 
 Research. Status: planned. Size: 400 pages.

@@ -1,5 +1,7 @@
 # N5 Complex Analysis
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N5-complex-analysis.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N5
 
 Undergraduate, year 2. Status: released. Size: 450 pages.

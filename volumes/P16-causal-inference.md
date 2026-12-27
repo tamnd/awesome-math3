@@ -1,5 +1,7 @@
 # P16 Causal Inference
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/P16-causal-inference.md).
+
 [Awesome Math 3.0](../README.md) / [Probability and statistics](../shelves/P-probability-and-statistics.md) / P16
 
 Research. Status: planned. Size: 400 pages.

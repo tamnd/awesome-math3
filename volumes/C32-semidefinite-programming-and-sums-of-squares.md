@@ -1,5 +1,7 @@
 # C32 Semidefinite Programming and Sums of Squares
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C32-semidefinite-programming-and-sums-of-squares.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C32
 
 Research. Status: planned. Size: 400 pages.

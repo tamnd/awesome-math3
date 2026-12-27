@@ -1,5 +1,7 @@
 # C6 Signal Processing
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C6-signal-processing.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C6
 
 Undergraduate, year 4. Status: released. Size: 350 pages.

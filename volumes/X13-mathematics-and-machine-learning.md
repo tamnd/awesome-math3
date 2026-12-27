@@ -1,5 +1,7 @@
 # X13 Mathematics and Machine Learning
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/X13-mathematics-and-machine-learning.md).
+
 [Awesome Math 3.0](../README.md) / [Frontiers](../shelves/X-frontiers.md) / X13
 
 Research. Status: planned. Size: 400 pages.

@@ -1,5 +1,7 @@
 # N41 Holomorphic Dynamics
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N41-holomorphic-dynamics.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N41
 
 Research. Status: planned. Size: 400 pages.

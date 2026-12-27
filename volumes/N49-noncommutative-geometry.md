@@ -1,5 +1,7 @@
 # N49 Noncommutative Geometry
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N49-noncommutative-geometry.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N49
 
 Research. Status: planned. Size: 400 pages.

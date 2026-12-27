@@ -1,5 +1,7 @@
 # General resources
 
+This page in Vietnamese: [Tiếng Việt](../vi/topics/resources.md).
+
 [Awesome Math 3.0](../README.md) / General resources
 
 Places to search, look up, ask and compute, for all of mathematics.

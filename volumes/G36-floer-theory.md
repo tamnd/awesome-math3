@@ -1,5 +1,7 @@
 # G36 Floer Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/G36-floer-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Geometry and topology](../shelves/G-geometry-and-topology.md) / G36
 
 Research. Status: planned. Size: 450 pages.

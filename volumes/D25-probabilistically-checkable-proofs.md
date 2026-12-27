@@ -1,5 +1,7 @@
 # D25 Probabilistically Checkable Proofs
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/D25-probabilistically-checkable-proofs.md).
+
 [Awesome Math 3.0](../README.md) / [Discrete mathematics](../shelves/D-discrete-mathematics.md) / D25
 
 Research. Status: planned. Size: 400 pages.

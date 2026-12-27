@@ -1,5 +1,7 @@
 # A21 Representations of p-adic Groups
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/A21-representations-of-p-adic-groups.md).
+
 [Awesome Math 3.0](../README.md) / [Algebra](../shelves/A-algebra.md) / A21
 
 Graduate. Status: planned. Size: 450 pages.

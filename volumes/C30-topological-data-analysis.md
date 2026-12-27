@@ -1,5 +1,7 @@
 # C30 Topological Data Analysis
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C30-topological-data-analysis.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C30
 
 Research. Status: planned. Size: 400 pages.

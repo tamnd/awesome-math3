@@ -1,5 +1,7 @@
 # F25 Tensor Categories
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/F25-tensor-categories.md).
+
 [Awesome Math 3.0](../README.md) / [Foundations](../shelves/F-foundations.md) / F25
 
 Research. Status: planned. Size: 400 pages.

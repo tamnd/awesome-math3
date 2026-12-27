@@ -1,5 +1,7 @@
 # C35 Model Uncertainty and Rough Volatility
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C35-model-uncertainty-and-rough-volatility.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C35
 
 Research. Status: planned. Size: 400 pages.

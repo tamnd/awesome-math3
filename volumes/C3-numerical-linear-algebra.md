@@ -1,5 +1,7 @@
 # C3 Numerical Linear Algebra
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C3-numerical-linear-algebra.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C3
 
 Undergraduate, year 3. Status: released. Size: 400 pages.

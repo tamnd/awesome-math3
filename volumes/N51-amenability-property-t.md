@@ -1,5 +1,7 @@
 # N51 Amenability and Property (T)
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N51-amenability-property-t.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N51
 
 Research. Status: planned. Size: 350 pages.

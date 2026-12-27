@@ -1,5 +1,7 @@
 # G38 Enumerative Geometry
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/G38-enumerative-geometry.md).
+
 [Awesome Math 3.0](../README.md) / [Geometry and topology](../shelves/G-geometry-and-topology.md) / G38
 
 Research. Status: planned. Size: 400 pages.

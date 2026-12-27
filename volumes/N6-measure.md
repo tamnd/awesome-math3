@@ -1,5 +1,7 @@
 # N6 Measure
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N6-measure.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N6
 
 Undergraduate, year 3. Status: released. Size: 450 pages.

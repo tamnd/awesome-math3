@@ -2,6 +2,7 @@
 
 import importlib.util
 import os
+import re
 
 import pytest
 
@@ -51,6 +52,23 @@ def test_join_names():
     assert aw.join_names(["A", "B"]) == "A and B"
     assert aw.join_names(["A", "B", "C"]) == "A, B and others"
     assert aw.join_names(["A", "B", "C"], short=False) == "A, B and C"
+    assert aw.join_names(["A", "B"], lang="vi") == "A và B"
+    assert aw.join_names(["A", "B", "C"], lang="vi") == "A, B và cs."
+
+
+def test_the_string_tables_have_the_same_keys():
+    for lang in aw.LANGS:
+        assert set(aw.STRINGS[lang]) == set(aw.STRINGS["en"]), lang
+        for k, v in aw.STRINGS["en"].items():
+            if isinstance(v, dict) and k != "shelf":
+                assert set(aw.STRINGS[lang][k]) == set(v), (lang, k)
+        for k, text in aw.flat_strings(aw.STRINGS[lang]):
+            assert "\u2013" not in text and "\u2014" not in text, (lang, k)
+
+
+def test_vietnamese_anchors_keep_the_letters():
+    assert aw.anchor("Hình học và tôpô") == "hình-học-và-tôpô"
+    assert aw.anchor("Trung học cơ sở (S)") == "trung-học-cơ-sở-s"
 
 
 @needs_handbook
@@ -61,6 +79,55 @@ def test_build_is_deterministic_and_links_resolve():
     assert aw.check_internal_links(first) == []
     assert "README.md" in first
     assert sum(1 for p in first if p.startswith("volumes/")) == 302
+
+
+@needs_handbook
+def test_vietnamese_build_is_deterministic_and_links_resolve():
+    _, _, m, files = aw.generate(HANDBOOK)
+    first = aw.Pages(m, "vi").build()
+    second = aw.Pages(m, "vi").build()
+    assert first == second
+    assert all(p.startswith("vi/") for p in first)
+    assert aw.check_pages(files) == []
+    # the same file names as the English pages
+    english = {p for p in files if not p.startswith("vi/")}
+    assert {p[len("vi/") :] for p in first} == english
+    # each page links the same page in the other edition, in the line under its title
+    for path in english:
+        there = aw.BLOB + "vi/README.md" if path == "README.md" else os.path.relpath("vi/" + path, os.path.dirname(path))
+        assert files[path].split("\n")[2] == f"This page in Vietnamese: [Tiếng Việt]({there}).", path
+        back = os.path.relpath(path, os.path.dirname("vi/" + path))
+        assert first["vi/" + path].split("\n")[2] == f"Trang này bằng tiếng Anh: [English]({back}).", path
+
+
+@needs_handbook
+def test_the_vietnamese_pdf_link_needs_the_asset_in_the_lock():
+    _, _, m, _ = aw.generate(HANDBOOK)
+    code = next(c for c in m.hb.order if f"{m.hb.written.get(c, {}).get('dir')}-vi.pdf" in m.assets)
+    d = m.hb.written[code]["dir"]
+    page = f"vi/volumes/{aw.vol_file(m, code)}"
+    url = f"{aw.RELEASE_DOWNLOAD}/{d}-vi.pdf"
+    assert url in aw.Pages(m, "vi").build()[page]
+    m.assets = set(m.assets) - {f"{d}-vi.pdf"}
+    files = aw.Pages(m, "vi").build()
+    assert url not in files[page]
+    assert url not in files["vi/README.md"]
+    # every link to a release file in the pages is in the lock
+    for lang in aw.LANGS:
+        for path, text in aw.Pages(m, lang).build().items():
+            for name in re.findall(re.escape(aw.RELEASE_DOWNLOAD) + r"/([^)\s]+)\)", text):
+                assert name in m.assets, (path, name)
+
+
+@needs_handbook
+def test_the_vietnamese_pages_use_the_translated_titles_and_terms():
+    _, _, m, files = aw.generate(HANDBOOK)
+    code = next(c for c in m.hb.order if m.hb.translated["vi"].get(c, {}).get("title"))
+    page = files[f"vi/volumes/{aw.vol_file(m, code)}"]
+    assert page.startswith(f"# {code} {m.hb.translated['vi'][code]['title']}\n")
+    assert f"{aw.SITE}/vi/read/{code.lower()}/" in page
+    terms = [t for t in m.hb.terms["vi"].values() if t]
+    assert terms and any(t in page for t in terms)
 
 
 @needs_handbook

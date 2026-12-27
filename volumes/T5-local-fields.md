@@ -1,5 +1,7 @@
 # T5 Local Fields
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/T5-local-fields.md).
+
 [Awesome Math 3.0](../README.md) / [Number theory](../shelves/T-number-theory.md) / T5
 
 Graduate. Status: released. Size: 510 pages.

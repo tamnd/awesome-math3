@@ -1,5 +1,7 @@
 # T6 Class Field Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/T6-class-field-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Number theory](../shelves/T-number-theory.md) / T6
 
 Graduate. Status: planned. Size: 450 pages.

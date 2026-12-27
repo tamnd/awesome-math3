@@ -1,5 +1,7 @@
 # Number theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/shelves/T-number-theory.md).
+
 [Awesome Math 3.0](../README.md) / Number theory
 
 Shelf T holds number theory: elementary, algebraic, analytic and arithmetic, and the field theory that serves it. It is ordered by level. The undergraduate volumes (T1, T2, T4) take you from congruences to number fields and elliptic curves. The graduate volumes (T3, T5 to T8, T10, T11, T16) are the core of the subject: analytic number theory, local fields, class field theory, modular forms, Diophantine approximation, abelian varieties, automorphic forms and the arithmetic of elliptic curves. The research volumes (T9, T12 to T15, T17 to T22) are research fields as they stand in 2026: sieves and gaps between primes, Galois representations and modularity, rational points, p-adic Hodge theory, Iwasawa theory, automorphic L-functions, the zeta function, the circle method, arithmetic statistics, heights and unlikely intersections, and transcendence. Galois theory itself is on shelf A (A5); additive combinatorics is on shelf D (D8); the Langlands program as a whole, homogeneous dynamics and motives are on shelf X. The shelf has no high school volume; the section on changes says why.

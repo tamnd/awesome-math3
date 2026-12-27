@@ -1,5 +1,7 @@
 # C37 Reinforcement Learning
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C37-reinforcement-learning.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C37
 
 Research. Status: planned. Size: 400 pages.

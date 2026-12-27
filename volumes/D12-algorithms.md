@@ -1,5 +1,7 @@
 # D12 Algorithms
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/D12-algorithms.md).
+
 [Awesome Math 3.0](../README.md) / [Discrete mathematics](../shelves/D-discrete-mathematics.md) / D12
 
 Undergraduate, year 2. Status: released. Size: 450 pages.

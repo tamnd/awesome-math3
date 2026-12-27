@@ -1,5 +1,7 @@
 # C39 Quantum Many-Body Systems
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C39-quantum-many-body-systems.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C39
 
 Research. Status: planned. Size: 450 pages.

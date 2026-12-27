@@ -1,5 +1,7 @@
 # S23 Vectors and Complex Numbers
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/S23-vectors-and-complex-numbers.md).
+
 [Awesome Math 3.0](../README.md) / [School](../shelves/S-school.md) / S23
 
 High school, grades 11 to 12. Status: released. Size: 320 pages.

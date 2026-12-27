@@ -1,5 +1,7 @@
 # N32 Nonlinear Elliptic and Parabolic Regularity
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N32-nonlinear-elliptic-parabolic-regularity.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N32
 
 Research. Status: planned. Size: 400 pages.
