@@ -14,9 +14,25 @@ A lower bound on curvature gives you control of volume, diameter and topology, a
 
 **Milestone.** The almost splitting theorem of Cheeger and Colding, and with it their structure theory for limits of manifolds with Ricci curvature bounded below.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [A Course in Metric Geometry](https://doi.org/10.1090/gsm/033) - Dmitri Burago, Yuri Burago and others, 2001, book, American Mathematical Society. A graduate text on length spaces, Gromov-Hausdorff convergence and Alexandrov spaces with curvature bounded below and above, the metric side of comparison geometry.
+- **Metric Structures for Riemannian and Non-Riemannian Spaces** - Mikhail Gromov, 1999, book, Birkhäuser Boston. The English edition of Gromov's book on length structures, Gromov-Hausdorff convergence, the precompactness theorem, pinching and collapse, and concentration of measure, with appendices by M. Katz and S. Semmes.
+
 ## Chapters in the plan
 
 1 Rauch, Toponogov and Bochner from G8; 2 Laplacian comparison and the Bishop-Gromov inequality; 3 The splitting theorem of Cheeger and Gromoll; 4 The soul theorem; 5 Gromov-Hausdorff convergence and Gromov's precompactness theorem; 6 Alexandrov spaces with curvature bounded below; 7 Finiteness theorems and collapsing; 8 Almost splitting and the volume cone theorem; 9 Regularity of Ricci limit spaces and the codimension 4 theorem of Cheeger and Naber; 10 Milnor's conjecture on fundamental groups and its counterexample; 11 Ricci limit spaces as RCD spaces; 12 Positive sectional curvature: the conjectures of Hopf and what is known.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- **Metric Structures for Riemannian and Non-Riemannian Spaces** - Mikhail Gromov, 1999, book, Birkhäuser Boston. The English edition of Gromov's book on length structures, Gromov-Hausdorff convergence, the precompactness theorem, pinching and collapse, and concentration of measure, with appendices by M. Katz and S. Semmes.
+- [A Course in Metric Geometry](https://doi.org/10.1090/gsm/033) - Dmitri Burago, Yuri Burago and others, 2001, book, American Mathematical Society. A graduate text on length spaces, Gromov-Hausdorff convergence and Alexandrov spaces with curvature bounded below and above, the metric side of comparison geometry.
+- [Metric measure spaces with Riemannian Ricci curvature bounded from below](https://arxiv.org/abs/1109.0222) - Luigi Ambrosio, Nicola Gigli and others, 2014, article (free), Duke Mathematical Journal. [doi](https://doi.org/10.1215/00127094-2681605). Defines the RCD condition, a lower Ricci bound for metric measure spaces with a linear heat flow, and shows that it is stable under measured Gromov-Hausdorff convergence.
+- [Regularity of Einstein manifolds and the codimension 4 conjecture](https://arxiv.org/abs/1406.6534) - Jeff Cheeger and Aaron Naber, 2015, article (free), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2015.182.3.5). Proves that noncollapsed limits of manifolds with bounded Ricci curvature are smooth off a closed set of codimension 4, the theorem of chapter 9.
 
 ## Sources in the plan
 

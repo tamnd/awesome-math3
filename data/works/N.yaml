@@ -211,7 +211,7 @@
   year: 2012
   doi: 10.1090/gsm/138
   open: false
-  volumes: [N19, N48]
+  volumes: [N19, N48, X14]
   note: A graduate text on semiclassical quantization, with the stationary phase method, the symbol calculus, Egorov's theorem, quantum ergodicity and the Weyl law for the number of eigenvalues.
   checked: 2026-12-27
 - key: grigissjostrand1994
@@ -498,7 +498,7 @@
   arxiv: '1908.10612'
   url: https://arxiv.org/abs/1908.10612
   open: true
-  volumes: [N28]
+  volumes: [N28, G44]
   note: Long lectures that collect the methods for scalar curvature, with Dirac operators and index theory next to minimal hypersurfaces and mu-bubbles.
   checked: 2026-12-27
 - key: garnettmarshall2005
@@ -1363,7 +1363,7 @@
   year: 2015
   doi: 10.1090/surv/202
   open: false
-  volumes: [N46]
+  volumes: [N46, G42]
   note: Builds the core of the subject from convex bodies, the Brunn-Minkowski inequality and concentration of measure to the Dvoretzky theorem and the reverse Santalo and Brunn-Minkowski inequalities.
   checked: 2026-12-27
 - key: artsteinavidangiannopoulosmilman2021
@@ -1387,7 +1387,7 @@
   year: 2014
   doi: 10.1090/surv/196
   open: false
-  volumes: [N46]
+  volumes: [N46, G42]
   note: Gives the isotropic position, the slicing problem, the thin shell estimate and the central limit theorem for convex bodies, with complete proofs of the bounds known up to 2014.
   checked: 2026-12-27
 - key: klartag2007
@@ -1449,7 +1449,7 @@
   year: 2017
   doi: 10.1090/cbms/125
   open: false
-  volumes: [N48]
+  volumes: [N48, X14]
   note: Surveys local and global properties of Laplace eigenfunctions, with sup norm bounds, nodal sets, quantum ergodicity and the link between the geodesic flow and the spectrum.
   checked: 2026-12-27
 - key: borthwick2016
@@ -1522,7 +1522,7 @@
   year: 2014
   doi: 10.1090/gsm/152
   open: false
-  volumes: [N50]
+  volumes: [N50, G40]
   note: Gives the Calabi-Yau theorem, Kähler-Einstein metrics, K-stability and the Bergman kernel expansion, the background for the Yau-Tian-Donaldson problems of the volume.
   checked: 2026-12-27
 - key: klimek1991

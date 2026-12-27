@@ -1,0 +1,261 @@
+- id: mit-18-901-2004
+  title: Introduction to Topology
+  number: "18.901"
+  institution: MIT OpenCourseWare
+  instructors: [James Munkres]
+  term: Fall 2004
+  url: https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/
+  materials: [notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [G1]
+  note: Lecture notes and problem sets on point-set topology, with connectedness, compactness, countability and separation axioms, as taught by the author of the standard textbook.
+  checked: 2026-12-27
+
+- id: durham-geometry-2025
+  title: Geometry III/V
+  number: MATH3201/MATH41920
+  institution: Durham University
+  instructors: [Anna Felikson]
+  term: 2025/26
+  url: https://www.maths.dur.ac.uk/users/anna.felikson/Geometry/Geometry25/index25.html
+  materials: [notes, problems, solutions]
+  free: true
+  level: undergraduate
+  volumes: [G2]
+  note: Notes, homework sheets and solutions on Euclidean, spherical, affine, projective, Möbius and hyperbolic geometry, each studied through its group of transformations.
+  checked: 2026-12-27
+
+- id: mit-18-900-2023
+  title: Geometry and Topology in the Plane
+  number: "18.900"
+  institution: MIT OpenCourseWare
+  instructors: [Paul Seidel]
+  term: Spring 2023
+  url: https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/
+  materials: [notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [G2, G3]
+  note: Lecture notes and questions on plane geometry, the hyperbolic plane and plane topology, a first step before curves and surfaces.
+  checked: 2026-12-27
+
+- id: mit-18-950-2008
+  title: Differential Geometry
+  number: "18.950"
+  institution: MIT OpenCourseWare
+  instructors: [Paul Seidel]
+  term: Fall 2008
+  url: https://ocw.mit.edu/courses/18-950-differential-geometry-fall-2008/
+  materials: [notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [G3]
+  note: Lecture notes and problem sets on curves and surfaces in space, with a rigorous treatment centered on curvature.
+  checked: 2026-12-27
+
+- id: mit-18-101-2005
+  title: Analysis II
+  number: "18.101"
+  institution: MIT OpenCourseWare
+  instructors: [Victor Guillemin]
+  term: Fall 2005
+  url: https://ocw.mit.edu/courses/18-101-analysis-ii-fall-2005/
+  materials: [notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [G4]
+  note: Lecture notes and problem sets that build differential forms, integration on manifolds and Stokes' theorem from multivariable analysis.
+  checked: 2026-12-27
+
+- id: mit-18-965-2004
+  title: Geometry of Manifolds
+  number: "18.965"
+  institution: MIT OpenCourseWare
+  instructors: [Tomasz Mrowka]
+  term: Fall 2004
+  url: https://ocw.mit.edu/courses/18-965-geometry-of-manifolds-fall-2004/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [G4, G9]
+  note: Graduate lecture notes and problem sets on smooth manifolds, with the Sard and Whitney theorems, Morse theory and de Rham cohomology.
+  checked: 2026-12-27
+
+- id: mit-18-905-2016
+  title: Algebraic Topology I
+  number: "18.905"
+  institution: MIT OpenCourseWare
+  instructors: [Haynes Miller]
+  term: Fall 2016
+  url: https://ocw.mit.edu/courses/18-905-algebraic-topology-i-fall-2016/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [G5]
+  note: Lecture notes and problem sets on singular homology, CW complexes, cohomology, cup products and Poincaré duality.
+  checked: 2026-12-27
+
+- id: mit-18-906-2020
+  title: Algebraic Topology II
+  number: "18.906"
+  institution: MIT OpenCourseWare
+  instructors: [Haynes Miller]
+  term: Spring 2020
+  url: https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [G5, G10, G11]
+  note: The second term of graduate algebraic topology, with lecture notes and problem sets on homotopy theory, obstruction theory, classifying spaces, spectral sequences, characteristic classes and Steenrod operations.
+  checked: 2026-12-27
+
+- id: cambridge-riemann-surfaces-wilton
+  title: Riemann Surfaces
+  institution: University of Cambridge
+  instructors: [Henry Wilton]
+  url: https://www.dpmms.cam.ac.uk/~hjrw2/teaching.html
+  materials: [notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [G6]
+  note: Lecture notes and example sheets for the Part II course, from analytic continuation and covering spaces to the Riemann-Hurwitz formula, elliptic functions and uniformisation.
+  checked: 2026-12-27
+
+- id: mit-18-725-2003
+  title: Algebraic Geometry
+  number: "18.725"
+  institution: MIT OpenCourseWare
+  instructors: [Martin Olsson]
+  term: Fall 2003
+  url: https://ocw.mit.edu/courses/18-725-algebraic-geometry-fall-2003/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [G7]
+  note: Lecture notes and problem sets on varieties over an algebraically closed field and on how complex varieties relate to complex analytic spaces.
+  checked: 2026-12-27
+
+- id: mit-18-725-2015
+  title: Algebraic Geometry
+  number: "18.725"
+  institution: MIT OpenCourseWare
+  instructors: [Roman Bezrukavnikov]
+  term: Fall 2015
+  url: https://ocw.mit.edu/courses/18-725-algebraic-geometry-fall-2015/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [G7, G13]
+  note: Lecture notes and problem sets that start from varieties and move to sheaves and schemes.
+  checked: 2026-12-27
+
+- id: imperial-riemannian-geometry-2022
+  title: Riemannian Geometry
+  institution: Imperial College London
+  instructors: [Martin Taylor]
+  term: Spring 2022
+  url: https://www.ma.imperial.ac.uk/~mtaylor5/rgnotes.pdf
+  materials: [notes]
+  free: true
+  level: graduate
+  volumes: [G8]
+  note: Course notes on connections, geodesics and curvature, through the Hopf-Rinow theorem, Jacobi fields and the Bonnet-Myers and Cartan-Hadamard theorems.
+  checked: 2026-12-27
+
+- id: northwestern-math-465-2010
+  title: Manifolds
+  number: "465"
+  institution: Northwestern University
+  instructors: [John Francis]
+  term: Spring 2010
+  url: https://sites.math.northwestern.edu/jnf960/classes/mflds/
+  materials: [notes]
+  free: true
+  level: graduate
+  volumes: [G9, G28]
+  note: Student notes of the lectures on cobordism, Thom's theorem, handles, the h-cobordism theorem and the exotic spheres of Kervaire and Milnor.
+  checked: 2026-12-27
+
+- id: mit-18-755-2004
+  title: Introduction to Lie Groups
+  number: "18.755"
+  institution: MIT OpenCourseWare
+  instructors: [Sigurdur Helgason]
+  term: Fall 2004
+  url: https://ocw.mit.edu/courses/18-755-introduction-to-lie-groups-fall-2004/
+  materials: [notes, problems, solutions]
+  free: true
+  level: graduate
+  volumes: [G12]
+  note: Lecture notes, problem sets and solutions on Lie groups and their links with differential geometry, based on the text of the instructor on symmetric spaces.
+  checked: 2026-12-27
+
+- id: mit-18-755-2024
+  title: Lie Groups and Lie Algebras II
+  number: "18.755"
+  institution: MIT OpenCourseWare
+  instructors: [Pavel Etingof]
+  term: Spring 2024
+  url: https://ocw.mit.edu/courses/18-755-lie-groups-and-lie-algebras-ii-spring-2024/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [G12]
+  note: Lecture notes and problem sets on compact Lie groups, with Haar measure, the Peter-Weyl theorem, maximal tori and the Cartan and Iwasawa decompositions.
+  checked: 2026-12-27
+
+- id: mit-18-726-2009
+  title: Algebraic Geometry
+  number: "18.726"
+  institution: MIT OpenCourseWare
+  instructors: [Kiran Kedlaya]
+  term: Spring 2009
+  url: https://ocw.mit.edu/courses/18-726-algebraic-geometry-spring-2009/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [G13, G14]
+  note: Lecture notes and problem sets on schemes, quasicoherent sheaves and their cohomology.
+  checked: 2026-12-27
+
+- id: mit-18-966-2007
+  title: Geometry of Manifolds
+  number: "18.966"
+  institution: MIT OpenCourseWare
+  instructors: [Denis Auroux]
+  term: Spring 2007
+  url: https://ocw.mit.edu/courses/18-966-geometry-of-manifolds-spring-2007/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [G16]
+  note: Graduate lecture notes and problem sets on symplectic manifolds, with long side trips into complex geometry and the topology of 4-manifolds.
+  checked: 2026-12-27
+
+- id: regensburg-ggt-2022
+  title: Geometric Group Theory
+  institution: Universität Regensburg
+  instructors: [Clara Löh]
+  term: Summer 2022
+  url: https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [G17]
+  note: Lecture notes and weekly exercise sheets on groups as geometric objects, with Cayley graphs, quasi-isometry, growth and hyperbolic groups.
+  checked: 2026-12-27
+
+- id: mit-18-917-2007
+  title: "Topics in Algebraic Topology: The Sullivan Conjecture"
+  number: "18.917"
+  institution: MIT OpenCourseWare
+  instructors: [Jacob Lurie]
+  term: Fall 2007
+  url: https://ocw.mit.edu/courses/18-917-topics-in-algebraic-topology-the-sullivan-conjecture-fall-2007/
+  materials: [notes]
+  free: true
+  level: graduate
+  volumes: [G10]
+  note: Lecture notes on the tools of homotopy theory that enter the proof of the Sullivan conjecture.
+  checked: 2026-12-27

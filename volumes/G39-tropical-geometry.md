@@ -14,9 +14,24 @@ Replace addition by minimum and multiplication by addition, and a curve becomes 
 
 **Milestone.** Mikhalkin's correspondence theorem: the number of complex plane curves of given degree and genus through general points equals a count of tropical curves with multiplicities.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Introduction to Tropical Geometry](https://doi.org/10.1090/gsm/161) - Diane Maclagan and Bernd Sturmfels, 2015, book, American Mathematical Society. The standard graduate text on tropical hypersurfaces, tropicalization and the fundamental theorem, tropical linear spaces and Grassmannians and tropical curves, chapters 1 to 6 of G39.
+- [Toric Varieties](https://doi.org/10.1090/gsm/124) - David Cox, John Little and others, 2011, book, American Mathematical Society. Builds toric varieties from cones, fans and polytopes and computes their divisors, line bundles, cohomology and topology, the matter of chapter 3 of G39.
+
 ## Chapters in the plan
 
 1 Tropical arithmetic and tropical polynomials; 2 Tropical hypersurfaces and Newton subdivisions; 3 Toric varieties; 4 Tropicalization and the fundamental theorem of tropical geometry; 5 Tropical linear spaces and the tropical Grassmannian; 6 Tropical curves and Mikhalkin's correspondence theorem; 7 Divisors on graphs and the Riemann-Roch theorem of Baker and Norine; 8 Brill-Noether theory by tropical curves; 9 Berkovich spaces and their skeleta; 10 Tropical moduli of curves and the top weight cohomology of M_g; 11 Toward mirror symmetry: the program of Gross and Siebert, as a door to X5.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Toric Varieties](https://doi.org/10.1090/gsm/124) - David Cox, John Little and others, 2011, book, American Mathematical Society. Builds toric varieties from cones, fans and polytopes and computes their divisors, line bundles, cohomology and topology, the matter of chapter 3 of G39.
+- [Introduction to Tropical Geometry](https://doi.org/10.1090/gsm/161) - Diane Maclagan and Bernd Sturmfels, 2015, book, American Mathematical Society. The standard graduate text on tropical hypersurfaces, tropicalization and the fundamental theorem, tropical linear spaces and Grassmannians and tropical curves, chapters 1 to 6 of G39.
+- [Enumerative tropical algebraic geometry in R^2](https://arxiv.org/abs/math/0312530) - Grigory Mikhalkin, 2005, article (free), Journal of the American Mathematical Society. [doi](https://doi.org/10.1090/S0894-0347-05-00477-7). Proves the correspondence theorem, which counts complex plane curves of given degree and genus through general points by tropical curves with multiplicities, the milestone of G39.
 
 ## Sources in the plan
 

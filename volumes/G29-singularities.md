@@ -14,9 +14,25 @@ What does a smooth map or a variety look like at its worst points? This volume t
 
 **Milestone.** Arnold's classification of the simple singularities of functions: up to a change of coordinates, they are A_k, D_k, E_6, E_7 and E_8.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Singular Points of Plane Curves](https://doi.org/10.1017/CBO9780511617560) - C. T. C. Wall, 2004, book, Cambridge University Press. Treats plane curve singularities with Puiseux series, resolution by blow-ups, the topology of the link as an iterated torus knot and invariants such as the Milnor number, the matter of chapter 10.
+- [Singularities of Differentiable Maps, Volume I](https://doi.org/10.1007/978-1-4612-5154-5) - V. I. Arnold, S. M. Gusein-Zade and others, 1985, book, Birkhäuser Boston. Classifies critical points of functions with normal forms and finite determinacy and proves the A, D, E list of simple singularities, the milestone of G29, with caustics and wave fronts.
+- [Singular Points of Complex Hypersurfaces](https://doi.org/10.1515/9781400881819) - John Milnor, 1968, book, Princeton University Press. Proves the fibration theorem for an isolated hypersurface singularity, defines the Milnor number and shows that the link is a homotopy sphere in the Brieskorn examples, the matter of chapters 7, 8 and 11.
+
 ## Chapters in the plan
 
 1 The Morse lemma; 2 Germs and the Malgrange preparation theorem; 3 Finite determinacy; 4 Stable maps (Mather); 5 Thom's elementary catastrophes; 6 Versal deformations; 7 The Milnor number; 8 The Milnor fibration; 9 Picard-Lefschetz theory and vanishing cycles; 10 Plane curve singularities: Puiseux series and the links of torus knots; 11 Brieskorn spheres; 12 Resolution of singularities in characteristic zero (Hironaka), in outline; 13 The simple singularities: A, D and E, Du Val surfaces and the McKay correspondence.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Singular Points of Complex Hypersurfaces](https://doi.org/10.1515/9781400881819) - John Milnor, 1968, book, Princeton University Press. Proves the fibration theorem for an isolated hypersurface singularity, defines the Milnor number and shows that the link is a homotopy sphere in the Brieskorn examples, the matter of chapters 7, 8 and 11.
+- [Singularities of Differentiable Maps, Volume I](https://doi.org/10.1007/978-1-4612-5154-5) - V. I. Arnold, S. M. Gusein-Zade and others, 1985, book, Birkhäuser Boston. Classifies critical points of functions with normal forms and finite determinacy and proves the A, D, E list of simple singularities, the milestone of G29, with caustics and wave fronts.
+- [Singular Points of Plane Curves](https://doi.org/10.1017/CBO9780511617560) - C. T. C. Wall, 2004, book, Cambridge University Press. Treats plane curve singularities with Puiseux series, resolution by blow-ups, the topology of the link as an iterated torus knot and invariants such as the Milnor number, the matter of chapter 10.
 
 ## Sources in the plan
 

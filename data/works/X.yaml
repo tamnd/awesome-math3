@@ -1,0 +1,631 @@
+# X1 Higher Categories
+- key: cisinski2019
+  type: book
+  authors: [Denis-Charles Cisinski]
+  title: Higher Categories and Homotopical Algebra
+  publisher: Cambridge University Press
+  series: Cambridge Studies in Advanced Mathematics 180
+  year: 2019
+  doi: 10.1017/9781108588737
+  open: true
+  url: https://cisinski.app.uni-regensburg.de/CatLR.pdf
+  volumes: [X1]
+  note: Develops infinity-categories from the Joyal model structure, with functors, adjunctions, limits and localization, and gives a second route through chapters 1 to 5; the author gives a free pre-publication version.
+  checked: 2026-12-27
+- key: lurie2017
+  type: notes
+  authors: [Jacob Lurie]
+  title: Higher Algebra
+  year: 2017
+  open: true
+  url: https://www.math.ias.edu/~lurie/papers/HA.pdf
+  volumes: [X1]
+  note: Chapter 1 proves that the homotopy category of a stable infinity-category is triangulated and builds spectra, which is the milestone of the volume, and later chapters treat infinity-operads and E_n-algebras for chapters 7 to 9.
+  checked: 2026-12-27
+- key: land2021
+  type: book
+  authors: [Markus Land]
+  title: Introduction to Infinity-Categories
+  publisher: Birkhäuser
+  series: Compact Textbooks in Mathematics
+  year: 2021
+  doi: 10.1007/978-3-030-61524-6
+  isbn: 978-3-030-61523-9
+  open: false
+  volumes: [X1]
+  note: A textbook from Regensburg courses that goes from simplicial sets and Joyal's quasi-categories to Kan complexes, cocartesian fibrations, limits and colimits and adjunctions, and is a short first route through chapters 1 to 4.
+  checked: 2026-12-27
+# X2 Derived Algebraic Geometry
+- key: toen2014
+  type: article
+  authors: [Bertrand Toën]
+  title: Derived algebraic geometry
+  journal: EMS Surveys in Mathematical Sciences
+  volume: 1
+  pages: 153-240
+  year: 2014
+  doi: 10.4171/EMSS/4
+  arxiv: "1401.1044"
+  open: true
+  url: https://arxiv.org/abs/1401.1044
+  volumes: [X2]
+  note: A survey of the general notions and results of derived algebraic geometry, with a view to deformation quantization and shifted symplectic structures, which gives an overview of chapters 1 to 7.
+  checked: 2026-12-27
+- key: lurie2018
+  type: notes
+  authors: [Jacob Lurie]
+  title: Spectral Algebraic Geometry
+  year: 2018
+  open: true
+  url: https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf
+  volumes: [X2]
+  note: An online book, dated February 2018, that builds spectral schemes and Deligne-Mumford stacks, quasi-coherent sheaves, proper morphisms, formal geometry and formal moduli problems over E-infinity rings.
+  checked: 2026-12-27
+- key: pantev2013
+  type: article
+  authors: [Tony Pantev, Bertrand Toën, Michel Vaquié, Gabriele Vezzosi]
+  title: Shifted symplectic structures
+  journal: Publications mathématiques de l'IHÉS
+  volume: 117
+  pages: 271-328
+  year: 2013
+  doi: 10.1007/s10240-013-0054-1
+  arxiv: "1111.3209"
+  open: true
+  url: https://arxiv.org/abs/1111.3209
+  volumes: [X2]
+  note: Defines shifted symplectic structures on derived stacks and proves that the moduli of perfect complexes on a Calabi-Yau variety carries one, which is the milestone of the volume and the subject of chapter 7.
+  checked: 2026-12-27
+- key: gaitsgoryrozenblyum2017
+  type: book
+  authors: [Dennis Gaitsgory, Nick Rozenblyum]
+  title: A Study in Derived Algebraic Geometry
+  publisher: American Mathematical Society
+  series: Mathematical Surveys and Monographs 221
+  year: 2017
+  doi: 10.1090/surv/221.1
+  isbn: 978-1-4704-3569-1
+  open: false
+  volumes: [X2, X4]
+  note: Two volumes that set up ind-coherent sheaves, correspondences, formal moduli problems and Lie theory in derived geometry, which X2 uses in chapters 8 to 10 and X4 uses as the foundation for the categorical conjecture.
+  checked: 2026-12-27
+# X3 The Langlands Program
+- key: arthur2005
+  type: incollection
+  authors: [James Arthur]
+  title: An Introduction to the Trace Formula
+  booktitle: Harmonic Analysis, the Trace Formula, and Shimura Varieties
+  publisher: American Mathematical Society
+  series: Clay Mathematics Proceedings 4
+  pages: 1-263
+  year: 2005
+  open: true
+  url: https://www.claymath.org/library/cw/arthur/pdf/62.pdf
+  volumes: [X3]
+  note: Lecture notes by the main author of the trace formula that go from the Selberg trace formula to the invariant and stable trace formulas, and give the material of chapter 5 on the trace formula and endoscopy.
+  checked: 2026-12-27
+- key: gelbart1984
+  type: article
+  authors: [Stephen Gelbart]
+  title: An elementary introduction to the Langlands program
+  journal: Bulletin of the American Mathematical Society
+  volume: 10
+  pages: 177-219
+  year: 1984
+  doi: 10.1090/S0273-0979-1984-15237-6
+  volumes: [X3]
+  note: A survey that goes from reciprocity laws and Hecke theory to automorphic representations, L-groups and functoriality, and is a first reading for chapters 1 and 2.
+  checked: 2026-12-27
+- key: harristaylor2001
+  type: book
+  authors: [Michael Harris, Richard Taylor]
+  title: The Geometry and Cohomology of Some Simple Shimura Varieties
+  publisher: Princeton University Press
+  series: Annals of Mathematics Studies 151
+  year: 2001
+  doi: 10.1515/9781400837205
+  open: false
+  volumes: [X3]
+  note: Proves the local Langlands correspondence for GL(n) over a p-adic field through the cohomology of some simple Shimura varieties, which is the milestone of the volume and the subject of chapters 3 and 8.
+  checked: 2026-12-27
+# X4 Geometric Langlands
+- key: frenkel2007
+  type: incollection
+  authors: [Edward Frenkel]
+  title: Lectures on the Langlands Program and Conformal Field Theory
+  booktitle: Frontiers in Number Theory, Physics, and Geometry II
+  editors: [Pierre Cartier, Pierre Moussa, Bernard Julia, Pierre Vanhove]
+  publisher: Springer
+  pages: 387-533
+  year: 2007
+  doi: 10.1007/978-3-540-30308-4_11
+  arxiv: hep-th/0512172
+  open: true
+  url: https://arxiv.org/abs/hep-th/0512172
+  volumes: [X4]
+  note: Lectures that go from the classical Langlands program to the geometric one, with Hecke eigensheaves, geometric class field theory, opers and the Beilinson-Drinfeld construction, for chapters 1 to 5.
+  checked: 2026-12-27
+- key: scholze2026
+  type: report
+  authors: [Peter Scholze]
+  title: Geometric Langlands [after Gaitsgory, Raskin, ...]
+  institution: Séminaire Bourbaki, exposé 1252
+  year: 2026
+  open: true
+  url: https://people.mpim-bonn.mpg.de/scholze/Exp1252_Scholze.pdf
+  volumes: [X4]
+  note: A Bourbaki report of March 2026 that explains the statement and the structure of the 2024 proof, with sheaves on Bun_G, the spectral action, Whittaker coefficients, Eisenstein series and cusp forms, for chapters 6 and 7.
+  checked: 2026-12-27
+- key: arinkingaitsgory2015
+  type: article
+  authors: [Dima Arinkin, Dennis Gaitsgory]
+  title: Singular support of coherent sheaves and the geometric Langlands conjecture
+  journal: Selecta Mathematica
+  volume: 21
+  pages: 1-199
+  year: 2015
+  doi: 10.1007/s00029-014-0167-5
+  arxiv: "1201.6343"
+  open: true
+  url: https://arxiv.org/abs/1201.6343
+  volumes: [X4]
+  note: Defines the singular support of ind-coherent sheaves on quasi-smooth stacks and states the categorical conjecture with nilpotent singular support, which is the subject of chapter 6.
+  checked: 2026-12-27
+# X5 Mirror Symmetry
+- key: hori2003
+  type: book
+  authors: [Kentaro Hori, Sheldon Katz, Albrecht Klemm, Rahul Pandharipande, Richard Thomas, Cumrun Vafa, Ravi Vakil, Eric Zaslow]
+  title: Mirror Symmetry
+  publisher: American Mathematical Society and Clay Mathematics Institute
+  series: Clay Mathematics Monographs 1
+  year: 2003
+  isbn: 0-8218-2955-6
+  open: true
+  url: https://www.claymath.org/library/monographs/cmim01.pdf
+  volumes: [X5, G38]
+  note: A monograph from the Clay school of 2000 that gives the mathematical and physical background, Gromov-Witten invariants, the proofs of the genus zero mirror theorem and topological strings in higher genus.
+  checked: 2026-12-27
+- key: aspinwall2009
+  type: book
+  authors: [Paul S. Aspinwall, Tom Bridgeland, Alastair Craw, Michael R. Douglas, Mark Gross, Anton Kapustin, Gregory W. Moore, Graeme Segal, Balázs Szendrői, P. M. H. Wilson]
+  title: Dirichlet Branes and Mirror Symmetry
+  publisher: American Mathematical Society and Clay Mathematics Institute
+  series: Clay Mathematics Monographs 4
+  year: 2009
+  isbn: 978-0-8218-3848-8
+  open: true
+  url: https://www.claymath.org/library/monographs/cmim04.pdf
+  volumes: [X5]
+  note: A monograph that links branes to derived categories of coherent sheaves and Fukaya categories, with stability conditions, the McKay correspondence and the SYZ conjecture, for chapters 6 to 9.
+  checked: 2026-12-27
+- key: kontsevich1995
+  type: inproceedings
+  authors: [Maxim Kontsevich]
+  title: Homological Algebra of Mirror Symmetry
+  booktitle: Proceedings of the International Congress of Mathematicians, Zürich 1994
+  publisher: Birkhäuser
+  pages: 120-139
+  year: 1995
+  doi: 10.1007/978-3-0348-9078-6_11
+  arxiv: alg-geom/9411018
+  open: true
+  url: https://arxiv.org/abs/alg-geom/9411018
+  volumes: [X5]
+  note: The ICM address of 1994 that states homological mirror symmetry as an equivalence between the derived category of coherent sheaves and the derived Fukaya category of the mirror, which is the subject of chapter 8.
+  checked: 2026-12-27
+- key: coxkatz1999
+  type: book
+  authors: [David A. Cox, Sheldon Katz]
+  title: Mirror Symmetry and Algebraic Geometry
+  publisher: American Mathematical Society
+  series: Mathematical Surveys and Monographs 68
+  year: 1999
+  doi: 10.1090/surv/068
+  isbn: 978-0-8218-2127-5
+  open: false
+  volumes: [X5]
+  note: A textbook on the algebraic geometry of mirror symmetry, with Calabi-Yau hypersurfaces in toric varieties, the quintic threefold, Gromov-Witten invariants and the mirror theorem, for chapters 1 to 5.
+  checked: 2026-12-27
+# X6 Condensed Mathematics
+- key: scholze2019
+  type: notes
+  authors: [Peter Scholze]
+  title: Lectures on Condensed Mathematics
+  institution: University of Bonn
+  year: 2019
+  open: true
+  url: https://people.mpim-bonn.mpg.de/scholze/Condensed.pdf
+  volumes: [X6]
+  note: Notes of the Bonn course of summer 2019, with results joint with Dustin Clausen, that define condensed sets and condensed abelian groups and develop solid modules, for chapters 1 to 5.
+  checked: 2026-12-27
+- key: scholze2020
+  type: notes
+  authors: [Peter Scholze]
+  title: Lectures on Analytic Geometry
+  institution: University of Bonn
+  year: 2020
+  open: true
+  url: https://people.mpim-bonn.mpg.de/scholze/Analytic.pdf
+  volumes: [X6]
+  note: Notes of the Bonn course of winter 2019/20, with results joint with Dustin Clausen, that develop liquid vector spaces, analytic rings and the main theorem that the liquid tensor experiment checked, for chapters 6 to 8.
+  checked: 2026-12-27
+- key: clausenscholze2022
+  type: notes
+  authors: [Dustin Clausen, Peter Scholze]
+  title: Condensed Mathematics and Complex Geometry
+  institution: University of Bonn
+  year: 2022
+  open: true
+  url: https://people.mpim-bonn.mpg.de/scholze/Complex.pdf
+  volumes: [X6]
+  note: Notes of the course of summer 2022 that apply liquid vector spaces to complex analytic geometry and holomorphic functions, and continue the analytic rings of chapter 8 toward the analytic stacks of chapter 10.
+  checked: 2026-12-27
+# X7 Topological Field Theory
+- key: freed2019
+  type: book
+  authors: [Daniel S. Freed]
+  title: Lectures on Field Theory and Topology
+  publisher: American Mathematical Society
+  series: CBMS Regional Conference Series in Mathematics 133
+  year: 2019
+  doi: 10.1090/cbms/133
+  open: true
+  url: https://people.math.harvard.edu/~dafr/CBMS133.pdf
+  volumes: [X7]
+  note: Lectures on the axioms of field theory, extended locality, invertible theories, homotopy theory and anomalies, which lead to the Freed-Hopkins classification of chapter 10; the free file is the author's preliminary version.
+  checked: 2026-12-27
+- key: lurie2009cobordism
+  type: incollection
+  authors: [Jacob Lurie]
+  title: On the Classification of Topological Field Theories
+  booktitle: Current Developments in Mathematics, 2008
+  publisher: International Press
+  pages: 129-280
+  year: 2009
+  doi: 10.4310/CDM.2008.v2008.n1.a3
+  arxiv: "0905.0465"
+  open: true
+  url: https://arxiv.org/abs/0905.0465
+  volumes: [X7]
+  note: Gives the outline of the proof of the cobordism hypothesis for framed extended field theories with values in symmetric monoidal (infinity,n)-categories, which is the milestone of the volume and the subject of chapters 6 and 7.
+  checked: 2026-12-27
+# X8 Homogeneous Dynamics
+- key: morris2005
+  type: book
+  authors: [Dave Witte Morris]
+  title: Ratner's Theorems on Unipotent Flows
+  publisher: University of Chicago Press
+  series: Chicago Lectures in Mathematics
+  year: 2005
+  arxiv: math/0310402
+  url: https://arxiv.org/abs/math/0310402
+  open: true
+  volumes: [X8]
+  note: Gives examples and applications of Ratner's theorems, the Oppenheim conjecture among them, then entropy and a near complete proof of measure classification, for chapters 3 to 6.
+  checked: 2026-12-27
+
+- key: einsiedlerlindenstraussward2021
+  type: notes
+  authors: [Manfred Einsiedler, Elon Lindenstrauss, Thomas Ward]
+  title: Entropy in Ergodic Theory and Topological Dynamics
+  year: 2021
+  url: https://tbward0.wixsite.com/books/entropy
+  open: true
+  volumes: [X8]
+  note: Draft chapters on measure theoretic entropy, conditional entropy, entropy of continuous maps and commuting automorphisms, the entropy tools that the measure rigidity of chapters 7 and 8 uses.
+  checked: 2026-12-27
+
+- key: einsiedlerward2026
+  type: notes
+  authors: [Manfred Einsiedler, Thomas Ward]
+  title: Homogeneous Dynamics and Applications
+  year: 2026
+  url: https://tbward0.wixsite.com/books/homogeneous
+  open: true
+  volumes: [X8]
+  note: Draft chapters on the space of lattices, mixing on homogeneous spaces, quantitative non-divergence, horospherical counting and unipotent dynamics with Ratner's theorem, for chapters 1, 2, 6 and 9.
+  checked: 2026-12-27
+
+- key: einsiedler2010
+  type: book
+  editors: [Manfred Leopold Einsiedler, David Alexandre Ellwood, Alex Eskin, Dmitry Kleinbock, Elon Lindenstrauss, Gregory Margulis, Stefano Marmi, Jean-Christophe Yoccoz]
+  title: Homogeneous Flows, Moduli Spaces and Arithmetic
+  publisher: American Mathematical Society and Clay Mathematics Institute
+  series: Clay Mathematics Proceedings 10
+  year: 2010
+  isbn: 978-0-8218-4742-8
+  url: https://www.claymath.org/library/proceedings/cmip010c.pdf
+  open: true
+  volumes: [X8]
+  note: Lecture notes by Eskin on unipotent flows, Einsiedler and Lindenstrauss on diagonal actions, Kleinbock on nondivergence, Oh on orbital counting, and Yoccoz and Avila on translation surfaces, for chapters 3 to 9 and 11.
+  checked: 2026-12-27
+
+# X9 Motives
+- key: mazzavoevodskyweibel2006
+  type: book
+  authors: [Carlo Mazza, Vladimir Voevodsky, Charles Weibel]
+  title: Lecture Notes on Motivic Cohomology
+  publisher: American Mathematical Society and Clay Mathematics Institute
+  series: Clay Mathematics Monographs 2
+  year: 2006
+  isbn: 978-0-8218-3847-1
+  url: https://www.claymath.org/library/monographs/cmim02.pdf
+  open: true
+  volumes: [X9]
+  note: Builds motivic cohomology from presheaves with transfers, the triangulated category of motives and the comparison with higher Chow groups, the material of chapters 5 and 7.
+  checked: 2026-12-27
+
+- key: morelvoevodsky1999
+  type: article
+  authors: [Fabien Morel, Vladimir Voevodsky]
+  title: A^1-homotopy theory of schemes
+  journal: Publications Mathématiques de l'IHÉS
+  volume: 90
+  pages: 45-143
+  year: 1999
+  doi: 10.1007/BF02698831
+  url: https://www.numdam.org/item/PMIHES_1999__90__45_0/
+  open: true
+  volumes: [X9]
+  note: The founding paper of the A^1-homotopy theory of schemes, with the Nisnevich topology, the homotopy category of schemes and classifying spaces, the subject of chapter 6.
+  checked: 2026-12-27
+
+- key: andre2004
+  type: book
+  authors: [Yves André]
+  title: Une introduction aux motifs (motifs purs, motifs mixtes, périodes)
+  publisher: Société Mathématique de France
+  series: Panoramas et Synthèses 17
+  year: 2004
+  url: https://smf.emath.fr/publications/une-introduction-aux-motifs-motifs-purs-motifs-mixtes-periodes
+  open: false
+  volumes: [X9]
+  note: A survey in French of pure and mixed motives, the standard conjectures and periods with polyzeta numbers, for chapters 1 to 4 and 10.
+  checked: 2026-12-27
+
+# X10 Chromatic Homotopy Theory
+- key: lurie2010
+  type: notes
+  authors: [Jacob Lurie]
+  title: Chromatic Homotopy Theory
+  year: 2010
+  url: https://people.math.harvard.edu/~lurie/252x.html
+  open: true
+  volumes: [X10]
+  note: Thirty-five lectures of the Harvard course 252x on complex orientations, formal groups, Quillen's theorem, Landweber exactness, Morava K-theory, Lubin-Tate theory and nilpotence, for chapters 1 to 8.
+  checked: 2026-12-27
+
+- key: barthelbeaudry2020
+  type: incollection
+  authors: [Tobias Barthel, Agnès Beaudry]
+  title: Chromatic structures in stable homotopy theory
+  booktitle: Handbook of Homotopy Theory
+  publisher: Chapman and Hall/CRC
+  pages: 163-220
+  year: 2020
+  doi: 10.1201/9781351251624-5
+  arxiv: "1901.09004"
+  url: https://arxiv.org/abs/1901.09004
+  open: true
+  volumes: [X10]
+  note: A survey of the chromatic filtration, Morava K-theories and E-theories, the nilpotence and periodicity theorems, chromatic convergence and the telescope conjecture as it stood in 2019.
+  checked: 2026-12-27
+
+- key: ravenel1992
+  type: book
+  authors: [Douglas C. Ravenel]
+  title: Nilpotence and Periodicity in Stable Homotopy Theory
+  publisher: Princeton University Press
+  series: Annals of Mathematics Studies 128
+  year: 1992
+  doi: 10.1515/9781400882489
+  open: false
+  volumes: [X10]
+  note: Ravenel's account of the nilpotence theorem of Devinatz, Hopkins and Smith, the thick subcategory theorem and the periodicity theorem, the milestone and chapters 6 and 7.
+  checked: 2026-12-27
+
+# X11 Combinatorial Hodge Theory
+- key: baker2017
+  type: article
+  authors: [Matthew Baker]
+  title: Hodge theory in combinatorics
+  journal: Bulletin of the American Mathematical Society
+  volume: 55
+  pages: 57-80
+  year: 2017
+  doi: 10.1090/bull/1599
+  arxiv: "1705.07960"
+  url: https://arxiv.org/abs/1705.07960
+  open: true
+  volumes: [X11]
+  note: An expository account of log-concavity for matroids, Huh's proof of Read's conjecture and the Kähler package of Adiprasito, Huh and Katz, for chapters 1 to 6.
+  checked: 2026-12-27
+
+- key: huh2023
+  type: inproceedings
+  authors: [June Huh]
+  title: Combinatorics and Hodge theory
+  booktitle: International Congress of Mathematicians 2022
+  publisher: EMS Press
+  pages: 212-239
+  year: 2023
+  doi: 10.4171/ICM2022/205
+  url: https://ems.press/books/standalone/273/5393
+  open: true
+  volumes: [X11]
+  note: Huh's ICM lecture on Lorentzian polynomials and on the Hodge theory of matroids, with the top-heavy conjecture, for chapters 6 to 8.
+  checked: 2026-12-27
+
+- key: rasmussen2005
+  type: incollection
+  authors: [Jacob Rasmussen]
+  title: Knot polynomials and knot homologies
+  booktitle: Geometry and Topology of Manifolds
+  publisher: American Mathematical Society
+  series: Fields Institute Communications 47
+  pages: 261-280
+  year: 2005
+  doi: 10.1090/fic/047/17
+  arxiv: math/0504045
+  url: https://arxiv.org/abs/math/0504045
+  open: true
+  volumes: [X12]
+  note: A survey that sets Khovanov homology and knot Floer homology beside the Jones, HOMFLY and Alexander polynomials they categorify, for chapters 1, 3 and 5.
+  checked: 2026-12-27
+
+- key: kronheimermrowka2011
+  type: article
+  authors: [P. B. Kronheimer, T. S. Mrowka]
+  title: Khovanov homology is an unknot-detector
+  journal: Publications Mathématiques de l'IHÉS
+  volume: 113
+  pages: 97-208
+  year: 2011
+  doi: 10.1007/s10240-010-0030-y
+  arxiv: "1005.4346"
+  url: https://arxiv.org/abs/1005.4346
+  open: true
+  volumes: [X12]
+  note: Proves the milestone of the volume, that Khovanov homology detects the unknot, through a spectral sequence to singular instanton homology, the subject of chapters 5 and 6.
+  checked: 2026-12-27
+
+- key: ohtsuki2001
+  type: book
+  authors: [Tomotada Ohtsuki]
+  title: Quantum Invariants
+  publisher: World Scientific
+  series: Series on Knots and Everything
+  year: 2001
+  doi: 10.1142/4746
+  open: false
+  volumes: [X12]
+  note: A textbook on the Jones polynomial, quantum groups and the Reshetikhin-Turaev invariants of links and 3-manifolds, with Vassiliev invariants and the Kontsevich integral, for chapters 1 and 2.
+  checked: 2026-12-27
+
+# X13 Mathematics and Machine Learning
+- key: williamson2024
+  type: article
+  authors: [Geordie Williamson]
+  title: Is deep learning a useful tool for the pure mathematician?
+  journal: Bulletin of the American Mathematical Society
+  volume: 61
+  pages: 271-286
+  year: 2024
+  doi: 10.1090/bull/1829
+  arxiv: "2304.12602"
+  url: https://arxiv.org/abs/2304.12602
+  open: true
+  volumes: [X13]
+  note: A pure mathematician's account of neural networks and of the knot and Kazhdan-Lusztig experiments he took part in, with their limits, for chapters 1 and 2.
+  checked: 2026-12-27
+
+- key: davies2021
+  type: article
+  authors: [Alex Davies, Petar Veličković, Lars Buesing, Sam Blackwell, Daniel Zheng, Nenad Tomašev, Richard Tanburn, Peter Battaglia, Charles Blundell, András Juhász, Marc Lackenby, Geordie Williamson, Demis Hassabis, Pushmeet Kohli]
+  title: Advancing mathematics by guiding human intuition with AI
+  journal: Nature
+  volume: 600
+  pages: 70-74
+  year: 2021
+  doi: 10.1038/s41586-021-04086-x
+  open: true
+  volumes: [X13]
+  note: The paper in which learned models led to a new relation between knot invariants and to a conjecture on Kazhdan-Lusztig polynomials, with the method of attribution that guided the mathematicians, for chapter 2.
+  checked: 2026-12-27
+
+- key: shalevshwartzbendavid2014
+  type: book
+  authors: [Shai Shalev-Shwartz, Shai Ben-David]
+  title: Understanding Machine Learning
+  publisher: Cambridge University Press
+  year: 2014
+  doi: 10.1017/CBO9781107298019
+  open: false
+  volumes: [X13]
+  note: A textbook on PAC learning, VC dimension, stochastic gradient descent, neural networks and online learning, the learning theory that the reader needs before the systems of chapters 3 to 9.
+  checked: 2026-12-27
+
+# X14 Arithmetic Quantum Chaos
+- key: zelditch2009
+  type: article
+  authors: [Steve Zelditch]
+  title: Recent developments in mathematical quantum chaos
+  journal: Current Developments in Mathematics
+  volume: 2009
+  pages: 115-204
+  year: 2009
+  doi: 10.4310/CDM.2009.v2009.n1.a4
+  arxiv: "0911.4312"
+  url: https://arxiv.org/abs/0911.4312
+  open: true
+  volumes: [X14]
+  note: A survey of quantum ergodicity, quantum limits, entropy bounds and arithmetic quantum unique ergodicity, for chapters 1, 4 and 7.
+  checked: 2026-12-27
+
+- key: sarnak2011
+  type: article
+  authors: [Peter Sarnak]
+  title: Recent progress on the quantum unique ergodicity conjecture
+  journal: Bulletin of the American Mathematical Society
+  volume: 48
+  pages: 211-228
+  year: 2011
+  doi: 10.1090/S0273-0979-2011-01323-4
+  open: false
+  volumes: [X14]
+  note: Sarnak's survey of the proofs of arithmetic quantum unique ergodicity by Lindenstrauss and Soundararajan and of holomorphic quantum unique ergodicity by Holowinsky and Soundararajan, for chapters 7 to 9.
+  checked: 2026-12-27
+
+- key: gannon2006
+  type: article
+  authors: [Terry Gannon]
+  title: "Monstrous moonshine: the first twenty-five years"
+  journal: Bulletin of the London Mathematical Society
+  volume: 38
+  pages: 1-33
+  year: 2006
+  doi: 10.1112/S0024609305018217
+  arxiv: math/0402345
+  url: https://arxiv.org/abs/math/0402345
+  open: true
+  volumes: [X15]
+  note: A survey of the Conway-Norton conjecture, the moonshine module and Borcherds's proof, with an outlook on the open questions, for chapters 1, 5 and 7.
+  checked: 2026-12-27
+
+- key: frenkellepowskymeurman1988
+  type: book
+  authors: [Igor Frenkel, James Lepowsky, Arne Meurman]
+  title: Vertex Operator Algebras and the Monster
+  publisher: Academic Press
+  series: Pure and Applied Mathematics
+  year: 1988
+  isbn: 978-0-12-267065-7
+  open: false
+  volumes: [X15]
+  note: The book that defines vertex operator algebras and constructs the moonshine module with the Monster as its automorphism group, the source for chapters 3 to 5.
+  checked: 2026-12-27
+
+- key: kac1998
+  type: book
+  authors: [Victor Kac]
+  title: Vertex Algebras for Beginners
+  publisher: American Mathematical Society
+  series: University Lecture Series 10
+  year: 1998
+  doi: 10.1090/ulect/010
+  open: false
+  volumes: [X15]
+  note: A short introduction to vertex algebras through formal distributions, locality and the Wightman axioms, with structure theory and lattice vertex algebras, for chapters 3 and 4.
+  checked: 2026-12-27
+
+- key: gannon2006b
+  type: book
+  authors: [Terry Gannon]
+  title: Moonshine beyond the Monster
+  publisher: Cambridge University Press
+  year: 2006
+  doi: 10.1017/CBO9780511535116
+  open: false
+  volumes: [X15]
+  note: A book on moonshine as it touches Lie theory, modular forms, vertex operator algebras and conformal field theory, with a chapter on monstrous moonshine, for chapters 1 and 6 to 8.
+  checked: 2026-12-27

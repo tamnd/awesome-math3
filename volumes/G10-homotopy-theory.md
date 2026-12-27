@@ -16,13 +16,34 @@ The homotopy groups of spheres are easy to define and hard to compute. This volu
 
 **Milestone.** Serre's theorem: the homotopy groups of spheres are finite, except π_n(S^n) and π_{4k-1}(S^{2k}), which are a finite group plus one copy of Z.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [More Concise Algebraic Topology: Localization, Completion, and Model Categories](https://www.math.uchicago.edu/~may/MoreConcise/KateBookFinal.pdf) - J. P. May and K. Ponto, 2012, book (free), University of Chicago Press. [doi](https://doi.org/10.7208/chicago/9780226511795.001.0001). The sequel to May's concise course, with nilpotent spaces, localization and completion of spaces at sets of primes, an introduction to model categories, and Hopf algebras.
+- [A Concise Course in Algebraic Topology](https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf) - J. Peter May, 1999, book (free), University of Chicago Press. A first-year graduate course from the fundamental group through cofibrations, fibrations, higher homotopy groups, the Hurewicz theorem, K(π, n) spaces, characteristic classes, K-theory and cobordism.
+- **Cohomology Operations and Applications in Homotopy Theory** - Robert E. Mosher and Martin C. Tangora, 1968, book, Harper & Row. A graduate text on cohomology operations, the Steenrod squares and the Steenrod algebra, and their use in homotopy theory; the ISBN is the 2008 Dover reprint.
+
 ## Chapters in the plan
 
 1 Higher homotopy groups; 2 Fibrations and the long exact sequence; 3 The Whitehead and Hurewicz theorems; 4 Eilenberg-MacLane spaces and the representability of cohomology; 5 Postnikov towers; 6 The Serre spectral sequence; 7 Steenrod squares and cohomology operations; 8 First computations of homotopy groups of spheres; 9 Simplicial sets, Kan complexes and model categories; 10 Spectra and the stable homotopy category; 11 The Adams spectral sequence.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [A Concise Course in Algebraic Topology](https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf) - J. Peter May, 1999, book (free), University of Chicago Press. A first-year graduate course from the fundamental group through cofibrations, fibrations, higher homotopy groups, the Hurewicz theorem, K(π, n) spaces, characteristic classes, K-theory and cobordism.
+- [More Concise Algebraic Topology: Localization, Completion, and Model Categories](https://www.math.uchicago.edu/~may/MoreConcise/KateBookFinal.pdf) - J. P. May and K. Ponto, 2012, book (free), University of Chicago Press. [doi](https://doi.org/10.7208/chicago/9780226511795.001.0001). The sequel to May's concise course, with nilpotent spaces, localization and completion of spaces at sets of primes, an introduction to model categories, and Hopf algebras.
+- **Cohomology Operations and Applications in Homotopy Theory** - Robert E. Mosher and Martin C. Tangora, 1968, book, Harper & Row. A graduate text on cohomology operations, the Steenrod squares and the Steenrod algebra, and their use in homotopy theory; the ISBN is the 2008 Dover reprint.
+
 ## Sources in the plan
 
 Hatcher, Algebraic Topology (2002), chapter 4; May, A Concise Course in Algebraic Topology (1999); May and Ponto, More Concise Algebraic Topology (2012); Mosher and Tangora, Cohomology Operations and Applications in Homotopy Theory (1968).
+
+## Courses
+
+- [18.906 Algebraic Topology II](https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/) - MIT OpenCourseWare, Haynes Miller, Spring 2020, notes, problems (free). The second term of graduate algebraic topology, with lecture notes and problem sets on homotopy theory, obstruction theory, classifying spaces, spectral sequences, characteristic classes and Steenrod operations.
+- [18.917 Topics in Algebraic Topology: The Sullivan Conjecture](https://ocw.mit.edu/courses/18-917-topics-in-algebraic-topology-the-sullivan-conjecture-fall-2007/) - MIT OpenCourseWare, Jacob Lurie, Fall 2007, notes (free). Lecture notes on the tools of homotopy theory that enter the proof of the Sullivan conjecture.
 
 ### Recent research in the plan
 

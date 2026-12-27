@@ -48,8 +48,8 @@ Hotta, Takeuchi and Tanisaki, D-Modules, Perverse Sheaves, and Representation Th
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Geordie Williamson** - Volumes: [A12](../volumes/A12-geometric-representation-theory.md). Cited works: 3.
-- **Ben Elias** - Volumes: [A12](../volumes/A12-geometric-representation-theory.md). Cited works: 2.
+- **Geordie Williamson** - Volumes: [A12](../volumes/A12-geometric-representation-theory.md), [X11](../volumes/X11-combinatorial-hodge-theory.md), [X13](../volumes/X13-mathematics-and-machine-learning.md). Cited works: 5.
+- **Ben Elias** - Volumes: [A12](../volumes/A12-geometric-representation-theory.md), [X11](../volumes/X11-combinatorial-hodge-theory.md). Cited works: 2.
 
 ### Recent research in the plan
 

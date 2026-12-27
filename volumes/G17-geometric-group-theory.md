@@ -316,6 +316,10 @@ Key ideas: cube complex, flag complex, hyperplane of a cube complex, right-angle
 - [A proof of Sageev's theorem on hyperplanes in CAT(0) cubical complexes](https://doi.org/10.1007/978-3-319-43674-6_4) - Daniel Farley, 2016, chapter, Topology and Geometric Group Theory. A proof that the hyperplanes of a CAT(0) cube complex do not cross themselves and separate the space into two parts. arXiv 0909.0968.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
+## Courses
+
+- [Geometric Group Theory](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/) - Universität Regensburg, Clara Löh, Summer 2022, notes, problems (free). Lecture notes and weekly exercise sheets on groups as geometric objects, with Cayley graphs, quasi-isometry, growth and hyperbolic groups.
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.
@@ -331,7 +335,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Daniel T. Wise** - Volumes: [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
 - **M. J. Dunwoody** - Volumes: [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
 - **Marek Kaluba** - Volumes: [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
-- [Max Dehn](https://mathshistory.st-andrews.ac.uk/Biographies/Dehn/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [A3](../volumes/A3-groups.md), [G5](../volumes/G5-algebraic-topology.md), [G9](../volumes/G9-differential-topology.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 6.
+- [Max Dehn](https://mathshistory.st-andrews.ac.uk/Biographies/Dehn/) - 1878 to 1952, Topology and group theory. Dehn wrote with Heegaard an early survey of topology, posed the word and isomorphism problems for groups, studied knots and three-manifolds, and generated mapping class groups by twists, which the reader meets in G5, G9 and G17. Volumes: [S16](../volumes/S16-euclidean-geometry.md), [A3](../volumes/A3-groups.md), [G5](../volumes/G5-algebraic-topology.md), [G9](../volumes/G9-differential-topology.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 6.
 
 ## Recent results
 

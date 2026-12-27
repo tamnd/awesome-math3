@@ -214,6 +214,10 @@ Key ideas: topology of pointwise convergence, topology of compact convergence, c
 - [A topology for spaces of transformations](https://doi.org/10.2307/1969087) - Richard F. Arens, 1946, article, Annals of Mathematics (2). Studies the compact-open topology under the name k-topology. For a locally compact space it shows that evaluation is jointly continuous, and that the k-topology is the coarsest topology with this property.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
+## Courses
+
+- [18.901 Introduction to Topology](https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/) - MIT OpenCourseWare, James Munkres, Fall 2004, notes, problems (free). Lecture notes and problem sets on point-set topology, with connectedness, compactness, countability and separation axioms, as taught by the author of the standard textbook.
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.

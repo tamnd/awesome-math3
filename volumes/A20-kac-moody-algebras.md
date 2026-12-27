@@ -42,7 +42,7 @@ Kac, Infinite Dimensional Lie Algebras (1990); Carter, Lie Algebras of Finite an
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **John F. R. Duncan** - Volumes: [A20](../volumes/A20-kac-moody-algebras.md). Cited works: 2.
+- **John F. R. Duncan** - Volumes: [A20](../volumes/A20-kac-moody-algebras.md), [X15](../volumes/X15-vertex-algebras-and-moonshine.md). Cited works: 2.
 
 ### Recent research in the plan
 

@@ -250,7 +250,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **B. L. van der Waerden** - Volumes: [A9](../volumes/A9-lie-algebras.md), [N16](../volumes/N16-ergodic-theory.md), [D1](../volumes/D1-discrete-mathematics.md). Cited works: 3.
 - **Hendrik B. G. Casimir** - Volumes: [A9](../volumes/A9-lie-algebras.md). Cited works: 2.
 - **Pavel Etingof** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [A9](../volumes/A9-lie-algebras.md). Cited works: 3.
-- **Wilhelm Killing** - Volumes: [A9](../volumes/A9-lie-algebras.md), [G2](../volumes/G2-classical-geometry.md), [G4](../volumes/G4-manifolds.md), [G8](../volumes/G8-riemannian-geometry.md), [G12](../volumes/G12-lie-groups.md). Cited works: 5.
+- [Wilhelm Killing](https://mathshistory.st-andrews.ac.uk/Biographies/Killing/) - 1847 to 1923, Lie algebras and non-Euclidean geometry. Killing introduced Lie algebras on his own in his study of non-Euclidean space forms, classified the simple complex Lie algebras, and studied Clifford-Klein space forms, which the reader meets in G2, G4, G8 and G12. Volumes: [A9](../volumes/A9-lie-algebras.md), [G2](../volumes/G2-classical-geometry.md), [G4](../volumes/G4-manifolds.md), [G8](../volumes/G8-riemannian-geometry.md), [G12](../volumes/G12-lie-groups.md). Cited works: 5.
 
 ## Recent results
 

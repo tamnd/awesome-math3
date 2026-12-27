@@ -16,9 +16,27 @@ Solutions of the field equations of physics on a 4-manifold carry information th
 
 **Milestone.** Donaldson's theorem: if the intersection form of a closed smooth oriented 4-manifold is definite, it is diagonal over the integers, proved with the moduli space of instantons.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Monopoles and Three-Manifolds](https://doi.org/10.1017/CBO9780511543111) - Peter Kronheimer and Tomasz Mrowka, 2007, book, Cambridge University Press. Builds the three flavours of monopole Floer homology of 3-manifolds from the Seiberg-Witten equations, with the Hilbert manifold analysis and perturbations that the construction needs.
+- [The Seiberg-Witten Equations and Applications to the Topology of Smooth Four-Manifolds](https://doi.org/10.1515/9781400865161) - John W. Morgan, 1996, book, Princeton University Press. A short account of the Seiberg-Witten equations, their moduli spaces and invariants, with the applications to the topology of smooth 4-manifolds.
+- [The Geometry of Four-Manifolds](https://doi.org/10.1093/oso/9780198535539.001.0001) - S. K. Donaldson and P. B. Kronheimer, 1990, book, Oxford University Press. The standard text on instantons on 4-manifolds, with Uhlenbeck compactness, the moduli spaces of anti-self-dual connections, the diagonalization theorem and Donaldson invariants.
+- [Instantons and Four-Manifolds](https://doi.org/10.1007/978-1-4684-0258-2) - Daniel S. Freed and Karen K. Uhlenbeck, 1984, book, Springer. Gives the analysis behind Donaldson's theorem on definite intersection forms, with manifolds of connections, slices, orientability and Uhlenbeck compactness.
+
 ## Chapters in the plan
 
 1 Connections on principal bundles; 2 The Yang-Mills functional; 3 Instantons on 4-manifolds; 4 Uhlenbeck compactness; 5 Donaldson's diagonalization theorem; 6 Donaldson invariants; 7 The Seiberg-Witten equations; 8 Seiberg-Witten invariants and the Thom conjecture; 9 Instanton and monopole Floer homology; 10 Heegaard Floer homology (Ozsváth and Szabó); 11 Pin(2)-equivariant Floer homology and the triangulation conjecture; 12 Families of 4-manifolds and exotic diffeomorphisms.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Instantons and Four-Manifolds](https://doi.org/10.1007/978-1-4684-0258-2) - Daniel S. Freed and Karen K. Uhlenbeck, 1984, book, Springer. Gives the analysis behind Donaldson's theorem on definite intersection forms, with manifolds of connections, slices, orientability and Uhlenbeck compactness.
+- [The Geometry of Four-Manifolds](https://doi.org/10.1093/oso/9780198535539.001.0001) - S. K. Donaldson and P. B. Kronheimer, 1990, book, Oxford University Press. The standard text on instantons on 4-manifolds, with Uhlenbeck compactness, the moduli spaces of anti-self-dual connections, the diagonalization theorem and Donaldson invariants.
+- [The Seiberg-Witten Equations and Applications to the Topology of Smooth Four-Manifolds](https://doi.org/10.1515/9781400865161) - John W. Morgan, 1996, book, Princeton University Press. A short account of the Seiberg-Witten equations, their moduli spaces and invariants, with the applications to the topology of smooth 4-manifolds.
+- [Monopoles and Three-Manifolds](https://doi.org/10.1017/CBO9780511543111) - Peter Kronheimer and Tomasz Mrowka, 2007, book, Cambridge University Press. Builds the three flavours of monopole Floer homology of 3-manifolds from the Seiberg-Witten equations, with the Hilbert manifold analysis and perturbations that the construction needs.
 
 ## Sources in the plan
 

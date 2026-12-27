@@ -43,9 +43,9 @@ Artstein-Avidan, Giannopoulos and Milman, *Asymptotic Geometric Analysis*, Part 
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Apostolos Giannopoulos** - Volumes: [N46](../volumes/N46-asymptotic-geometric-analysis.md). Cited works: 3.
-- **Shiri Artstein-Avidan** - Volumes: [N46](../volumes/N46-asymptotic-geometric-analysis.md). Cited works: 2.
-- **Vitali Milman** - Volumes: [N46](../volumes/N46-asymptotic-geometric-analysis.md). Cited works: 2.
+- **Apostolos Giannopoulos** - Volumes: [N46](../volumes/N46-asymptotic-geometric-analysis.md), [G42](../volumes/G42-asymptotic-convex-geometry.md). Cited works: 3.
+- **Shiri Artstein-Avidan** - Volumes: [N46](../volumes/N46-asymptotic-geometric-analysis.md), [G42](../volumes/G42-asymptotic-convex-geometry.md). Cited works: 2.
+- **Vitali Milman** - Volumes: [N46](../volumes/N46-asymptotic-geometric-analysis.md), [G42](../volumes/G42-asymptotic-convex-geometry.md). Cited works: 2.
 
 ### Recent research in the plan
 

@@ -16,9 +16,27 @@ To classify curves of genus g you want a space whose points are the curves. Beca
 
 **Milestone.** The theorem of Deligne and Mumford: the moduli of stable curves of genus g ≥ 2 is a smooth proper Deligne-Mumford stack over the integers, with irreducible fibres and a projective coarse space.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Algebraic Spaces and Stacks](https://doi.org/10.1090/coll/062) - Martin Olsson, 2016, book, American Mathematical Society. A graduate text that builds Grothendieck topologies, descent, algebraic spaces and algebraic stacks and applies them to moduli of curves, the material of chapters 4 to 6.
+- [Geometry of Algebraic Curves, Volume II](https://doi.org/10.1007/978-3-540-69392-5) - Enrico Arbarello, Maurizio Cornalba and others, 2011, book, Springer Berlin Heidelberg. Builds the moduli of stable curves with nodal curves, deformation theory and the Deligne-Mumford compactification, and develops tautological classes on it, the matter of chapters 6 and 9.
+- [Moduli of Curves](https://doi.org/10.1007/b98867) - Joe Harris and Ian Morrison, 1998, book, Springer-Verlag. Introduces the moduli of stable curves with Hilbert schemes, GIT and the stable reduction theorem and computes with its divisor classes, through many examples.
+- [Geometric Invariant Theory](https://doi.org/10.1007/978-3-642-57916-5) - David Mumford, John Fogarty and others, 1994, book, Springer Berlin Heidelberg. The reference for quotients by reductive groups, stability and the Hilbert-Mumford criterion, with the GIT construction of moduli of curves and of abelian varieties, the subject of chapter 3.
+
 ## Chapters in the plan
 
 1 Moduli problems and representable functors; 2 Hilbert and Quot schemes; 3 Geometric invariant theory; 4 Groupoids and stacks; 5 Algebraic stacks; 6 The moduli of curves and the Deligne-Mumford compactification; 7 Moduli of vector bundles on a curve; 8 The stack Bun_G of G-bundles on a curve; 9 Intersection theory on the moduli of curves: tautological classes; 10 Good moduli spaces and the existence theorem of Alper, Halpern-Leistner and Heinloth; 11 Moduli of stable pairs in higher dimension.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Geometric Invariant Theory](https://doi.org/10.1007/978-3-642-57916-5) - David Mumford, John Fogarty and others, 1994, book, Springer Berlin Heidelberg. The reference for quotients by reductive groups, stability and the Hilbert-Mumford criterion, with the GIT construction of moduli of curves and of abelian varieties, the subject of chapter 3.
+- [Moduli of Curves](https://doi.org/10.1007/b98867) - Joe Harris and Ian Morrison, 1998, book, Springer-Verlag. Introduces the moduli of stable curves with Hilbert schemes, GIT and the stable reduction theorem and computes with its divisor classes, through many examples.
+- [Geometry of Algebraic Curves, Volume II](https://doi.org/10.1007/978-3-540-69392-5) - Enrico Arbarello, Maurizio Cornalba and others, 2011, book, Springer Berlin Heidelberg. Builds the moduli of stable curves with nodal curves, deformation theory and the Deligne-Mumford compactification, and develops tautological classes on it, the matter of chapters 6 and 9.
+- [Algebraic Spaces and Stacks](https://doi.org/10.1090/coll/062) - Martin Olsson, 2016, book, American Mathematical Society. A graduate text that builds Grothendieck topologies, descent, algebraic spaces and algebraic stacks and applies them to moduli of curves, the material of chapters 4 to 6.
 
 ## Sources in the plan
 

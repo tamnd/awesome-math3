@@ -76,6 +76,10 @@ Key ideas: symplectic vector field, Hamiltonian diffeomorphism, group of Hamilto
 - [Better bounds for periodic solutions of differential equations in Banach spaces](https://doi.org/10.2307/2045716) - Stavros N. Busenberg, David C. Fisher and others, 1986, article, Proceedings of the American Mathematical Society. The period of a closed orbit of a field with the Lipschitz constant L is at least 6/L, and at least 2 pi/L in a Hilbert space. The authors give a short proof of the second bound.
 - [Floer-Novikov cohomology and the flux conjecture](https://doi.org/10.1007/s00039-006-0575-6) - Kaoru Ono, 2006, article, Geometric and Functional Analysis. The flux group of a closed symplectic manifold is discrete.
 
+## Courses
+
+- [18.966 Geometry of Manifolds](https://ocw.mit.edu/courses/18-966-geometry-of-manifolds-spring-2007/) - MIT OpenCourseWare, Denis Auroux, Spring 2007, notes, problems (free). Graduate lecture notes and problem sets on symplectic manifolds, with long side trips into complex geometry and the topology of 4-manifolds.
+
 ### Recent research in the plan
 
 Symplectic embeddings of four-dimensional ellipsoids into balls and the Fibonacci staircase (McDuff and Schlenk, 2012). Capacities from embedded contact homology (Hutchings, 2011). Loose Legendrians (Murphy) and overtwisted contact structures in all dimensions (Borman, Eliashberg and Murphy, 2015). A counterexample to Viterbo's conjecture that the ball maximizes capacity for a given volume among convex domains (Haim-Kislev and Ostrover, 2024).

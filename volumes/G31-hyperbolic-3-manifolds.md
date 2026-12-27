@@ -14,9 +14,25 @@ Most 3-manifolds are hyperbolic, and their geometry knows their topology. This v
 
 **Milestone.** Agol's virtual Haken theorem (2013): every closed hyperbolic 3-manifold has a finite cover that is Haken, and one that fibres over the circle.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [3-Manifold Groups](https://doi.org/10.4171/154) - Matthias Aschenbrenner, Stefan Friedl and others, 2015, book (free), European Mathematical Society. Collects the properties of fundamental groups of 3-manifolds after geometrization and the work of Agol and Wise, with diagrams that show how the results depend on each other.
+- [Hyperbolic Manifolds: An Introduction in 2 and 3 Dimensions](https://doi.org/10.1017/CBO9781316337776) - Albert Marden, 2016, book, Cambridge University Press. Introduces hyperbolic 2- and 3-manifolds and Kleinian groups, then explains the main theorems of chapters 1 to 8 without long formal proofs, with colour pictures and exercises at the end of each chapter.
+- [Lectures on Hyperbolic Geometry](https://doi.org/10.1007/978-3-642-58158-8) - Riccardo Benedetti and Carlo Petronio, 1992, book, Springer. A graduate text on hyperbolic space, the Margulis lemma, Mostow rigidity, the thick and thin parts, and Thurston's hyperbolic Dehn filling theorem, with complete proofs for chapters 1 and 6.
+
 ## Chapters in the plan
 
 1 Hyperbolic space and PSL_2(C); 2 Kleinian groups and their limit sets; 3 Ahlfors finiteness; 4 Deformation spaces and Ahlfors-Bers theory; 5 Thurston's hyperbolization of Haken manifolds; 6 Hyperbolic Dehn filling; 7 Tameness; 8 The ending lamination theorem; 9 Surface subgroups (Kahn and Markovic); 10 Cube complexes and the virtual Haken theorem; 11 Virtual fibering and the Thurston norm; 12 Profinite rigidity.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [3-Manifold Groups](https://doi.org/10.4171/154) - Matthias Aschenbrenner, Stefan Friedl and others, 2015, book (free), European Mathematical Society. Collects the properties of fundamental groups of 3-manifolds after geometrization and the work of Agol and Wise, with diagrams that show how the results depend on each other.
+- [Lectures on Hyperbolic Geometry](https://doi.org/10.1007/978-3-642-58158-8) - Riccardo Benedetti and Carlo Petronio, 1992, book, Springer. A graduate text on hyperbolic space, the Margulis lemma, Mostow rigidity, the thick and thin parts, and Thurston's hyperbolic Dehn filling theorem, with complete proofs for chapters 1 and 6.
+- [Hyperbolic Manifolds: An Introduction in 2 and 3 Dimensions](https://doi.org/10.1017/CBO9781316337776) - Albert Marden, 2016, book, Cambridge University Press. Introduces hyperbolic 2- and 3-manifolds and Kleinian groups, then explains the main theorems of chapters 1 to 8 without long formal proofs, with colour pictures and exercises at the end of each chapter.
 
 ## Sources in the plan
 

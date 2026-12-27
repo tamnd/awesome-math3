@@ -16,9 +16,27 @@ In dimensions 3 and 4, topology behaves unlike any other dimension: knots exist,
 
 **Milestone.** Mostow rigidity for closed hyperbolic 3-manifolds: a homotopy equivalence between two of them is homotopic to an isometry, proved with Gromov's simplicial volume.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [An Introduction to Knot Theory](https://doi.org/10.1007/978-1-4612-0691-0) - W. B. Raymond Lickorish, 1997, book, Springer. A graduate text on knots and links with Seifert surfaces, the Jones, Alexander, Conway, HOMFLY and Kauffman polynomials, signatures and slice knots, surgery on S^3 and quantum invariants of 3-manifolds.
+- [Three-Dimensional Geometry and Topology, Volume 1](https://doi.org/10.1515/9781400865321) - William P. Thurston, 1997, book, Princeton University Press. Thurston's book on manifolds, hyperbolic geometry, geometric structures on 3-manifolds and discrete groups, the background for chapters 7 and 8 of the volume.
+- **3-Manifolds** - John Hempel, 1976, book, Princeton University Press. A text on the topology of 3-manifolds with Heegaard splittings, connected sums, the loop and sphere theorems, incompressible surfaces and Seifert fibered spaces.
+- **Knots and Links** - Dale Rolfsen, 1976, book, Publish or Perish. A knot theory text on Seifert surfaces, cyclic coverings, the Alexander invariant, matrix invariants, surgery on links, Dehn's lemma and the loop theorem, with a knot table.
+
 ## Chapters in the plan
 
 1 Surfaces and curves on surfaces; 2 Knots and links; 3 Knot invariants: the Alexander and Jones polynomials; 4 Heegaard splittings; 5 Prime and JSJ decompositions; 6 Seifert fibered spaces; 7 Hyperbolic 3-manifolds and Mostow rigidity; 8 Thurston's eight geometries and Perelman's geometrization theorem; 9 Fibred 3-manifolds and the Thurston norm; 10 Dehn surgery and Kirby calculus; 11 4-manifolds: intersection forms and the theorems of Freedman and Donaldson.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- **3-Manifolds** - John Hempel, 1976, book, Princeton University Press. A text on the topology of 3-manifolds with Heegaard splittings, connected sums, the loop and sphere theorems, incompressible surfaces and Seifert fibered spaces.
+- **Knots and Links** - Dale Rolfsen, 1976, book, Publish or Perish. A knot theory text on Seifert surfaces, cyclic coverings, the Alexander invariant, matrix invariants, surgery on links, Dehn's lemma and the loop theorem, with a knot table.
+- [An Introduction to Knot Theory](https://doi.org/10.1007/978-1-4612-0691-0) - W. B. Raymond Lickorish, 1997, book, Springer. A graduate text on knots and links with Seifert surfaces, the Jones, Alexander, Conway, HOMFLY and Kauffman polynomials, signatures and slice knots, surgery on S^3 and quantum invariants of 3-manifolds.
+- [Three-Dimensional Geometry and Topology, Volume 1](https://doi.org/10.1515/9781400865321) - William P. Thurston, 1997, book, Princeton University Press. Thurston's book on manifolds, hyperbolic geometry, geometric structures on 3-manifolds and discrete groups, the background for chapters 7 and 8 of the volume.
 
 ## Sources in the plan
 
