@@ -20,7 +20,7 @@ Cohomology measures how far local solutions are from gluing to global ones. On a
 
 The books that most chapters of this volume cite.
 
-- [Intersection Theory](https://doi.org/10.1007/978-3-662-02421-8) - William Fulton, 1984, book, Springer Berlin Heidelberg. The standard text on Chow groups, Chern classes and intersection products, which gives the reader the cycle theory of chapter 11 of G14 and the intersection numbers that G38 counts with.
+- [Intersection Theory](https://doi.org/10.1007/978-3-662-02421-8) - William Fulton, 1984, book, Springer Berlin Heidelberg. A text on Chow groups, Chern classes and intersection products, which gives the reader the cycle theory of chapter 11 of G14 and the intersection numbers that G38 counts with.
 
 ## Chapters in the plan
 
@@ -30,7 +30,7 @@ The books that most chapters of this volume cite.
 
 Works that the handbook does not cite yet, chosen for this volume.
 
-- [Intersection Theory](https://doi.org/10.1007/978-3-662-02421-8) - William Fulton, 1984, book, Springer Berlin Heidelberg. The standard text on Chow groups, Chern classes and intersection products, which gives the reader the cycle theory of chapter 11 of G14 and the intersection numbers that G38 counts with.
+- [Intersection Theory](https://doi.org/10.1007/978-3-662-02421-8) - William Fulton, 1984, book, Springer Berlin Heidelberg. A text on Chow groups, Chern classes and intersection products, which gives the reader the cycle theory of chapter 11 of G14 and the intersection numbers that G38 counts with.
 - [Counterexamples to Hochschild-Kostant-Rosenberg in characteristic p](https://arxiv.org/abs/1909.11437) - Benjamin Antieau, Bhargav Bhatt and others, 2021, article (free), Forum of Mathematics, Sigma. [doi](https://doi.org/10.1017/fms.2021.20). Gives smooth varieties in characteristic p whose Hochschild homology and de Rham complex do not split as the HKR theorem predicts, a test case for the algebraic de Rham cohomology of chapter 10.
 - [Prisms and prismatic cohomology](https://doi.org/10.4007/annals.2022.196.3.5) - Bhargav Bhatt and Peter Scholze, 2022, article, Annals of Mathematics. Defines prisms and prismatic cohomology, a p-adic cohomology that specializes to the crystalline, de Rham and étale theories.
 

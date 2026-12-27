@@ -2,7 +2,7 @@
 
 > Courses, books, papers, notes and people for learning mathematics alone, from counting to research, in the order of the [Math 3.0 handbook](https://math3.tamnd.com).
 
-The list follows the map of Math 3.0: ten shelves, six levels and 302 volumes, each with the volumes it needs. For the 94 released volumes and the volumes being written, it lists the sources of each of their 1184 chapters: 6,464 books, papers and notes, 2,181 of them free, each with one sentence that says what it gives you. Courses, people and general resources are added by hand, and every link is checked.
+The list follows the map of Math 3.0: ten shelves, six levels and 302 volumes, each with the volumes it needs. For the 94 released volumes and the volumes being written, it lists the sources of each of their 1184 chapters: 6,685 books, papers and notes, 2,277 of them free, each with one sentence that says what it gives you. Courses, people and general resources are added by hand, and every link is checked.
 
 ## Contents
 
@@ -335,38 +335,38 @@ Shelf D holds the mathematics of finite and discrete structures: counting, graph
 
 ### Undergraduate (D)
 
-- [D1 Discrete Mathematics](https://github.com/tamnd/awesome-math3/blob/main/volumes/D1-discrete-mathematics.md) - Undergraduate, year 1, released; needs F1. Read: [online](https://math3.tamnd.com/read/d1/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D1-discrete-mathematics.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D1-discrete-mathematics.epub). 130 works.
-- [D2 Combinatorics](https://github.com/tamnd/awesome-math3/blob/main/volumes/D2-combinatorics.md) - Undergraduate, year 2, released; needs D1, A1. Read: [online](https://math3.tamnd.com/read/d2/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D2-combinatorics.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D2-combinatorics.epub). 103 works.
-- [D3 Graph Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/D3-graph-theory.md) - Undergraduate, year 2, released; needs D1, A1. Read: [online](https://math3.tamnd.com/read/d3/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D3-graph-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D3-graph-theory.epub). 146 works.
-- [D4 Probabilistic Method](https://github.com/tamnd/awesome-math3/blob/main/volumes/D4-probabilistic-method.md) - Undergraduate, year 3, released; needs D3, P3. Read: [online](https://math3.tamnd.com/read/d4/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D4-probabilistic-method.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D4-probabilistic-method.epub). 129 works.
-- [D5 Coding Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/D5-coding-theory.md) - Undergraduate, year 4, released; needs D2, A5. Read: [online](https://math3.tamnd.com/read/d5/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D5-coding-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D5-coding-theory.epub). 99 works.
-- [D11 Olympiad Combinatorics](https://github.com/tamnd/awesome-math3/blob/main/volumes/D11-olympiad-combinatorics.md) - Undergraduate, year 1, released; needs D1. Read: [online](https://math3.tamnd.com/read/d11/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D11-olympiad-combinatorics.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D11-olympiad-combinatorics.epub). 118 works.
-- [D12 Algorithms](https://github.com/tamnd/awesome-math3/blob/main/volumes/D12-algorithms.md) - Undergraduate, year 2, released; needs P1. Read: [online](https://math3.tamnd.com/read/d12/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D12-algorithms.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D12-algorithms.epub). 130 works.
+- [D1 Discrete Mathematics](https://github.com/tamnd/awesome-math3/blob/main/volumes/D1-discrete-mathematics.md) - Undergraduate, year 1, released; needs F1. Read: [online](https://math3.tamnd.com/read/d1/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D1-discrete-mathematics.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D1-discrete-mathematics.epub). 130 works, 2 courses.
+- [D2 Combinatorics](https://github.com/tamnd/awesome-math3/blob/main/volumes/D2-combinatorics.md) - Undergraduate, year 2, released; needs D1, A1. Read: [online](https://math3.tamnd.com/read/d2/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D2-combinatorics.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D2-combinatorics.epub). 103 works, 2 courses.
+- [D3 Graph Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/D3-graph-theory.md) - Undergraduate, year 2, released; needs D1, A1. Read: [online](https://math3.tamnd.com/read/d3/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D3-graph-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D3-graph-theory.epub). 146 works, 1 course.
+- [D4 Probabilistic Method](https://github.com/tamnd/awesome-math3/blob/main/volumes/D4-probabilistic-method.md) - Undergraduate, year 3, released; needs D3, P3. Read: [online](https://math3.tamnd.com/read/d4/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D4-probabilistic-method.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D4-probabilistic-method.epub). 129 works, 1 course.
+- [D5 Coding Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/D5-coding-theory.md) - Undergraduate, year 4, released; needs D2, A5. Read: [online](https://math3.tamnd.com/read/d5/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D5-coding-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D5-coding-theory.epub). 99 works, 2 courses.
+- [D11 Olympiad Combinatorics](https://github.com/tamnd/awesome-math3/blob/main/volumes/D11-olympiad-combinatorics.md) - Undergraduate, year 1, released; needs D1. Read: [online](https://math3.tamnd.com/read/d11/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D11-olympiad-combinatorics.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D11-olympiad-combinatorics.epub). 118 works, 1 course.
+- [D12 Algorithms](https://github.com/tamnd/awesome-math3/blob/main/volumes/D12-algorithms.md) - Undergraduate, year 2, released; needs P1. Read: [online](https://math3.tamnd.com/read/d12/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D12-algorithms.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D12-algorithms.epub). 130 works, 2 courses.
 
 ### Graduate (D)
 
-- [D6 Algebraic Combinatorics](https://github.com/tamnd/awesome-math3/blob/main/volumes/D6-algebraic-combinatorics.md) - Graduate, planned; needs D2, A8.
-- [D7 Extremal Combinatorics](https://github.com/tamnd/awesome-math3/blob/main/volumes/D7-extremal-combinatorics.md) - Graduate, released; needs D4. Read: [online](https://math3.tamnd.com/read/d7/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D7-extremal-combinatorics.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D7-extremal-combinatorics.epub). 243 works.
-- [D8 Additive Combinatorics](https://github.com/tamnd/awesome-math3/blob/main/volumes/D8-additive-combinatorics.md) - Graduate, planned; needs D7, N8, N16, A3, P5.
-- [D9 Boolean Functions](https://github.com/tamnd/awesome-math3/blob/main/volumes/D9-boolean-functions.md) - Graduate, planned; needs D4.
-- [D13 Posets, Lattices and Matroids](https://github.com/tamnd/awesome-math3/blob/main/volumes/D13-posets-lattices-matroids.md) - Graduate, planned; needs D2, D3.
-- [D14 Computational Complexity](https://github.com/tamnd/awesome-math3/blob/main/volumes/D14-computational-complexity.md) - Graduate, being written; needs F5, D4, D12. Read: [online](https://math3.tamnd.com/read/d14/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D14-computational-complexity.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D14-computational-complexity.epub). 138 works.
-- [D15 Randomized Algorithms](https://github.com/tamnd/awesome-math3/blob/main/volumes/D15-randomized-algorithms.md) - Graduate, planned; needs D4, D12, P4.
-- [D16 Pseudorandomness](https://github.com/tamnd/awesome-math3/blob/main/volumes/D16-pseudorandomness.md) - Graduate, planned; needs D5, D14.
+- [D6 Algebraic Combinatorics](https://github.com/tamnd/awesome-math3/blob/main/volumes/D6-algebraic-combinatorics.md) - Graduate, planned; needs D2, A8. 5 works.
+- [D7 Extremal Combinatorics](https://github.com/tamnd/awesome-math3/blob/main/volumes/D7-extremal-combinatorics.md) - Graduate, released; needs D4. Read: [online](https://math3.tamnd.com/read/d7/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D7-extremal-combinatorics.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D7-extremal-combinatorics.epub). 243 works, 1 course.
+- [D8 Additive Combinatorics](https://github.com/tamnd/awesome-math3/blob/main/volumes/D8-additive-combinatorics.md) - Graduate, planned; needs D7, N8, N16, A3, P5. 5 works.
+- [D9 Boolean Functions](https://github.com/tamnd/awesome-math3/blob/main/volumes/D9-boolean-functions.md) - Graduate, planned; needs D4. 5 works.
+- [D13 Posets, Lattices and Matroids](https://github.com/tamnd/awesome-math3/blob/main/volumes/D13-posets-lattices-matroids.md) - Graduate, planned; needs D2, D3. 6 works.
+- [D14 Computational Complexity](https://github.com/tamnd/awesome-math3/blob/main/volumes/D14-computational-complexity.md) - Graduate, being written; needs F5, D4, D12. Read: [online](https://math3.tamnd.com/read/d14/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D14-computational-complexity.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D14-computational-complexity.epub). 138 works, 3 courses.
+- [D15 Randomized Algorithms](https://github.com/tamnd/awesome-math3/blob/main/volumes/D15-randomized-algorithms.md) - Graduate, planned; needs D4, D12, P4. 6 works.
+- [D16 Pseudorandomness](https://github.com/tamnd/awesome-math3/blob/main/volumes/D16-pseudorandomness.md) - Graduate, planned; needs D5, D14. 4 works.
 
 ### Research (D)
 
-- [D10 Structural Graph Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/D10-structural-graph-theory.md) - Research, planned; needs D7, G5.
-- [D17 Ramsey Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/D17-ramsey-theory.md) - Research, planned; needs D7.
-- [D18 Random Graphs](https://github.com/tamnd/awesome-math3/blob/main/volumes/D18-random-graphs.md) - Research, planned; needs D7, P4.
-- [D19 Designs and Decompositions](https://github.com/tamnd/awesome-math3/blob/main/volumes/D19-designs-and-decompositions.md) - Research, planned; needs D5, D7.
-- [D20 Linear Extensions and Order Dimension](https://github.com/tamnd/awesome-math3/blob/main/volumes/D20-linear-extensions-and-dimension.md) - Research, planned; needs D13, D15.
-- [D21 Higher-Order Fourier Analysis](https://github.com/tamnd/awesome-math3/blob/main/volumes/D21-higher-order-fourier-analysis.md) - Research, planned; needs D8.
-- [D22 Spectral Graph Theory and Expanders](https://github.com/tamnd/awesome-math3/blob/main/volumes/D22-spectral-graph-theory.md) - Research, planned; needs D16.
-- [D23 Incidence Geometry and the Polynomial Method](https://github.com/tamnd/awesome-math3/blob/main/volumes/D23-polynomial-method.md) - Research, planned; needs D7, G5.
-- [D24 Circuit and Proof Complexity](https://github.com/tamnd/awesome-math3/blob/main/volumes/D24-circuit-and-proof-complexity.md) - Research, planned; needs D9, D14.
-- [D25 Probabilistically Checkable Proofs](https://github.com/tamnd/awesome-math3/blob/main/volumes/D25-probabilistically-checkable-proofs.md) - Research, planned; needs D9, D16.
-- [D26 Fine-Grained Complexity](https://github.com/tamnd/awesome-math3/blob/main/volumes/D26-fine-grained-complexity.md) - Research, planned; needs D14, D15.
+- [D10 Structural Graph Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/D10-structural-graph-theory.md) - Research, planned; needs D7, G5. 5 works.
+- [D17 Ramsey Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/D17-ramsey-theory.md) - Research, planned; needs D7. 3 works.
+- [D18 Random Graphs](https://github.com/tamnd/awesome-math3/blob/main/volumes/D18-random-graphs.md) - Research, planned; needs D7, P4. 6 works.
+- [D19 Designs and Decompositions](https://github.com/tamnd/awesome-math3/blob/main/volumes/D19-designs-and-decompositions.md) - Research, planned; needs D5, D7. 6 works.
+- [D20 Linear Extensions and Order Dimension](https://github.com/tamnd/awesome-math3/blob/main/volumes/D20-linear-extensions-and-dimension.md) - Research, planned; needs D13, D15. 6 works.
+- [D21 Higher-Order Fourier Analysis](https://github.com/tamnd/awesome-math3/blob/main/volumes/D21-higher-order-fourier-analysis.md) - Research, planned; needs D8. 6 works.
+- [D22 Spectral Graph Theory and Expanders](https://github.com/tamnd/awesome-math3/blob/main/volumes/D22-spectral-graph-theory.md) - Research, planned; needs D16. 6 works.
+- [D23 Incidence Geometry and the Polynomial Method](https://github.com/tamnd/awesome-math3/blob/main/volumes/D23-polynomial-method.md) - Research, planned; needs D7, G5. 6 works.
+- [D24 Circuit and Proof Complexity](https://github.com/tamnd/awesome-math3/blob/main/volumes/D24-circuit-and-proof-complexity.md) - Research, planned; needs D9, D14. 6 works.
+- [D25 Probabilistically Checkable Proofs](https://github.com/tamnd/awesome-math3/blob/main/volumes/D25-probabilistically-checkable-proofs.md) - Research, planned; needs D9, D16. 6 works.
+- [D26 Fine-Grained Complexity](https://github.com/tamnd/awesome-math3/blob/main/volumes/D26-fine-grained-complexity.md) - Research, planned; needs D14, D15. 5 works.
 
 ## Probability and statistics
 
@@ -406,54 +406,54 @@ Shelf C holds the mathematics that computes and the mathematics of the sciences:
 
 ### Undergraduate (C)
 
-- [C1 Numerical Analysis](https://github.com/tamnd/awesome-math3/blob/main/volumes/C1-numerical-analysis.md) - Undergraduate, year 2, released; needs N2, A2. Read: [online](https://math3.tamnd.com/read/c1/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C1-numerical-analysis.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C1-numerical-analysis.epub). 115 works.
-- [C3 Numerical Linear Algebra](https://github.com/tamnd/awesome-math3/blob/main/volumes/C3-numerical-linear-algebra.md) - Undergraduate, year 3, released; needs C1. Read: [online](https://math3.tamnd.com/read/c3/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C3-numerical-linear-algebra.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C3-numerical-linear-algebra.epub). 170 works.
-- [C4 Optimization](https://github.com/tamnd/awesome-math3/blob/main/volumes/C4-optimization.md) - Undergraduate, year 3, released; needs N2, N3, A2. Read: [online](https://math3.tamnd.com/read/c4/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C4-optimization.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C4-optimization.epub). 134 works.
-- [C5 Data Analysis](https://github.com/tamnd/awesome-math3/blob/main/volumes/C5-data-analysis.md) - Undergraduate, year 3, released; needs P2, C3, C4, D3. Read: [online](https://math3.tamnd.com/read/c5/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C5-data-analysis.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C5-data-analysis.epub). 143 works.
-- [C6 Signal Processing](https://github.com/tamnd/awesome-math3/blob/main/volumes/C6-signal-processing.md) - Undergraduate, year 4, released; needs N8, C3, P1, C4. Read: [online](https://math3.tamnd.com/read/c6/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C6-signal-processing.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C6-signal-processing.epub). 93 works.
-- [C8 Classical Mechanics](https://github.com/tamnd/awesome-math3/blob/main/volumes/C8-classical-mechanics.md) - Undergraduate, year 4, released; needs N4, G4. Read: [online](https://math3.tamnd.com/read/c8/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C8-classical-mechanics.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C8-classical-mechanics.epub). 63 works.
-- [C9 Cryptography](https://github.com/tamnd/awesome-math3/blob/main/volumes/C9-cryptography.md) - Undergraduate, year 4, being written; needs T4, P1. Read: [online](https://math3.tamnd.com/read/c9/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C9-cryptography.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C9-cryptography.epub). 127 works.
+- [C1 Numerical Analysis](https://github.com/tamnd/awesome-math3/blob/main/volumes/C1-numerical-analysis.md) - Undergraduate, year 2, released; needs N2, A2. Read: [online](https://math3.tamnd.com/read/c1/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C1-numerical-analysis.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C1-numerical-analysis.epub). 115 works, 2 courses.
+- [C3 Numerical Linear Algebra](https://github.com/tamnd/awesome-math3/blob/main/volumes/C3-numerical-linear-algebra.md) - Undergraduate, year 3, released; needs C1. Read: [online](https://math3.tamnd.com/read/c3/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C3-numerical-linear-algebra.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C3-numerical-linear-algebra.epub). 170 works, 2 courses.
+- [C4 Optimization](https://github.com/tamnd/awesome-math3/blob/main/volumes/C4-optimization.md) - Undergraduate, year 3, released; needs N2, N3, A2. Read: [online](https://math3.tamnd.com/read/c4/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C4-optimization.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C4-optimization.epub). 134 works, 3 courses.
+- [C5 Data Analysis](https://github.com/tamnd/awesome-math3/blob/main/volumes/C5-data-analysis.md) - Undergraduate, year 3, released; needs P2, C3, C4, D3. Read: [online](https://math3.tamnd.com/read/c5/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C5-data-analysis.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C5-data-analysis.epub). 143 works, 2 courses.
+- [C6 Signal Processing](https://github.com/tamnd/awesome-math3/blob/main/volumes/C6-signal-processing.md) - Undergraduate, year 4, released; needs N8, C3, P1, C4. Read: [online](https://math3.tamnd.com/read/c6/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C6-signal-processing.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C6-signal-processing.epub). 93 works, 3 courses.
+- [C8 Classical Mechanics](https://github.com/tamnd/awesome-math3/blob/main/volumes/C8-classical-mechanics.md) - Undergraduate, year 4, released; needs N4, G4. Read: [online](https://math3.tamnd.com/read/c8/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C8-classical-mechanics.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C8-classical-mechanics.epub). 63 works, 2 courses.
+- [C9 Cryptography](https://github.com/tamnd/awesome-math3/blob/main/volumes/C9-cryptography.md) - Undergraduate, year 4, being written; needs T4, P1. Read: [online](https://math3.tamnd.com/read/c9/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C9-cryptography.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C9-cryptography.epub). 127 works, 3 courses.
 
 ### Graduate (C)
 
-- [C7 Combinatorial Optimization](https://github.com/tamnd/awesome-math3/blob/main/volumes/C7-combinatorial-optimization.md) - Graduate, being written; needs C4, D3, D12. Read: [online](https://math3.tamnd.com/read/c7/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C7-combinatorial-optimization.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C7-combinatorial-optimization.epub). 38 works.
-- [C10 Numerical PDE](https://github.com/tamnd/awesome-math3/blob/main/volumes/C10-numerical-pde.md) - Graduate, planned; needs N11, C3.
-- [C12 Mathematics of Machine Learning](https://github.com/tamnd/awesome-math3/blob/main/volumes/C12-mathematics-of-machine-learning.md) - Graduate, planned; needs P8, C5.
-- [C13 Monte Carlo Methods](https://github.com/tamnd/awesome-math3/blob/main/volumes/C13-monte-carlo-methods.md) - Graduate, planned; needs P4, C1.
-- [C14 Quantum Mechanics](https://github.com/tamnd/awesome-math3/blob/main/volumes/C14-quantum-mechanics.md) - Graduate, planned; needs N12, A9, C8.
-- [C15 General Relativity](https://github.com/tamnd/awesome-math3/blob/main/volumes/C15-general-relativity.md) - Graduate, planned; needs G8, N9.
-- [C17 Convex Analysis](https://github.com/tamnd/awesome-math3/blob/main/volumes/C17-convex-analysis.md) - Graduate, planned; needs C4, N7.
-- [C18 Continuum Mechanics and Fields](https://github.com/tamnd/awesome-math3/blob/main/volumes/C18-continuum-mechanics-and-fields.md) - Graduate, planned; needs N11, C8.
-- [C19 Statistical Mechanics](https://github.com/tamnd/awesome-math3/blob/main/volumes/C19-statistical-mechanics.md) - Graduate, planned; needs P3, C14.
-- [C20 Mathematics of the Earth and the Sky](https://github.com/tamnd/awesome-math3/blob/main/volumes/C20-mathematics-of-the-earth-and-the-sky.md) - Graduate, planned; needs C18, N10.
-- [C21 Game Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/C21-game-theory.md) - Graduate, planned; needs C4, P3.
-- [C22 Mathematical Finance](https://github.com/tamnd/awesome-math3/blob/main/volumes/C22-mathematical-finance.md) - Graduate, planned; needs P6, C4.
-- [C23 Mathematical Biology](https://github.com/tamnd/awesome-math3/blob/main/volumes/C23-mathematical-biology.md) - Graduate, planned; needs N9, N10, P4.
-- [C24 Control Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/C24-control-theory.md) - Graduate, planned; needs N10, C4, P4.
+- [C7 Combinatorial Optimization](https://github.com/tamnd/awesome-math3/blob/main/volumes/C7-combinatorial-optimization.md) - Graduate, being written; needs C4, D3, D12. Read: [online](https://math3.tamnd.com/read/c7/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C7-combinatorial-optimization.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C7-combinatorial-optimization.epub). 38 works, 2 courses.
+- [C10 Numerical PDE](https://github.com/tamnd/awesome-math3/blob/main/volumes/C10-numerical-pde.md) - Graduate, planned; needs N11, C3. 6 works.
+- [C12 Mathematics of Machine Learning](https://github.com/tamnd/awesome-math3/blob/main/volumes/C12-mathematics-of-machine-learning.md) - Graduate, planned; needs P8, C5. 6 works.
+- [C13 Monte Carlo Methods](https://github.com/tamnd/awesome-math3/blob/main/volumes/C13-monte-carlo-methods.md) - Graduate, planned; needs P4, C1. 6 works.
+- [C14 Quantum Mechanics](https://github.com/tamnd/awesome-math3/blob/main/volumes/C14-quantum-mechanics.md) - Graduate, planned; needs N12, A9, C8. 5 works.
+- [C15 General Relativity](https://github.com/tamnd/awesome-math3/blob/main/volumes/C15-general-relativity.md) - Graduate, planned; needs G8, N9. 6 works.
+- [C17 Convex Analysis](https://github.com/tamnd/awesome-math3/blob/main/volumes/C17-convex-analysis.md) - Graduate, planned; needs C4, N7. 5 works.
+- [C18 Continuum Mechanics and Fields](https://github.com/tamnd/awesome-math3/blob/main/volumes/C18-continuum-mechanics-and-fields.md) - Graduate, planned; needs N11, C8. 6 works.
+- [C19 Statistical Mechanics](https://github.com/tamnd/awesome-math3/blob/main/volumes/C19-statistical-mechanics.md) - Graduate, planned; needs P3, C14. 6 works.
+- [C20 Mathematics of the Earth and the Sky](https://github.com/tamnd/awesome-math3/blob/main/volumes/C20-mathematics-of-the-earth-and-the-sky.md) - Graduate, planned; needs C18, N10. 4 works.
+- [C21 Game Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/C21-game-theory.md) - Graduate, planned; needs C4, P3. 4 works.
+- [C22 Mathematical Finance](https://github.com/tamnd/awesome-math3/blob/main/volumes/C22-mathematical-finance.md) - Graduate, planned; needs P6, C4. 4 works.
+- [C23 Mathematical Biology](https://github.com/tamnd/awesome-math3/blob/main/volumes/C23-mathematical-biology.md) - Graduate, planned; needs N9, N10, P4. 6 works.
+- [C24 Control Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/C24-control-theory.md) - Graduate, planned; needs N10, C4, P4. 4 works.
 
 ### Research (C)
 
-- [C16 Quantum Field Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/C16-quantum-field-theory.md) - Research, planned; needs C19, G11, G12.
-- [C25 Finite Element Exterior Calculus](https://github.com/tamnd/awesome-math3/blob/main/volumes/C25-finite-element-exterior-calculus.md) - Research, planned; needs C10, G4.
-- [C26 Randomized Numerical Linear Algebra](https://github.com/tamnd/awesome-math3/blob/main/volumes/C26-randomized-numerical-linear-algebra.md) - Research, planned; needs C3, P8.
-- [C27 Uncertainty Quantification](https://github.com/tamnd/awesome-math3/blob/main/volumes/C27-uncertainty-quantification.md) - Research, planned; needs C10, C13.
-- [C28 Scientific Machine Learning](https://github.com/tamnd/awesome-math3/blob/main/volumes/C28-scientific-machine-learning.md) - Research, planned; needs C10, C12.
-- [C29 Theory of Deep Learning](https://github.com/tamnd/awesome-math3/blob/main/volumes/C29-theory-of-deep-learning.md) - Research, planned; needs C12.
-- [C30 Topological Data Analysis](https://github.com/tamnd/awesome-math3/blob/main/volumes/C30-topological-data-analysis.md) - Research, planned; needs G5, C5, P3.
-- [C31 First-Order Methods](https://github.com/tamnd/awesome-math3/blob/main/volumes/C31-first-order-methods.md) - Research, planned; needs C17, P3.
-- [C32 Semidefinite Programming and Sums of Squares](https://github.com/tamnd/awesome-math3/blob/main/volumes/C32-semidefinite-programming-and-sums-of-squares.md) - Research, planned; needs C17, C7, G7.
-- [C33 Integer Programming](https://github.com/tamnd/awesome-math3/blob/main/volumes/C33-integer-programming.md) - Research, planned; needs C7.
-- [C34 Mechanism Design](https://github.com/tamnd/awesome-math3/blob/main/volumes/C34-mechanism-design.md) - Research, planned; needs C21, C7.
-- [C35 Model Uncertainty and Rough Volatility](https://github.com/tamnd/awesome-math3/blob/main/volumes/C35-model-uncertainty-and-rough-volatility.md) - Research, planned; needs C22, N21.
-- [C36 Mathematics of Evolution](https://github.com/tamnd/awesome-math3/blob/main/volumes/C36-mathematics-of-evolution.md) - Research, planned; needs C23, P6.
-- [C37 Reinforcement Learning](https://github.com/tamnd/awesome-math3/blob/main/volumes/C37-reinforcement-learning.md) - Research, planned; needs C24, C12.
-- [C38 Quantum Computation](https://github.com/tamnd/awesome-math3/blob/main/volumes/C38-quantum-computation.md) - Research, planned; needs C14, D5, D14.
-- [C39 Quantum Many-Body Systems](https://github.com/tamnd/awesome-math3/blob/main/volumes/C39-quantum-many-body-systems.md) - Research, planned; needs C19, N14.
-- [C40 Black Hole Stability](https://github.com/tamnd/awesome-math3/blob/main/volumes/C40-black-hole-stability.md) - Research, planned; needs C15, N18.
-- [C41 Mathematics of Materials](https://github.com/tamnd/awesome-math3/blob/main/volumes/C41-mathematics-of-materials.md) - Research, planned; needs C18, N17.
-- [C42 Electromagnetic Waves and Photonics](https://github.com/tamnd/awesome-math3/blob/main/volumes/C42-electromagnetic-waves-and-photonics.md) - Research, planned; needs C18, N19.
-- [C43 Celestial Mechanics](https://github.com/tamnd/awesome-math3/blob/main/volumes/C43-celestial-mechanics.md) - Research, planned; needs C20, G16.
-- [C44 Geophysical Fluid Dynamics](https://github.com/tamnd/awesome-math3/blob/main/volumes/C44-geophysical-fluid-dynamics.md) - Research, planned; needs C20, N22.
+- [C16 Quantum Field Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/C16-quantum-field-theory.md) - Research, planned; needs C19, G11, G12. 6 works.
+- [C25 Finite Element Exterior Calculus](https://github.com/tamnd/awesome-math3/blob/main/volumes/C25-finite-element-exterior-calculus.md) - Research, planned; needs C10, G4. 4 works.
+- [C26 Randomized Numerical Linear Algebra](https://github.com/tamnd/awesome-math3/blob/main/volumes/C26-randomized-numerical-linear-algebra.md) - Research, planned; needs C3, P8. 5 works.
+- [C27 Uncertainty Quantification](https://github.com/tamnd/awesome-math3/blob/main/volumes/C27-uncertainty-quantification.md) - Research, planned; needs C10, C13. 4 works.
+- [C28 Scientific Machine Learning](https://github.com/tamnd/awesome-math3/blob/main/volumes/C28-scientific-machine-learning.md) - Research, planned; needs C10, C12. 5 works.
+- [C29 Theory of Deep Learning](https://github.com/tamnd/awesome-math3/blob/main/volumes/C29-theory-of-deep-learning.md) - Research, planned; needs C12. 5 works.
+- [C30 Topological Data Analysis](https://github.com/tamnd/awesome-math3/blob/main/volumes/C30-topological-data-analysis.md) - Research, planned; needs G5, C5, P3. 5 works.
+- [C31 First-Order Methods](https://github.com/tamnd/awesome-math3/blob/main/volumes/C31-first-order-methods.md) - Research, planned; needs C17, P3. 6 works.
+- [C32 Semidefinite Programming and Sums of Squares](https://github.com/tamnd/awesome-math3/blob/main/volumes/C32-semidefinite-programming-and-sums-of-squares.md) - Research, planned; needs C17, C7, G7. 4 works.
+- [C33 Integer Programming](https://github.com/tamnd/awesome-math3/blob/main/volumes/C33-integer-programming.md) - Research, planned; needs C7. 4 works.
+- [C34 Mechanism Design](https://github.com/tamnd/awesome-math3/blob/main/volumes/C34-mechanism-design.md) - Research, planned; needs C21, C7. 4 works.
+- [C35 Model Uncertainty and Rough Volatility](https://github.com/tamnd/awesome-math3/blob/main/volumes/C35-model-uncertainty-and-rough-volatility.md) - Research, planned; needs C22, N21. 3 works.
+- [C36 Mathematics of Evolution](https://github.com/tamnd/awesome-math3/blob/main/volumes/C36-mathematics-of-evolution.md) - Research, planned; needs C23, P6. 4 works.
+- [C37 Reinforcement Learning](https://github.com/tamnd/awesome-math3/blob/main/volumes/C37-reinforcement-learning.md) - Research, planned; needs C24, C12. 4 works.
+- [C38 Quantum Computation](https://github.com/tamnd/awesome-math3/blob/main/volumes/C38-quantum-computation.md) - Research, planned; needs C14, D5, D14. 2 works.
+- [C39 Quantum Many-Body Systems](https://github.com/tamnd/awesome-math3/blob/main/volumes/C39-quantum-many-body-systems.md) - Research, planned; needs C19, N14. 4 works.
+- [C40 Black Hole Stability](https://github.com/tamnd/awesome-math3/blob/main/volumes/C40-black-hole-stability.md) - Research, planned; needs C15, N18. 3 works.
+- [C41 Mathematics of Materials](https://github.com/tamnd/awesome-math3/blob/main/volumes/C41-mathematics-of-materials.md) - Research, planned; needs C18, N17. 4 works.
+- [C42 Electromagnetic Waves and Photonics](https://github.com/tamnd/awesome-math3/blob/main/volumes/C42-electromagnetic-waves-and-photonics.md) - Research, planned; needs C18, N19. 3 works.
+- [C43 Celestial Mechanics](https://github.com/tamnd/awesome-math3/blob/main/volumes/C43-celestial-mechanics.md) - Research, planned; needs C20, G16. 3 works.
+- [C44 Geophysical Fluid Dynamics](https://github.com/tamnd/awesome-math3/blob/main/volumes/C44-geophysical-fluid-dynamics.md) - Research, planned; needs C20, N22. 4 works.
 
 ## Frontiers
 

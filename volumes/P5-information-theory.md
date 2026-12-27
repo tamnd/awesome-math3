@@ -189,7 +189,7 @@ Key ideas: discrete memoryless channel, channel capacity, Z-channel, symmetric c
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Claude E. Shannon** - Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [N8](../volumes/N8-fourier-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [D3](../volumes/D3-graph-theory.md), [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md) and 4 more. Cited works: 9.
+- [Claude E. Shannon](https://mathshistory.st-andrews.ac.uk/Biographies/Shannon/) - 1916 to 2001, Information theory and switching circuits. Founded information theory in 1948; D5 starts from his noisy channel, D3 proves his bound of 3d/2 colours for the edges of a multigraph, and D14 uses his count that most Boolean functions need large circuits. Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [N8](../volumes/N8-fourier-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [D3](../volumes/D3-graph-theory.md), [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md) and 4 more. Cited works: 9.
 - **Jacob Ziv** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 3.
 - **Jorma J. Rissanen** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 3.
 - **Sergio Verdú** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 3.

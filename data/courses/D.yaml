@@ -1,0 +1,192 @@
+- id: mit-6-1200j-2024
+  title: Mathematics for Computer Science
+  number: "6.1200J"
+  institution: MIT OpenCourseWare
+  instructors: [Erik Demaine, Zachary Abel, Brynmor Chapman]
+  term: Spring 2024
+  url: https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/
+  materials: [video, notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [D1]
+  chapters: [D1/01-counting, D1/06-recurrence-relations, D1/09-graphs, D1/10-connectivity, D1/11-trees, D1/12-matchings, D1/13-colorings-planar, D1/15-probability, D1/16-asymptotics]
+  note: Lecture videos, lecture notes and problem sets on proofs, recurrences, asymptotics, graphs, matching, coloring, counting and discrete probability, with the open textbook of Lehman, Leighton and Meyer.
+  checked: 2026-12-27
+- id: mit-18-314-2014
+  title: Combinatorial Analysis
+  number: "18.314"
+  institution: MIT OpenCourseWare
+  instructors: [Richard Stanley]
+  term: Fall 2014
+  url: https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/
+  materials: [problems, exams, solutions]
+  free: true
+  level: undergraduate
+  volumes: [D1]
+  note: Twelve problem sets and three practice exams with solutions on enumeration, generating functions, recurrences, bijections and graph theory, following chapters 1 to 13 of the Bóna textbook.
+  checked: 2026-12-27
+- id: mit-18-212-2019
+  title: Algebraic Combinatorics
+  number: "18.212"
+  institution: MIT OpenCourseWare
+  instructors: [Alexander Postnikov]
+  term: Spring 2019
+  url: https://ocw.mit.edu/courses/18-212-algebraic-combinatorics-spring-2019/
+  materials: [notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [D2]
+  chapters: [D2/01-involutions, D2/02-lgv, D2/03-permutation-statistics, D2/04-q-analogues, D2/05-partition-identities]
+  note: Lecture notes and three problem sets on permutation statistics, q-binomial coefficients, partition identities, the involution principle and the Lindström-Gessel-Viennot lemma, plus tableaux and the matrix tree theorem.
+  checked: 2026-12-27
+- id: princeton-cos-488-ac
+  title: Analytic Combinatorics
+  number: COS 488
+  institution: Princeton University
+  instructors: [Robert Sedgewick]
+  url: https://ac.cs.princeton.edu/online/
+  materials: [notes, problems, book]
+  free: true
+  level: undergraduate
+  volumes: [D2]
+  chapters: [D2/07-symbolic-method, D2/08-labelled-structures, D2/11-coefficient-asymptotics]
+  note: Lecture slides and weekly assignments for the symbolic method with ordinary and exponential generating functions, and for pole, singularity and saddle-point asymptotics, built on the free book of Flajolet and Sedgewick.
+  checked: 2026-12-27
+- id: oxford-b8-5-2025
+  title: B8.5 Graph Theory
+  number: B8.5
+  institution: University of Oxford
+  instructors: [Oliver Riordan]
+  term: 2025-26
+  url: https://courses.maths.ox.ac.uk/course/view.php?id=6064
+  materials: [notes, problems, solutions]
+  free: true
+  level: undergraduate
+  volumes: [D3]
+  chapters: [D3/01-graph-connectivity, D3/02-general-matchings, D3/04-hamiltonicity, D3/05-vertex-coloring, D3/06-edge-coloring, D3/08-turan]
+  note: Complete lecture notes and problem sheets with solutions on Menger and Tutte, long paths and cycles, Brooks and Vizing, planar graphs and Turán-type extremal problems.
+  checked: 2026-12-27
+- id: mit-18-226-2022
+  title: Probabilistic Methods in Combinatorics
+  number: "18.226"
+  institution: MIT OpenCourseWare
+  instructors: [Yufei Zhao]
+  term: Fall 2022
+  url: https://ocw.mit.edu/courses/18-226-probabilistic-methods-in-combinatorics-fall-2022/
+  materials: [video, notes, problems, book]
+  free: true
+  level: graduate
+  volumes: [D4]
+  chapters: [D4/01-first-moment, D4/02-alterations, D4/03-second-moment, D4/05-local-lemma, D4/07-exposure-martingales, D4/08-correlation-inequalities, D4/09-janson]
+  note: Lecture videos, lecture notes as one open textbook and problem sets on linearity of expectation, alterations, the second moment, the local lemma, correlation and Janson inequalities and concentration, following Alon and Spencer.
+  checked: 2026-12-27
+- id: stanford-cs250-2025
+  title: Algebraic Error Correcting Codes
+  number: CS250/EE387
+  institution: Stanford University
+  instructors: [Mary Wootters]
+  term: Winter 2025
+  url: https://web.stanford.edu/class/archive/cs/cs250/cs250.1254/index.html
+  materials: [video, notes, problems, solutions]
+  free: true
+  level: graduate
+  volumes: [D5]
+  chapters: [D5/01-codes-channel, D5/02-linear-codes, D5/04-bounds, D5/05-finite-fields-coding, D5/07-reed-solomon-bch, D5/08-berlekamp-welch, D5/09-reed-muller, D5/13-list-decoding]
+  note: Lecture videos, notes for each class, problem sets and solved in-class exercises on linear codes, bounds, Reed-Solomon, BCH and Reed-Muller codes, Welch-Berlekamp decoding and list decoding.
+  checked: 2026-12-27
+- id: cmu-15-859v-2010
+  title: Introduction to Coding Theory
+  number: 15-859V
+  institution: Carnegie Mellon University
+  instructors: [Venkatesan Guruswami]
+  term: Spring 2010
+  url: https://www.cs.cmu.edu/~venkatg/teaching/codingtheory/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [D5]
+  chapters: [D5/01-codes-channel, D5/02-linear-codes, D5/04-bounds, D5/05-finite-fields-coding, D5/07-reed-solomon-bch, D5/08-berlekamp-welch, D5/09-reed-muller, D5/10-macwilliams, D5/12-expander-codes, D5/13-list-decoding]
+  note: Lecture notes and three problem sets on bounds, the MacWilliams identities and LP bound, Reed-Solomon, BCH and Reed-Muller codes, expander codes and list decoding up to folded Reed-Solomon codes.
+  checked: 2026-12-27
+- id: mit-18-a34-2018
+  title: Mathematical Problem Solving (Putnam Seminar)
+  number: "18.A34"
+  institution: MIT OpenCourseWare
+  instructors: [Yufei Zhao]
+  term: Fall 2018
+  url: https://ocw.mit.edu/courses/18-a34-mathematical-problem-solving-putnam-seminar-fall-2018/
+  materials: [problems]
+  free: true
+  level: undergraduate
+  volumes: [D11]
+  note: Weekly competition problem sets for the Putnam, with sets on combinatorial configurations, generating functions, recurrences and the pigeonhole principle that train the methods of this volume.
+  checked: 2026-12-27
+- id: mit-6-006-2020
+  title: Introduction to Algorithms
+  number: "6.006"
+  institution: MIT OpenCourseWare
+  instructors: [Erik Demaine, Jason Ku, Justin Solomon]
+  term: Spring 2020
+  url: https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/
+  materials: [video, notes, problems, solutions, exams]
+  free: true
+  level: undergraduate
+  volumes: [D12]
+  chapters: [D12/01-ram-amortized, D12/02-sorting-selection, D12/04-data-structures, D12/06-graph-algorithms, D12/08-dynamic-programming]
+  note: Lecture videos and notes, problem sets and exams with solutions on the computation model, sorting, hashing, balanced trees, heaps, graph search, shortest paths and dynamic programming.
+  checked: 2026-12-27
+- id: mit-6-046j-2015
+  title: Design and Analysis of Algorithms
+  number: "6.046J"
+  institution: MIT OpenCourseWare
+  instructors: [Erik Demaine, Srini Devadas, Nancy Lynch]
+  term: Spring 2015
+  url: https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/
+  materials: [video, notes, problems, solutions, exams]
+  free: true
+  level: undergraduate
+  volumes: [D12]
+  chapters: [D12/03-divide-conquer, D12/07-greedy, D12/08-dynamic-programming, D12/09-network-flows, D12/11-np-reductions]
+  note: Lecture videos and notes, problem sets and exams with solutions on divide and conquer, randomization, dynamic programming, greedy algorithms, network flow and NP-completeness, using CLRS.
+  checked: 2026-12-27
+- id: mit-18-225-2023
+  title: Graph Theory and Additive Combinatorics
+  number: "18.225"
+  institution: MIT OpenCourseWare
+  instructors: [Yufei Zhao]
+  term: Fall 2023
+  url: https://ocw.mit.edu/courses/18-225-graph-theory-and-additive-combinatorics-fall-2023/
+  materials: [video, notes, problems, book]
+  free: true
+  level: graduate
+  volumes: [D7]
+  chapters: [D7/02-erdos-stone-simonovits, D7/03-bipartite-turan, D7/04-regularity-lemma, D7/05-counting-removal, D7/11-graph-limits]
+  note: Lecture videos, lecture notes as one open textbook and problem sets on forbidden subgraphs, the regularity method, counting and removal lemmas, pseudorandom graphs and graph limits, in the course formerly numbered 18.217.
+  checked: 2026-12-27
+- id: cmu-15-855-2017
+  title: Graduate Computational Complexity Theory
+  number: 15-855
+  institution: Carnegie Mellon University
+  instructors: [Ryan O'Donnell]
+  term: Fall 2017
+  url: https://www.cs.cmu.edu/~odonnell/complexity17/
+  materials: [video, notes, problems]
+  free: true
+  level: graduate
+  volumes: [D14]
+  note: Lecture videos on YouTube, handwritten notes and homework on hierarchy theorems, circuits, randomized classes, the polynomial hierarchy, counting and Toda's theorem, following Arora and Barak.
+  checked: 2026-12-27
+- id: mit-18-405j-2016
+  title: Advanced Complexity Theory
+  number: "18.405J"
+  institution: MIT OpenCourseWare
+  instructors: [Dana Moshkovitz, Mohammad Bavarian]
+  term: Spring 2016
+  url: https://ocw.mit.edu/courses/18-405j-advanced-complexity-theory-spring-2016/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [D14]
+  chapters: [D14/04-polynomial-hierarchy, D14/05-randomized-classes, D14/06-circuits, D14/07-counting-complexity]
+  note: Lecture notes and problem sets on the polynomial hierarchy, relativization, Toda's theorem, AC0 lower bounds, P versus BPP and PCPs, for a reader who knows the basic classes.
+  checked: 2026-12-27

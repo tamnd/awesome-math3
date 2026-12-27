@@ -201,7 +201,7 @@
   materials: [video, notes, problems, solutions, exams]
   free: true
   level: undergraduate
-  volumes: [N8]
+  volumes: [N8, C6]
   note: Thirty video lectures by Osgood on Fourier series, the Fourier transform, distributions, sampling and the discrete Fourier transform, with a course reader and problem sets and exams with solutions.
   checked: 2026-12-27
 - id: mit-18-152-2011

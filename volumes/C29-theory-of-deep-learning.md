@@ -14,13 +14,37 @@ Deep networks work far better than classical theory predicts, and theory has exp
 
 **Milestone.** The neural tangent kernel theorem: in the infinite-width limit, gradient descent on a network follows kernel regression with a fixed kernel, and wide networks converge linearly to zero training loss.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [The Principles of Deep Learning Theory: An Effective Theory Approach to Understanding Neural Networks](https://doi.org/10.1017/9781009023405) - Daniel A. Roberts, Sho Yaida and others, 2022, book (free), Cambridge University Press. A book that computes the statistics of wide deep networks at initialization and during training by a perturbative expansion in width over depth, including the neural tangent kernel and its corrections.
+
 ## Chapters in the plan
 
 1 What a theory must explain; 2 Universal approximation; 3 Approximation rates and the role of depth; 4 Depth separation; 5 The geometry of the loss surface; 6 The neural tangent kernel and lazy training; 7 Mean-field limits of two-layer networks; 8 Implicit bias of gradient descent; 9 Generalization bounds for networks; 10 Double descent and benign overfitting; 11 Transformers: expressivity and in-context learning; 12 What is not known.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [The Principles of Deep Learning Theory: An Effective Theory Approach to Understanding Neural Networks](https://doi.org/10.1017/9781009023405) - Daniel A. Roberts, Sho Yaida and others, 2022, book (free), Cambridge University Press. A book that computes the statistics of wide deep networks at initialization and during training by a perturbative expansion in width over depth, including the neural tangent kernel and its corrections.
+- [Neural Tangent Kernel: Convergence and Generalization in Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2018/hash/5a4be1fa34e62bb8a6ec6b91d2462f5a-Abstract.html) - Arthur Jacot, Franck Gabriel and others, 2018, paper (free), Advances in Neural Information Processing Systems 31 (NeurIPS 2018). The paper that defines the neural tangent kernel and proves that in the infinite-width limit gradient descent on a network follows kernel regression with a fixed kernel.
+- [Deep learning: a statistical viewpoint](https://doi.org/10.1017/S0962492921000027) - Peter L. Bartlett, Andrea Montanari and others, 2021, article (free), Acta Numerica. A survey of why overparametrized networks fit noisy data and still generalize, with benign overfitting, implicit regularization, the linear regime of wide networks and double descent.
+- [The Modern Mathematics of Deep Learning](https://doi.org/10.1017/9781009025096.002) - Julius Berner, Philipp Grohs and others, 2022, chapter (free), Mathematical Aspects of Deep Learning. A survey of the theory of deep learning that covers generalization, optimization, the role of depth, approximation rates and the curse of dimensionality, with proofs of the main theorems.
+- [Deep learning theory lecture notes](https://mjt.cs.illinois.edu/dlt/) - Matus Telgarsky, 2021, lecture notes (free). Course notes with proofs on approximation by networks, depth separation, the neural tangent kernel, margins and implicit bias of gradient descent, and generalization bounds.
+
 ## Sources in the plan
 
 Berner, Grohs, Kutyniok and Petersen, "The modern mathematics of deep learning" (2022); Bartlett, Montanari and Rakhlin, "Deep learning: a statistical viewpoint" (*Acta Numerica*, 2021); Roberts, Yaida and Hanin, *The Principles of Deep Learning Theory* (2022); Telgarsky, *Deep Learning Theory* (lecture notes).
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [The Modern Mathematics of Deep Learning](https://doi.org/10.1017/9781009025096.002) - Julius Berner, Philipp Grohs and others, 2022, chapter (free), Mathematical Aspects of Deep Learning. A survey of the theory of deep learning that covers generalization, optimization, the role of depth, approximation rates and the curse of dimensionality, with proofs of the main theorems.
+- [Deep learning: a statistical viewpoint](https://doi.org/10.1017/S0962492921000027) - Peter L. Bartlett, Andrea Montanari and others, 2021, article (free), Acta Numerica. A survey of why overparametrized networks fit noisy data and still generalize, with benign overfitting, implicit regularization, the linear regime of wide networks and double descent.
+- [Deep learning theory lecture notes](https://mjt.cs.illinois.edu/dlt/) - Matus Telgarsky, 2021, lecture notes (free). Course notes with proofs on approximation by networks, depth separation, the neural tangent kernel, margins and implicit bias of gradient descent, and generalization bounds.
 
 ### Recent research in the plan
 

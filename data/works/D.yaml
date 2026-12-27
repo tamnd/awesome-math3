@@ -1,0 +1,1169 @@
+# D6 Algebraic Combinatorics
+- key: fulton1996
+  type: book
+  authors: [William Fulton]
+  title: "Young Tableaux: With Applications to Representation Theory and Geometry"
+  publisher: Cambridge University Press
+  series: London Mathematical Society Student Texts 35
+  year: 1996
+  doi: 10.1017/CBO9780511626241
+  open: false
+  volumes: [D6]
+  note: A short text on tableaux, from the Schensted and jeu de taquin operations to the Littlewood-Richardson rule, with the representations of symmetric and general linear groups and the geometry of flag varieties.
+  checked: 2026-12-27
+- key: carlssonmellit2018
+  type: article
+  authors: [Erik Carlsson, Anton Mellit]
+  title: A proof of the shuffle conjecture
+  journal: Journal of the American Mathematical Society
+  volume: 31
+  number: 3
+  pages: 661-697
+  year: 2018
+  doi: 10.1090/jams/893
+  open: false
+  volumes: [D6]
+  note: Proves the shuffle conjecture, which gives the Frobenius series of the diagonal harmonics as a sum over parking functions, with a new algebra of operators, the Dyck path algebra.
+  checked: 2026-12-27
+- key: hikita2024
+  type: preprint
+  authors: [Tatsuyuki Hikita]
+  title: A proof of the Stanley-Stembridge conjecture
+  year: 2024
+  arxiv: "2410.12758"
+  open: true
+  volumes: [D6]
+  note: Proves that the chromatic symmetric function of the incomparability graph of a unit interval order is e-positive, the conjecture of Stanley and Stembridge.
+  checked: 2026-12-27
+- key: ikenmeyermulmuleywalter2017
+  type: article
+  authors: [Christian Ikenmeyer, Ketan D. Mulmuley, Michael Walter]
+  title: On vanishing of Kronecker coefficients
+  journal: Computational Complexity
+  volume: 26
+  number: 4
+  pages: 949-992
+  year: 2017
+  doi: 10.1007/s00037-017-0158-y
+  open: false
+  volumes: [D6]
+  note: Shows that deciding whether a Kronecker coefficient of the symmetric group is positive is NP-hard, and links this to geometric complexity theory.
+  checked: 2026-12-27
+- key: burgisserikenmeyerpanova2019
+  type: article
+  authors: [Peter Bürgisser, Christian Ikenmeyer, Greta Panova]
+  title: No occurrence obstructions in geometric complexity theory
+  journal: Journal of the American Mathematical Society
+  volume: 32
+  number: 1
+  pages: 163-193
+  year: 2019
+  doi: 10.1090/jams/908
+  open: false
+  volumes: [D6]
+  note: Shows that occurrence obstructions cannot separate the permanent from the determinant, which closes one approach of geometric complexity theory.
+  checked: 2026-12-27
+# D8 Additive Combinatorics
+- key: solymosi2009
+  type: article
+  authors: [József Solymosi]
+  title: Bounding multiplicative energy by the sumset
+  journal: Advances in Mathematics
+  volume: 222
+  number: 2
+  pages: 402-408
+  year: 2009
+  doi: 10.1016/j.aim.2009.04.006
+  open: false
+  volumes: [D8]
+  note: A short geometric proof that a finite set of reals has a sumset or a product set of size at least about the 4/3 power of the set.
+  checked: 2026-12-27
+- key: bloomsisask2020
+  type: preprint
+  authors: [Thomas F. Bloom, Olof Sisask]
+  title: Breaking the logarithmic barrier in Roth's theorem on arithmetic progressions
+  year: 2020
+  arxiv: "2007.03528"
+  open: true
+  volumes: [D8]
+  note: Proves that a set of integers without three-term progressions has density below a power of log N greater than one, past the logarithmic barrier.
+  checked: 2026-12-27
+- key: lengsahsawhney2024
+  type: preprint
+  authors: [James Leng, Ashwin Sah, Mehtaab Sawhney]
+  title: Improved bounds for Szemerédi's theorem
+  year: 2024
+  arxiv: "2402.17995"
+  open: true
+  volumes: [D8, D21]
+  note: Gives the first bounds of the form N times exp of a power of log log N for sets without k-term progressions, for every k at least 5.
+  checked: 2026-12-27
+- key: lengsahsawhney2024b
+  type: preprint
+  authors: [James Leng, Ashwin Sah, Mehtaab Sawhney]
+  title: "Quasipolynomial bounds on the inverse theorem for the Gowers U^{s+1}[N]-norm"
+  year: 2024
+  arxiv: "2402.17994"
+  open: true
+  volumes: [D8]
+  note: Proves the inverse theorem for all Gowers norms on the integers with quasipolynomial bounds, the input to the new bounds for Szemerédi's theorem.
+  checked: 2026-12-27
+# D9 Boolean Functions
+- key: odonnell2014
+  type: book
+  authors: [Ryan O'Donnell]
+  title: Analysis of Boolean Functions
+  publisher: Cambridge University Press
+  year: 2014
+  doi: 10.1017/CBO9781139814782
+  arxiv: "2105.10386"
+  url: https://arxiv.org/abs/2105.10386
+  open: true
+  volumes: [D9]
+  note: The main text of the volume, from Fourier expansion, influences and noise stability to hypercontractivity, the invariance principle and majority is stablest, with exercises.
+  checked: 2026-12-27
+- key: garbansteif2014
+  type: book
+  authors: [Christophe Garban, Jeffrey E. Steif]
+  title: Noise Sensitivity of Boolean Functions and Percolation
+  publisher: Cambridge University Press
+  series: Institute of Mathematical Statistics Textbooks
+  year: 2014
+  doi: 10.1017/cbo9781139924160
+  open: false
+  volumes: [D9]
+  note: Uses Fourier analysis of Boolean functions to prove noise sensitivity of crossing events in planar percolation, with hypercontractivity, randomized algorithms and the spectral sample.
+  checked: 2026-12-27
+- key: mosselodonnelloleszkiewicz2010
+  type: article
+  authors: [Elchanan Mossel, Ryan O'Donnell, Krzysztof Oleszkiewicz]
+  title: "Noise stability of functions with low influences: Invariance and optimality"
+  journal: Annals of Mathematics
+  volume: 171
+  number: 1
+  pages: 295-341
+  year: 2010
+  doi: 10.4007/annals.2010.171.295
+  open: false
+  volumes: [D9]
+  note: Proves the invariance principle for low-degree polynomials and from it the majority is stablest theorem, the milestone of the volume.
+  checked: 2026-12-27
+- key: eldangross2022
+  type: article
+  authors: [Ronen Eldan, Renan Gross]
+  title: Concentration on the Boolean hypercube via pathwise stochastic analysis
+  journal: Inventiones Mathematicae
+  volume: 230
+  number: 3
+  pages: 935-994
+  year: 2022
+  doi: 10.1007/s00222-022-01135-8
+  open: false
+  volumes: [D9]
+  note: Proves a conjecture of Talagrand, a lower bound on the sum of square roots of the influences of a Boolean function in terms of its variance, by stochastic analysis on the cube.
+  checked: 2026-12-27
+- key: khotminzersafra2023
+  type: article
+  authors: [Subhash Khot, Dor Minzer, Muli Safra]
+  title: Pseudorandom sets in Grassmann graph have near-perfect expansion
+  journal: Annals of Mathematics
+  volume: 198
+  number: 1
+  pages: 1-92
+  year: 2023
+  doi: 10.4007/annals.2023.198.1.1
+  open: false
+  volumes: [D9, D25]
+  note: Proves that sets in the Grassmann graph with no local structure expand almost fully, which completes the proof of the 2-to-2 games theorem.
+  checked: 2026-12-27
+# D13 Posets, Lattices and Matroids
+- key: stanley2007
+  type: incollection
+  authors: [Richard P. Stanley]
+  title: An introduction to hyperplane arrangements
+  booktitle: Geometric Combinatorics, IAS/Park City Mathematics Series 13
+  publisher: American Mathematical Society
+  pages: 389-496
+  year: 2007
+  doi: 10.1090/pcms/013/08
+  url: https://math.mit.edu/~rstan/arrangements/arr.html
+  open: true
+  volumes: [D13]
+  note: Lecture notes on the intersection poset and characteristic polynomial of an arrangement, Zaslavsky's theorem, the finite field method and the braid arrangement and its deformations, with exercises.
+  checked: 2026-12-27
+- key: zaslavsky1975
+  type: article
+  authors: [Thomas Zaslavsky]
+  title: "Facing up to arrangements: face-count formulas for partitions of space by hyperplanes"
+  journal: Memoirs of the American Mathematical Society
+  volume: 1
+  number: 154
+  year: 1975
+  doi: 10.1090/memo/0154
+  open: false
+  volumes: [D13]
+  note: The memoir that proves the milestone of the volume, which counts the regions and bounded regions of a real arrangement from its characteristic polynomial.
+  checked: 2026-12-27
+- key: adiprasitohuhkatz2018
+  type: article
+  authors: [Karim Adiprasito, June Huh, Eric Katz]
+  title: Hodge theory for combinatorial geometries
+  journal: Annals of Mathematics
+  volume: 188
+  number: 2
+  pages: 381-452
+  year: 2018
+  doi: 10.4007/annals.2018.188.2.1
+  open: false
+  volumes: [D13]
+  note: Builds a Hodge theory for the Chow ring of a matroid and proves that the coefficients of its characteristic polynomial are log-concave, the conjecture of Heron, Rota and Welsh.
+  checked: 2026-12-27
+- key: pokrovskiy2020
+  type: preprint
+  authors: [Alexey Pokrovskiy]
+  title: Rota's basis conjecture holds asymptotically
+  year: 2020
+  arxiv: "2008.06045"
+  open: true
+  volumes: [D13]
+  note: Proves that for n bases of a rank n matroid, one can find n minus o(n) disjoint transversal bases, an asymptotic form of Rota's basis conjecture.
+  checked: 2026-12-27
+- key: brightwellfelsnertrotter1995
+  type: article
+  authors: [G. R. Brightwell, S. Felsner, W. T. Trotter]
+  title: Balancing pairs and the cross product conjecture
+  journal: Order
+  volume: 12
+  number: 4
+  pages: 327-349
+  year: 1995
+  doi: 10.1007/bf01110378
+  open: false
+  volumes: [D13]
+  note: Proves that every finite poset that is not a chain has a pair of elements that each come first in a fraction of at least about 0.276 of the linear extensions.
+  checked: 2026-12-27
+# D15 Randomized Algorithms
+- key: motwaniraghavan1995
+  type: book
+  authors: [Rajeev Motwani, Prabhakar Raghavan]
+  title: Randomized Algorithms
+  publisher: Cambridge University Press
+  year: 1995
+  doi: 10.1017/cbo9780511814075
+  open: false
+  volumes: [D15]
+  note: A graduate text on randomized algorithms, with game tree evaluation, tail bounds, the probabilistic method, Markov chains, hashing, number theoretic and parallel algorithms.
+  checked: 2026-12-27
+- key: mitzenmacherupfal2005
+  type: book
+  authors: [Michael Mitzenmacher, Eli Upfal]
+  title: "Probability and Computing: Randomized Algorithms and Probabilistic Analysis"
+  publisher: Cambridge University Press
+  year: 2005
+  doi: 10.1017/cbo9780511813603
+  open: false
+  volumes: [D15]
+  note: A first text on probability for computer science, with Chernoff bounds, balls and bins, the probabilistic method, Markov chains, coupling and martingales, with exercises.
+  checked: 2026-12-27
+- key: jerrum2003
+  type: book
+  authors: [Mark Jerrum]
+  title: "Counting, Sampling and Integrating: Algorithms and Complexity"
+  publisher: Birkhäuser
+  series: Lectures in Mathematics ETH Zürich
+  year: 2003
+  doi: 10.1007/978-3-0348-8005-3
+  open: false
+  volumes: [D15]
+  note: Short lectures on approximate counting by Markov chains, with canonical paths, coupling, matchings, the volume of convex bodies and the hardness of counting.
+  checked: 2026-12-27
+- key: sly2010
+  type: inproceedings
+  authors: [Allan Sly]
+  title: Computational transition at the uniqueness threshold
+  booktitle: 2010 IEEE 51st Annual Symposium on Foundations of Computer Science
+  pages: 287-296
+  year: 2010
+  doi: 10.1109/focs.2010.34
+  open: false
+  volumes: [D15]
+  note: Proves that approximate counting of independent sets in the hardcore model is hard past the uniqueness threshold, unless NP equals RP.
+  checked: 2026-12-27
+- key: anariliuoveisgharanvinzant2024
+  type: article
+  authors: [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant]
+  title: "Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid"
+  journal: Annals of Mathematics
+  volume: 199
+  number: 1
+  pages: 259-299
+  year: 2024
+  doi: 10.4007/annals.2024.199.1.4
+  open: false
+  volumes: [D15]
+  note: Proves that the bases-exchange walk of a matroid mixes fast, with log-concave polynomials, and so gives a randomized approximation scheme for the number of bases.
+  checked: 2026-12-27
+# D16 Pseudorandomness
+- key: vadhan2012
+  type: article
+  authors: [Salil P. Vadhan]
+  title: Pseudorandomness
+  journal: Foundations and Trends in Theoretical Computer Science
+  volume: 7
+  number: 1-3
+  pages: 1-336
+  year: 2012
+  doi: 10.1561/0400000010
+  url: https://people.seas.harvard.edu/~salil/pseudorandomness/
+  open: true
+  volumes: [D16]
+  note: The main text of the volume, which treats expanders, extractors, list-decodable codes and pseudorandom generators as one subject, with exercises.
+  checked: 2026-12-27
+- key: chattopadhyayzuckerman2019
+  type: article
+  authors: [Eshan Chattopadhyay, David Zuckerman]
+  title: Explicit two-source extractors and resilient functions
+  journal: Annals of Mathematics
+  volume: 189
+  number: 3
+  pages: 653-705
+  year: 2019
+  doi: 10.4007/annals.2019.189.3.1
+  open: false
+  volumes: [D16]
+  note: Builds explicit extractors for two independent sources of polylogarithmic min-entropy from resilient functions, and from them explicit Ramsey graphs.
+  checked: 2026-12-27
+- key: tashma2017
+  type: inproceedings
+  authors: [Amnon Ta-Shma]
+  title: Explicit, almost optimal, epsilon-balanced codes
+  booktitle: Proceedings of the 49th Annual ACM SIGACT Symposium on Theory of Computing (STOC 2017)
+  pages: 238-251
+  year: 2017
+  doi: 10.1145/3055399.3055408
+  open: false
+  volumes: [D16]
+  note: Builds explicit small-bias codes with rate close to the optimal bound, by walks on expander graphs with a wide replacement product.
+  checked: 2026-12-27
+- key: dinurevralivnelubotzkymozes2022
+  type: inproceedings
+  authors: [Irit Dinur, Shai Evra, Ron Livne, Alexander Lubotzky, Shahar Mozes]
+  title: Locally testable codes with constant rate, distance, and locality
+  booktitle: Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing (STOC 2022)
+  pages: 357-374
+  year: 2022
+  doi: 10.1145/3519935.3520024
+  arxiv: "2111.04808"
+  open: true
+  volumes: [D16, D25]
+  note: Builds the first locally testable codes with constant rate, distance and locality, from a two-dimensional left-right Cayley complex.
+  checked: 2026-12-27
+# D10 Structural Graph Theory
+- key: scottseymour2020
+  type: article
+  authors: [Alex Scott, Paul Seymour]
+  title: A survey of chi-boundedness
+  journal: Journal of Graph Theory
+  volume: 95
+  number: 3
+  pages: 473-504
+  year: 2020
+  doi: 10.1002/jgt.22601
+  open: false
+  volumes: [D10]
+  note: A survey of the graph classes whose chromatic number is bounded by a function of the clique number, and of the open problems on them.
+  checked: 2026-12-27
+- key: chekurichuzhoy2016
+  type: article
+  authors: [Chandra Chekuri, Julia Chuzhoy]
+  title: Polynomial bounds for the grid-minor theorem
+  journal: Journal of the ACM
+  volume: 63
+  number: 5
+  pages: 1-65
+  year: 2016
+  doi: 10.1145/2820609
+  open: false
+  volumes: [D10]
+  note: Proves that a graph of treewidth k has a grid minor of size polynomial in k, which improves the exponential bound of Robertson and Seymour.
+  checked: 2026-12-27
+- key: bonnetkimthomassewatrigant2022
+  type: article
+  authors: [Édouard Bonnet, Eun Jung Kim, Stéphan Thomassé, Rémi Watrigant]
+  title: "Twin-width I: Tractable FO model checking"
+  journal: Journal of the ACM
+  volume: 69
+  number: 1
+  pages: 1-46
+  year: 2022
+  doi: 10.1145/3486655
+  open: false
+  volumes: [D10]
+  note: Introduces twin-width and shows that first-order properties can be tested in linear time on graphs of bounded twin-width given a contraction sequence.
+  checked: 2026-12-27
+- key: dujmovic2020
+  type: article
+  authors: [Vida Dujmović, Gwenaël Joret, Piotr Micek, Pat Morin, Torsten Ueckerdt, David R. Wood]
+  title: Planar graphs have bounded queue-number
+  journal: Journal of the ACM
+  volume: 67
+  number: 4
+  pages: 1-38
+  year: 2020
+  doi: 10.1145/3385731
+  open: false
+  volumes: [D10]
+  note: Proves the product structure theorem, that every planar graph is a subgraph of a strong product of a graph of bounded treewidth and a path, and uses it to bound the queue-number.
+  checked: 2026-12-27
+- key: delcourtpostle2021
+  type: preprint
+  authors: [Michelle Delcourt, Luke Postle]
+  title: Reducing linear Hadwiger's conjecture to coloring small graphs
+  year: 2021
+  arxiv: "2108.01633"
+  open: true
+  volumes: [D10]
+  note: Proves that graphs with no K_t minor are colorable with O(t log log t) colors, and reduces the linear form of Hadwiger's conjecture to small graphs.
+  checked: 2026-12-27
+# D17 Ramsey Theory
+- key: conlonfoxsudakov2015
+  type: incollection
+  authors: [David Conlon, Jacob Fox, Benny Sudakov]
+  title: Recent developments in graph Ramsey theory
+  booktitle: Surveys in Combinatorics 2015
+  publisher: Cambridge University Press
+  pages: 49-118
+  year: 2015
+  doi: 10.1017/cbo9781316106853.003
+  open: false
+  volumes: [D17]
+  note: A survey of graph Ramsey theory, with classical and off-diagonal Ramsey numbers, Ramsey numbers of sparse graphs, induced and size Ramsey numbers and many open problems.
+  checked: 2026-12-27
+- key: mattheusverstraete2024
+  type: article
+  authors: [Sam Mattheus, Jacques Verstraete]
+  title: The asymptotics of r(4,t)
+  journal: Annals of Mathematics
+  volume: 199
+  number: 2
+  pages: 919-941
+  year: 2024
+  doi: 10.4007/annals.2024.199.2.8
+  open: false
+  volumes: [D17]
+  note: Proves that r(4,t) grows as t cubed up to logarithmic factors, with random subgraphs of a graph built from the Hermitian unital.
+  checked: 2026-12-27
+- key: conlonferber2021
+  type: article
+  authors: [David Conlon, Asaf Ferber]
+  title: Lower bounds for multicolor Ramsey numbers
+  journal: Advances in Mathematics
+  volume: 378
+  pages: "107528"
+  year: 2021
+  doi: 10.1016/j.aim.2020.107528
+  open: false
+  volumes: [D17]
+  note: Gives an exponential improvement of the lower bound for diagonal Ramsey numbers with three or more colors, from a coloring built over a finite field.
+  checked: 2026-12-27
+- key: abbe2018
+  type: article
+  authors:
+  - Emmanuel Abbe
+  title: Community Detection and Stochastic Block Models
+  journal: Foundations and Trends in Communications and Information Theory
+  volume: 14
+  number: 1-2
+  pages: 1-162
+  year: 2018
+  doi: 10.1561/0100000067
+  arxiv: "1703.10146"
+  open: true
+  volumes:
+  - D18
+  note: A monograph on the stochastic block model that covers exact recovery, weak recovery at the Kesten-Stigum threshold, partial recovery and the gaps between statistical and computational limits.
+  checked: 2026-12-27
+- key: mosselneemansly2018
+  type: article
+  authors:
+  - Elchanan Mossel
+  - Joe Neeman
+  - Allan Sly
+  title: A Proof of the Block Model Threshold Conjecture
+  journal: Combinatorica
+  volume: 38
+  number: 3
+  pages: 665-708
+  year: 2018
+  doi: 10.1007/s00493-016-3238-8
+  arxiv: "1311.4115"
+  open: true
+  volumes:
+  - D18
+  note: Gives an efficient algorithm that detects the two communities of the sparse block model above the Kesten-Stigum threshold, which is the positive half of the milestone of the volume.
+  checked: 2026-12-27
+- key: massoulie2014
+  type: inproceedings
+  authors:
+  - Laurent Massoulié
+  title: Community detection thresholds and the weak Ramanujan property
+  booktitle: Proceedings of the Forty-Sixth Annual ACM Symposium on Theory of Computing (STOC 2014)
+  pages: 694-703
+  year: 2014
+  doi: 10.1145/2591796.2591857
+  arxiv: "1311.3085"
+  open: true
+  volumes:
+  - D18
+  note: An independent proof of detection above the Kesten-Stigum threshold, by the spectrum of a matrix that counts self-avoiding paths in the graph.
+  checked: 2026-12-27
+- key: dingslysun2022
+  type: article
+  authors:
+  - Jian Ding
+  - Allan Sly
+  - Nike Sun
+  title: Proof of the satisfiability conjecture for large k
+  journal: Annals of Mathematics
+  volume: 196
+  number: 1
+  pages: 1-388
+  year: 2022
+  doi: 10.4007/annals.2022.196.1.1
+  arxiv: "1411.0650"
+  open: true
+  volumes:
+  - D18
+  note: Proves that random k-SAT has a sharp satisfiability threshold for all large k, at the value that the one-step replica symmetry breaking heuristic of statistical physics predicts.
+  checked: 2026-12-27
+- key: heckel2021
+  type: article
+  authors:
+  - Annika Heckel
+  title: Non-concentration of the chromatic number of a random graph
+  journal: Journal of the American Mathematical Society
+  volume: 34
+  number: 1
+  pages: 245-260
+  year: 2021
+  doi: 10.1090/jams/957
+  arxiv: "1906.11808"
+  open: true
+  volumes:
+  - D18
+  note: Shows that the chromatic number of G(n, 1/2) is not concentrated on fewer than n^(1/4 - epsilon) consecutive values for infinitely many n, which addresses a long-standing question of Erdős.
+  checked: 2026-12-27
+- key: bordenave2020
+  type: article
+  authors:
+  - Charles Bordenave
+  title: A new proof of Friedman's second eigenvalue theorem and its extension to random lifts
+  journal: Annales scientifiques de l'École normale supérieure
+  volume: 53
+  number: 6
+  pages: 1393-1439
+  year: 2020
+  doi: 10.24033/asens.2450
+  arxiv: "1502.04482"
+  open: true
+  volumes:
+  - D18
+  - D22
+  note: A new proof of Friedman's theorem that random regular graphs are almost Ramanujan, with an extension to random lifts of graphs.
+  checked: 2026-12-27
+- key: colbourndinitz2006
+  type: book
+  authors:
+  - Charles J. Colbourn
+  - Jeffrey H. Dinitz
+  title: Handbook of Combinatorial Designs
+  publisher: Chapman and Hall/CRC
+  edition: 2
+  year: 2006
+  doi: 10.1201/9781420010541
+  open: false
+  volumes:
+  - D19
+  note: An edited reference collection with the known existence results and tables for block designs, Steiner systems, Latin squares, orthogonal arrays and related objects.
+  checked: 2026-12-27
+- key: glockkuhn2023
+  type: article
+  authors:
+  - Stefan Glock
+  - Daniela Kühn
+  - Allan Lo
+  - Deryk Osthus
+  title: 'The Existence of Designs via Iterative Absorption: Hypergraph F-designs for Arbitrary F'
+  journal: Memoirs of the American Mathematical Society
+  volume: 284
+  number: 1406
+  year: 2023
+  doi: 10.1090/memo/1406
+  arxiv: "1611.06827"
+  open: true
+  volumes:
+  - D19
+  note: A second proof of the existence of designs, by iterative absorption with only probabilistic and combinatorial tools, that also gives F-designs for every hypergraph F.
+  checked: 2026-12-27
+- key: montgomerypokrovskiy2021
+  type: article
+  authors:
+  - Richard Montgomery
+  - Alexey Pokrovskiy
+  - Benny Sudakov
+  title: A proof of Ringel's conjecture
+  journal: Geometric and Functional Analysis
+  volume: 31
+  number: 3
+  pages: 663-720
+  year: 2021
+  doi: 10.1007/s00039-021-00576-2
+  arxiv: "2001.02665"
+  open: true
+  volumes:
+  - D19
+  note: Proves for large n that every tree with n edges packs 2n + 1 times into the complete graph on 2n + 1 vertices.
+  checked: 2026-12-27
+- key: glockjoos2021
+  type: article
+  authors:
+  - Stefan Glock
+  - Felix Joos
+  - Jaehoon Kim
+  - Daniela Kühn
+  - Deryk Osthus
+  title: Resolution of the Oberwolfach problem
+  journal: Journal of the European Mathematical Society
+  volume: 23
+  number: 8
+  pages: 2511-2547
+  year: 2021
+  doi: 10.4171/JEMS/1060
+  arxiv: "1806.04644"
+  open: true
+  volumes:
+  - D19
+  note: Decomposes the complete graph on 2n + 1 vertices into copies of any given 2-factor for all large n, and with it settles the Hamilton-Waterloo problem for large n.
+  checked: 2026-12-27
+- key: kangkelly2023
+  type: article
+  authors:
+  - Dong Yeap Kang
+  - Tom Kelly
+  - Daniela Kühn
+  - Abhishek Methuku
+  - Deryk Osthus
+  title: A proof of the Erdős-Faber-Lovász conjecture
+  journal: Annals of Mathematics
+  volume: 198
+  number: 2
+  pages: 537-618
+  year: 2023
+  doi: 10.4007/annals.2023.198.2.2
+  arxiv: "2101.04698"
+  open: true
+  volumes:
+  - D19
+  note: Proves for large n that every linear hypergraph on n vertices has chromatic index at most n, with stability versions of the result.
+  checked: 2026-12-27
+- key: kwansah2024
+  type: article
+  authors:
+  - Matthew Kwan
+  - Ashwin Sah
+  - Mehtaab Sawhney
+  - Michael Simkin
+  title: High-girth Steiner triple systems
+  journal: Annals of Mathematics
+  volume: 200
+  number: 3
+  pages: 1059-1156
+  year: 2024
+  doi: 10.4007/annals.2024.200.3.4
+  arxiv: "2201.04554"
+  open: true
+  volumes:
+  - D19
+  note: Proves the conjecture of Erdős that Steiner triple systems of arbitrarily high girth exist for all large admissible orders.
+  checked: 2026-12-27
+- key: trotter1992
+  type: book
+  authors:
+  - William T. Trotter
+  title: 'Combinatorics and Partially Ordered Sets: Dimension Theory'
+  publisher: Johns Hopkins University Press
+  year: 1992
+  doi: 10.56021/9780801844256
+  isbn: 978-0-8018-4425-6
+  open: false
+  volumes:
+  - D20
+  note: The monograph on the dimension of finite posets, which links dimension to graph theory, Ramsey theory, probabilistic methods, hypergraphs and computational geometry.
+  checked: 2026-12-27
+- key: stanley1981
+  type: article
+  authors:
+  - Richard P. Stanley
+  title: Two combinatorial applications of the Aleksandrov-Fenchel inequalities
+  journal: Journal of Combinatorial Theory, Series A
+  volume: 31
+  number: 1
+  pages: 56-65
+  year: 1981
+  doi: 10.1016/0097-3165(81)90053-4
+  open: false
+  volumes:
+  - D20
+  note: Derives from the Alexandrov-Fenchel inequality that the number of linear extensions with a fixed element in position k is log-concave in k, the inequality of the milestone.
+  checked: 2026-12-27
+- key: shenfeldvanhandel2023
+  type: article
+  authors:
+  - Yair Shenfeld
+  - Ramon van Handel
+  title: The extremals of the Alexandrov-Fenchel inequality for convex polytopes
+  journal: Acta Mathematica
+  volume: 231
+  number: 1
+  pages: 89-204
+  year: 2023
+  doi: 10.4310/ACTA.2023.v231.n1.a3
+  arxiv: "2011.04059"
+  open: true
+  volumes:
+  - D20
+  note: Finds the equality cases of the Alexandrov-Fenchel inequality for polytopes and, as an application, the equality cases of Stanley's inequality for linear extensions.
+  checked: 2026-12-27
+- key: chanpak2024
+  type: article
+  authors:
+  - Swee Hong Chan
+  - Igor Pak
+  title: Equality cases of the Alexandrov-Fenchel inequality are not in the polynomial hierarchy
+  journal: Forum of Mathematics, Pi
+  volume: 12
+  year: 2024
+  doi: 10.1017/fmp.2024.20
+  arxiv: "2309.05764"
+  open: true
+  volumes:
+  - D20
+  note: Shows that the equality cases of some Stanley-type inequalities for linear extensions have no description in the polynomial hierarchy unless the hierarchy collapses.
+  checked: 2026-12-27
+- key: cardinalfiorini2013
+  type: article
+  authors:
+  - Jean Cardinal
+  - Samuel Fiorini
+  - Gwenaël Joret
+  - Raphaël M. Jungers
+  - J. Ian Munro
+  title: Sorting under partial information (without the ellipsoid algorithm)
+  journal: Combinatorica
+  volume: 33
+  number: 6
+  pages: 655-697
+  year: 2013
+  doi: 10.1007/s00493-013-2821-5
+  arxiv: "0911.0086"
+  open: true
+  volumes:
+  - D20
+  note: Gives a polynomial algorithm that sorts a set with a known partial order with a count of comparisons within a constant factor of the information bound, the logarithm of the number of linear extensions.
+  checked: 2026-12-27
+- key: streibtrotter2014
+  type: article
+  authors:
+  - Noah Streib
+  - William T. Trotter
+  title: Dimension and height for posets with planar cover graphs
+  journal: European Journal of Combinatorics
+  volume: 35
+  pages: 474-489
+  year: 2014
+  doi: 10.1016/j.ejc.2013.06.017
+  open: false
+  volumes:
+  - D20
+  note: Proves that posets of bounded height whose cover graphs are planar have bounded dimension.
+  checked: 2026-12-27
+- key: greentao2010
+  type: article
+  authors:
+  - Benjamin Green
+  - Terence Tao
+  title: Linear equations in primes
+  journal: Annals of Mathematics
+  volume: 171
+  number: 3
+  pages: 1753-1850
+  year: 2010
+  doi: 10.4007/annals.2010.171.1753
+  arxiv: math/0606088
+  open: true
+  volumes:
+  - D21
+  note: Counts the prime solutions of finite-complexity systems of linear forms with the Hardy-Littlewood asymptotics, conditional on the inverse and Möbius-nilsequences conjectures that later work proved.
+  checked: 2026-12-27
+- key: manners2018
+  type: preprint
+  authors:
+  - Frederick Manners
+  title: Quantitative bounds in the inverse theorem for the Gowers U^(s+1)-norms over cyclic groups
+  year: 2018
+  arxiv: "1811.00718"
+  open: true
+  volumes:
+  - D21
+  note: A new proof of the inverse theorem for all Gowers norms over cyclic groups of prime order, with double-exponential bounds and without regularity or non-standard analysis.
+  checked: 2026-12-27
+- key: spielman2025
+  type: book
+  authors:
+  - Daniel A. Spielman
+  title: Spectral and Algebraic Graph Theory
+  year: 2025
+  url: https://www.cs.yale.edu/homes/spielman/sagt/
+  open: true
+  volumes:
+  - D22
+  note: A free incomplete book draft on Laplacians, eigenvalue bounds, Cheeger inequalities, expanders, sparsification, interlacing families and Laplacian solvers, with the code of its examples.
+  checked: 2026-12-27
+- key: lubotzky2019
+  type: inproceedings
+  authors:
+  - Alexander Lubotzky
+  title: High dimensional expanders
+  booktitle: Proceedings of the International Congress of Mathematicians (ICM 2018)
+  pages: 705-730
+  year: 2019
+  doi: 10.1142/9789813272880_0027
+  arxiv: "1712.02526"
+  open: true
+  volumes:
+  - D22
+  note: A survey of high-dimensional expanders, the higher-dimensional analogues of expander graphs, and of their uses in pure mathematics and computer science.
+  checked: 2026-12-27
+- key: batsonspielman2012
+  type: article
+  authors:
+  - Joshua Batson
+  - Daniel A. Spielman
+  - Nikhil Srivastava
+  title: Twice-Ramanujan Sparsifiers
+  journal: SIAM Journal on Computing
+  volume: 41
+  number: 6
+  pages: 1704-1721
+  year: 2012
+  doi: 10.1137/090772873
+  arxiv: "0808.0163"
+  open: true
+  volumes:
+  - D22
+  note: Proves that every graph has a spectral sparsifier with a linear number of edges, with a deterministic polynomial-time algorithm that constructs it.
+  checked: 2026-12-27
+- key: matousek2002
+  type: book
+  authors:
+  - Jiří Matoušek
+  title: Lectures on Discrete Geometry
+  publisher: Springer
+  series: Graduate Texts in Mathematics
+  year: 2002
+  doi: 10.1007/978-1-4613-0039-7
+  open: false
+  volumes:
+  - D23
+  note: A graduate text on convexity, incidence bounds, crossing numbers, Erdős-Szekeres problems, epsilon-nets and embeddings of finite metric spaces.
+  checked: 2026-12-27
+- key: pachagarwal1995
+  type: book
+  authors:
+  - János Pach
+  - Pankaj K. Agarwal
+  title: Combinatorial Geometry
+  publisher: Wiley
+  year: 1995
+  doi: 10.1002/9781118033203
+  open: false
+  volumes:
+  - D23
+  note: A text on packing and covering, incidences of points and curves, distinct and repeated distances and geometric graphs, with exercises.
+  checked: 2026-12-27
+- key: guthkatz2010
+  type: article
+  authors:
+  - Larry Guth
+  - Nets Hawk Katz
+  title: Algebraic methods in discrete analogs of the Kakeya problem
+  journal: Advances in Mathematics
+  volume: 225
+  number: 5
+  pages: 2828-2839
+  year: 2010
+  doi: 10.1016/j.aim.2010.05.015
+  arxiv: "0812.1043"
+  open: true
+  volumes:
+  - D23
+  note: Solves the joints problem in three dimensions with a polynomial argument in the style of Dvir.
+  checked: 2026-12-27
+- key: suk2017
+  type: article
+  authors:
+  - Andrew Suk
+  title: On the Erdős-Szekeres convex polygon problem
+  journal: Journal of the American Mathematical Society
+  volume: 30
+  number: 4
+  pages: 1047-1053
+  year: 2017
+  doi: 10.1090/jams/869
+  arxiv: "1604.08657"
+  open: true
+  volumes:
+  - D23
+  note: Proves that every set of 2^(n + o(n)) points in general position in the plane contains n points in convex position, which almost matches the conjecture of Erdős and Szekeres.
+  checked: 2026-12-27
+- key: jukna2012
+  type: book
+  authors:
+  - Stasys Jukna
+  title: 'Boolean Function Complexity: Advances and Frontiers'
+  publisher: Springer
+  series: Algorithms and Combinatorics
+  year: 2012
+  doi: 10.1007/978-3-642-24508-4
+  open: false
+  volumes:
+  - D24
+  note: A reference text on lower bounds for Boolean circuits, formulas, branching programs, communication protocols and proof systems.
+  checked: 2026-12-27
+- key: krajicek2019
+  type: book
+  authors:
+  - Jan Krajíček
+  title: Proof Complexity
+  publisher: Cambridge University Press
+  year: 2019
+  doi: 10.1017/9781108242066
+  open: false
+  volumes:
+  - D24
+  note: A monograph on propositional proof systems, from resolution and Frege systems to bounded arithmetic, feasible interpolation and lower bound methods.
+  checked: 2026-12-27
+- key: saptharishi2021
+  type: notes
+  authors:
+  - Ramprasad Saptharishi
+  title: A survey of lower bounds in arithmetic circuit complexity
+  year: 2021
+  url: https://github.com/dasarpmar/lowerbounds-survey
+  open: true
+  volumes:
+  - D24
+  note: A free survey, written with other contributors, of lower bounds for arithmetic circuits, from depth-three and depth-four circuits to the 2021 bound for constant-depth circuits of Limaye, Srinivasan and Tavenas.
+  checked: 2026-12-27
+- key: williams2014
+  type: article
+  authors:
+  - Ryan Williams
+  title: Nonuniform ACC Circuit Lower Bounds
+  journal: Journal of the ACM
+  volume: 61
+  number: 1
+  pages: 1-32
+  year: 2014
+  doi: 10.1145/2559903
+  open: false
+  volumes:
+  - D24
+  note: Proves that NEXP does not have polynomial-size ACC^0 circuits, from an algorithm for ACC^0 satisfiability that is faster than brute force.
+  checked: 2026-12-27
+- key: limayesrinivasan2025
+  type: article
+  authors:
+  - Nutan Limaye
+  - Srikanth Srinivasan
+  - Sébastien Tavenas
+  title: Superpolynomial Lower Bounds Against Low-Depth Algebraic Circuits
+  journal: Journal of the ACM
+  volume: 72
+  number: 4
+  pages: 1-35
+  year: 2025
+  doi: 10.1145/3734215
+  open: false
+  volumes:
+  - D24
+  note: The journal version of the first superpolynomial lower bounds for constant-depth algebraic circuits over fields of characteristic zero.
+  checked: 2026-12-27
+- key: atseriasmuller2020
+  type: article
+  authors:
+  - Albert Atserias
+  - Moritz Müller
+  title: Automating Resolution is NP-Hard
+  journal: Journal of the ACM
+  volume: 67
+  number: 5
+  pages: 1-17
+  year: 2020
+  doi: 10.1145/3409472
+  open: false
+  volumes:
+  - D24
+  note: Proves that it is NP-hard to find resolution refutations of a size polynomial in the size of the shortest one.
+  checked: 2026-12-27
+- key: dinur2007
+  type: article
+  authors:
+  - Irit Dinur
+  title: The PCP theorem by gap amplification
+  journal: Journal of the ACM
+  volume: 54
+  number: 3
+  pages: '12'
+  year: 2007
+  doi: 10.1145/1236457.1236459
+  open: false
+  volumes:
+  - D25
+  note: A combinatorial proof of the PCP theorem that amplifies the gap of a constraint graph step by step with expander graphs and composition.
+  checked: 2026-12-27
+- key: khot2010
+  type: inproceedings
+  authors:
+  - Subhash Khot
+  title: On the Unique Games Conjecture (Invited Survey)
+  booktitle: 2010 IEEE 25th Annual Conference on Computational Complexity
+  pages: 99-121
+  year: 2010
+  doi: 10.1109/CCC.2010.19
+  open: false
+  volumes:
+  - D25
+  note: A survey of the Unique Games Conjecture, its consequences for the hardness of approximation and the attempts to prove or refute it.
+  checked: 2026-12-27
+- key: jinatarajan2020
+  type: preprint
+  authors:
+  - Zhengfeng Ji
+  - Anand Natarajan
+  - Thomas Vidick
+  - John Wright
+  - Henry Yuen
+  title: MIP*=RE
+  year: 2020
+  arxiv: "2001.04383"
+  open: true
+  volumes:
+  - D25
+  note: Proves that multiprover interactive proofs with entangled provers can verify every recursively enumerable language, which gives a negative answer to Tsirelson's problem.
+  checked: 2026-12-27
+- key: arorabarak2015
+  type: article
+  authors:
+  - Sanjeev Arora
+  - Boaz Barak
+  - David Steurer
+  title: Subexponential Algorithms for Unique Games and Related Problems
+  journal: Journal of the ACM
+  volume: 62
+  number: 5
+  pages: 1-25
+  year: 2015
+  doi: 10.1145/2775105
+  open: false
+  volumes:
+  - D25
+  note: Gives an algorithm for Unique Games and related problems such as small set expansion that runs in subexponential time.
+  checked: 2026-12-27
+- key: vassilevskawilliams2019
+  type: inproceedings
+  authors:
+  - Virginia Vassilevska Williams
+  title: On some fine-grained questions in algorithms and complexity
+  booktitle: Proceedings of the International Congress of Mathematicians (ICM 2018)
+  pages: 3447-3487
+  year: 2019
+  doi: 10.1142/9789813272880_0188
+  open: false
+  volumes:
+  - D26
+  note: A survey of fine-grained complexity that covers SETH, the 3SUM and APSP hypotheses, the reductions between them and the conditional lower bounds they give.
+  checked: 2026-12-27
+- key: cygan2015
+  type: book
+  authors:
+  - Marek Cygan
+  - Fedor V. Fomin
+  - Łukasz Kowalik
+  - Daniel Lokshtanov
+  - Dániel Marx
+  - Marcin Pilipczuk
+  - Michał Pilipczuk
+  - Saket Saurabh
+  title: Parameterized Algorithms
+  publisher: Springer
+  year: 2015
+  doi: 10.1007/978-3-319-21275-3
+  url: https://parameterized-algorithms.mimuw.edu.pl/
+  open: true
+  volumes:
+  - D26
+  note: A graduate text on parameterized algorithms, with kernels, treewidth, important separators and algebraic methods, and lower bounds under ETH and SETH, free as a PDF from the authors.
+  checked: 2026-12-27
+- key: vassilevskawilliamswilliams2018
+  type: article
+  authors:
+  - Virginia Vassilevska Williams
+  - R. Ryan Williams
+  title: Subcubic Equivalences Between Path, Matrix, and Triangle Problems
+  journal: Journal of the ACM
+  volume: 65
+  number: 5
+  pages: 1-38
+  year: 2018
+  doi: 10.1145/3186893
+  open: false
+  volumes:
+  - D26
+  note: Proves that all-pairs shortest paths, negative triangle detection, min-plus product and several other problems either all have truly subcubic algorithms or none does, the milestone of the volume.
+  checked: 2026-12-27
+- key: backursindyk2018
+  type: article
+  authors:
+  - Arturs Backurs
+  - Piotr Indyk
+  title: Edit Distance Cannot Be Computed in Strongly Subquadratic Time (Unless SETH is False)
+  journal: SIAM Journal on Computing
+  volume: 47
+  number: 3
+  pages: 1087-1097
+  year: 2018
+  doi: 10.1137/15M1053128
+  arxiv: "1412.0348"
+  open: true
+  volumes:
+  - D26
+  note: Reduces satisfiability to edit distance and shows that a strongly subquadratic algorithm for edit distance would refute the Strong Exponential Time Hypothesis.
+  checked: 2026-12-27
+- key: bernsteinnanongkai2022
+  type: inproceedings
+  authors:
+  - Aaron Bernstein
+  - Danupon Nanongkai
+  - Christian Wulff-Nilsen
+  title: Negative-Weight Single-Source Shortest Paths in Near-linear Time
+  booktitle: 2022 IEEE 63rd Annual Symposium on Foundations of Computer Science (FOCS)
+  pages: 600-611
+  year: 2022
+  doi: 10.1109/FOCS54457.2022.00063
+  arxiv: "2203.03456"
+  open: true
+  volumes:
+  - D26
+  note: A combinatorial algorithm for single-source shortest paths with negative integer weights in near-linear time, by a graph decomposition and elementary combinatorial tools.
+  checked: 2026-12-27

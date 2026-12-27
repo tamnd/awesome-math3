@@ -18,7 +18,7 @@ Algebraic K-theory is hard to compute. The cyclotomic trace maps it to topologic
 
 The books that most chapters of this volume cite.
 
-- [The Local Structure of Algebraic K-Theory](https://doi.org/10.1007/978-1-4471-4393-2) - Bjørn Ian Dundas, Thomas G. Goodwillie and others, 2012, book, Springer London. The reference text on the cyclotomic trace, with the proof that relative K-theory and relative topological cyclic homology agree for nilpotent extensions.
+- [The Local Structure of Algebraic K-Theory](https://doi.org/10.1007/978-1-4471-4393-2) - Bjørn Ian Dundas, Thomas G. Goodwillie and others, 2012, book, Springer London. A book on the cyclotomic trace, with the proof that relative K-theory and relative topological cyclic homology agree for nilpotent extensions.
 
 ## Chapters in the plan
 
@@ -28,7 +28,7 @@ The books that most chapters of this volume cite.
 
 Works that the handbook does not cite yet, chosen for this volume.
 
-- [The Local Structure of Algebraic K-Theory](https://doi.org/10.1007/978-1-4471-4393-2) - Bjørn Ian Dundas, Thomas G. Goodwillie and others, 2012, book, Springer London. The reference text on the cyclotomic trace, with the proof that relative K-theory and relative topological cyclic homology agree for nilpotent extensions.
+- [The Local Structure of Algebraic K-Theory](https://doi.org/10.1007/978-1-4471-4393-2) - Bjørn Ian Dundas, Thomas G. Goodwillie and others, 2012, book, Springer London. A book on the cyclotomic trace, with the proof that relative K-theory and relative topological cyclic homology agree for nilpotent extensions.
 - [On topological cyclic homology](https://doi.org/10.4310/ACTA.2018.v221.n2.a1) - Thomas Nikolaus and Peter Scholze, 2018, article (free), Acta Mathematica. Defines topological cyclic homology with the Tate construction and no genuine equivariant homotopy theory, the form in which the volume uses it.
 - [Topological Hochschild homology and integral p-adic Hodge theory](https://doi.org/10.1007/s10240-019-00106-9) - Bhargav Bhatt, Matthew Morrow and others, 2019, article (free), Publications mathématiques de l'IHÉS. Uses topological Hochschild homology to define and study integral p-adic cohomology theories, an application of trace methods to arithmetic geometry.
 - [K-theory and topological cyclic homology of henselian pairs](https://doi.org/10.1090/jams/961) - Dustin Clausen, Akhil Mathew and others, 2021, article (free), Journal of the American Mathematical Society. Proves that the fibre of the cyclotomic trace is rigid for henselian pairs, which gives many new computations of algebraic K-theory.

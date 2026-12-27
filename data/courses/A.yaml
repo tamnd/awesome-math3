@@ -34,7 +34,7 @@
   materials: [video, problems]
   free: true
   level: undergraduate
-  volumes: [A1, A2]
+  volumes: [A1, A2, C5, C3]
   chapters: [A1/13-svd, A1/14-data-pca, A2/13-matrix-analysis, A2/14-numerical-linear-algebra]
   note: Video lectures by Strang on the singular value decomposition, the closest matrix of rank k, least squares, gradient descent and neural nets, with problems for each lecture.
   checked: 2026-12-27

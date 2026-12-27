@@ -9,7 +9,7 @@
   free: true
   level: undergraduate
   volumes: [G1]
-  note: Lecture notes and problem sets on point-set topology, with connectedness, compactness, countability and separation axioms, as taught by the author of the standard textbook.
+  note: Lecture notes and problem sets on point-set topology, with connectedness, compactness, countability and separation axioms, taught by Munkres, the author of the textbook Topology.
   checked: 2026-12-27
 
 - id: durham-geometry-2025

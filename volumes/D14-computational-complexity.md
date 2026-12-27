@@ -245,6 +245,12 @@ Key ideas: qubit, quantum state, quantum measurement, entangled state, no-clonin
 - [Product-projection localization and the QAC0 parity lower bound](https://github.com/openai/math/blob/main/preprints/Product-projection-localization-and-the-QAC0-parity-lower-bound-September-24-2026/paper.pdf) - OpenAI, 2026, report (free), OpenAI. Claims that quantum circuits of constant depth with polynomially many qubits, arbitrary gates on one qubit and Toffoli gates of any arity do not compute the parity of their input. Not refereed.
 - [Exact quantum factoring over a fixed finite gate set](https://github.com/openai/math/blob/main/preprints/Exact-quantum-factoring-over-a-fixed-finite-gate-set-September-25-2026/main.pdf) - OpenAI, 2026, report (free), OpenAI. Claims a uniform family of quantum circuits of polynomial size over a fixed finite set of gates that factors every integer with probability one. Not refereed.
 
+## Courses
+
+- [15-855 Graduate Computational Complexity Theory](https://www.cs.cmu.edu/~odonnell/complexity17/) - Carnegie Mellon University, Ryan O'Donnell, Fall 2017, notes, problems, video (free). Lecture videos on YouTube, handwritten notes and homework on hierarchy theorems, circuits, randomized classes, the polynomial hierarchy, counting and Toda's theorem, following Arora and Barak.
+- [18.405J Advanced Complexity Theory](https://ocw.mit.edu/courses/18-405j-advanced-complexity-theory-spring-2016/) - MIT OpenCourseWare, Dana Moshkovitz and Mohammad Bavarian, Spring 2016, notes, problems (free). Lecture notes and problem sets on the polynomial hierarchy, relativization, Toda's theorem, AC0 lower bounds, P versus BPP and PCPs, for a reader who knows the basic classes.
+- [18.404J Theory of Computation](https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/) - MIT OpenCourseWare, Michael Sipser, Fall 2020, exams, notes, problems, video (free). Video lectures, slides, problem sets and exams on Turing machines, decidability, the halting problem, reducibility, the recursion theorem, time complexity, P and NP, and space complexity.
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.
@@ -257,10 +263,10 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Christos H. Papadimitriou** - Volumes: [D14](../volumes/D14-computational-complexity.md). Cited works: 4.
 - **Juris Hartmanis** - Volumes: [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 4.
 - **Lance Fortnow** - Volumes: [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 5.
-- **Stephen A. Cook** - Volumes: [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 5.
+- [Stephen A. Cook](https://www.cs.toronto.edu/~sacook/) - Computational complexity and proof complexity. Proved in 1971 that satisfiability is NP-complete, the Cook-Levin theorem that D12 proves as its milestone; D14 also uses his hierarchy theorem for nondeterministic time. Volumes: [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 5.
 - **Albert R. Meyer** - Volumes: [F5](../volumes/F5-computability.md), [A7](../volumes/A7-commutative-algebra.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 5.
 - **Avi Wigderson** - Volumes: [G17](../volumes/G17-geometric-group-theory.md), [D5](../volumes/D5-coding-theory.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 5.
-- **R. Ryan Williams** - Volumes: [D14](../volumes/D14-computational-complexity.md). Cited works: 3.
+- **R. Ryan Williams** - Volumes: [D14](../volumes/D14-computational-complexity.md), [D24](../volumes/D24-circuit-and-proof-complexity.md), [D26](../volumes/D26-fine-grained-complexity.md). Cited works: 5.
 
 ## Recent results
 

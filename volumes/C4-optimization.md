@@ -293,6 +293,12 @@ Key ideas: ε-stationary point, Polyak-Łojasiewicz inequality, Kurdyka-Łojasie
 - [A geometric analysis of phase retrieval](https://doi.org/10.1007/s10208-017-9365-9) - Ju Sun, Qing Qu and others, 2018, article, Foundations of Computational Mathematics. Proves that with enough random measurements the least squares function of phase retrieval has no spurious local minima, its global minima are the signal up to a phase, and its other critical points are strict saddles.
 - [Lower bounds for finding stationary points I](https://doi.org/10.1007/s10107-019-01406-y) - Yair Carmon, John C. Duchi and others, 2020, article, Mathematical Programming. Builds smooth functions in high dimension on which every deterministic or randomized method needs of the order ε^(-2) gradients to find a point with ‖∇f‖ ≤ ε, so gradient descent is optimal among first-order methods for this task.
 
+## Courses
+
+- [6.253 Convex Analysis and Optimization](https://ocw.mit.edu/courses/6-253-convex-analysis-and-optimization-spring-2012/) - MIT OpenCourseWare, Dimitri Bertsekas, Spring 2012, exams, notes, problems, solutions (free). Lecture notes on convex sets and functions, conjugacy, duality and optimality conditions, then subgradient, proximal, incremental and interior point methods, with problem sets and exams with solutions.
+- [15.093J Optimization Methods](https://ocw.mit.edu/courses/15-093j-optimization-methods-fall-2009/) - MIT OpenCourseWare, Dimitris Bertsimas, Fall 2009, exams, notes, problems (free). Lecture notes on the simplex method, linear duality, network flows, optimality conditions, gradient and Newton methods, conjugate gradients and interior point methods, with problem sets and exams.
+- [EE364A Convex Optimization I](https://see.stanford.edu/Course/EE364A) - Stanford Engineering Everywhere, Stephen Boyd, book, exams, notes, problems, solutions, video (free). Nineteen recorded lectures with slides on convex sets, convex functions, convex problems, duality, unconstrained minimization and interior point methods, with homework and exams with solutions and a link to the free textbook.
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.

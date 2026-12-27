@@ -1,0 +1,1817 @@
+# C10 Numerical PDE
+- key: brennerscott2008
+  type: book
+  authors: [Susanne C. Brenner, L. Ridgway Scott]
+  title: The Mathematical Theory of Finite Element Methods
+  publisher: Springer
+  series: Texts in Applied Mathematics
+  edition: 3
+  year: 2008
+  doi: 10.1007/978-0-387-75934-0
+  open: false
+  volumes: [C10]
+  note: A graduate text on finite elements, from Sobolev spaces and interpolation to Céa's lemma, multigrid and mixed methods, with full proofs of the a priori error estimates.
+  checked: 2026-12-27
+- key: ernguermond2021a
+  type: book
+  authors: [Alexandre Ern, Jean-Luc Guermond]
+  title: "Finite Elements I: Approximation and Interpolation"
+  publisher: Springer
+  series: Texts in Applied Mathematics
+  year: 2021
+  doi: 10.1007/978-3-030-56341-7
+  open: false
+  volumes: [C10]
+  note: The first of three volumes on finite elements, which builds simplicial and other finite element spaces and proves interpolation, quasi-interpolation and best approximation estimates.
+  checked: 2026-12-27
+- key: ernguermond2021b
+  type: book
+  authors: [Alexandre Ern, Jean-Luc Guermond]
+  title: "Finite Elements II: Galerkin Approximation, Elliptic and Mixed PDEs"
+  publisher: Springer
+  series: Texts in Applied Mathematics
+  year: 2021
+  doi: 10.1007/978-3-030-56923-5
+  open: false
+  volumes: [C10]
+  note: The second volume, on Galerkin approximation of elliptic problems, with the inf-sup theory, mixed finite elements, discontinuous Galerkin methods and a posteriori estimates.
+  checked: 2026-12-27
+- key: ernguermond2021c
+  type: book
+  authors: [Alexandre Ern, Jean-Luc Guermond]
+  title: "Finite Elements III: First-Order and Time-Dependent PDEs"
+  publisher: Springer
+  series: Texts in Applied Mathematics
+  year: 2021
+  doi: 10.1007/978-3-030-57348-5
+  open: false
+  volumes: [C10]
+  note: The third volume, on first-order and time-dependent problems, with time stepping for parabolic equations and finite elements for hyperbolic equations and conservation laws.
+  checked: 2026-12-27
+- key: boffi2013
+  type: book
+  authors: [Daniele Boffi, Franco Brezzi, Michel Fortin]
+  title: Mixed Finite Element Methods and Applications
+  publisher: Springer
+  series: Springer Series in Computational Mathematics
+  year: 2013
+  doi: 10.1007/978-3-642-36519-5
+  open: false
+  volumes: [C10, C25]
+  note: A book on saddle point problems, which proves the Babuška-Brezzi theory and applies mixed elements to Darcy flow, Stokes flow, elasticity and Maxwell's equations.
+  checked: 2026-12-27
+- key: arnold2006
+  type: article
+  authors: [Douglas N. Arnold, Richard S. Falk, Ragnar Winther]
+  title: Finite element exterior calculus, homological techniques, and applications
+  journal: Acta Numerica
+  volume: 15
+  pages: 1-155
+  year: 2006
+  doi: 10.1017/S0962492906210018
+  open: false
+  volumes: [C10, C25]
+  note: The survey that founded finite element exterior calculus, which uses differential forms and bounded cochain projections to explain why some mixed finite elements are stable.
+  checked: 2026-12-27
+# C12 Mathematics of Machine Learning
+- key: mohri2018
+  type: book
+  authors: [Mehryar Mohri, Afshin Rostamizadeh, Ameet Talwalkar]
+  title: Foundations of Machine Learning
+  publisher: MIT Press
+  edition: 2
+  year: 2018
+  doi: 10.7551/mitpress/10290.001.0001
+  url: https://cs.nyu.edu/~mohri/mlbook/
+  open: true
+  volumes: [C12]
+  note: A free text on learning theory with Rademacher complexity, VC dimension, support vector machines, kernel methods, boosting and online learning, with exercises in each chapter.
+  checked: 2026-12-27
+- key: bach2024
+  type: book
+  authors: [Francis Bach]
+  title: Learning Theory from First Principles
+  publisher: MIT Press
+  series: Adaptive Computation and Machine Learning
+  year: 2024
+  isbn: 978-0-262-04944-3
+  url: https://www.di.ens.fr/~fbach/ltfp_book.pdf
+  open: true
+  volumes: [C12]
+  note: A free text that joins statistical, optimization and approximation theory for kernel methods and neural networks, with chapters on overparameterized models and code for the experiments.
+  checked: 2026-12-27
+- key: jacot2018
+  type: inproceedings
+  authors: [Arthur Jacot, Franck Gabriel, Clément Hongler]
+  title: "Neural Tangent Kernel: Convergence and Generalization in Neural Networks"
+  booktitle: Advances in Neural Information Processing Systems 31 (NeurIPS 2018)
+  year: 2018
+  arxiv: "1806.07572"
+  url: https://proceedings.neurips.cc/paper_files/paper/2018/hash/5a4be1fa34e62bb8a6ec6b91d2462f5a-Abstract.html
+  open: true
+  volumes: [C12, C29]
+  note: The paper that defines the neural tangent kernel and proves that in the infinite-width limit gradient descent on a network follows kernel regression with a fixed kernel.
+  checked: 2026-12-27
+- key: belkin2019
+  type: article
+  authors: [Mikhail Belkin, Daniel Hsu, Siyuan Ma, Soumik Mandal]
+  title: Reconciling modern machine-learning practice and the classical bias-variance trade-off
+  journal: Proceedings of the National Academy of Sciences
+  volume: 116
+  number: 32
+  pages: 15849-15854
+  year: 2019
+  doi: 10.1073/pnas.1903070116
+  arxiv: "1812.11118"
+  open: true
+  volumes: [C12]
+  note: The paper that describes the double descent curve, where test error falls again when the number of parameters grows past the point of exact fit to the data.
+  checked: 2026-12-27
+- key: chewi2026
+  type: book
+  authors: [Sinho Chewi]
+  title: Log-Concave Sampling
+  year: 2026
+  url: https://chewisinho.github.io/main.pdf
+  open: true
+  volumes: [C13]
+  note: A free book draft on the complexity of sampling from log-concave distributions, with non-asymptotic bounds for Langevin and other Markov chain Monte Carlo methods.
+  checked: 2026-12-27
+- key: dalalyan2017
+  type: article
+  authors: [Arnak S. Dalalyan]
+  title: Theoretical guarantees for approximate sampling from smooth and log-concave densities
+  journal: "Journal of the Royal Statistical Society Series B: Statistical Methodology"
+  volume: 79
+  number: 3
+  pages: 651-676
+  year: 2017
+  doi: 10.1111/rssb.12183
+  arxiv: "1412.7392"
+  open: true
+  volumes: [C13]
+  note: The paper that gives non-asymptotic bounds in total variation for the unadjusted Langevin algorithm on smooth strongly log-concave targets, with explicit dependence on the dimension.
+  checked: 2026-12-27
+- key: durmusmoulines2017
+  type: article
+  authors: [Alain Durmus, Éric Moulines]
+  title: Nonasymptotic convergence analysis for the unadjusted Langevin algorithm
+  journal: The Annals of Applied Probability
+  volume: 27
+  number: 3
+  pages: 1551-1587
+  year: 2017
+  doi: 10.1214/16-AAP1238
+  arxiv: "1507.05021"
+  open: true
+  volumes: [C13]
+  note: The paper that bounds the distance between the unadjusted Langevin algorithm and its target in total variation, for constant and decreasing step sizes.
+  checked: 2026-12-27
+- key: vempalawibisono2019
+  type: preprint
+  authors: [Santosh S. Vempala, Andre Wibisono]
+  title: "Rapid Convergence of the Unadjusted Langevin Algorithm: Isoperimetry Suffices"
+  year: 2019
+  arxiv: "1903.08568"
+  open: true
+  volumes: [C13]
+  note: The paper that proves convergence of the unadjusted Langevin algorithm in KL and Rényi divergence under a log-Sobolev inequality, without log-concavity of the target.
+  checked: 2026-12-27
+- key: hoffmangelman2014
+  type: article
+  authors: [Matthew D. Hoffman, Andrew Gelman]
+  title: "The No-U-Turn Sampler: Adaptively Setting Path Lengths in Hamiltonian Monte Carlo"
+  journal: Journal of Machine Learning Research
+  volume: 15
+  pages: 1593-1623
+  year: 2014
+  url: https://jmlr.org/papers/v15/hoffman14a.html
+  open: true
+  volumes: [C13]
+  note: The paper that introduces the no-U-turn sampler, a Hamiltonian Monte Carlo method that chooses its path length by itself.
+  checked: 2026-12-27
+- key: bierkens2019
+  type: article
+  authors: [Joris Bierkens, Paul Fearnhead, Gareth Roberts]
+  title: The Zig-Zag process and super-efficient sampling for Bayesian analysis of big data
+  journal: The Annals of Statistics
+  volume: 47
+  number: 3
+  pages: 1288-1320
+  year: 2019
+  doi: 10.1214/18-AOS1715
+  arxiv: "1607.03188"
+  open: true
+  volumes: [C13]
+  note: The paper that introduces the zig-zag sampler, a non-reversible piecewise deterministic Markov process, and shows that subsampling makes its cost per sample independent of the data size.
+  checked: 2026-12-27
+# C14 Quantum Mechanics
+- key: takhtajan2008
+  type: book
+  authors: [Leon A. Takhtajan]
+  title: Quantum Mechanics for Mathematicians
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 95
+  year: 2008
+  doi: 10.1090/gsm/095
+  open: false
+  volumes: [C14]
+  note: A graduate text that goes from classical mechanics to the axioms of quantum mechanics, the harmonic oscillator, the hydrogen atom and the path integral formulation.
+  checked: 2026-12-27
+- key: bourgaindyatlov2018
+  type: article
+  authors: [Jean Bourgain, Semyon Dyatlov]
+  title: Spectral gaps without the pressure condition
+  journal: Annals of Mathematics
+  volume: 187
+  number: 3
+  pages: 825-867
+  year: 2018
+  doi: 10.4007/annals.2018.187.3.5
+  arxiv: "1612.09040"
+  open: true
+  volumes: [C14]
+  note: The paper that proves the fractal uncertainty principle for limit sets of Fuchsian groups and uses it to get a spectral gap for convex co-compact hyperbolic surfaces.
+  checked: 2026-12-27
+- key: dyatlovjin2018
+  type: article
+  authors: [Semyon Dyatlov, Long Jin]
+  title: Semiclassical measures on hyperbolic surfaces have full support
+  journal: Acta Mathematica
+  volume: 220
+  number: 2
+  pages: 297-339
+  year: 2018
+  doi: 10.4310/ACTA.2018.v220.n2.a3
+  arxiv: "1705.05019"
+  open: true
+  volumes: [C14]
+  note: The paper that uses the fractal uncertainty principle to prove that every semiclassical limit of Laplace eigenfunctions on a compact hyperbolic surface charges every open set.
+  checked: 2026-12-27
+- key: cubitt2015
+  type: article
+  authors: [Toby S. Cubitt, David Perez-Garcia, Michael M. Wolf]
+  title: Undecidability of the spectral gap
+  journal: Nature
+  volume: 528
+  number: 7581
+  pages: 207-211
+  year: 2015
+  doi: 10.1038/nature16059
+  open: false
+  volumes: [C14]
+  note: The paper that proves that no algorithm decides whether a translation-invariant quantum spin Hamiltonian on a two-dimensional lattice is gapped or gapless.
+  checked: 2026-12-27
+# C15 General Relativity
+- key: wald1984
+  type: book
+  authors: [Robert M. Wald]
+  title: General Relativity
+  publisher: University of Chicago Press
+  year: 1984
+  doi: 10.7208/chicago/9780226870373.001.0001
+  open: false
+  volumes: [C15]
+  note: A graduate text, with Lorentzian geometry, the Schwarzschild and Kerr solutions, cosmology, causal structure, the singularity theorems and the initial value formulation.
+  checked: 2026-12-27
+- key: hawkingellis1973
+  type: book
+  authors: [S. W. Hawking, G. F. R. Ellis]
+  title: The Large Scale Structure of Space-Time
+  publisher: Cambridge University Press
+  year: 1973
+  doi: 10.1017/CBO9780511524646
+  open: false
+  volumes: [C15]
+  note: The monograph on the global causal structure of space-time, with full proofs of the singularity theorems of Penrose and Hawking and the Cauchy problem.
+  checked: 2026-12-27
+- key: choquetbruhat2008
+  type: book
+  authors: [Yvonne Choquet-Bruhat]
+  title: General Relativity and the Einstein Equations
+  publisher: Oxford University Press
+  year: 2008
+  doi: 10.1093/acprof:oso/9780199230723.001.0001
+  open: false
+  volumes: [C15]
+  note: A monograph by the founder of the Cauchy problem in general relativity, on the constraint equations, local well-posedness and the global hyperbolicity of solutions.
+  checked: 2026-12-27
+- key: ringstrom2009
+  type: book
+  authors: [Hans Ringström]
+  title: The Cauchy Problem in General Relativity
+  publisher: European Mathematical Society
+  series: ESI Lectures in Mathematics and Physics
+  year: 2009
+  doi: 10.4171/053
+  open: false
+  volumes: [C15]
+  note: A text that proves local existence for the Einstein equations from the theory of nonlinear wave equations and builds the maximal globally hyperbolic development.
+  checked: 2026-12-27
+- key: dafermos2019
+  type: article
+  authors: [Mihalis Dafermos, Gustav Holzegel, Igor Rodnianski]
+  title: The linear stability of the Schwarzschild solution to gravitational perturbations
+  journal: Acta Mathematica
+  volume: 222
+  number: 1
+  pages: 1-214
+  year: 2019
+  doi: 10.4310/ACTA.2019.v222.n1.a1
+  arxiv: "1601.06467"
+  open: true
+  volumes: [C15]
+  note: The paper that proves that solutions of the linearized Einstein equations around Schwarzschild decay to a linearized Kerr solution plus a pure gauge part.
+  checked: 2026-12-27
+- key: hintzvasy2018
+  type: article
+  authors: [Peter Hintz, András Vasy]
+  title: The global non-linear stability of the Kerr-de Sitter family of black holes
+  journal: Acta Mathematica
+  volume: 220
+  number: 1
+  pages: 1-206
+  year: 2018
+  doi: 10.4310/ACTA.2018.v220.n1.a1
+  arxiv: "1606.04014"
+  open: true
+  volumes: [C15]
+  note: The paper that proves the nonlinear stability of slowly rotating Kerr-de Sitter black holes for the Einstein equations with a positive cosmological constant.
+  checked: 2026-12-27
+# C16 Quantum Field Theory
+- key: glimmjaffe1987
+  type: book
+  authors: [James Glimm, Arthur Jaffe]
+  title: "Quantum Physics: A Functional Integral Point of View"
+  publisher: Springer
+  edition: 2
+  year: 1987
+  doi: 10.1007/978-1-4612-4728-9
+  open: false
+  volumes: [C16]
+  note: The monograph of constructive field theory, with Euclidean fields, the Osterwalder-Schrader axioms, cluster expansions and the construction of the P(φ)_2 models.
+  checked: 2026-12-27
+- key: streaterwightman2001
+  type: book
+  authors: [Raymond F. Streater, Arthur S. Wightman]
+  title: PCT, Spin and Statistics, and All That
+  publisher: Princeton University Press
+  year: 2001
+  doi: 10.1515/9781400884230
+  open: false
+  volumes: [C16]
+  note: A short text that states the Wightman axioms, proves the reconstruction theorem and derives the PCT theorem and the connection of spin and statistics.
+  checked: 2026-12-27
+- key: talagrand2022
+  type: book
+  authors: [Michel Talagrand]
+  title: What Is a Quantum Field Theory?
+  publisher: Cambridge University Press
+  year: 2022
+  doi: 10.1017/9781108225144
+  open: false
+  volumes: [C16]
+  note: A first introduction for mathematicians, which builds free fields, Fock space, perturbation theory and renormalization with precise statements and worked computations.
+  checked: 2026-12-27
+- key: folland2008
+  type: book
+  authors: [Gerald B. Folland]
+  title: "Quantum Field Theory: A Tourist Guide for Mathematicians"
+  publisher: American Mathematical Society
+  series: Mathematical Surveys and Monographs 149
+  year: 2008
+  doi: 10.1090/surv/149
+  open: false
+  volumes: [C16]
+  note: A guide for mathematicians to the physics of quantum fields, with free fields, Feynman diagrams, renormalization and gauge theories.
+  checked: 2026-12-27
+- key: gubinelli2015
+  type: article
+  authors: [Massimiliano Gubinelli, Peter Imkeller, Nicolas Perkowski]
+  title: Paracontrolled distributions and singular PDEs
+  journal: Forum of Mathematics, Pi
+  volume: 3
+  pages: e6
+  year: 2015
+  doi: 10.1017/fmp.2015.2
+  arxiv: "1210.2684"
+  open: true
+  volumes: [C16]
+  note: The paper that introduces paracontrolled calculus, a method based on paraproducts for singular stochastic PDEs, which later gave a PDE construction of the Φ^4_3 measure.
+  checked: 2026-12-27
+# C17 Convex Analysis
+- key: bauschkecombettes2017
+  type: book
+  authors: [Heinz H. Bauschke, Patrick L. Combettes]
+  title: Convex Analysis and Monotone Operator Theory in Hilbert Spaces
+  publisher: Springer
+  series: CMS Books in Mathematics
+  edition: 2
+  year: 2017
+  doi: 10.1007/978-3-319-48311-5
+  open: false
+  volumes: [C17]
+  note: A graduate text on convex analysis in Hilbert space, with conjugates, subdifferentials, Fenchel-Rockafellar duality, monotone operators, proximal maps and splitting algorithms.
+  checked: 2026-12-27
+- key: bentalnemirovski2001
+  type: book
+  authors: [Aharon Ben-Tal, Arkadi Nemirovski]
+  title: "Lectures on Modern Convex Optimization: Analysis, Algorithms, and Engineering Applications"
+  publisher: Society for Industrial and Applied Mathematics
+  year: 2001
+  doi: 10.1137/1.9780898718829
+  open: false
+  volumes: [C17]
+  note: Lectures on conic programming, with conic duality, second-order cone and semidefinite programs, their applications and the complexity of interior point methods.
+  checked: 2026-12-27
+- key: santos2012
+  type: article
+  authors: [Francisco Santos]
+  title: A counterexample to the Hirsch Conjecture
+  journal: Annals of Mathematics
+  volume: 176
+  number: 1
+  pages: 383-412
+  year: 2012
+  doi: 10.4007/annals.2012.176.1.7
+  arxiv: "1006.2814"
+  open: true
+  volumes: [C17]
+  note: The paper that builds a 43-dimensional polytope with 86 facets whose diameter is larger than 43, and so disproves the Hirsch conjecture on the diameter of polytopes.
+  checked: 2026-12-27
+- key: cohen2019
+  type: inproceedings
+  authors: [Michael B. Cohen, Yin Tat Lee, Zhao Song]
+  title: Solving linear programs in the current matrix multiplication time
+  booktitle: Proceedings of the 51st Annual ACM SIGACT Symposium on Theory of Computing
+  pages: 938-942
+  year: 2019
+  doi: 10.1145/3313276.3316303
+  arxiv: "1810.07896"
+  open: true
+  volumes: [C17]
+  note: The paper that solves linear programs in the time of matrix multiplication with a stochastic central path method and fast updates of the inverse of the system matrix.
+  checked: 2026-12-27
+- key: allamigeon2018
+  type: article
+  authors: [Xavier Allamigeon, Pascal Benchimol, Stéphane Gaubert, Michael Joswig]
+  title: Log-Barrier Interior Point Methods Are Not Strongly Polynomial
+  journal: SIAM Journal on Applied Algebra and Geometry
+  volume: 2
+  number: 1
+  pages: 140-178
+  year: 2018
+  doi: 10.1137/17M1142132
+  arxiv: "1708.01544"
+  open: true
+  volumes: [C17]
+  note: The paper that uses tropical geometry to build linear programs on which every log-barrier path-following method needs exponentially many iterations in the dimension.
+  checked: 2026-12-27
+# C18 Continuum Mechanics and Fields
+- key: gurtin2010
+  type: book
+  authors: [Morton E. Gurtin, Eliot Fried, Lallit Anand]
+  title: The Mechanics and Thermodynamics of Continua
+  publisher: Cambridge University Press
+  year: 2010
+  doi: 10.1017/CBO9780511762956
+  open: false
+  volumes: [C18]
+  note: A graduate text that derives kinematics, balance laws, frame indifference and the second law in one frame, and applies them to fluids, elastic solids and plasticity.
+  checked: 2026-12-27
+- key: ciarlet2021
+  type: book
+  authors: [Philippe G. Ciarlet]
+  title: "Mathematical Elasticity: Three-Dimensional Elasticity"
+  publisher: Society for Industrial and Applied Mathematics
+  year: 2021
+  doi: 10.1137/1.9781611976786
+  open: false
+  volumes: [C18]
+  note: A mathematical text on three-dimensional elasticity, with Cauchy's stress theorem, constitutive laws, Korn's inequality, linear elasticity and existence for nonlinear hyperelasticity.
+  checked: 2026-12-27
+- key: chorinmarsden1993
+  type: book
+  authors: [Alexandre J. Chorin, Jerrold E. Marsden]
+  title: A Mathematical Introduction to Fluid Mechanics
+  publisher: Springer
+  series: Texts in Applied Mathematics
+  edition: 3
+  year: 1993
+  doi: 10.1007/978-1-4612-0883-9
+  open: false
+  volumes: [C18]
+  note: A short text that derives the Euler and Navier-Stokes equations, treats vorticity, Kelvin's theorem and boundary layers, and ends with gas dynamics and shocks.
+  checked: 2026-12-27
+- key: jackson1999
+  type: book
+  authors: [John David Jackson]
+  title: Classical Electrodynamics
+  publisher: Wiley
+  edition: 3
+  year: 1999
+  isbn: 978-0-471-30932-1
+  open: false
+  volumes: [C18]
+  note: A graduate physics text on Maxwell's equations, with boundary value problems, waveguides, radiation, diffraction and special relativity.
+  checked: 2026-12-27
+- key: isett2018
+  type: article
+  authors: [Philip Isett]
+  title: A proof of Onsager's conjecture
+  journal: Annals of Mathematics
+  volume: 188
+  number: 3
+  pages: 871-963
+  year: 2018
+  doi: 10.4007/annals.2018.188.3.4
+  arxiv: "1608.08301"
+  open: true
+  volumes: [C18]
+  note: The paper that builds, by convex integration, Hölder continuous weak solutions of the three-dimensional Euler equations with compact support in time that do not conserve energy.
+  checked: 2026-12-27
+- key: buckmaster2019
+  type: article
+  authors: [Tristan Buckmaster, Camillo De Lellis, László Székelyhidi, Vlad Vicol]
+  title: Onsager's Conjecture for Admissible Weak Solutions
+  journal: Communications on Pure and Applied Mathematics
+  volume: 72
+  number: 2
+  pages: 229-274
+  year: 2019
+  doi: 10.1002/cpa.21781
+  arxiv: "1701.08678"
+  open: true
+  volumes: [C18]
+  note: The paper that builds Hölder continuous weak solutions of the Euler equations whose energy strictly decreases, so that the dissipative case of Onsager's conjecture holds.
+  checked: 2026-12-27
+# C19 Statistical Mechanics
+- key: ruelle1999
+  type: book
+  authors: [David Ruelle]
+  title: "Statistical Mechanics: Rigorous Results"
+  publisher: World Scientific and Imperial College Press
+  year: 1999
+  doi: 10.1142/4090
+  open: false
+  volumes: [C19]
+  note: A monograph on the thermodynamic limit, ensembles, Gibbs states and the C*-algebra approach to quantum lattice systems.
+  checked: 2026-12-27
+- key: duminilcopin2019
+  type: chapter
+  authors: [Hugo Duminil-Copin]
+  title: Lectures on the Ising and Potts Models on the Hypercubic Lattice
+  booktitle: Random Graphs, Phase Transitions, and the Gaussian Free Field
+  series: Springer Proceedings in Mathematics & Statistics
+  pages: 35-161
+  year: 2019
+  doi: 10.1007/978-3-030-32011-9_2
+  arxiv: "1707.00520"
+  open: true
+  volumes: [C19]
+  note: Free lecture notes from the PIMS summer school 2017 on the Ising and Potts models, with proofs of the main theorems on their phase transitions and 61 exercises.
+  checked: 2026-12-27
+- key: beffaraduminilcopin2012
+  type: article
+  authors: [Vincent Beffara, Hugo Duminil-Copin]
+  title: The self-dual point of the two-dimensional random-cluster model is critical for q ≥ 1
+  journal: Probability Theory and Related Fields
+  volume: 153
+  number: 3-4
+  pages: 511-542
+  year: 2012
+  doi: 10.1007/s00440-011-0353-8
+  arxiv: "1006.5073"
+  open: true
+  volumes: [C19]
+  note: The paper that proves the critical point of the random-cluster model on ℤ^2 is the self-dual point for every q ≥ 1, which gives the critical temperature of the Potts models.
+  checked: 2026-12-27
+- key: duminilcopin2017
+  type: article
+  authors: [Hugo Duminil-Copin, Vladas Sidoravicius, Vincent Tassion]
+  title: Continuity of the Phase Transition for Planar Random-Cluster and Potts Models with 1 ≤ q ≤ 4
+  journal: Communications in Mathematical Physics
+  volume: 349
+  number: 1
+  pages: 47-107
+  year: 2017
+  doi: 10.1007/s00220-016-2759-8
+  arxiv: "1505.04159"
+  open: true
+  volumes: [C19]
+  note: The paper that proves the phase transition of the planar random-cluster model is continuous for q between 1 and 4, with crossing estimates at criticality.
+  checked: 2026-12-27
+- key: smirnov2010
+  type: article
+  authors: [Stanislav Smirnov]
+  title: "Conformal invariance in random cluster models. I. Holomorphic fermions in the Ising model"
+  journal: Annals of Mathematics
+  volume: 172
+  number: 2
+  year: 2010
+  doi: 10.4007/annals.2010.172.1435
+  arxiv: "0708.0039"
+  open: true
+  volumes: [C19]
+  note: The paper that proves conformal invariance of the critical planar Ising model through a discrete holomorphic observable, the fermionic observable.
+  checked: 2026-12-27
+# Extra works for C21 to C31 (checked 2026-12-27)
+- key: maschler2013
+  type: book
+  authors: [Michael Maschler, Eilon Solan, Shmuel Zamir]
+  title: Game Theory
+  publisher: Cambridge University Press
+  year: 2013
+  doi: 10.1017/CBO9780511794216
+  open: false
+  volumes: [C21]
+  note: A complete graduate text that covers strategic and extensive games, mixed strategies, correlated equilibria, the core, the Shapley value, bargaining and stable matching, with full proofs and many exercises.
+  checked: 2026-12-27
+- key: osbornerubinstein1994
+  type: book
+  authors: [Martin J. Osborne, Ariel Rubinstein]
+  title: A Course in Game Theory
+  publisher: MIT Press
+  year: 1994
+  isbn: 0-262-15041-7
+  url: https://www.economics.utoronto.ca/osborne/cgt/
+  open: true
+  volumes: [C21]
+  note: A rigorous short course on strategic, extensive and coalitional games, with Nash equilibrium, subgame perfection, repeated games and the core; the authors give the full text and a solution manual free.
+  checked: 2026-12-27
+- key: mascolell1995
+  type: book
+  authors: [Andreu Mas-Colell, Michael D. Whinston, Jerry R. Green]
+  title: Microeconomic Theory
+  publisher: Oxford University Press
+  year: 1995
+  isbn: 0-19-507340-1
+  open: false
+  volumes: [C21]
+  note: A graduate text on microeconomics, whose general equilibrium part proves the existence of a competitive equilibrium by fixed point theorems, the milestone of the volume.
+  checked: 2026-12-27
+- key: azizmackenzie2016
+  type: inproceedings
+  authors: [Haris Aziz, Simon Mackenzie]
+  title: A Discrete and Bounded Envy-Free Cake Cutting Protocol for Any Number of Agents
+  booktitle: 2016 IEEE 57th Annual Symposium on Foundations of Computer Science (FOCS)
+  pages: 416-427
+  year: 2016
+  doi: 10.1109/FOCS.2016.52
+  arxiv: "1604.03655"
+  open: true
+  volumes: [C21]
+  note: Gives the first protocol that finds an envy-free division of a cake among any number of agents with a bounded number of queries.
+  checked: 2026-12-27
+- key: follmerschied2016
+  type: book
+  authors: [Hans Föllmer, Alexander Schied]
+  title: "Stochastic Finance: An Introduction in Discrete Time"
+  publisher: De Gruyter
+  series: De Gruyter Textbook
+  edition: 4
+  year: 2016
+  doi: 10.1515/9783110463453
+  open: false
+  volumes: [C22]
+  note: A discrete-time text that proves the fundamental theorem of asset pricing, then treats utility, risk measures, American claims, superhedging and efficient hedging with full proofs.
+  checked: 2026-12-27
+- key: shreve2004
+  type: book
+  authors: [Steven E. Shreve]
+  title: "Stochastic Calculus for Finance II: Continuous-Time Models"
+  publisher: Springer
+  series: Springer Finance
+  year: 2004
+  doi: 10.1007/978-1-4757-4296-1
+  open: false
+  volumes: [C22]
+  note: A course text that builds Brownian motion, the Ito integral and Girsanov's theorem, then uses them for Black-Scholes pricing, risk-neutral measures, American options, jumps and term-structure models.
+  checked: 2026-12-27
+- key: delbaenschachermayer2006
+  type: book
+  authors: [Freddy Delbaen, Walter Schachermayer]
+  title: The Mathematics of Arbitrage
+  publisher: Springer
+  series: Springer Finance
+  year: 2006
+  doi: 10.1007/978-3-540-31299-4
+  open: false
+  volumes: [C22]
+  note: A guided tour of arbitrage theory followed by the original papers, including the proof that no free lunch with vanishing risk is equivalent to an equivalent sigma-martingale measure, the milestone of the volume.
+  checked: 2026-12-27
+- key: gatheral2018
+  type: article
+  authors: [Jim Gatheral, Thibault Jaisson, Mathieu Rosenbaum]
+  title: Volatility is rough
+  journal: Quantitative Finance
+  volume: 18
+  number: 6
+  pages: 933-949
+  year: 2018
+  doi: 10.1080/14697688.2017.1393551
+  arxiv: "1410.3394"
+  open: true
+  volumes: [C22]
+  note: Shows from market data that log-volatility behaves like a fractional Brownian motion with Hurst index near 0.1, and starts the rough volatility models that the volume discusses.
+  checked: 2026-12-27
+- key: murray2002
+  type: book
+  authors: [J. D. Murray]
+  title: "Mathematical Biology I: An Introduction"
+  publisher: Springer
+  series: Interdisciplinary Applied Mathematics 17
+  edition: 3
+  year: 2002
+  doi: 10.1007/b98868
+  open: false
+  volumes: [C23]
+  note: The first volume, with population dynamics, reaction kinetics, oscillators, epidemic models and travelling waves for the Fisher-KPP equation.
+  checked: 2026-12-27
+- key: murray2003
+  type: book
+  authors: [J. D. Murray]
+  title: "Mathematical Biology II: Spatial Models and Biomedical Applications"
+  publisher: Springer
+  series: Interdisciplinary Applied Mathematics 18
+  edition: 3
+  year: 2003
+  doi: 10.1007/b98869
+  open: false
+  volumes: [C23]
+  note: The second volume, on spatial models such as Turing patterns, chemotaxis, animal coat markings, spread of epidemics and wound healing.
+  checked: 2026-12-27
+- key: keenersneyd2009
+  type: book
+  authors: [James Keener, James Sneyd]
+  title: "Mathematical Physiology I: Cellular Physiology"
+  publisher: Springer
+  series: Interdisciplinary Applied Mathematics 8/I
+  edition: 2
+  year: 2009
+  doi: 10.1007/978-0-387-75847-3
+  open: false
+  volumes: [C23]
+  note: The first volume of a text on physiology models, with membrane transport, excitable cells and the Hodgkin-Huxley equations, calcium dynamics and cellular signalling.
+  checked: 2026-12-27
+- key: keenersneyd2009b
+  type: book
+  authors: [James Keener, James Sneyd]
+  title: "Mathematical Physiology II: Systems Physiology"
+  publisher: Springer
+  series: Interdisciplinary Applied Mathematics 8/II
+  edition: 2
+  year: 2009
+  doi: 10.1007/978-0-387-79388-7
+  open: false
+  volumes: [C23]
+  note: The second volume of a text on physiology models, with the heart, blood and circulation, respiration, muscle, hormones, the kidney and the retina.
+  checked: 2026-12-27
+- key: diekmann2013
+  type: book
+  authors: [Odo Diekmann, Hans Heesterbeek, Tom Britton]
+  title: Mathematical Tools for Understanding Infectious Disease Dynamics
+  publisher: Princeton University Press
+  series: Princeton Series in Theoretical and Computational Biology
+  year: 2013
+  doi: 10.1515/9781400845620
+  open: false
+  volumes: [C23]
+  note: A text on epidemic models that defines the basic reproduction number through the next-generation operator and treats stochastic and deterministic SIR models, heterogeneity and inference from data, with exercises and solutions.
+  checked: 2026-12-27
+- key: perthame2015
+  type: book
+  authors: [Benoît Perthame]
+  title: "Parabolic Equations in Biology: Growth, Reaction, Movement and Diffusion"
+  publisher: Springer
+  series: Lecture Notes on Mathematical Modelling in the Life Sciences
+  year: 2015
+  doi: 10.1007/978-3-319-19500-1
+  open: false
+  volumes: [C23]
+  note: A short course on reaction-diffusion equations from biology, with travelling waves, Turing instability, the Keller-Segel system and its blow-up, and entropy methods.
+  checked: 2026-12-27
+- key: sontag1998
+  type: book
+  authors: [Eduardo D. Sontag]
+  title: "Mathematical Control Theory: Deterministic Finite Dimensional Systems"
+  publisher: Springer
+  series: Texts in Applied Mathematics 6
+  edition: 2
+  year: 1998
+  doi: 10.1007/978-1-4612-0577-7
+  url: https://www.sontaglab.org/FTPDIR/sontag_mathematical_control_theory_springer98.pdf
+  open: true
+  volumes: [C24]
+  note: A rigorous text on controllability, observability, feedback stabilization, linear quadratic control and time-optimal control, for linear and nonlinear systems; the author offers the full text free.
+  checked: 2026-12-27
+- key: zhou1996
+  type: book
+  authors: [Kemin Zhou, John C. Doyle, Keith Glover]
+  title: Robust and Optimal Control
+  publisher: Prentice Hall
+  year: 1996
+  isbn: 0-13-456567-3
+  open: false
+  volumes: [C24]
+  note: A book on control of uncertain linear systems, with H2 and H-infinity control, Riccati equations, model reduction, the small gain theorem and structured singular values.
+  checked: 2026-12-27
+- key: coron2007
+  type: book
+  authors: [Jean-Michel Coron]
+  title: Control and Nonlinearity
+  publisher: American Mathematical Society
+  series: Mathematical Surveys and Monographs 136
+  year: 2007
+  doi: 10.1090/surv/136
+  open: false
+  volumes: [C24]
+  note: A monograph on the controllability and stabilization of nonlinear systems in finite and infinite dimension, including the return method for nonlinear PDEs where the linearization is not controllable.
+  checked: 2026-12-27
+- key: liberzon2012
+  type: book
+  authors: [Daniel Liberzon]
+  title: "Calculus of Variations and Optimal Control Theory: A Concise Introduction"
+  publisher: Princeton University Press
+  year: 2012
+  doi: 10.1515/9781400842643
+  url: https://liberzon.csl.illinois.edu/publications.html
+  open: true
+  volumes: [C24]
+  note: A first graduate course that goes from the calculus of variations to a full proof of the Pontryagin maximum principle, then dynamic programming and linear quadratic control; the author gives a free preliminary copy.
+  checked: 2026-12-27
+- key: arnold2018
+  type: book
+  authors: [Douglas N. Arnold]
+  title: Finite Element Exterior Calculus
+  publisher: Society for Industrial and Applied Mathematics
+  series: CBMS-NSF Regional Conference Series in Applied Mathematics 93
+  year: 2018
+  doi: 10.1137/1.9781611975543
+  open: false
+  volumes: [C25]
+  note: The textbook of the theory, from Hilbert complexes and their discretization to finite element differential forms and the stable discretization of the Hodge Laplacian.
+  checked: 2026-12-27
+- key: arnold2010
+  type: article
+  authors: [Douglas Arnold, Richard Falk, Ragnar Winther]
+  title: "Finite element exterior calculus: from Hodge theory to numerical stability"
+  journal: Bulletin of the American Mathematical Society
+  volume: 47
+  number: 2
+  pages: 281-354
+  year: 2010
+  doi: 10.1090/S0273-0979-10-01278-4
+  arxiv: "0906.4325"
+  open: true
+  volumes: [C25]
+  note: Sets the theory in the language of Hilbert complexes and proves the stability and convergence theorem for subcomplexes with bounded cochain projections, the milestone of the volume.
+  checked: 2026-12-27
+- key: martinssontropp2020
+  type: article
+  authors: [Per-Gunnar Martinsson, Joel A. Tropp]
+  title: "Randomized numerical linear algebra: Foundations and algorithms"
+  journal: Acta Numerica
+  volume: 29
+  pages: 403-572
+  year: 2020
+  doi: 10.1017/S0962492920000021
+  arxiv: "2002.01387"
+  open: true
+  volumes: [C26]
+  note: A survey of the field that covers random embeddings, the randomized range finder and SVD, trace estimation, Nystrom approximation, sketched least squares and Krylov methods, with proofs and error bounds.
+  checked: 2026-12-27
+- key: woodruff2014
+  type: article
+  authors: [David P. Woodruff]
+  title: Sketching as a Tool for Numerical Linear Algebra
+  journal: Foundations and Trends in Theoretical Computer Science
+  volume: 10
+  number: 1-2
+  pages: 1-157
+  year: 2014
+  doi: 10.1561/0400000060
+  arxiv: "1411.4357"
+  open: true
+  volumes: [C26]
+  note: A monograph on subspace embeddings and their use for least squares, low-rank approximation and regression in input-sparsity time, with lower bounds.
+  checked: 2026-12-27
+- key: clarksonwoodruff2013
+  type: inproceedings
+  authors: [Kenneth L. Clarkson, David P. Woodruff]
+  title: Low rank approximation and regression in input sparsity time
+  booktitle: Proceedings of the 45th Annual ACM Symposium on Theory of Computing (STOC 2013)
+  pages: 81-90
+  year: 2013
+  doi: 10.1145/2488608.2488620
+  arxiv: "1207.6365"
+  open: true
+  volumes: [C26]
+  note: Proves that the sparse CountSketch matrix is a subspace embedding, which solves regression and low-rank approximation in time proportional to the number of nonzero entries.
+  checked: 2026-12-27
+- key: nelsonnguyen2013
+  type: inproceedings
+  authors: [Jelani Nelson, Huy L. Nguyen]
+  title: "OSNAP: Faster Numerical Linear Algebra Algorithms via Sparser Subspace Embeddings"
+  booktitle: 2013 IEEE 54th Annual Symposium on Foundations of Computer Science (FOCS)
+  pages: 117-126
+  year: 2013
+  doi: 10.1109/FOCS.2013.21
+  arxiv: "1211.1002"
+  open: true
+  volumes: [C26]
+  note: Introduces the OSNAP family of sparse subspace embeddings and proves near-optimal bounds on their dimension and sparsity.
+  checked: 2026-12-27
+- key: avron2010
+  type: article
+  authors: [Haim Avron, Petar Maymounkov, Sivan Toledo]
+  title: "Blendenpik: Supercharging LAPACK's Least-Squares Solver"
+  journal: SIAM Journal on Scientific Computing
+  volume: 32
+  number: 3
+  pages: 1217-1236
+  year: 2010
+  doi: 10.1137/090767911
+  open: false
+  volumes: [C26]
+  note: Builds a preconditioner for dense least squares from a randomized sketch and shows that the solver runs faster than LAPACK on large problems.
+  checked: 2026-12-27
+- key: sullivan2015
+  type: book
+  authors: [T. J. Sullivan]
+  title: Introduction to Uncertainty Quantification
+  publisher: Springer
+  series: Texts in Applied Mathematics
+  year: 2015
+  doi: 10.1007/978-3-319-23395-6
+  open: false
+  volumes: [C27]
+  note: A graduate text that covers Bayesian inverse problems, filtering, orthogonal polynomials and polynomial chaos, sensitivity analysis, Monte Carlo and quadrature, and distributional uncertainty.
+  checked: 2026-12-27
+- key: stuart2010
+  type: article
+  authors: [A. M. Stuart]
+  title: "Inverse problems: A Bayesian perspective"
+  journal: Acta Numerica
+  volume: 19
+  pages: 451-559
+  year: 2010
+  doi: 10.1017/S0962492910000061
+  open: false
+  volumes: [C27]
+  note: Sets Bayesian inverse problems in function space and proves that the posterior is well posed and Lipschitz in the data in the Hellinger metric, the milestone of the volume.
+  checked: 2026-12-27
+- key: smith2014
+  type: book
+  authors: [Ralph C. Smith]
+  title: "Uncertainty Quantification: Theory, Implementation, and Applications"
+  publisher: Society for Industrial and Applied Mathematics
+  series: Computational Science and Engineering 12
+  year: 2014
+  doi: 10.1137/1.9781611973228
+  open: false
+  volumes: [C27]
+  note: An applied text on parameter estimation, sensitivity analysis, surrogate models and uncertainty propagation, with worked examples from physical and biological models.
+  checked: 2026-12-27
+- key: lord2014
+  type: book
+  authors: [Gabriel J. Lord, Catherine E. Powell, Tony Shardlow]
+  title: An Introduction to Computational Stochastic PDEs
+  publisher: Cambridge University Press
+  year: 2014
+  doi: 10.1017/CBO9781139017329
+  open: false
+  volumes: [C27]
+  note: A text on random fields, elliptic PDEs with random coefficients, stochastic Galerkin and Monte Carlo finite element methods, and the numerical solution of stochastic evolution equations, with MATLAB code.
+  checked: 2026-12-27
+- key: kovachki2023
+  type: article
+  authors: [Nikola Kovachki, Zongyi Li, Burigede Liu, Kamyar Azizzadenesheli, Kaushik Bhattacharya, Andrew Stuart, Anima Anandkumar]
+  title: "Neural Operator: Learning Maps Between Function Spaces With Applications to PDEs"
+  journal: Journal of Machine Learning Research
+  volume: 24
+  number: 89
+  pages: 1-97
+  year: 2023
+  url: https://jmlr.org/papers/v24/21-1524.html
+  arxiv: "2108.08481"
+  open: true
+  volumes: [C28]
+  note: Defines neural operators, including the Fourier neural operator, and proves that they approximate continuous nonlinear operators between function spaces, the milestone of the volume.
+  checked: 2026-12-27
+- key: kovachki2024
+  type: preprint
+  authors: [Nikola B. Kovachki, Samuel Lanthaler, Andrew M. Stuart]
+  title: "Operator Learning: Algorithms and Analysis"
+  year: 2024
+  arxiv: "2402.15715"
+  open: true
+  volumes: [C28]
+  note: A review of operator learning with a focus on neural operators, which sums up what is known about their approximation theory for maps between Banach spaces of functions.
+  checked: 2026-12-27
+- key: beck2023
+  type: article
+  authors: [Christian Beck, Martin Hutzenthaler, Arnulf Jentzen, Benno Kuckuck]
+  title: An overview on deep learning-based approximation methods for partial differential equations
+  journal: Discrete and Continuous Dynamical Systems - B
+  volume: 28
+  number: 6
+  pages: 3697-3746
+  year: 2023
+  doi: 10.3934/dcdsb.2022238
+  arxiv: "2012.12348"
+  open: true
+  volumes: [C28]
+  note: An introduction to deep learning and related Monte Carlo methods for high-dimensional PDEs, which revisits selected approximation results, sketches their proofs and surveys the literature.
+  checked: 2026-12-27
+- key: raissi2019
+  type: article
+  authors: [M. Raissi, P. Perdikaris, G. E. Karniadakis]
+  title: "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations"
+  journal: Journal of Computational Physics
+  volume: 378
+  pages: 686-707
+  year: 2019
+  doi: 10.1016/j.jcp.2018.10.045
+  open: false
+  volumes: [C28]
+  note: Introduces physics-informed neural networks, which put the PDE residual into the loss and solve forward and inverse problems from sparse data.
+  checked: 2026-12-27
+- key: lu2021
+  type: article
+  authors: [Lu Lu, Pengzhan Jin, Guofei Pang, Zhongqiang Zhang, George Em Karniadakis]
+  title: Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators
+  journal: Nature Machine Intelligence
+  volume: 3
+  number: 3
+  pages: 218-229
+  year: 2021
+  doi: 10.1038/s42256-021-00302-5
+  open: false
+  volumes: [C28]
+  note: Introduces the DeepONet, a branch and trunk network built on the Chen-Chen universal approximation theorem for operators, and tests it on ODE and PDE solution operators.
+  checked: 2026-12-27
+- key: berner2022
+  type: incollection
+  authors: [Julius Berner, Philipp Grohs, Gitta Kutyniok, Philipp Petersen]
+  title: The Modern Mathematics of Deep Learning
+  booktitle: Mathematical Aspects of Deep Learning
+  publisher: Cambridge University Press
+  pages: 1-111
+  year: 2022
+  doi: 10.1017/9781009025096.002
+  arxiv: "2105.04026"
+  open: true
+  volumes: [C29]
+  note: A survey of the theory of deep learning that covers generalization, optimization, the role of depth, approximation rates and the curse of dimensionality, with proofs of the main theorems.
+  checked: 2026-12-27
+- key: bartlett2021
+  type: article
+  authors: [Peter L. Bartlett, Andrea Montanari, Alexander Rakhlin]
+  title: "Deep learning: a statistical viewpoint"
+  journal: Acta Numerica
+  volume: 30
+  pages: 87-201
+  year: 2021
+  doi: 10.1017/S0962492921000027
+  arxiv: "2103.09177"
+  open: true
+  volumes: [C29]
+  note: A survey of why overparametrized networks fit noisy data and still generalize, with benign overfitting, implicit regularization, the linear regime of wide networks and double descent.
+  checked: 2026-12-27
+- key: roberts2022
+  type: book
+  authors: [Daniel A. Roberts, Sho Yaida, Boris Hanin]
+  title: "The Principles of Deep Learning Theory: An Effective Theory Approach to Understanding Neural Networks"
+  publisher: Cambridge University Press
+  year: 2022
+  doi: 10.1017/9781009023405
+  arxiv: "2106.10165"
+  open: true
+  volumes: [C29]
+  note: A book that computes the statistics of wide deep networks at initialization and during training by a perturbative expansion in width over depth, including the neural tangent kernel and its corrections.
+  checked: 2026-12-27
+- key: telgarsky2021
+  type: notes
+  authors: [Matus Telgarsky]
+  title: Deep learning theory lecture notes
+  year: 2021
+  url: https://mjt.cs.illinois.edu/dlt/
+  open: true
+  volumes: [C29]
+  note: Course notes with proofs on approximation by networks, depth separation, the neural tangent kernel, margins and implicit bias of gradient descent, and generalization bounds.
+  checked: 2026-12-27
+- key: edelsbrunnerharer2010
+  type: book
+  authors: [Herbert Edelsbrunner, John Harer]
+  title: "Computational Topology: An Introduction"
+  publisher: American Mathematical Society
+  year: 2010
+  doi: 10.1090/mbk/069
+  open: false
+  volumes: [C30]
+  note: A course text on complexes, homology, Morse functions and persistent homology, with the persistence algorithm and the stability of persistence diagrams.
+  checked: 2026-12-27
+- key: oudot2015
+  type: book
+  authors: [Steve Oudot]
+  title: "Persistence Theory: From Quiver Representations to Data Analysis"
+  publisher: American Mathematical Society
+  series: Mathematical Surveys and Monographs 209
+  year: 2015
+  doi: 10.1090/surv/209
+  open: false
+  volumes: [C30]
+  note: A monograph that derives barcodes from quiver representations, proves the isometry theorem, and treats zigzag persistence and the use of persistence for data analysis.
+  checked: 2026-12-27
+- key: chazal2016
+  type: book
+  authors: [Frédéric Chazal, Vin de Silva, Marc Glisse, Steve Oudot]
+  title: The Structure and Stability of Persistence Modules
+  publisher: Springer
+  series: SpringerBriefs in Mathematics
+  year: 2016
+  doi: 10.1007/978-3-319-42545-0
+  arxiv: "1207.3674"
+  open: true
+  volumes: [C30]
+  note: A short book on persistence modules over the real line, with measures on rectangles, decomposition into intervals and a full proof that interleaving distance equals bottleneck distance, the milestone of the volume.
+  checked: 2026-12-27
+- key: deywang2022
+  type: book
+  authors: [Tamal Krishna Dey, Yusu Wang]
+  title: Computational Topology for Data Analysis
+  publisher: Cambridge University Press
+  year: 2022
+  doi: 10.1017/9781009099950
+  url: https://www.cs.purdue.edu/homes/tamaldey/book/CTDAbook/CTDAbook.html
+  open: true
+  volumes: [C30]
+  note: A text on persistent homology and its algorithms, with zigzag and multiparameter persistence, Reeb graphs, Mapper, discrete Morse theory and graph data; the authors give a free pre-publication copy.
+  checked: 2026-12-27
+- key: cohensteiner2007
+  type: article
+  authors: [David Cohen-Steiner, Herbert Edelsbrunner, John Harer]
+  title: Stability of Persistence Diagrams
+  journal: Discrete & Computational Geometry
+  volume: 37
+  number: 1
+  pages: 103-120
+  year: 2007
+  doi: 10.1007/s00454-006-1276-5
+  open: false
+  volumes: [C30]
+  note: Proves that the persistence diagrams of two tame functions differ in bottleneck distance by at most the sup-norm distance of the functions.
+  checked: 2026-12-27
+- key: lan2020
+  type: book
+  authors: [Guanghui Lan]
+  title: First-order and Stochastic Optimization Methods for Machine Learning
+  publisher: Springer
+  series: Springer Series in the Data Sciences
+  year: 2020
+  doi: 10.1007/978-3-030-39568-1
+  open: false
+  volumes: [C31]
+  note: A text on deterministic and stochastic first-order methods, with accelerated gradient, mirror descent, finite-sum and variance-reduced methods, nonconvex problems and lower complexity bounds.
+  checked: 2026-12-27
+- key: daspremont2021
+  type: article
+  authors: [Alexandre d'Aspremont, Damien Scieur, Adrien Taylor]
+  title: Acceleration Methods
+  journal: Foundations and Trends in Optimization
+  volume: 5
+  number: 1-2
+  pages: 1-245
+  year: 2021
+  doi: 10.1561/2400000036
+  arxiv: "2101.09545"
+  open: true
+  volumes: [C31]
+  note: A monograph on acceleration, from Chebyshev methods and Nesterov's method to the optimized gradient method, restarts and proximal variants, with proofs built from performance estimation.
+  checked: 2026-12-27
+- key: droriteboulle2014
+  type: article
+  authors: [Yoel Drori, Marc Teboulle]
+  title: "Performance of first-order methods for smooth convex minimization: a novel approach"
+  journal: Mathematical Programming
+  volume: 145
+  number: 1-2
+  pages: 451-482
+  year: 2014
+  doi: 10.1007/s10107-013-0653-0
+  arxiv: "1206.3209"
+  open: true
+  volumes: [C31]
+  note: Introduces performance estimation, which writes the worst case of a first-order method as an optimization problem and bounds it by a semidefinite program.
+  checked: 2026-12-27
+- key: kimfessler2016
+  type: article
+  authors: [Donghwan Kim, Jeffrey A. Fessler]
+  title: Optimized first-order methods for smooth convex minimization
+  journal: Mathematical Programming
+  volume: 159
+  number: 1-2
+  pages: 81-107
+  year: 2016
+  doi: 10.1007/s10107-015-0949-3
+  arxiv: "1406.5468"
+  open: true
+  volumes: [C31]
+  note: Derives the optimized gradient method from performance estimation, whose worst-case bound is half that of Nesterov's method and meets the exact lower bound in the milestone of the volume.
+  checked: 2026-12-27
+- key: taylor2017
+  type: article
+  authors: [Adrien B. Taylor, Julien M. Hendrickx, François Glineur]
+  title: Smooth strongly convex interpolation and exact worst-case performance of first-order methods
+  journal: Mathematical Programming
+  volume: 161
+  number: 1-2
+  pages: 307-345
+  year: 2017
+  doi: 10.1007/s10107-016-1009-3
+  arxiv: "1502.05666"
+  open: true
+  volumes: [C31]
+  note: Gives interpolation conditions for smooth strongly convex functions, which make performance estimation exact and compute tight worst-case bounds of first-order methods.
+  checked: 2026-12-27
+- key: bolte2014
+  type: article
+  authors: [Jérôme Bolte, Shoham Sabach, Marc Teboulle]
+  title: Proximal alternating linearized minimization for nonconvex and nonsmooth problems
+  journal: Mathematical Programming
+  volume: 146
+  number: 1-2
+  pages: 459-494
+  year: 2014
+  doi: 10.1007/s10107-013-0701-9
+  open: false
+  volumes: [C31]
+  note: Introduces the PALM method and proves that its iterates converge to a critical point for functions with the Kurdyka-Lojasiewicz property.
+  checked: 2026-12-27
+- key: meyer2009
+  type: book
+  authors: [Kenneth R. Meyer, Glen R. Hall, Dan Offin]
+  title: Introduction to Hamiltonian Dynamical Systems and the N-Body Problem
+  publisher: Springer
+  series: Applied Mathematical Sciences
+  edition: 2
+  year: 2009
+  doi: 10.1007/978-0-387-09724-4
+  open: false
+  volumes: [C20, C43]
+  note: A graduate text on Hamiltonian systems and the n-body problem, with the integrals, central configurations, the restricted three-body problem, normal forms and stability of orbits.
+  checked: 2026-12-27
+- key: binneytremaine2008
+  type: book
+  authors: [James Binney, Scott Tremaine]
+  title: Galactic Dynamics
+  publisher: Princeton University Press
+  edition: 2
+  year: 2008
+  doi: 10.1515/9781400828722
+  open: false
+  volumes: [C20]
+  note: A text on the dynamics of galaxies, from potential theory and orbits to equilibria of collisionless systems and the Vlasov-Poisson stability problems of the galaxy chapter.
+  checked: 2026-12-27
+- key: vallis2017
+  type: book
+  authors: [Geoffrey K. Vallis]
+  title: Atmospheric and Oceanic Fluid Dynamics
+  publisher: Cambridge University Press
+  edition: 2
+  year: 2017
+  doi: 10.1017/9781107588417
+  open: false
+  volumes: [C20, C44]
+  note: A graduate text on rotating stratified flow, with geostrophic balance, Rossby waves, the shallow water and primitive equations, and the large-scale circulation of the atmosphere and ocean.
+  checked: 2026-12-27
+- key: akirichards2002
+  type: book
+  authors: [Keiiti Aki, Paul G. Richards]
+  title: Quantitative Seismology
+  publisher: University Science Books
+  edition: 2
+  year: 2002
+  isbn: 978-1-891389-63-4
+  open: false
+  volumes: [C20]
+  note: A text on seismic waves in the Earth, with elastic wave theory, ray methods, and the inversion of travel times that leads to the Herglotz-Wiechert theorem.
+  checked: 2026-12-27
+- key: blekherman2012
+  type: book
+  authors: [Grigoriy Blekherman, Pablo A. Parrilo, Rekha R. Thomas]
+  title: Semidefinite Optimization and Convex Algebraic Geometry
+  publisher: Society for Industrial and Applied Mathematics
+  series: MOS-SIAM Series on Optimization
+  year: 2012
+  doi: 10.1137/1.9781611972290
+  open: false
+  volumes: [C32]
+  note: An edited collection of chapters on semidefinite programming, sums of squares, moment relaxations, spectrahedra and their projections, written as a connected course.
+  checked: 2026-12-27
+- key: lasserre2009
+  type: book
+  authors: [Jean Bernard Lasserre]
+  title: Moments, Positive Polynomials and Their Applications
+  publisher: Imperial College Press
+  series: Series on Optimization and Its Applications
+  year: 2009
+  doi: 10.1142/p665
+  open: false
+  volumes: [C32]
+  note: The author of the Lasserre hierarchy sets out moment problems, Putinar's Positivstellensatz and the convergence of the semidefinite relaxations for polynomial optimization.
+  checked: 2026-12-27
+- key: marshall2008
+  type: book
+  authors: [Murray Marshall]
+  title: Positive Polynomials and Sums of Squares
+  publisher: American Mathematical Society
+  series: Mathematical Surveys and Monographs
+  year: 2008
+  doi: 10.1090/surv/146
+  open: false
+  volumes: [C32]
+  note: A monograph on the real algebra behind the volume, with preorderings, quadratic modules, the Positivstellensätze of Schmüdgen and Putinar, and the moment problem.
+  checked: 2026-12-27
+- key: baraksteurer2016
+  type: notes
+  authors: [Boaz Barak, David Steurer]
+  title: Proofs, Beliefs, and Algorithms through the Lens of Sum-of-Squares
+  year: 2016
+  url: https://www.sumofsquares.org/public/index.html
+  open: true
+  volumes: [C32]
+  note: Free lecture notes with videos on the sum-of-squares method in algorithms, with Max Cut, unique games, planted clique lower bounds, pseudo-distributions and tensor problems.
+  checked: 2026-12-27
+- key: conforti2014
+  type: book
+  authors: [Michele Conforti, Gérard Cornuéjols, Giacomo Zambelli]
+  title: Integer Programming
+  publisher: Springer
+  series: Graduate Texts in Mathematics
+  year: 2014
+  doi: 10.1007/978-3-319-11008-0
+  open: false
+  volumes: [C33]
+  note: A graduate text on integer programming, with polyhedral theory, cutting planes, perfect formulations, extended formulations, lattices and Lenstra's algorithm in fixed dimension.
+  checked: 2026-12-27
+- key: junger2010
+  type: book
+  authors: [Michael Jünger, Thomas M. Liebling, Denis Naddef, George L. Nemhauser, William R. Pulleyblank, Gerhard Reinelt, Giovanni Rinaldi, Laurence A. Wolsey]
+  title: 50 Years of Integer Programming 1958-2008
+  publisher: Springer
+  year: 2010
+  doi: 10.1007/978-3-540-68279-0
+  open: false
+  volumes: [C33]
+  note: An edited collection that reprints early integer programming papers with comments by their authors and adds surveys on the state of the field in 2008.
+  checked: 2026-12-27
+- key: lenstra1983
+  type: article
+  authors: [Hendrik W. Lenstra Jr.]
+  title: Integer Programming with a Fixed Number of Variables
+  journal: Mathematics of Operations Research
+  volume: 8
+  number: 4
+  pages: 538-548
+  year: 1983
+  doi: 10.1287/moor.8.4.538
+  open: false
+  volumes: [C33]
+  note: The paper that proves the milestone of the volume, that integer programming in fixed dimension is solvable in polynomial time, by lattice basis reduction and a flatness argument.
+  checked: 2026-12-27
+- key: reisrothvoss2023
+  type: inproceedings
+  authors: [Victor Reis, Thomas Rothvoss]
+  title: The Subspace Flatness Conjecture and Faster Integer Programming
+  booktitle: 2023 IEEE 64th Annual Symposium on Foundations of Computer Science (FOCS)
+  pages: 974-988
+  year: 2023
+  doi: 10.1109/focs57990.2023.00060
+  arxiv: "2303.14605"
+  open: true
+  volumes: [C33]
+  note: Proves the subspace flatness conjecture up to a constant in the exponent, by the reverse Minkowski theorem, and gives the (log n)^{O(n)} algorithm for integer programming named in the milestone.
+  checked: 2026-12-27
+- key: nisan2007
+  type: book
+  authors: [Noam Nisan, Tim Roughgarden, Éva Tardos, Vijay V. Vazirani]
+  title: Algorithmic Game Theory
+  publisher: Cambridge University Press
+  year: 2007
+  doi: 10.1017/CBO9780511800481
+  open: false
+  volumes: [C34]
+  note: An edited collection of survey chapters on equilibrium computation, algorithmic mechanism design, auctions, the price of anarchy and markets, written by the founders of the field.
+  checked: 2026-12-27
+- key: krishna2010
+  type: book
+  authors: [Vijay Krishna]
+  title: Auction Theory
+  publisher: Academic Press
+  edition: 2
+  year: 2010
+  doi: 10.1016/C2009-0-22474-3
+  isbn: 978-0-12-374507-1
+  open: false
+  volumes: [C34]
+  note: A graduate text on auctions, with revenue equivalence, Myerson's optimal auction, interdependent values, multi-unit auctions and the efficiency of the English auction.
+  checked: 2026-12-27
+- key: roughgarden2016
+  type: book
+  authors: [Tim Roughgarden]
+  title: Twenty Lectures on Algorithmic Game Theory
+  publisher: Cambridge University Press
+  year: 2016
+  doi: 10.1017/CBO9781316779309
+  open: false
+  volumes: [C34]
+  note: Short lectures on mechanism design, Myerson's lemma, revenue-maximizing auctions, spectrum auctions, the price of anarchy and smoothness, at the level of a first course.
+  checked: 2026-12-27
+- key: hartline2025
+  type: notes
+  authors: [Jason D. Hartline]
+  title: Mechanism Design and Approximation
+  year: 2025
+  url: https://jasonhartline.com/MDnA/
+  open: true
+  volumes: [C34]
+  note: A free book draft from a Northwestern graduate course that sets out Bayesian optimal mechanism design and the theory of approximately optimal mechanisms, such as posted prices and prior-independent auctions.
+  checked: 2026-12-27
+- key: henrylabordere2017
+  type: book
+  authors: [Pierre Henry-Labordère]
+  title: "Model-Free Hedging: A Martingale Optimal Transport Viewpoint"
+  publisher: Chapman and Hall/CRC
+  year: 2017
+  doi: 10.1201/9781315161747
+  open: false
+  volumes: [C35]
+  note: A monograph on model-free pricing and hedging of options by martingale optimal transport, with the superhedging duality of the milestone of the volume.
+  checked: 2026-12-27
+- key: bayer2023
+  type: book
+  authors: [Christian Bayer, Peter K. Friz, Masaaki Fukasawa, Jim Gatheral, Antoine Jacquier, Mathieu Rosenbaum]
+  title: Rough Volatility
+  publisher: Society for Industrial and Applied Mathematics
+  year: 2023
+  doi: 10.1137/1.9781611977783
+  open: false
+  volumes: [C35]
+  note: An edited collection of the papers that founded rough volatility, with the rough Heston model, pricing under rough volatility, asymptotics and the statistical evidence, each with a new introduction.
+  checked: 2026-12-27
+- key: etheridge2011
+  type: book
+  authors: [Alison Etheridge]
+  title: Some Mathematical Models from Population Genetics
+  publisher: Springer
+  series: Lecture Notes in Mathematics
+  year: 2011
+  doi: 10.1007/978-3-642-16632-7
+  open: false
+  volumes: [C36]
+  note: Saint-Flour lecture notes on Wright-Fisher diffusions, Kingman's coalescent, selection, and spatial models such as the spatial Lambda-Fleming-Viot process.
+  checked: 2026-12-27
+- key: durrett2008
+  type: book
+  authors: [Richard Durrett]
+  title: Probability Models for DNA Sequence Evolution
+  publisher: Springer
+  series: Probability and its Applications
+  edition: 2
+  year: 2008
+  doi: 10.1007/978-0-387-78168-6
+  open: false
+  volumes: [C36]
+  note: A text on the coalescent and its use with DNA data, with mutation, recombination, population structure, selection and the statistics of sequence samples.
+  checked: 2026-12-27
+- key: berestycki2009
+  type: article
+  authors: [Nathanaël Berestycki]
+  title: Recent progress in coalescent theory
+  journal: Ensaios Matemáticos
+  volume: 16
+  pages: 1-193
+  year: 2009
+  doi: 10.21711/217504322009/em161
+  url: https://ensaios.sbm.org.br/wp-content/uploads/sites/14/2019/04/EM_16.pdf
+  open: true
+  volumes: [C36]
+  note: Free lecture notes on exchangeable partitions, Kingman's coalescent, Lambda-coalescents, the Bolthausen-Sznitman coalescent and their links to population genetics and branching processes.
+  checked: 2026-12-27
+- key: hofbauersigmund1998
+  type: book
+  authors: [Josef Hofbauer, Karl Sigmund]
+  title: Evolutionary Games and Population Dynamics
+  publisher: Cambridge University Press
+  year: 1998
+  doi: 10.1017/CBO9781139173179
+  open: false
+  volumes: [C36]
+  note: A text on replicator dynamics, evolutionarily stable strategies, Lotka-Volterra systems and permanence, from the authors who built much of the theory.
+  checked: 2026-12-27
+- key: suttonbarto2018
+  type: book
+  authors: [Richard S. Sutton, Andrew G. Barto]
+  title: "Reinforcement Learning: An Introduction"
+  publisher: MIT Press
+  edition: 2
+  year: 2018
+  isbn: "9780262039246"
+  open: false
+  volumes: [C37]
+  note: A first text on reinforcement learning, with Markov decision processes, dynamic programming, Monte Carlo and temporal-difference methods, and policy gradients.
+  checked: 2026-12-27
+- key: agarwal2022
+  type: notes
+  authors: [Alekh Agarwal, Nan Jiang, Sham M. Kakade, Wen Sun]
+  title: "Reinforcement Learning: Theory and Algorithms"
+  year: 2022
+  url: https://rltheorybook.github.io/
+  open: true
+  volumes: [C37]
+  note: Free lecture notes on the theory of reinforcement learning, with sample complexity, exploration, linear MDPs, Bellman rank and policy gradient convergence, close to the research chapters of the volume.
+  checked: 2026-12-27
+- key: lattimoreszepesvari2020
+  type: book
+  authors: [Tor Lattimore, Csaba Szepesvári]
+  title: Bandit Algorithms
+  publisher: Cambridge University Press
+  year: 2020
+  doi: 10.1017/9781108571401
+  url: https://tor-lattimore.com/downloads/book/book.pdf
+  open: true
+  volumes: [C37]
+  note: A text on bandit problems, free from the authors, with upper confidence bounds, Thompson sampling, adversarial and linear bandits, and the minimax and instance-dependent lower bounds.
+  checked: 2026-12-27
+- key: bertsekas2017
+  type: book
+  authors: [Dimitri P. Bertsekas]
+  title: Dynamic Programming and Optimal Control, Vol. I
+  publisher: Athena Scientific
+  edition: 4
+  year: 2017
+  isbn: 978-1-886529-43-4
+  open: false
+  volumes: [C37]
+  note: A text on finite-horizon dynamic programming, deterministic and stochastic control, and approximate dynamic programming, which gives the Bellman equations that the volume starts from.
+  checked: 2026-12-27
+- key: watrous2018
+  type: book
+  authors: [John Watrous]
+  title: The Theory of Quantum Information
+  publisher: Cambridge University Press
+  year: 2018
+  doi: 10.1017/9781316848142
+  url: https://cs.uwaterloo.ca/~watrous/TQI/
+  open: true
+  volumes: [C38]
+  note: A rigorous text on quantum states, channels, measurements, entropy and entanglement, with a manuscript free from the author.
+  checked: 2026-12-27
+- key: breuckmanneberhardt2021
+  type: article
+  authors: [Nikolas P. Breuckmann, Jens Niklas Eberhardt]
+  title: Quantum Low-Density Parity-Check Codes
+  journal: PRX Quantum
+  volume: 2
+  number: 4
+  year: 2021
+  doi: 10.1103/PRXQuantum.2.040101
+  arxiv: "2103.06309"
+  open: true
+  volumes: [C38]
+  note: A survey of quantum LDPC codes, from hypergraph and fiber bundle products to the constructions that led to good codes with constant rate and linear distance.
+  checked: 2026-12-27
+- key: lieb2005
+  type: book
+  authors: [Elliott H. Lieb, Robert Seiringer, Jan Philip Solovej, Jakob Yngvason]
+  title: The Mathematics of the Bose Gas and its Condensation
+  publisher: Birkhäuser
+  series: Oberwolfach Seminars
+  year: 2005
+  doi: 10.1007/b137508
+  arxiv: cond-mat/0610117
+  open: true
+  volumes: [C39]
+  note: Lecture notes on the dilute Bose gas, with the ground state energy in two and three dimensions, the Gross-Pitaevskii limit and Bose-Einstein condensation in traps.
+  checked: 2026-12-27
+- key: brattelirobinson1987
+  type: book
+  authors: [Ola Bratteli, Derek W. Robinson]
+  title: Operator Algebras and Quantum Statistical Mechanics 1
+  publisher: Springer
+  year: 1987
+  doi: 10.1007/978-3-662-02520-8
+  open: false
+  volumes: [C39]
+  note: The first volume of a treatise on operator algebras for quantum statistical mechanics, with C*- and von Neumann algebras, states, symmetry groups and the decomposition of states.
+  checked: 2026-12-27
+- key: brattelirobinson1997
+  type: book
+  authors: [Ola Bratteli, Derek W. Robinson]
+  title: Operator Algebras and Quantum Statistical Mechanics 2
+  publisher: Springer
+  year: 1997
+  doi: 10.1007/978-3-662-03444-6
+  open: false
+  volumes: [C39]
+  note: The second volume, on infinite quantum systems, with KMS states, stability and equilibrium, and models such as quantum spin systems and the ideal Bose and Fermi gases.
+  checked: 2026-12-27
+- key: naaijkens2017
+  type: book
+  authors: [Pieter Naaijkens]
+  title: Quantum Spin Systems on Infinite Lattices
+  publisher: Springer
+  series: Lecture Notes in Physics
+  year: 2017
+  doi: 10.1007/978-3-319-51458-1
+  arxiv: "1311.2717"
+  open: true
+  volumes: [C39]
+  note: A short course on infinite quantum spin systems, with quasi-local algebras, KMS and ground states, Lieb-Robinson bounds and the superselection sectors of the toric code; the arXiv notes are an earlier version.
+  checked: 2026-12-27
+- key: christodoulouklainerman1994
+  type: book
+  authors: [Demetrios Christodoulou, Sergiu Klainerman]
+  title: The Global Nonlinear Stability of the Minkowski Space
+  publisher: Princeton University Press
+  series: Princeton Mathematical Series 41
+  year: 1994
+  doi: 10.1515/9781400863174
+  open: false
+  volumes: [C40]
+  note: The proof that Minkowski space is stable as a solution of the vacuum Einstein equations, with the vector field method and the null structure that later black hole stability proofs extend.
+  checked: 2026-12-27
+- key: dafermosrodnianski2013
+  type: incollection
+  authors: [Mihalis Dafermos, Igor Rodnianski]
+  title: Lectures on black holes and linear waves
+  publisher: American Mathematical Society
+  series: Clay Mathematics Proceedings 17
+  pages: 97-205
+  year: 2013
+  arxiv: "0811.0354"
+  open: true
+  volumes: [C40]
+  note: Lecture notes on the wave equation on Schwarzschild and Kerr backgrounds, with the red-shift effect, trapping, Morawetz estimates and decay, the linear core of the black hole stability problem.
+  checked: 2026-12-27
+- key: klainermanszeftel2020
+  type: book
+  authors: [Sergiu Klainerman, Jérémie Szeftel]
+  title: Global Nonlinear Stability of Schwarzschild Spacetime under Polarized Perturbations
+  publisher: Princeton University Press
+  year: 2020
+  doi: 10.23943/princeton/9780691212425.001.0001
+  arxiv: "1711.07597"
+  open: true
+  volumes: [C40]
+  note: The proof of nonlinear stability of Schwarzschild under axially symmetric polarized perturbations, with the general covariant modulation procedure that fixes the frame of the final state.
+  checked: 2026-12-27
+- key: ball2002
+  type: incollection
+  authors: [John M. Ball]
+  title: Some Open Problems in Elasticity
+  booktitle: Geometry, Mechanics, and Dynamics
+  publisher: Springer
+  pages: 3-59
+  year: 2002
+  doi: 10.1007/0-387-21791-6_1
+  open: false
+  volumes: [C41]
+  note: A survey of open problems in nonlinear elasticity, such as the regularity of minimizers, cavitation, the Euler-Lagrange equations and microstructure, many of which are still open.
+  checked: 2026-12-27
+- key: muller1999
+  type: incollection
+  authors: [Stefan Müller]
+  title: Variational models for microstructure and phase transitions
+  booktitle: Calculus of Variations and Geometric Evolution Problems
+  publisher: Springer
+  series: Lecture Notes in Mathematics
+  pages: 85-210
+  year: 1999
+  doi: 10.1007/BFb0092670
+  url: https://www.mis.mpg.de/publications/preprint-repository/lecture_note/1998/issue-2
+  open: true
+  volumes: [C41]
+  note: Lecture notes on quasiconvexity, Young measures, rigidity of gradients and energy scaling for microstructure in martensite, with a free preprint version from the Max Planck Institute.
+  checked: 2026-12-27
+- key: bhattacharya2003
+  type: book
+  authors: [Kaushik Bhattacharya]
+  title: Microstructure of Martensite
+  publisher: Oxford University Press
+  year: 2003
+  doi: 10.1093/oso/9780198509349.001.0001
+  open: false
+  volumes: [C41]
+  note: A text on why martensitic crystals form microstructure and how this gives shape memory, with twinning, the compatibility conditions and the relaxation of the energy.
+  checked: 2026-12-27
+- key: braides2002
+  type: book
+  authors: [Andrea Braides]
+  title: Gamma-Convergence for Beginners
+  publisher: Oxford University Press
+  year: 2002
+  doi: 10.1093/acprof:oso/9780198507840.001.0001
+  open: false
+  volumes: [C41]
+  note: A first text on Gamma-convergence, from one-dimensional examples to homogenization, phase transitions and free-discontinuity problems, the method behind the derivation of plate theories.
+  checked: 2026-12-27
+- key: coltonkress2019
+  type: book
+  authors: [David Colton, Rainer Kress]
+  title: Inverse Acoustic and Electromagnetic Scattering Theory
+  publisher: Springer
+  series: Applied Mathematical Sciences
+  edition: 4
+  year: 2019
+  doi: 10.1007/978-3-030-30351-8
+  open: false
+  volumes: [C42]
+  note: A text on direct and inverse scattering of acoustic and electromagnetic waves, with integral equation methods, uniqueness, and sampling and factorization methods for the inverse problem.
+  checked: 2026-12-27
+- key: monk2003
+  type: book
+  authors: [Peter Monk]
+  title: "Finite Element Methods for Maxwell's Equations"
+  publisher: Oxford University Press
+  year: 2003
+  doi: 10.1093/acprof:oso/9780198508885.001.0001
+  open: false
+  volumes: [C42]
+  note: A text on the analysis of finite element methods for Maxwell's equations, with the function spaces H(curl) and H(div), edge elements, error estimates and scattering problems.
+  checked: 2026-12-27
+- key: joannopoulos2008
+  type: book
+  authors: [John D. Joannopoulos, Steven G. Johnson, Joshua N. Winn, Robert D. Meade]
+  title: "Photonic Crystals: Molding the Flow of Light"
+  publisher: Princeton University Press
+  edition: 2
+  year: 2008
+  doi: 10.1515/9781400828241
+  open: false
+  volumes: [C42]
+  note: An introduction to photonic crystals, with the Maxwell eigenproblem, Bloch modes, band gaps and defect and surface states.
+  checked: 2026-12-27
+- key: arnoldkozlovneishtadt2006
+  type: book
+  authors: [Vladimir I. Arnold, Valery V. Kozlov, Anatoly I. Neishtadt]
+  title: Mathematical Aspects of Classical and Celestial Mechanics
+  publisher: Springer
+  series: Encyclopaedia of Mathematical Sciences
+  edition: 3
+  year: 2006
+  doi: 10.1007/978-3-540-48926-9
+  open: false
+  volumes: [C43]
+  note: A survey of classical and celestial mechanics, with the n-body problem, integrability, perturbation theory, KAM theory, Arnold diffusion and averaging.
+  checked: 2026-12-27
+- key: siegelmoser1971
+  type: book
+  authors: [Carl Ludwig Siegel, Jürgen K. Moser]
+  title: Lectures on Celestial Mechanics
+  publisher: Springer
+  series: Grundlehren der mathematischen Wissenschaften
+  year: 1971
+  doi: 10.1007/978-3-642-87284-6
+  open: false
+  volumes: [C43]
+  note: A text on the three-body problem, with collisions and regularization, periodic solutions, and the stability of motion by small-divisor methods.
+  checked: 2026-12-27
+- key: majda2003
+  type: book
+  authors: [Andrew Majda]
+  title: Introduction to PDEs and Waves for the Atmosphere and Ocean
+  publisher: American Mathematical Society
+  series: Courant Lecture Notes
+  year: 2003
+  doi: 10.1090/cln/009
+  open: false
+  volumes: [C44]
+  note: Lecture notes on the PDEs of geophysical flow, with quasi-geostrophic dynamics, Rossby and gravity waves, and equatorial waves in the atmosphere and ocean.
+  checked: 2026-12-27
+- key: pedlosky1987
+  type: book
+  authors: [Joseph Pedlosky]
+  title: Geophysical Fluid Dynamics
+  publisher: Springer
+  edition: 2
+  year: 1987
+  doi: 10.1007/978-1-4612-4650-3
+  open: false
+  volumes: [C44]
+  note: A text on rotating fluids, with geostrophic and quasi-geostrophic flow, Rossby waves, Ekman layers, the wind-driven ocean circulation and baroclinic instability.
+  checked: 2026-12-27
+- key: lannes2013
+  type: book
+  authors: [David Lannes]
+  title: The Water Waves Problem
+  publisher: American Mathematical Society
+  series: Mathematical Surveys and Monographs
+  year: 2013
+  doi: 10.1090/surv/188
+  open: false
+  volumes: [C44]
+  note: A monograph on the water waves equations, with the Dirichlet-Neumann operator, local well-posedness, and the rigorous justification of shallow water and other asymptotic models.
+  checked: 2026-12-27

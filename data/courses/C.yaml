@@ -1,0 +1,213 @@
+- id: mit-18-330-2012
+  title: Introduction to Numerical Analysis
+  number: "18.330"
+  institution: MIT OpenCourseWare
+  instructors: [Laurent Demanet]
+  term: Spring 2012
+  url: https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/
+  materials: [notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [C1]
+  chapters: [C1/02-nonlinear-equations, C1/03-interpolation, C1/05-trigonometric-fft, C1/06-quadrature, C1/10-one-step-methods]
+  note: Lecture notes and problem sets on nonlinear equations, interpolation, quadrature, methods for ordinary differential equations, Fourier analysis and spectral methods.
+  checked: 2026-12-27
+- id: mit-18-330-2004
+  title: Introduction to Numerical Analysis
+  number: "18.330"
+  institution: MIT OpenCourseWare
+  instructors: [Alar Toomre]
+  term: Spring 2004
+  url: https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2004/
+  materials: [notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [C1]
+  chapters: [C1/02-nonlinear-equations, C1/03-interpolation, C1/06-quadrature, C1/07-direct-methods, C1/08-iterative-methods, C1/09-eigenvalue-computation, C1/10-one-step-methods]
+  note: Lecture notes and problem sets in five units on root finding, quadrature, initial value problems, direct methods for linear systems, and iterative methods and eigenvalues.
+  checked: 2026-12-27
+- id: mit-18-335j-2019
+  title: Introduction to Numerical Methods
+  number: "18.335J"
+  institution: MIT OpenCourseWare
+  instructors: [Steven G. Johnson]
+  term: Spring 2019
+  url: https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/
+  materials: [notes, problems, solutions, exams]
+  free: true
+  level: graduate
+  volumes: [C3]
+  note: Covers floating point, conditioning, backward stability, QR, SVD, LU and Cholesky, the QR algorithm, Arnoldi, Lanczos, GMRES, conjugate gradients and preconditioning, with problem sets and exams with solutions.
+  checked: 2026-12-27
+- id: mit-6-253-2012
+  title: Convex Analysis and Optimization
+  number: "6.253"
+  institution: MIT OpenCourseWare
+  instructors: [Dimitri Bertsekas]
+  term: Spring 2012
+  url: https://ocw.mit.edu/courses/6-253-convex-analysis-and-optimization-spring-2012/
+  materials: [notes, problems, solutions, exams]
+  free: true
+  level: graduate
+  volumes: [C4]
+  chapters: [C4/01-convex-sets, C4/02-convex-functions, C4/03-optimality-kkt, C4/04-lagrange-duality, C4/06-gradient-descent, C4/07-acceleration, C4/09-interior-point, C4/10-proximal-methods]
+  note: Lecture notes on convex sets and functions, conjugacy, duality and optimality conditions, then subgradient, proximal, incremental and interior point methods, with problem sets and exams with solutions.
+  checked: 2026-12-27
+- id: stanford-ee364a
+  title: Convex Optimization I
+  number: EE364A
+  institution: Stanford Engineering Everywhere
+  instructors: [Stephen Boyd]
+  url: https://see.stanford.edu/Course/EE364A
+  materials: [video, notes, problems, solutions, exams, book]
+  free: true
+  level: graduate
+  volumes: [C4]
+  chapters: [C4/01-convex-sets, C4/02-convex-functions, C4/03-optimality-kkt, C4/04-lagrange-duality, C4/05-linear-programming, C4/08-newton-quasi-newton, C4/09-interior-point]
+  note: Nineteen recorded lectures with slides on convex sets, convex functions, convex problems, duality, unconstrained minimization and interior point methods, with homework and exams with solutions and a link to the free textbook.
+  checked: 2026-12-27
+- id: mit-15-093j-2009
+  title: Optimization Methods
+  number: "15.093J"
+  institution: MIT OpenCourseWare
+  instructors: [Dimitris Bertsimas]
+  term: Fall 2009
+  url: https://ocw.mit.edu/courses/15-093j-optimization-methods-fall-2009/
+  materials: [notes, problems, exams]
+  free: true
+  level: graduate
+  volumes: [C4]
+  chapters: [C4/03-optimality-kkt, C4/04-lagrange-duality, C4/05-linear-programming, C4/06-gradient-descent, C4/08-newton-quasi-newton, C4/09-interior-point]
+  note: Lecture notes on the simplex method, linear duality, network flows, optimality conditions, gradient and Newton methods, conjugate gradients and interior point methods, with problem sets and exams.
+  checked: 2026-12-27
+- id: stanford-cs229-see
+  title: Machine Learning
+  number: CS229
+  institution: Stanford Engineering Everywhere
+  instructors: [Andrew Ng]
+  url: https://see.stanford.edu/Course/CS229
+  materials: [video, notes, problems, solutions]
+  free: true
+  level: graduate
+  volumes: [C5]
+  chapters: [C5/02-linear-models, C5/03-pca, C5/05-classification, C5/06-model-selection, C5/07-k-means, C5/08-mixture-models, C5/11-kernel-methods]
+  note: Twenty recorded lectures and notes on linear regression, logistic regression, support vector machines, model selection, k-means, Gaussian mixtures and EM, and principal components, with problem sets and solutions.
+  checked: 2026-12-27
+- id: mit-6-003-2011
+  title: Signals and Systems
+  number: "6.003"
+  institution: MIT OpenCourseWare
+  instructors: [Dennis Freeman]
+  term: Fall 2011
+  url: https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/
+  materials: [video, notes, problems, solutions, exams]
+  free: true
+  level: undergraduate
+  volumes: [C6]
+  chapters: [C6/01-lti-systems, C6/02-sampling, C6/04-filters, C6/05-z-transform]
+  note: Video lectures and notes on discrete and continuous time systems, convolution, frequency response, the Z and Laplace transforms, Fourier series and transforms and sampling, with problem sets and exams with solutions.
+  checked: 2026-12-27
+- id: mit-6-341-2005
+  title: Discrete-Time Signal Processing
+  number: "6.341"
+  institution: MIT OpenCourseWare
+  instructors: [Alan V. Oppenheim]
+  term: Fall 2005
+  url: https://ocw.mit.edu/courses/6-341-discrete-time-signal-processing-fall-2005/
+  materials: [notes, problems, solutions, exams]
+  free: true
+  level: graduate
+  volumes: [C6]
+  chapters: [C6/02-sampling, C6/03-discrete-fourier-transform, C6/04-filters, C6/06-time-frequency]
+  note: Lecture notes on sampling rate conversion, IIR and FIR filter design, multirate systems, the DFT and FFT algorithms, spectral analysis and short-time Fourier analysis, with problem sets and exams with solutions.
+  checked: 2026-12-27
+- id: mit-8-09-2014
+  title: Classical Mechanics III
+  number: "8.09"
+  institution: MIT OpenCourseWare
+  instructors: [Iain Stewart]
+  term: Fall 2014
+  url: https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014/
+  materials: [notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [C8]
+  chapters: [C8/02-lagrangian-mechanics, C8/03-variational-principles, C8/04-small-oscillations, C8/05-symmetry-noether, C8/06-rigid-bodies, C8/07-hamiltonian-mechanics, C8/08-canonical-transformations, C8/09-hamilton-jacobi, C8/10-liouville-arnold, C8/11-perturbation-kam]
+  note: Lecture notes and problem sets on Lagrangian and Hamiltonian mechanics, rigid bodies, normal modes, canonical transformations, the Hamilton-Jacobi equation, action-angle variables and perturbation theory, then fluids and chaos.
+  checked: 2026-12-27
+- id: cambridge-tong-classical-dynamics
+  title: Classical Dynamics
+  institution: University of Cambridge
+  instructors: [David Tong]
+  term: Michaelmas 2004 and 2005
+  url: https://www.damtp.cam.ac.uk/user/tong/dynamics.html
+  materials: [notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [C8]
+  note: Part II lecture notes and four problem sheets on the Lagrangian formulation, Noether's theorem, small oscillations, rigid bodies and tops, Hamilton's equations, Liouville's theorem, canonical transformations, action-angle variables and Hamilton-Jacobi theory.
+  checked: 2026-12-27
+- id: mit-18-433-2003
+  title: Combinatorial Optimization
+  number: "18.433"
+  institution: MIT OpenCourseWare
+  instructors: [Santosh Vempala]
+  term: Fall 2003
+  url: https://ocw.mit.edu/courses/18-433-combinatorial-optimization-fall-2003/
+  materials: [notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [C7]
+  note: Lecture notes and problem sets on matching algorithms, polyhedral combinatorics, matching polytopes, flows and cuts, linear programming, the ellipsoid method, NP-completeness and approximation algorithms.
+  checked: 2026-12-27
+- id: mit-goemans-18-453-2017
+  title: Combinatorial Optimization
+  number: "18.453"
+  institution: Massachusetts Institute of Technology
+  instructors: [Michel Goemans]
+  term: Spring 2017
+  url: https://math.mit.edu/~goemans/18453S17/18453.html
+  materials: [notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [C7]
+  note: Lecture notes on bipartite and general matching, linear programming and polyhedral combinatorics, maximum flows and minimum cuts, matroids, matroid intersection and the ellipsoid method, with five problem sets.
+  checked: 2026-12-27
+- id: harvard-cs127-barak
+  title: An Intensive Introduction to Cryptography
+  number: CS 127
+  institution: Harvard University
+  instructors: [Boaz Barak]
+  url: https://intensecrypto.org/
+  materials: [notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [C9]
+  note: The lecture notes of Harvard CS 127, with exercises, on computational security, pseudorandomness, hash functions, public key encryption, RSA and discrete logs, signatures, zero knowledge and lattice based cryptography.
+  checked: 2026-12-27
+- id: mit-6-875-2005
+  title: Cryptography and Cryptanalysis
+  number: "6.875"
+  institution: MIT OpenCourseWare
+  instructors: [Silvio Micali]
+  term: Spring 2005
+  url: https://ocw.mit.edu/courses/6-875-cryptography-and-cryptanalysis-spring-2005/
+  materials: [problems]
+  free: true
+  level: graduate
+  volumes: [C9]
+  chapters: [C9/01-security-definitions, C9/02-pseudorandomness, C9/05-rsa-encryption, C9/08-digital-signatures, C9/09-zero-knowledge]
+  note: Six problem sets and a handout on the equivalence of GM security and semantic security, for a course on public key encryption, digital signatures, pseudorandom generation and basic protocols.
+  checked: 2026-12-27
+- id: bochum-paar-cryptography
+  title: Introduction to Cryptography
+  institution: Ruhr University Bochum
+  instructors: [Christof Paar]
+  url: https://www.cryptography-textbook.com/online-course/
+  materials: [video, notes]
+  free: true
+  level: undergraduate
+  volumes: [C9]
+  chapters: [C9/03-symmetric-encryption, C9/04-hash-functions, C9/05-rsa-encryption, C9/06-discrete-logarithms, C9/07-elliptic-curves, C9/08-digital-signatures]
+  note: Twenty-five recorded lectures with free slides on block ciphers, AES, RSA, discrete logarithm schemes, elliptic curve cryptography, digital signatures, hash functions and MACs, at an applied level.
+  checked: 2026-12-27

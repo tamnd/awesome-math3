@@ -16,9 +16,26 @@ Game theory is the mathematics of decisions that depend on the decisions of othe
 
 **Milestone.** The Arrow-Debreu theorem: an exchange economy with continuous, convex and monotone preferences has a competitive equilibrium, proved by Kakutani's fixed point theorem.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [A Course in Game Theory](https://www.economics.utoronto.ca/osborne/cgt/) - Martin J. Osborne and Ariel Rubinstein, 1994, book (free), MIT Press. A rigorous short course on strategic, extensive and coalitional games, with Nash equilibrium, subgame perfection, repeated games and the core; the authors give the full text and a solution manual free.
+- [Game Theory](https://doi.org/10.1017/CBO9780511794216) - Michael Maschler, Eilon Solan and others, 2013, book, Cambridge University Press. A complete graduate text that covers strategic and extensive games, mixed strategies, correlated equilibria, the core, the Shapley value, bargaining and stable matching, with full proofs and many exercises.
+- **Microeconomic Theory** - Andreu Mas-Colell, Michael D. Whinston and others, 1995, book, Oxford University Press. A graduate text on microeconomics, whose general equilibrium part proves the existence of a competitive equilibrium by fixed point theorems, the milestone of the volume.
+
 ## Chapters in the plan
 
 1 Games in strategic form; 2 Zero-sum games and the minimax theorem; 3 Nash equilibrium by fixed points: Brouwer, Kakutani and Sperner; 4 Computing equilibria: Lemke-Howson and PPAD; 5 Extensive games and backward induction; 6 Bayesian games; 7 Repeated games and the folk theorem; 8 Correlated equilibrium and no-regret learning; 9 Cooperative games, the Shapley value and bargaining; 10 Social choice and Arrow's theorem; 11 Evolutionary games and the replicator equation; 12 General equilibrium and the Arrow-Debreu theorem.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [A Course in Game Theory](https://www.economics.utoronto.ca/osborne/cgt/) - Martin J. Osborne and Ariel Rubinstein, 1994, book (free), MIT Press. A rigorous short course on strategic, extensive and coalitional games, with Nash equilibrium, subgame perfection, repeated games and the core; the authors give the full text and a solution manual free.
+- **Microeconomic Theory** - Andreu Mas-Colell, Michael D. Whinston and others, 1995, book, Oxford University Press. A graduate text on microeconomics, whose general equilibrium part proves the existence of a competitive equilibrium by fixed point theorems, the milestone of the volume.
+- [Game Theory](https://doi.org/10.1017/CBO9780511794216) - Michael Maschler, Eilon Solan and others, 2013, book, Cambridge University Press. A complete graduate text that covers strategic and extensive games, mixed strategies, correlated equilibria, the core, the Shapley value, bargaining and stable matching, with full proofs and many exercises.
+- [A Discrete and Bounded Envy-Free Cake Cutting Protocol for Any Number of Agents](https://doi.org/10.1109/FOCS.2016.52) - Haris Aziz and Simon Mackenzie, 2016, paper (free), 2016 IEEE 57th Annual Symposium on Foundations of Computer Science (FOCS). Gives the first protocol that finds an envy-free division of a cake among any number of agents with a bounded number of queries.
 
 ## Sources in the plan
 

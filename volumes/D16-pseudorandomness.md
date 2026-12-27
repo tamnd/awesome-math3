@@ -20,9 +20,24 @@ Expander graphs, randomness extractors, list-decodable codes and pseudorandom ge
 
 1 What randomness buys in computation; 2 Limited independence and small-bias spaces; 3 Expander graphs: spectral, vertex and edge expansion; 4 Random walks on expanders and error reduction; 5 Explicit expanders: Margulis graphs and the zig-zag product; 6 List-decodable codes as pseudorandom objects; 7 Randomness extractors; 8 Extractors from codes: Trevisan's construction; 9 Pseudorandom generators and the hybrid argument; 10 Hardness versus randomness: the Nisan-Wigderson generator; 11 Pseudorandom generators for space-bounded computation; 12 Undirected connectivity in logarithmic space.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Pseudorandomness](https://people.seas.harvard.edu/~salil/pseudorandomness/) - Salil P. Vadhan, 2012, article (free), Foundations and Trends in Theoretical Computer Science. [doi](https://doi.org/10.1561/0400000010). The main text of the volume, which treats expanders, extractors, list-decodable codes and pseudorandom generators as one subject, with exercises.
+- [Locally testable codes with constant rate, distance, and locality](https://doi.org/10.1145/3519935.3520024) - Irit Dinur, Shai Evra and others, 2022, paper (free), Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing (STOC 2022). Builds the first locally testable codes with constant rate, distance and locality, from a two-dimensional left-right Cayley complex.
+- [Explicit, almost optimal, epsilon-balanced codes](https://doi.org/10.1145/3055399.3055408) - Amnon Ta-Shma, 2017, paper, Proceedings of the 49th Annual ACM SIGACT Symposium on Theory of Computing (STOC 2017). Builds explicit small-bias codes with rate close to the optimal bound, by walks on expander graphs with a wide replacement product.
+- [Explicit two-source extractors and resilient functions](https://doi.org/10.4007/annals.2019.189.3.1) - Eshan Chattopadhyay and David Zuckerman, 2019, article, Annals of Mathematics. Builds explicit extractors for two independent sources of polylogarithmic min-entropy from resilient functions, and from them explicit Ramsey graphs.
+
 ## Sources in the plan
 
 Vadhan, Pseudorandomness (2012); Hoory, Linial and Wigderson, Expander graphs and their applications (Bull. Amer. Math. Soc., 2006).
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [Locally testable codes with constant rate, distance, and locality](https://doi.org/10.1145/3519935.3520024) - Irit Dinur, Shai Evra and others, 2022, paper (free), Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing (STOC 2022). Builds the first locally testable codes with constant rate, distance and locality, from a two-dimensional left-right Cayley complex.
 
 ### Recent research in the plan
 

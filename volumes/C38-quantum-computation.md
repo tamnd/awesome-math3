@@ -14,13 +14,32 @@ A quantum computer can factor integers and simulate physics faster than any know
 
 **Milestone.** The existence of good quantum LDPC codes, with constant rate and linear distance (Panteleev and Kalachev 2022; Leverrier and Zémor 2022).
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [The Theory of Quantum Information](https://cs.uwaterloo.ca/~watrous/TQI/) - John Watrous, 2018, book (free), Cambridge University Press. [doi](https://doi.org/10.1017/9781316848142). A rigorous text on quantum states, channels, measurements, entropy and entanglement, with a manuscript free from the author.
+
 ## Chapters in the plan
 
 1 Qubits, gates and circuits; 2 Density operators, channels and measurement; 3 Entanglement, Bell's theorem and Tsirelson's bound; 4 The quantum Fourier transform, phase estimation and Shor's algorithm; 5 Grover's algorithm and its optimality; 6 Hamiltonian simulation and the quantum singular value transform; 7 BQP, QMA and the local Hamiltonian problem; 8 The Knill-Laflamme conditions and stabilizer codes; 9 CSS codes, the toric code and surface codes; 10 The threshold theorem; 11 Quantum LDPC codes from chain complexes; 12 Good quantum LDPC codes.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [The Theory of Quantum Information](https://cs.uwaterloo.ca/~watrous/TQI/) - John Watrous, 2018, book (free), Cambridge University Press. [doi](https://doi.org/10.1017/9781316848142). A rigorous text on quantum states, channels, measurements, entropy and entanglement, with a manuscript free from the author.
+- [Quantum Low-Density Parity-Check Codes](https://doi.org/10.1103/PRXQuantum.2.040101) - Nikolas P. Breuckmann and Jens Niklas Eberhardt, 2021, article (free), PRX Quantum. A survey of quantum LDPC codes, from hypergraph and fiber bundle products to the constructions that led to good codes with constant rate and linear distance.
+
 ## Sources in the plan
 
 Nielsen and Chuang, *Quantum Computation and Quantum Information* (10th anniversary edition, 2010); Watrous, *The Theory of Quantum Information* (2018); Breuckmann and Eberhardt, "Quantum low-density parity-check codes" (*PRX Quantum*, 2021).
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [Quantum Low-Density Parity-Check Codes](https://doi.org/10.1103/PRXQuantum.2.040101) - Nikolas P. Breuckmann and Jens Niklas Eberhardt, 2021, article (free), PRX Quantum. A survey of quantum LDPC codes, from hypergraph and fiber bundle products to the constructions that led to good codes with constant rate and linear distance.
 
 ### Recent research in the plan
 

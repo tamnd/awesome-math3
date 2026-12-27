@@ -4,6 +4,14 @@ All important changes to this list and its tools are in this file. The format fo
 
 ## [Unreleased]
 
+### Added
+
+- Curated data for shelves D and C: 30 courses (14 for D, 16 for C), 62 people (31 for each shelf) and 221 more works for the planned volumes of D and C. Eighteen works and two courses that other shelves already have now list the D and C volumes too.
+
+### Changed
+
+- The notes of the works use plain descriptions in place of praise words such as "the standard text" and "the reference".
+
 ## [0.2.2] - 2026-12-27
 
 This patch release adds the curated data of eight shelves in milestone M3.

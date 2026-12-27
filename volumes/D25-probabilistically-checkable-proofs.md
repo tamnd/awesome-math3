@@ -18,9 +18,35 @@ A proof can be written so that a verifier who reads three random bits of it catc
 
 1 Proofs, verifiers and constraint satisfaction; 2 Linearity testing and the Hadamard PCP; 3 Low-degree testing and the Reed-Muller PCP; 4 Composition of proofs; 5 Gap amplification; 6 Locally testable codes with constant rate, distance and locality; 7 Parallel repetition; 8 The long code and Håstad's 3-bit PCP; 9 Label cover and hardness of approximation; 10 The Unique Games Conjecture; 11 Semidefinite programs and Raghavendra's theorem; 12 The 2-to-2 games theorem.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Locally testable codes with constant rate, distance, and locality](https://doi.org/10.1145/3519935.3520024) - Irit Dinur, Shai Evra and others, 2022, paper (free), Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing (STOC 2022). Builds the first locally testable codes with constant rate, distance and locality, from a two-dimensional left-right Cayley complex.
+- [The PCP theorem by gap amplification](https://doi.org/10.1145/1236457.1236459) - Irit Dinur, 2007, article, Journal of the ACM. A combinatorial proof of the PCP theorem that amplifies the gap of a constraint graph step by step with expander graphs and composition.
+- [On the Unique Games Conjecture (Invited Survey)](https://doi.org/10.1109/CCC.2010.19) - Subhash Khot, 2010, paper, 2010 IEEE 25th Annual Conference on Computational Complexity. A survey of the Unique Games Conjecture, its consequences for the hardness of approximation and the attempts to prove or refute it.
+- [Subexponential Algorithms for Unique Games and Related Problems](https://doi.org/10.1145/2775105) - Sanjeev Arora, Boaz Barak and others, 2015, article, Journal of the ACM. Gives an algorithm for Unique Games and related problems such as small set expansion that runs in subexponential time.
+- [Pseudorandom sets in Grassmann graph have near-perfect expansion](https://doi.org/10.4007/annals.2023.198.1.1) - Subhash Khot, Dor Minzer and others, 2023, article, Annals of Mathematics. Proves that sets in the Grassmann graph with no local structure expand almost fully, which completes the proof of the 2-to-2 games theorem.
+- [MIP*=RE](https://arxiv.org/abs/2001.04383) - Zhengfeng Ji, Anand Natarajan and others, 2020, preprint (free). Proves that multiprover interactive proofs with entangled provers can verify every recursively enumerable language, which gives a negative answer to Tsirelson's problem.
+
 ## Sources in the plan
 
 Arora and Barak, Computational Complexity (2009), chapters 11, 18 and 22; Dinur, The PCP theorem by gap amplification (J. ACM, 2007); Khot, On the Unique Games Conjecture (Proc. CCC, 2010).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Irit Dinur** - Volumes: [D16](../volumes/D16-pseudorandomness.md), [D25](../volumes/D25-probabilistically-checkable-proofs.md). Cited works: 2.
+- **Subhash Khot** - Volumes: [D9](../volumes/D9-boolean-functions.md), [D25](../volumes/D25-probabilistically-checkable-proofs.md). Cited works: 2.
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [Pseudorandom sets in Grassmann graph have near-perfect expansion](https://doi.org/10.4007/annals.2023.198.1.1) - Subhash Khot, Dor Minzer and others, 2023, article, Annals of Mathematics. Proves that sets in the Grassmann graph with no local structure expand almost fully, which completes the proof of the 2-to-2 games theorem.
+- [Locally testable codes with constant rate, distance, and locality](https://doi.org/10.1145/3519935.3520024) - Irit Dinur, Shai Evra and others, 2022, paper (free), Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing (STOC 2022). Builds the first locally testable codes with constant rate, distance and locality, from a two-dimensional left-right Cayley complex.
+- [MIP*=RE](https://arxiv.org/abs/2001.04383) - Zhengfeng Ji, Anand Natarajan and others, 2020, preprint (free). Proves that multiprover interactive proofs with entangled provers can verify every recursively enumerable language, which gives a negative answer to Tsirelson's problem.
 
 ### Recent research in the plan
 

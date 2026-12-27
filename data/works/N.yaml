@@ -852,7 +852,7 @@
   year: 2016
   doi: 10.1090/ulect/064
   open: false
-  volumes: [N36]
+  volumes: [N36, D23]
   note: Teaches the polynomial method from the finite field Kakeya problem to polynomial partitioning and the distinct distances problem, with exercises.
   checked: 2026-12-27
 - key: guthkatz2015
@@ -867,7 +867,7 @@
   arxiv: '1011.4105'
   url: https://arxiv.org/abs/1011.4105
   open: true
-  volumes: [N36]
+  volumes: [N36, D23]
   note: Proves that N points in the plane give at least cN/log N distinct distances, with polynomial partitioning and a count of lines in three dimensions.
   checked: 2026-12-27
 - key: duzhang2019
@@ -1027,7 +1027,7 @@
   doi: 10.1017/CBO9780511530074
   open: false
   volumes: [N39]
-  note: The standard reference on Padé approximants, with the Padé table, continued fractions, convergence theorems and applications in physics.
+  note: A book on Padé approximants, with the Padé table, continued fractions, convergence theorems and applications in physics.
   checked: 2026-12-27
 - key: petrushevpopov1988
   type: book
@@ -1207,7 +1207,7 @@
   year: 2018
   doi: 10.1090/surv/236
   open: false
-  volumes: [N43]
+  volumes: [N43, D21]
   note: The structure theory of multiple ergodic averages, with characteristic factors, nilsystems, cubic measures and the relation to Gowers norms in combinatorics.
   checked: 2026-12-27
 - key: tao2012
@@ -1221,7 +1221,7 @@
   isbn: 978-0-8218-8986-2
   url: https://terrytao.wordpress.com/wp-content/uploads/2012/12/gsm-142-tao7-higher-book-05june2012.pdf
   open: true
-  volumes: [N43]
+  volumes: [N43, D21]
   note: An introduction to Gowers uniformity norms, equidistribution on nilmanifolds and the inverse conjecture, with the ergodic theory parallels in each chapter.
   checked: 2026-12-27
 - key: ziegler2007
@@ -1251,7 +1251,7 @@
   arxiv: '1009.3998'
   url: https://arxiv.org/abs/1009.3998
   open: true
-  volumes: [N43]
+  volumes: [N43, D21]
   note: The proof that a bounded function with large Gowers norm correlates with a nilsequence, which completes the count of linear patterns in the primes.
   checked: 2026-12-27
 - key: rordamstormer2002

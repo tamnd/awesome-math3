@@ -14,9 +14,26 @@ A polynomial that is a sum of squares is nonnegative, and this certificate can b
 
 **Milestone.** Putinar's Positivstellensatz and the convergence of the Lasserre hierarchy for polynomial optimization over compact sets.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Semidefinite Optimization and Convex Algebraic Geometry](https://doi.org/10.1137/1.9781611972290) - Grigoriy Blekherman, Pablo A. Parrilo and others, 2012, book, Society for Industrial and Applied Mathematics. An edited collection of chapters on semidefinite programming, sums of squares, moment relaxations, spectrahedra and their projections, written as a connected course.
+- [Moments, Positive Polynomials and Their Applications](https://doi.org/10.1142/p665) - Jean Bernard Lasserre, 2009, book, Imperial College Press. The author of the Lasserre hierarchy sets out moment problems, Putinar's Positivstellensatz and the convergence of the semidefinite relaxations for polynomial optimization.
+- [Positive Polynomials and Sums of Squares](https://doi.org/10.1090/surv/146) - Murray Marshall, 2008, book, American Mathematical Society. A monograph on the real algebra behind the volume, with preorderings, quadratic modules, the Positivstellensätze of Schmüdgen and Putinar, and the moment problem.
+
 ## Chapters in the plan
 
 1 Hilbert's seventeenth problem; 2 Spectrahedra and semidefinite duality; 3 Sums of squares as semidefinite programs; 4 The Positivstellensätze of Schmüdgen and Putinar; 5 Moments and the Lasserre hierarchy; 6 Flat extensions and extraction of optima; 7 How many nonnegative polynomials are sums of squares; 8 Spectrahedral shadows; 9 The theta function, max-cut and the unique games conjecture; 10 Sum-of-squares lower bounds for planted clique; 11 Sums of squares for tensors and for statistics with corrupted data; 12 Linear and semidefinite bounds for codes and sphere packing.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Positive Polynomials and Sums of Squares](https://doi.org/10.1090/surv/146) - Murray Marshall, 2008, book, American Mathematical Society. A monograph on the real algebra behind the volume, with preorderings, quadratic modules, the Positivstellensätze of Schmüdgen and Putinar, and the moment problem.
+- [Moments, Positive Polynomials and Their Applications](https://doi.org/10.1142/p665) - Jean Bernard Lasserre, 2009, book, Imperial College Press. The author of the Lasserre hierarchy sets out moment problems, Putinar's Positivstellensatz and the convergence of the semidefinite relaxations for polynomial optimization.
+- [Semidefinite Optimization and Convex Algebraic Geometry](https://doi.org/10.1137/1.9781611972290) - Grigoriy Blekherman, Pablo A. Parrilo and others, 2012, book, Society for Industrial and Applied Mathematics. An edited collection of chapters on semidefinite programming, sums of squares, moment relaxations, spectrahedra and their projections, written as a connected course.
+- [Proofs, Beliefs, and Algorithms through the Lens of Sum-of-Squares](https://www.sumofsquares.org/public/index.html) - Boaz Barak and David Steurer, 2016, lecture notes (free). Free lecture notes with videos on the sum-of-squares method in algorithms, with Max Cut, unique games, planted clique lower bounds, pseudo-distributions and tensor problems.
 
 ## Sources in the plan
 

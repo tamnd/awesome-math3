@@ -14,9 +14,27 @@ The atmosphere and the ocean are thin layers of fluid on a rotating sphere, and 
 
 **Milestone.** Global regularity of the three-dimensional primitive equations (Cao and Titi 2007).
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Atmospheric and Oceanic Fluid Dynamics](https://doi.org/10.1017/9781107588417) - Geoffrey K. Vallis, 2017, book, Cambridge University Press. A graduate text on rotating stratified flow, with geostrophic balance, Rossby waves, the shallow water and primitive equations, and the large-scale circulation of the atmosphere and ocean.
+- [The Water Waves Problem](https://doi.org/10.1090/surv/188) - David Lannes, 2013, book, American Mathematical Society. A monograph on the water waves equations, with the Dirichlet-Neumann operator, local well-posedness, and the rigorous justification of shallow water and other asymptotic models.
+- [Introduction to PDEs and Waves for the Atmosphere and Ocean](https://doi.org/10.1090/cln/009) - Andrew Majda, 2003, book, American Mathematical Society. Lecture notes on the PDEs of geophysical flow, with quasi-geostrophic dynamics, Rossby and gravity waves, and equatorial waves in the atmosphere and ocean.
+- [Geophysical Fluid Dynamics](https://doi.org/10.1007/978-1-4612-4650-3) - Joseph Pedlosky, 1987, book, Springer. A text on rotating fluids, with geostrophic and quasi-geostrophic flow, Rossby waves, Ekman layers, the wind-driven ocean circulation and baroclinic instability.
+
 ## Chapters in the plan
 
 1 The rotating planet; 2 The Boussinesq equations; 3 Geostrophy and the quasi-geostrophic equations; 4 Rossby waves, equatorial waves and topology; 5 The primitive equations; 6 Fast rotation and the Taylor-Proudman theorem; 7 The surface quasi-geostrophic equation; 8 Water waves; 9 Wind-driven ocean circulation: Stommel and Munk; 10 Convection and the Lorenz system; 11 Data assimilation; 12 Stochastic climate models after Hasselmann.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Geophysical Fluid Dynamics](https://doi.org/10.1007/978-1-4612-4650-3) - Joseph Pedlosky, 1987, book, Springer. A text on rotating fluids, with geostrophic and quasi-geostrophic flow, Rossby waves, Ekman layers, the wind-driven ocean circulation and baroclinic instability.
+- [Introduction to PDEs and Waves for the Atmosphere and Ocean](https://doi.org/10.1090/cln/009) - Andrew Majda, 2003, book, American Mathematical Society. Lecture notes on the PDEs of geophysical flow, with quasi-geostrophic dynamics, Rossby and gravity waves, and equatorial waves in the atmosphere and ocean.
+- [The Water Waves Problem](https://doi.org/10.1090/surv/188) - David Lannes, 2013, book, American Mathematical Society. A monograph on the water waves equations, with the Dirichlet-Neumann operator, local well-posedness, and the rigorous justification of shallow water and other asymptotic models.
+- [Atmospheric and Oceanic Fluid Dynamics](https://doi.org/10.1017/9781107588417) - Geoffrey K. Vallis, 2017, book, Cambridge University Press. A graduate text on rotating stratified flow, with geostrophic balance, Rossby waves, the shallow water and primitive equations, and the large-scale circulation of the atmosphere and ocean.
 
 ## Sources in the plan
 

@@ -627,7 +627,7 @@
   year: 2010
   doi: 10.4007/annals.2010.172.1517
   open: false
-  volumes: [T17]
+  volumes: [T17, C14]
   note: Proves quantum unique ergodicity for holomorphic Hecke eigenforms by two methods that cover each other's failures.
   checked: 2026-12-27
 - key: newtonthorne2021

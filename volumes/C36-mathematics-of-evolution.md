@@ -14,9 +14,26 @@ Evolution is a random process acting on populations, and its mathematics joins M
 
 **Milestone.** The universality of Kingman's coalescent for many population models, and the classification of exchangeable coalescents with multiple mergers (Pitman 1999; Sagitov 1999).
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Some Mathematical Models from Population Genetics](https://doi.org/10.1007/978-3-642-16632-7) - Alison Etheridge, 2011, book, Springer. Saint-Flour lecture notes on Wright-Fisher diffusions, Kingman's coalescent, selection, and spatial models such as the spatial Lambda-Fleming-Viot process.
+- [Probability Models for DNA Sequence Evolution](https://doi.org/10.1007/978-0-387-78168-6) - Richard Durrett, 2008, book, Springer. A text on the coalescent and its use with DNA data, with mutation, recombination, population structure, selection and the statistics of sequence samples.
+- [Evolutionary Games and Population Dynamics](https://doi.org/10.1017/CBO9781139173179) - Josef Hofbauer and Karl Sigmund, 1998, book, Cambridge University Press. A text on replicator dynamics, evolutionarily stable strategies, Lotka-Volterra systems and permanence, from the authors who built much of the theory.
+
 ## Chapters in the plan
 
 1 Darwin and Mendel in mathematical form; 2 The Wright-Fisher and Moran models; 3 Diffusion limits and Kimura's formulas; 4 Kingman's coalescent; 5 Λ-coalescents; 6 Selection and the ancestral selection graph; 7 Evolution in space: stepping stones and the spatial Λ-Fleming-Viot process; 8 Travelling waves and rapidly adapting populations; 9 Replicator equations and adaptive dynamics; 10 Evolution on graphs; 11 Phylogenetics and algebraic statistics; 12 Open problems.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Evolutionary Games and Population Dynamics](https://doi.org/10.1017/CBO9781139173179) - Josef Hofbauer and Karl Sigmund, 1998, book, Cambridge University Press. A text on replicator dynamics, evolutionarily stable strategies, Lotka-Volterra systems and permanence, from the authors who built much of the theory.
+- [Probability Models for DNA Sequence Evolution](https://doi.org/10.1007/978-0-387-78168-6) - Richard Durrett, 2008, book, Springer. A text on the coalescent and its use with DNA data, with mutation, recombination, population structure, selection and the statistics of sequence samples.
+- [Some Mathematical Models from Population Genetics](https://doi.org/10.1007/978-3-642-16632-7) - Alison Etheridge, 2011, book, Springer. Saint-Flour lecture notes on Wright-Fisher diffusions, Kingman's coalescent, selection, and spatial models such as the spatial Lambda-Fleming-Viot process.
+- [Recent progress in coalescent theory](https://ensaios.sbm.org.br/wp-content/uploads/sites/14/2019/04/EM_16.pdf) - Nathanaël Berestycki, 2009, article (free), Ensaios Matemáticos. [doi](https://doi.org/10.21711/217504322009/em161). Free lecture notes on exchangeable partitions, Kingman's coalescent, Lambda-coalescents, the Bolthausen-Sznitman coalescent and their links to population genetics and branching processes.
 
 ## Sources in the plan
 

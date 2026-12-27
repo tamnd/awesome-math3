@@ -22,7 +22,7 @@ The books that most chapters of this volume cite.
 
 - [Cohomologie Etale: Séminaire de Géométrie Algébrique du Bois-Marie SGA 4 1/2](https://publications.ias.edu/sites/default/files/Number32.pdf) - Pierre Deligne, 1977, book (free), Springer Berlin Heidelberg. [doi](https://doi.org/10.1007/BFb0091516). Deligne's seminar volume, in French, that collects the inputs of étale cohomology, the trace formula and the proof of the rationality of zeta functions in a shorter form than SGA 4 and SGA 5.
 - [Etale Cohomology and the Weil Conjecture](https://doi.org/10.1007/978-3-662-02541-3) - Eberhard Freitag and Reinhardt Kiehl, 1988, book, Springer Berlin Heidelberg. Builds l-adic cohomology and the trace formula and gives Deligne's proof of the Riemann hypothesis over finite fields in full, the material of chapters 9 to 11.
-- [Etale Cohomology](https://doi.org/10.1515/9781400883981) - James S. Milne, 1980, book, Princeton University Press. The standard reference for étale morphisms, sites, étale sheaves, base change theorems, Poincaré duality and the Lefschetz trace formula, with full proofs for schemes.
+- [Etale Cohomology](https://doi.org/10.1515/9781400883981) - James S. Milne, 1980, book, Princeton University Press. A book on étale morphisms, sites, étale sheaves, base change theorems, Poincaré duality and the Lefschetz trace formula, with full proofs for schemes.
 
 ## Chapters in the plan
 
@@ -33,7 +33,7 @@ The books that most chapters of this volume cite.
 Works that the handbook does not cite yet, chosen for this volume.
 
 - [Cohomologie Etale: Séminaire de Géométrie Algébrique du Bois-Marie SGA 4 1/2](https://publications.ias.edu/sites/default/files/Number32.pdf) - Pierre Deligne, 1977, book (free), Springer Berlin Heidelberg. [doi](https://doi.org/10.1007/BFb0091516). Deligne's seminar volume, in French, that collects the inputs of étale cohomology, the trace formula and the proof of the rationality of zeta functions in a shorter form than SGA 4 and SGA 5.
-- [Etale Cohomology](https://doi.org/10.1515/9781400883981) - James S. Milne, 1980, book, Princeton University Press. The standard reference for étale morphisms, sites, étale sheaves, base change theorems, Poincaré duality and the Lefschetz trace formula, with full proofs for schemes.
+- [Etale Cohomology](https://doi.org/10.1515/9781400883981) - James S. Milne, 1980, book, Princeton University Press. A book on étale morphisms, sites, étale sheaves, base change theorems, Poincaré duality and the Lefschetz trace formula, with full proofs for schemes.
 - [Etale Cohomology and the Weil Conjecture](https://doi.org/10.1007/978-3-662-02541-3) - Eberhard Freitag and Reinhardt Kiehl, 1988, book, Springer Berlin Heidelberg. Builds l-adic cohomology and the trace formula and gives Deligne's proof of the Riemann hypothesis over finite fields in full, the material of chapters 9 to 11.
 - [Lectures on Etale Cohomology](https://www.jmilne.org/math/CourseNotes/LEC.pdf) - James S. Milne, 2013, lecture notes (free). Free course notes (version 2.21) that teach étale cohomology on varieties with heuristic arguments and end with the proof of the Weil conjectures by Grothendieck and Deligne, a first reading for G19.
 

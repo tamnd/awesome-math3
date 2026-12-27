@@ -131,7 +131,7 @@
   materials: [video, notes, problems, exams]
   free: true
   level: undergraduate
-  volumes: [F5]
+  volumes: [F5, D14]
   chapters: [F5/02-turing-machines, F5/06-halting-problem, F5/07-reductions, F5/08-computably-enumerable, F5/14-time]
   note: Video lectures, slides, problem sets and exams on Turing machines, decidability, the halting problem, reducibility, the recursion theorem, time complexity, P and NP, and space complexity.
   checked: 2026-12-27

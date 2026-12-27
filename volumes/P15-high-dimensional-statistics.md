@@ -43,7 +43,7 @@ Wainwright, High-Dimensional Statistics (2019); Bühlmann and van de Geer, Stati
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Andrea Montanari** - Volumes: [P15](../volumes/P15-high-dimensional-statistics.md). Cited works: 2.
+- **Andrea Montanari** - Volumes: [P15](../volumes/P15-high-dimensional-statistics.md), [C29](../volumes/C29-theory-of-deep-learning.md). Cited works: 3.
 
 ## Recent results
 

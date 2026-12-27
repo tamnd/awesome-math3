@@ -16,13 +16,47 @@ Coin flips make many algorithms simpler and faster: hashing, sketching, testing 
 
 **Milestone.** The fully polynomial randomized approximation scheme for the permanent of a nonnegative matrix (Jerrum, Sinclair and Vigoda, 2004), built on the equivalence of approximate counting and sampling and on canonical paths for a Markov chain on matchings.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Probability and Computing: Randomized Algorithms and Probabilistic Analysis](https://doi.org/10.1017/cbo9780511813603) - Michael Mitzenmacher and Eli Upfal, 2005, book, Cambridge University Press. A first text on probability for computer science, with Chernoff bounds, balls and bins, the probabilistic method, Markov chains, coupling and martingales, with exercises.
+- [Counting, Sampling and Integrating: Algorithms and Complexity](https://doi.org/10.1007/978-3-0348-8005-3) - Mark Jerrum, 2003, book, Birkhäuser. Short lectures on approximate counting by Markov chains, with canonical paths, coupling, matchings, the volume of convex bodies and the hardness of counting.
+- [Randomized Algorithms](https://doi.org/10.1017/cbo9780511814075) - Rajeev Motwani and Prabhakar Raghavan, 1995, book, Cambridge University Press. A graduate text on randomized algorithms, with game tree evaluation, tail bounds, the probabilistic method, Markov chains, hashing, number theoretic and parallel algorithms.
+
 ## Chapters in the plan
 
 1 Las Vegas and Monte Carlo: minimum cuts by contraction; 2 Balls into bins and the power of two choices; 3 Hashing: universal, perfect and cuckoo hashing; 4 Fingerprints and polynomial identity testing; 5 Random walks on graphs: hitting times, cover times and electrical networks; 6 Streaming and sketching; 7 Dimension reduction and nearest neighbour search; 8 The algorithmic local lemma (Moser and Tardos, 2010); 9 Markov chain Monte Carlo: the Metropolis rule and Glauber dynamics, with the coupling and conductance bounds of P4; 10 Approximate counting and its equivalence with sampling; 11 Canonical paths and the matching chain; 12 Approximating the permanent.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Randomized Algorithms](https://doi.org/10.1017/cbo9780511814075) - Rajeev Motwani and Prabhakar Raghavan, 1995, book, Cambridge University Press. A graduate text on randomized algorithms, with game tree evaluation, tail bounds, the probabilistic method, Markov chains, hashing, number theoretic and parallel algorithms.
+- [Counting, Sampling and Integrating: Algorithms and Complexity](https://doi.org/10.1007/978-3-0348-8005-3) - Mark Jerrum, 2003, book, Birkhäuser. Short lectures on approximate counting by Markov chains, with canonical paths, coupling, matchings, the volume of convex bodies and the hardness of counting.
+- [Probability and Computing: Randomized Algorithms and Probabilistic Analysis](https://doi.org/10.1017/cbo9780511813603) - Michael Mitzenmacher and Eli Upfal, 2005, book, Cambridge University Press. A first text on probability for computer science, with Chernoff bounds, balls and bins, the probabilistic method, Markov chains, coupling and martingales, with exercises.
+- [Spectral Independence in High-Dimensional Expanders and Applications to the Hardcore Model](https://arxiv.org/abs/2001.00303) - Nima Anari, Kuikui Liu and others, 2020, paper (free), 2020 IEEE 61st Annual Symposium on Foundations of Computer Science (FOCS). [doi](https://doi.org/10.1109/focs46700.2020.00125). The paper that defines spectral independence and uses local spectral expanders to prove fast mixing of Glauber dynamics for the hardcore model up to the uniqueness threshold.
+- [Computational transition at the uniqueness threshold](https://doi.org/10.1109/focs.2010.34) - Allan Sly, 2010, paper, 2010 IEEE 51st Annual Symposium on Foundations of Computer Science. Proves that approximate counting of independent sets in the hardcore model is hard past the uniqueness threshold, unless NP equals RP.
+- [Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid](https://doi.org/10.4007/annals.2024.199.1.4) - Nima Anari, Kuikui Liu and others, 2024, article, Annals of Mathematics. Proves that the bases-exchange walk of a matroid mixes fast, with log-concave polynomials, and so gives a randomized approximation scheme for the number of bases.
+
 ## Sources in the plan
 
 Motwani and Raghavan, Randomized Algorithms (1995); Mitzenmacher and Upfal, Probability and Computing (2nd ed., 2017); Jerrum, Counting, Sampling and Integrating: Algorithms and Complexity (2003).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Kuikui Liu** - Volumes: [D15](../volumes/D15-randomized-algorithms.md), [P14](../volumes/P14-mixing-times.md). Cited works: 2.
+- **Nima Anari** - Volumes: [D15](../volumes/D15-randomized-algorithms.md), [P14](../volumes/P14-mixing-times.md). Cited works: 2.
+- **Shayan Oveis Gharan** - Volumes: [D15](../volumes/D15-randomized-algorithms.md), [P14](../volumes/P14-mixing-times.md). Cited works: 2.
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid](https://doi.org/10.4007/annals.2024.199.1.4) - Nima Anari, Kuikui Liu and others, 2024, article, Annals of Mathematics. Proves that the bases-exchange walk of a matroid mixes fast, with log-concave polynomials, and so gives a randomized approximation scheme for the number of bases.
+- [Spectral Independence in High-Dimensional Expanders and Applications to the Hardcore Model](https://arxiv.org/abs/2001.00303) - Nima Anari, Kuikui Liu and others, 2020, paper (free), 2020 IEEE 61st Annual Symposium on Foundations of Computer Science (FOCS). [doi](https://doi.org/10.1109/focs46700.2020.00125). The paper that defines spectral independence and uses local spectral expanders to prove fast mixing of Glauber dynamics for the hardcore model up to the uniqueness threshold.
 
 ### Recent research in the plan
 
