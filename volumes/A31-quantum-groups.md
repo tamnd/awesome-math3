@@ -14,9 +14,27 @@ Deform the enveloping algebra of a Lie algebra by a parameter $q$ and you get a 
 
 **Milestone.** The canonical basis: the negative part of a quantum group has a unique basis that is bar-invariant and congruent to a PBW basis modulo $q^{-1}$, and it agrees with Kashiwara's global crystal basis (Lusztig, 1990; Kashiwara, 1991).
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Introduction to Quantum Groups](https://doi.org/10.1007/978-0-8176-4717-9) - George Lusztig, 2010, book, Birkhäuser Boston. The author's construction of the canonical basis and its properties in full detail; first printed in 1993.
+- [Introduction to Quantum Groups and Crystal Bases](https://doi.org/10.1090/gsm/042) - Jin Hong and Seok-Jin Kang, 2002, book, American Mathematical Society. Teaches Kashiwara's crystal bases with many examples, with Young tableaux realizations of crystals for the classical Lie algebras.
+- [Lectures on Quantum Groups](https://doi.org/10.1090/gsm/006) - Jens Carsten Jantzen, 1995, book, American Mathematical Society. A first course on the quantized enveloping algebras, with their representations, the PBW basis, the R-matrix and crystal bases.
+
 ## Chapters in the plan
 
 1 Hopf algebras and the quantum plane; 2 $U_q(\mathfrak{sl}_2)$ and its representations; 3 Drinfeld-Jimbo quantum groups; 4 The quantum double and the universal R-matrix; 5 Braid group actions and PBW bases; 6 Lusztig's canonical basis; 7 Kashiwara's crystal bases and crystals; 8 Quantum groups at roots of unity; 9 Quantum affine algebras and their finite-dimensional representations; 10 KLR algebras and the categorification of quantum groups; 11 Canonical bases from categorification; 12 iquantum groups and their canonical bases.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Lectures on Quantum Groups](https://doi.org/10.1090/gsm/006) - Jens Carsten Jantzen, 1995, book, American Mathematical Society. A first course on the quantized enveloping algebras, with their representations, the PBW basis, the R-matrix and crystal bases.
+- [Introduction to Quantum Groups and Crystal Bases](https://doi.org/10.1090/gsm/042) - Jin Hong and Seok-Jin Kang, 2002, book, American Mathematical Society. Teaches Kashiwara's crystal bases with many examples, with Young tableaux realizations of crystals for the classical Lie algebras.
+- [Introduction to Quantum Groups](https://doi.org/10.1007/978-0-8176-4717-9) - George Lusztig, 2010, book, Birkhäuser Boston. The author's construction of the canonical basis and its properties in full detail; first printed in 1993.
+- [Canonical bases arising from quantized enveloping algebras](https://doi.org/10.1090/S0894-0347-1990-1035415-6) - G. Lusztig, 1990, article, Journal of the American Mathematical Society. The paper that constructs the canonical basis of the negative part of a quantum group of simply laced type.
+- [On crystal bases of the q-analogue of universal enveloping algebras](https://doi.org/10.1215/S0012-7094-91-06321-0) - M. Kashiwara, 1991, article, Duke Mathematical Journal. Proves that crystal bases exist and builds the global crystal basis by the method of grand loop induction.
 
 ## Sources in the plan
 

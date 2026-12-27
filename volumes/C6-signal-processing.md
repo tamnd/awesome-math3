@@ -220,6 +220,7 @@ Key ideas: compressed sensing, measurement matrix, null space property, restrict
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Issai Schur](https://mathshistory.st-andrews.ac.uk/Biographies/Schur/) - 1875 to 1941, Group representations and matrix theory. Founded the theory of projective representations, gave character theory a new base with Schur's lemma, and proved that a unitary change of basis makes a matrix triangular. Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A10](../volumes/A10-homological-algebra.md), [N7](../volumes/N7-functional-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [G12](../volumes/G12-lie-groups.md) and 6 more. Cited works: 12.
 - **David L. Donoho** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [P8](../volumes/P8-high-dimensional-probability.md), [C6](../volumes/C6-signal-processing.md). Cited works: 8.
 - **Ingrid Daubechies** - Volumes: [C4](../volumes/C4-optimization.md), [C6](../volumes/C6-signal-processing.md). Cited works: 6.
 - **Michael Elad** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 4.
@@ -230,7 +231,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Alfred M. Bruckstein** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 2.
 - **Karlheinz Gröchenig** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 2.
 - **Ronald W. Schafer** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 2.
-- **Terence Tao** - Volumes: [S20](../volumes/S20-sequences-and-series.md), [F1](../volumes/F1-proofs.md), [F4](../volumes/F4-formal-mathematics.md), [F22](../volumes/F22-proof-mining.md), [F24](../volumes/F24-large-scale-formalization.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md) and 9 more. Cited works: 19.
+- **Terence Tao** - Volumes: [S20](../volumes/S20-sequences-and-series.md), [F1](../volumes/F1-proofs.md), [F4](../volumes/F4-formal-mathematics.md), [F22](../volumes/F22-proof-mining.md), [F24](../volumes/F24-large-scale-formalization.md), [A24](../volumes/A24-asymptotic-group-theory.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md) and 11 more. Cited works: 22.
 
 ## Recent results
 

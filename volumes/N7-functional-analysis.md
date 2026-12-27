@@ -265,6 +265,7 @@ Key ideas: seminorm, topological vector space, locally convex space, Fréchet sp
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Issai Schur](https://mathshistory.st-andrews.ac.uk/Biographies/Schur/) - 1875 to 1941, Group representations and matrix theory. Founded the theory of projective representations, gave character theory a new base with Schur's lemma, and proved that a unitary change of basis makes a matrix triangular. Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A10](../volumes/A10-homological-algebra.md), [N7](../volumes/N7-functional-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [G12](../volumes/G12-lie-groups.md) and 6 more. Cited works: 12.
 - **Frigyes Riesz** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N12](../volumes/N12-spectral-theory.md). Cited works: 7.
 - **Stefan Banach** - Volumes: [F3](../volumes/F3-set-theory.md), [N1](../volumes/N1-calculus.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 8.
 - **Juliusz Schauder** - Volumes: [N7](../volumes/N7-functional-analysis.md), [N11](../volumes/N11-elliptic-equations.md). Cited works: 6.
@@ -276,7 +277,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Israel M. Gelfand** - Volumes: [S11](../volumes/S11-expressions-and-equations.md), [S12](../volumes/S12-geometry-and-transformations.md), [S14](../volumes/S14-linear-functions.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S17](../volumes/S17-functions-and-graphs.md), [S19](../volumes/S19-trigonometry.md), [S20](../volumes/S20-sequences-and-series.md), [S23](../volumes/S23-vectors-and-complex-numbers.md) and 7 more. Cited works: 10.
 - **Maurice Fréchet** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [G1](../volumes/G1-topology.md). Cited works: 6.
 - **Otto Toeplitz** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [N7](../volumes/N7-functional-analysis.md), [N12](../volumes/N12-spectral-theory.md), [N23](../volumes/N23-special-functions-asymptotics-approximation.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
-- **Peter D. Lax** - Volumes: [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N11](../volumes/N11-elliptic-equations.md). Cited works: 4.
 
 ## Recent results
 

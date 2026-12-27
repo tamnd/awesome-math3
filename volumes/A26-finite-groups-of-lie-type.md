@@ -14,13 +14,37 @@ Most finite simple groups are groups of Lie type such as $\mathrm{SL}_n(\mathbb{
 
 **Milestone.** The Deligne-Lusztig theorem (1976): every irreducible character of a finite reductive group $G^F$ occurs in some virtual character $R_T^\theta$, and the inner products of these characters are given by an explicit formula.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Representations of Finite Groups of Lie Type](https://doi.org/10.1017/9781108673655) - François Digne and Jean Michel, 2020, book, Cambridge University Press. A short first text on Harish-Chandra and Deligne-Lusztig induction, with the needed facts on reductive groups and l-adic cohomology.
+- [The Character Theory of Finite Groups of Lie Type: A Guided Tour](https://doi.org/10.1017/9781108779081) - Meinolf Geck and Gunter Malle, 2020, book, Cambridge University Press. Surveys Lusztig's classification of the irreducible characters, with Jordan decomposition, unipotent characters and families.
+- [Character Theory and the McKay Conjecture](https://doi.org/10.1017/9781108552790) - Gabriel Navarro, 2018, book, Cambridge University Press. Leads from basic character theory to the reduction of the McKay conjecture to simple groups, the path to the proof of Cabanes and Späth.
+
 ## Chapters in the plan
 
 1 Finite groups of Lie type through Frobenius maps; 2 The Lang-Steinberg theorem; 3 BN-pairs and Harish-Chandra induction; 4 Cuspidal representations and Harish-Chandra series; 5 Iwahori-Hecke algebras; 6 Deligne-Lusztig varieties and their l-adic cohomology; 7 Deligne-Lusztig characters and the character formula; 8 Lusztig's Jordan decomposition of characters; 9 Unipotent characters; 10 Blocks, defect groups and Brauer's main theorems; 11 Broué's abelian defect group conjecture; 12 The local-global conjectures and their reduction to simple groups.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Character Theory and the McKay Conjecture](https://doi.org/10.1017/9781108552790) - Gabriel Navarro, 2018, book, Cambridge University Press. Leads from basic character theory to the reduction of the McKay conjecture to simple groups, the path to the proof of Cabanes and Späth.
+- [Representations of Finite Groups of Lie Type](https://doi.org/10.1017/9781108673655) - François Digne and Jean Michel, 2020, book, Cambridge University Press. A short first text on Harish-Chandra and Deligne-Lusztig induction, with the needed facts on reductive groups and l-adic cohomology.
+- [The Character Theory of Finite Groups of Lie Type: A Guided Tour](https://doi.org/10.1017/9781108779081) - Meinolf Geck and Gunter Malle, 2020, book, Cambridge University Press. Surveys Lusztig's classification of the irreducible characters, with Jordan decomposition, unipotent characters and families.
+- [The McKay Conjecture on character degrees](https://doi.org/10.4007/annals.2026.203.3.5) - Marc Cabanes and Britta Späth, 2026, article (free), Annals of Mathematics. Completes the proof of the McKay conjecture for all finite groups, with the inductive McKay condition for the last simple groups of Lie type.
+- [Representations of Reductive Groups Over Finite Fields](https://doi.org/10.2307/1971021) - P. Deligne and G. Lusztig, 1976, article, Annals of Mathematics. The paper that constructs the virtual characters from the l-adic cohomology of Deligne-Lusztig varieties and proves the milestone of the volume.
+
 ## Sources in the plan
 
 Digne and Michel, Representations of Finite Groups of Lie Type (2020); Geck and Malle, The Character Theory of Finite Groups of Lie Type (2020); Carter, Finite Groups of Lie Type (1985); Navarro, Character Theory and the McKay Conjecture (2018).
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [The McKay Conjecture on character degrees](https://doi.org/10.4007/annals.2026.203.3.5) - Marc Cabanes and Britta Späth, 2026, article (free), Annals of Mathematics. Completes the proof of the McKay conjecture for all finite groups, with the inductive McKay condition for the last simple groups of Lie type.
 
 ### Recent research in the plan
 

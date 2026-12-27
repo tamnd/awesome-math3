@@ -1,0 +1,374 @@
+- id: serre-jean-pierre
+  name: Jean-Pierre Serre
+  born: 1926
+  shelves: [A, G, T, F, N]
+  volumes: [F6, A2, A5, A6, A7, A8, A9, A10, N5, G5, G6, G7, G12, G13, G17, T2, T3, T4, T5]
+  field: Algebraic geometry, number theory and representation theory
+  note: Wrote the short texts on linear representations of finite groups, local fields, semisimple Lie algebras and trees that the volumes of shelves A and T cite.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Serre/
+  checked: 2026-12-27
+- id: schur-issai
+  name: Issai Schur
+  born: 1875
+  died: 1941
+  shelves: [A, G, D, N, C, T]
+  volumes: [A2, A3, A6, A8, A10, N7, N13, G12, T3, D1, D2, D11, C5, C6]
+  field: Group representations and matrix theory
+  note: Founded the theory of projective representations, gave character theory a new base with Schur's lemma, and proved that a unitary change of basis makes a matrix triangular.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Schur/
+  checked: 2026-12-27
+- id: artin-emil
+  name: Emil Artin
+  born: 1898
+  died: 1962
+  shelves: [A, T, N, F, G]
+  volumes: [F14, A3, A5, A6, A8, N5, N16, N23, G2, G5, T2, T4, T5]
+  field: Algebra and algebraic number theory
+  note: Gave Galois theory its form through linear algebra in his 1944 notes, built the theory of braids, and defined the L-series with group characters that the number theory volumes use.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Artin/
+  checked: 2026-12-27
+- id: frobenius-georg
+  name: Georg Frobenius
+  born: 1849
+  died: 1917
+  shelves: [A, G, D, N, T]
+  volumes: [A2, A3, A4, A5, A6, A8, N4, G4, G12, T2, D2]
+  field: Group theory and linear algebra
+  note: Created the character theory of finite groups, found the characters of the symmetric group, and related the prime ideals of a number field to the elements of its Galois group.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Frobenius/
+  checked: 2026-12-27
+- id: cayley-arthur
+  name: Arthur Cayley
+  born: 1821
+  died: 1895
+  shelves: [A, D, N, G, F]
+  volumes: [F6, A1, A2, A3, N2, N10, G2, G17, D1, D2]
+  field: Algebra, matrices and invariant theory
+  note: Defined abstract groups by their multiplication tables, wrote the first memoir on the algebra of matrices with the Cayley-Hamilton theorem, and counted trees.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Cayley/
+  checked: 2026-12-27
+- id: noether-emmy
+  name: Emmy Noether
+  born: 1882
+  died: 1935
+  shelves: [A, G, C]
+  volumes: [A2, A3, A4, A6, A7, A8, A10, G5, G7, C8]
+  field: Abstract algebra and theoretical physics
+  note: Made ideals and chain conditions the language of rings in 1921, built representation theory on modules over algebras, and linked the symmetries of a variational problem to conservation laws.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/
+  checked: 2026-12-27
+- id: lang-serge
+  name: Serge Lang
+  born: 1927
+  died: 2005
+  shelves: [A, T, G, S]
+  volumes: [S9, S10, S19, A2, A4, A5, A6, G7, T5, T8]
+  field: Algebra, number theory and Diophantine geometry
+  note: Wrote the graduate text Algebra that the volumes on rings, fields and modules cite, and worked on quasi-algebraic closure, transcendental numbers and Diophantine geometry.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Lang/
+  checked: 2026-12-27
+- id: hawkins-thomas
+  name: Thomas Hawkins
+  born: 1938
+  died: 2024
+  shelves: [A, G, N]
+  volumes: [A1, A2, A8, A9, N3, N6, G2, G4, G12]
+  field: History of mathematics
+  note: Wrote the histories of group characters, of the spectral theory of matrices, of Lie groups and of Lebesgue integration that the volumes use for their historical notes.
+  links:
+    institution: https://www.bu.edu/math/profile/thomas-w-hawkins/
+    genealogy: https://www.mathgenealogy.org/id.php?id=9057
+  checked: 2026-12-27
+- id: cox-david
+  name: David A. Cox
+  born: 1948
+  shelves: [A, G, T, N, C]
+  volumes: [A4, A5, A7, N5, G6, G7, T2, T4, C8]
+  field: Algebraic geometry, number theory and history of mathematics
+  note: Wrote Galois Theory, Primes of the Form x^2 + ny^2, and Ideals, Varieties, and Algorithms with Little and O'Shea, texts that join algebra, number theory and computation.
+  links:
+    homepage: https://dacox.people.amherst.edu/
+    wikipedia: https://en.wikipedia.org/wiki/David_A._Cox
+  checked: 2026-12-27
+- id: hamilton-william-rowan
+  name: William Rowan Hamilton
+  born: 1805
+  died: 1865
+  shelves: [A, G, C, N]
+  volumes: [A2, A3, A4, A6, N9, G2, G4, C8]
+  field: Algebra, optics and dynamics
+  note: Discovered the quaternions, the first number system with a multiplication that does not commute, and founded the Hamiltonian form of dynamics.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Hamilton/
+  checked: 2026-12-27
+- id: axler-sheldon
+  name: Sheldon Axler
+  born: 1949
+  shelves: [A, N, F, S]
+  volumes: [S18, S19, S24, F4, A1, A2, N2, N5]
+  field: Linear algebra and operator theory
+  note: Wrote Linear Algebra Done Right, which builds linear algebra on linear maps and puts determinants at the end, and gives the book as a free PDF.
+  links:
+    homepage: https://axler.net/
+    wikipedia: https://en.wikipedia.org/wiki/Sheldon_Axler
+  checked: 2026-12-27
+- id: krull-wolfgang
+  name: Wolfgang Krull
+  born: 1899
+  died: 1971
+  shelves: [A, G, T]
+  volumes: [A4, A5, A6, A7, G7, G13, T5]
+  field: Commutative algebra
+  note: Proved the principal ideal theorem, built the dimension theory of local rings and the theory of general valuations, and gave the Galois theory of infinite extensions with its topology.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Krull/
+  checked: 2026-12-27
+- id: hermite-charles
+  name: Charles Hermite
+  born: 1822
+  died: 1901
+  shelves: [A, G, T, C]
+  volumes: [A2, A5, A6, G12, T2, T8, C7]
+  field: Number theory, algebra and analysis
+  note: Proved that e is transcendental, solved the quintic equation with elliptic modular functions, and studied the forms with conjugate symmetry that carry his name.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Hermite/
+  checked: 2026-12-27
+- id: witt-ernst
+  name: Ernst Witt
+  born: 1911
+  died: 1991
+  shelves: [A, T, D]
+  volumes: [A2, A4, A6, A9, T5, D5, D7]
+  field: Algebra and quadratic forms
+  note: Proved that a finite division ring is commutative, built the theory of quadratic forms over any field, and defined the Witt vectors for fields of characteristic p.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Witt/
+  checked: 2026-12-27
+- id: kleiner-israel
+  name: Israel Kleiner
+  shelves: [A, F, S]
+  volumes: [S12, S17, S24, F1, A3, A4, A5]
+  field: History of mathematics
+  note: Wrote A History of Abstract Algebra and short surveys of the history of groups, rings and the concept of function, which the volumes use for their historical notes.
+  links:
+    institution: https://www.yorku.ca/yfile/2025/02/07/passings-professor-emeritus-isreal-kleiner/
+    wikipedia: https://en.wikipedia.org/wiki/Israel_Kleiner_(mathematician)
+  checked: 2026-12-27
+- id: eilenberg-samuel
+  name: Samuel Eilenberg
+  born: 1913
+  died: 1998
+  shelves: [A, F, G, N]
+  volumes: [F6, F14, A6, A10, N20, G5]
+  field: Algebraic topology, homological algebra and category theory
+  note: Founded category theory with Mac Lane, wrote Homological Algebra with Cartan, and gave the axioms of homology with Steenrod.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Eilenberg/
+  checked: 2026-12-27
+- id: kronecker-leopold
+  name: Leopold Kronecker
+  born: 1823
+  died: 1891
+  shelves: [A, G, T]
+  volumes: [A4, A5, G7, G17, T2, T8]
+  field: Number theory and algebra
+  note: Stated that every abelian extension of the rationals lies in a cyclotomic field, proved his theorem on algebraic integers whose conjugates lie on the unit circle, and built an arithmetic theory of algebraic quantities.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Kronecker/
+  checked: 2026-12-27
+- id: steinitz-ernst
+  name: Ernst Steinitz
+  born: 1871
+  died: 1928
+  shelves: [A]
+  volumes: [A1, A2, A4, A5, A6, A7]
+  field: Field theory
+  note: Wrote the 1910 memoir that founded the abstract theory of fields, with prime fields, transcendence bases and algebraic closures, and proved the exchange lemma for bases.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Steinitz/
+  checked: 2026-12-27
+- id: cardano-girolamo
+  name: Girolamo Cardano
+  born: 1501
+  died: 1576
+  shelves: [A, S]
+  volumes: [S13, S15, S17, S21, S23, A5]
+  field: Algebra
+  note: Published the solutions of the cubic and the quartic equation in Ars Magna in 1545, where the story that leads to Galois theory starts.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Cardan/
+  checked: 2026-12-27
+- id: zassenhaus-hans
+  name: Hans Zassenhaus
+  born: 1912
+  died: 1991
+  shelves: [A, T, G]
+  volumes: [A3, A4, G12, T2, T5]
+  field: Group theory and computational number theory
+  note: Proved the butterfly lemma behind the Jordan-Hölder-Schreier theorem, wrote a textbook of group theory, and gave a method to factor polynomials by Hensel lifting.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Zassenhaus/
+  checked: 2026-12-27
+- id: schreier-otto
+  name: Otto Schreier
+  born: 1901
+  died: 1929
+  shelves: [A, G]
+  volumes: [A3, A10, G5, G12, G17]
+  field: Group theory
+  note: Proved that every subgroup of a free group is free, built the theory of group extensions, and refined the Jordan-Hölder theorem.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Schreier/
+  checked: 2026-12-27
+- id: brauer-richard
+  name: Richard Brauer
+  born: 1901
+  died: 1977
+  shelves: [A, T]
+  volumes: [A6, A8, A10, T2]
+  field: Algebra and group representations
+  note: Created modular representation theory with Nesbitt, worked on the central simple algebras behind the Brauer group, and proved that Artin L-series are meromorphic.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Brauer/
+  checked: 2026-12-27
+- id: hall-marshall
+  name: Marshall Hall Jr.
+  born: 1910
+  died: 1990
+  shelves: [A, G, T, D]
+  volumes: [A9, G5, T8, D1]
+  field: Group theory and combinatorics
+  note: Proved the theorem on distinct representatives of subsets, counted the subgroups of finite index in free groups, gave a basis of free Lie rings, and studied sums of continued fractions.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Hall_Marshall/
+  checked: 2026-12-27
+- id: prufer-heinz
+  name: Heinz Prüfer
+  born: 1896
+  died: 1934
+  shelves: [A, N, D]
+  volumes: [A6, A7, N4, D1]
+  field: Abelian groups, algebra and analysis
+  note: Studied countable primary abelian groups, defined the domains that carry his name, gave a bijective proof of Cayley's formula for trees, and introduced the angle variable of Sturm-Liouville theory.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Prufer/
+  checked: 2026-12-27
+- id: wielandt-helmut
+  name: Helmut Wielandt
+  born: 1910
+  died: 2001
+  shelves: [A, N, C]
+  volumes: [A2, A3, N12, C3]
+  field: Group theory and matrix theory
+  note: Proved the Sylow theorems by a group action, gave a new proof of the Perron-Frobenius theorem for irreducible matrices, and bounded with Hoffman the change of the spectrum of a normal matrix.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Wielandt/
+  checked: 2026-12-27
+- id: birkhoff-garrett
+  name: Garrett Birkhoff
+  born: 1911
+  died: 1996
+  shelves: [A, G, D, C]
+  volumes: [A9, G12, D1, C3]
+  field: Lattice theory, universal algebra and numerical analysis
+  note: Proved that a Lie algebra embeds in its universal enveloping algebra and that doubly stochastic matrices are convex combinations of permutation matrices.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Birkhoff_Garrett/
+  checked: 2026-12-27
+- id: burnside-william
+  name: William Burnside
+  born: 1852
+  died: 1927
+  shelves: [A, D]
+  volumes: [A3, A8, D1, D2]
+  field: Group theory
+  note: Wrote Theory of Groups of Finite Order and proved with characters that every group of order p^a q^b is solvable.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Burnside/
+  checked: 2026-12-27
+- id: bass-hyman
+  name: Hyman Bass
+  born: 1932
+  shelves: [A, G]
+  volumes: [A6, A10, G17]
+  field: Algebra
+  note: Built algebraic K-theory, put the Morita theorems in their standard form, made the covering theory of graphs of groups, and computed the growth of nilpotent groups.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Bass/
+  checked: 2026-12-27
+- id: baer-reinhold
+  name: Reinhold Baer
+  born: 1902
+  died: 1979
+  shelves: [A, G]
+  volumes: [A6, A10, G17]
+  field: Group theory and algebra
+  note: Proved the criterion for injective modules, studied group extensions and torsion-free abelian groups, and showed that divisible groups are direct summands of every group that contains them.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Baer/
+  checked: 2026-12-27
+- id: strang-gilbert
+  name: Gilbert Strang
+  born: 1934
+  shelves: [A, C, S]
+  volumes: [S23, A1, C5]
+  field: Linear algebra and numerical analysis
+  note: Teaches linear algebra through the four fundamental subspaces, in his textbooks and in the video lectures of MIT course 18.06.
+  links:
+    homepage: https://math.mit.edu/~gs/
+    institution: https://math.mit.edu/directory/profile.html?pid=266
+    wikipedia: https://en.wikipedia.org/wiki/Gilbert_Strang
+  checked: 2026-12-27
+- id: gabriel-peter
+  name: Peter Gabriel
+  born: 1933
+  died: 2015
+  shelves: [A, F]
+  volumes: [F6, A6, A9]
+  field: Representation theory and category theory
+  note: Founded the theory of abelian categories in his thesis and classified the quivers of finite representation type by the Dynkin diagrams.
+  links:
+    homepage: https://www.pierre-peter-gabriel-mathematics.ch/biography/
+    wikipedia: https://en.wikipedia.org/wiki/Pierre_Gabriel
+  checked: 2026-12-27
+- id: galois-evariste
+  name: Évariste Galois
+  born: 1811
+  died: 1832
+  shelves: [A, T, D]
+  volumes: [A5, T1, D5]
+  field: Algebra
+  note: Linked the solution of equations by radicals to groups of permutations, and studied the finite fields and periodic continued fractions that the volumes treat.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Galois/
+  checked: 2026-12-27
+- id: kaplansky-irving
+  name: Irving Kaplansky
+  born: 1917
+  died: 2006
+  shelves: [A, D]
+  volumes: [A4, A6, D1]
+  field: Algebra
+  note: Proved that every projective module is a direct sum of countably generated modules, studied elementary divisors over rings, and solved the problème des ménages.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Kaplansky/
+  checked: 2026-12-27
+- id: kollar-janos
+  name: János Kollár
+  born: 1956
+  shelves: [A, G, D]
+  volumes: [A7, G7, D7]
+  field: Algebraic geometry
+  note: Proved a sharp effective Nullstellensatz, built the norm graphs of Turán problems, and wrote lectures on the resolution of singularities.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Kollar/
+    homepage: https://web.math.princeton.edu/~kollar/
+  checked: 2026-12-27

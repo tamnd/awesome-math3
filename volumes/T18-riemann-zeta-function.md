@@ -14,9 +14,23 @@ As of December 2026 no refereed proof is known of the Riemann hypothesis, and a 
 
 **Milestone.** Selberg's central limit theorem: as $t$ ranges over $[T, 2T]$, the quantity $\log|\zeta(1/2 + it)| / \sqrt{\tfrac{1}{2} \log\log T}$ tends in distribution to a standard Gaussian.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- **The Riemann Zeta-Function: Theory and Applications** - Aleksandar Ivić, 2003, book, Dover Publications. The Dover reprint of the book of 1985, which treats the zeros, mean values, power moments and the divisor problem with the methods of exponential sums.
+
 ## Chapters in the plan
 
 1 The zeta function revisited; 2 Counting zeros and the Riemann-von Mangoldt formula; 3 Zeros on the critical line: Hardy, Selberg, Levinson; 4 Zero-density estimates; 5 Large values of Dirichlet polynomials and the Guth-Maynard bound; 6 Moments: Hardy-Littlewood, Ingham and the conjectures; 7 Random matrix models: Montgomery's pair correlation and Keating-Snaith; 8 Conditional bounds for moments; 9 Selberg's central limit theorem; 10 Maxima in short intervals and the Fyodorov-Hiary-Keating conjecture; 11 The de Bruijn-Newman constant; 12 Universality and the Lindelöf hypothesis.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- **The Riemann Zeta-Function: Theory and Applications** - Aleksandar Ivić, 2003, book, Dover Publications. The Dover reprint of the book of 1985, which treats the zeros, mean values, power moments and the divisor problem with the methods of exponential sums.
+- [Moments of the Riemann zeta function](https://doi.org/10.4007/annals.2009.170.981) - Kannan Soundararajan, 2009, article, Annals of Mathematics. Assumes the Riemann hypothesis and gets upper bounds for all moments of the zeta function on the critical line that miss the conjectured order by a small power of log T.
+- [Sharp conditional bounds for moments of the Riemann zeta function](https://arxiv.org/abs/1305.4618) - Adam J. Harper, 2013, preprint (free). Assumes the Riemann hypothesis and gets upper bounds for the moments of the zeta function of the conjectured order of magnitude.
 
 ## Sources in the plan
 

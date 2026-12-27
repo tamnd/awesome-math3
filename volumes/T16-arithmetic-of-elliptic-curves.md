@@ -16,9 +16,23 @@ T4 proves Mordell's theorem over $\mathbb{Q}$ by hand. This volume does it over 
 
 **Milestone.** The weak Mordell-Weil theorem through Selmer groups: for an elliptic curve $E$ over a number field $K$, the $n$-Selmer group is finite and sits in an exact sequence $0 \to E(K)/nE(K) \to \mathrm{Sel}_n(E/K) \to \text{Ш}(E/K)[n] \to 0$.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Advanced Topics in the Arithmetic of Elliptic Curves](https://doi.org/10.1007/978-1-4612-0851-8) - Joseph H. Silverman, 1994, book, Springer. The second volume of Silverman, with elliptic and modular functions, complex multiplication, elliptic surfaces, Néron models and the Tate curve.
+
 ## Chapters in the plan
 
 1 Weierstrass equations over any field and the j-invariant; 2 Reduction modulo $p$: good, multiplicative and additive; 3 Formal groups; 4 Elliptic curves over local fields and the Néron-Ogg-Shafarevich criterion; 5 Tate's algorithm and the conductor; 6 Galois cohomology and the weak Mordell-Weil theorem; 7 Selmer and Tate-Shafarevich groups; 8 Descent by isogeny in practice; 9 The Cassels-Tate pairing; 10 The Tate curve; 11 Complex multiplication and the main theorem of CM; 12 L-functions, Gross-Zagier and Kolyvagin: statements.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Advanced Topics in the Arithmetic of Elliptic Curves](https://doi.org/10.1007/978-1-4612-0851-8) - Joseph H. Silverman, 1994, book, Springer. The second volume of Silverman, with elliptic and modular functions, complex multiplication, elliptic surfaces, Néron models and the Tate curve.
+- [Random maximal isotropic subspaces and Selmer groups](https://doi.org/10.1090/S0894-0347-2011-00710-8) - Bjorn Poonen and Eric Rains, 2012, article, Journal of the American Mathematical Society. Models the p-Selmer group of an elliptic curve as the intersection of two random maximal isotropic subspaces, and predicts its distribution.
+- [A majority of elliptic curves over Q satisfy the Birch and Swinnerton-Dyer conjecture](https://arxiv.org/abs/1407.1826) - Manjul Bhargava, Christopher Skinner and others, 2014, preprint (free). Joins the average size of Selmer groups with Iwasawa main conjectures to prove the rank part of the Birch and Swinnerton-Dyer conjecture for most elliptic curves.
 
 ## Sources in the plan
 

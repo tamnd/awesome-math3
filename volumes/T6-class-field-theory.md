@@ -16,13 +16,44 @@ Quadratic reciprocity says how a prime splits in a quadratic field. Class field 
 
 **Milestone.** The Artin reciprocity law: for an abelian extension $L/K$ of number fields, the Artin map induces an isomorphism from the idele class group of $K$ modulo norms from $L$ onto $\mathrm{Gal}(L/K)$.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- **Algebraic Number Theory** - 2010, book, London Mathematical Society. The lectures of the Brighton conference of 1965, edited by Cassels and Fröhlich, with the chapters of Serre and Tate on local and global class field theory and Tate's thesis.
+- [Class Field Theory](https://doi.org/10.1090/chel/366) - Emil Artin and John Tate, 2008, book, American Mathematical Society. The notes of the Artin-Tate seminar of 1951 and 1952, which give the cohomological proof of global class field theory through class formations.
+
 ## Chapters in the plan
 
 1 Galois cohomology of local and global fields; 2 Tate cohomology and the cohomology of cyclic groups; 3 Local class field theory; 4 Lubin-Tate theory; 5 Adeles and ideles; 6 Global class field theory; 7 Artin reciprocity; 8 The Chebotarev density theorem; 9 The Hilbert class field and class field towers; 10 Brauer groups of local and global fields; 11 Tate duality and the Poitou-Tate sequence.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Class Field Theory](https://doi.org/10.1090/chel/366) - Emil Artin and John Tate, 2008, book, American Mathematical Society. The notes of the Artin-Tate seminar of 1951 and 1952, which give the cohomological proof of global class field theory through class formations.
+- **Algebraic Number Theory** - 2010, book, London Mathematical Society. The lectures of the Brighton conference of 1965, edited by Cassels and Fröhlich, with the chapters of Serre and Tate on local and global class field theory and Tate's thesis.
+- [On the Gross-Stark conjecture](https://doi.org/10.4007/annals.2018.188.3.3) - Samit Dasgupta, Mahesh Kakde and others, 2018, article, Annals of Mathematics. Proves the Gross-Stark conjecture on the leading term of p-adic L-functions of totally real fields at s = 0.
+- [On the Brumer-Stark conjecture](https://doi.org/10.4007/annals.2023.197.1.5) - Samit Dasgupta and Mahesh Kakde, 2023, article, Annals of Mathematics. The proof of the Brumer-Stark conjecture away from 2, the base of the explicit class field theory for totally real fields in the research chapter.
+- [Class Field Theory](https://www.jmilne.org/math/CourseNotes/cft.html) - James S. Milne, 2020, lecture notes (free), Course notes, version 4.03. Free notes that prove local and global class field theory with group cohomology, from Lubin-Tate theory to the reciprocity law and the Chebotarev density theorem.
+
 ## Sources in the plan
 
 Cassels and Fröhlich (editors), Algebraic Number Theory (2010); Artin and Tate, Class Field Theory (2009); Milne, Class Field Theory (lecture notes); Neukirch, Schmidt and Wingberg, Cohomology of Number Fields (2008).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Mahesh Kakde** - Volumes: [T6](../volumes/T6-class-field-theory.md), [T15](../volumes/T15-iwasawa-theory.md). Cited works: 2.
+- **Samit Dasgupta** - Volumes: [T6](../volumes/T6-class-field-theory.md), [T15](../volumes/T15-iwasawa-theory.md). Cited works: 2.
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [On the Brumer-Stark conjecture](https://doi.org/10.4007/annals.2023.197.1.5) - Samit Dasgupta and Mahesh Kakde, 2023, article, Annals of Mathematics. The proof of the Brumer-Stark conjecture away from 2, the base of the explicit class field theory for totally real fields in the research chapter.
+- [Class Field Theory](https://www.jmilne.org/math/CourseNotes/cft.html) - James S. Milne, 2020, lecture notes (free), Course notes, version 4.03. Free notes that prove local and global class field theory with group cohomology, from Lubin-Tate theory to the reciprocity law and the Chebotarev density theorem.
 
 ### Recent research in the plan
 

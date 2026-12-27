@@ -287,6 +287,7 @@ Key ideas: critical probability, expectation threshold, fractional expectation t
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Klaus Friedrich Roth](https://mathshistory.st-andrews.ac.uk/Biographies/Roth_Klaus/) - 1925 to 2015, Diophantine approximation and combinatorial number theory. Proved that an algebraic irrational number has only finitely many rational approximations with exponent above 2, and that a dense set of integers has a progression of three terms. Volumes: [N16](../volumes/N16-ergodic-theory.md), [T8](../volumes/T8-diophantine-approximation.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 4.
 - **Paul Erdős** - Volumes: [F2](../volumes/F2-logic.md), [F9](../volumes/F9-forcing.md), [N16](../volumes/N16-ergodic-theory.md), [G1](../volumes/G1-topology.md), [T1](../volumes/T1-elementary-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md) and 6 more. Cited works: 52.
 - **Joel Spencer** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [P3](../volumes/P3-probability-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 14.
 - **Béla Bollobás** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 11.
@@ -298,7 +299,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Jinyoung Park** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 3.
 - **László Lovász** - Volumes: [T5](../volumes/T5-local-fields.md), [T8](../volumes/T8-diophantine-approximation.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md), [D14](../volumes/D14-computational-complexity.md) and 4 more. Cited works: 23.
 - **Michel Talagrand** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 13.
-- **Svante Janson** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 4.
 
 ## Recent results
 

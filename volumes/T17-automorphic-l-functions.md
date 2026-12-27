@@ -14,13 +14,38 @@ Every automorphic representation has an L-function, and almost every open proble
 
 **Milestone.** The subconvexity theorem of Michel and Venkatesh (2010): the L-functions of automorphic representations of $\mathrm{GL}_2$ and of $\mathrm{GL}_2 \times \mathrm{GL}_2$ over a number field satisfy a bound strictly below the convexity bound, uniformly in all aspects.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Automorphic Representations and L-Functions for the General Linear Group](https://doi.org/10.1017/CBO9780511973628) - Dorian Goldfeld and Joseph Hundley, 2011, book, Cambridge University Press. A graduate text that builds automorphic representations of the general linear group over the adeles, starting from GL(1), and their L-functions.
+- [Eisenstein Series and Automorphic L-Functions](https://doi.org/10.1090/coll/058) - Freydoon Shahidi, 2010, book, American Mathematical Society. The Langlands-Shahidi method, which gets the analytic properties of automorphic L-functions from the constant terms of Eisenstein series.
+- [Lectures on Automorphic L-functions](https://doi.org/10.1090/fim/020) - James W. Cogdell, Henry H. Kim and others, 2009, book, American Mathematical Society. Three sets of lectures on L-functions of GL(n), on the Langlands-Shahidi method and on the analytic use of automorphic L-functions.
+
 ## Chapters in the plan
 
 1 L-functions of automorphic representations: what is expected; 2 Rankin-Selberg integrals for $\mathrm{GL}_n \times \mathrm{GL}_m$; 3 The Langlands-Shahidi method; 4 Converse theorems of Cogdell and Piatetski-Shapiro; 5 Functoriality: symmetric square, cube and fourth power; 6 Bounds toward the Ramanujan conjecture; 7 The convexity bound and the subconvexity problem; 8 Amplification and moments; 9 Subconvexity for $\mathrm{GL}_2$ by periods; 10 Subconvexity for $\mathrm{GL}_3$ and $\mathrm{GL}_n$; 11 Symmetric power functoriality for modular forms; 12 Quantum unique ergodicity and open problems.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Lectures on Automorphic L-functions](https://doi.org/10.1090/fim/020) - James W. Cogdell, Henry H. Kim and others, 2009, book, American Mathematical Society. Three sets of lectures on L-functions of GL(n), on the Langlands-Shahidi method and on the analytic use of automorphic L-functions.
+- [Eisenstein Series and Automorphic L-Functions](https://doi.org/10.1090/coll/058) - Freydoon Shahidi, 2010, book, American Mathematical Society. The Langlands-Shahidi method, which gets the analytic properties of automorphic L-functions from the constant terms of Eisenstein series.
+- [Automorphic Representations and L-Functions for the General Linear Group](https://doi.org/10.1017/CBO9780511973628) - Dorian Goldfeld and Joseph Hundley, 2011, book, Cambridge University Press. A graduate text that builds automorphic representations of the general linear group over the adeles, starting from GL(1), and their L-functions.
+- [Mass equidistribution for Hecke eigenforms](https://doi.org/10.4007/annals.2010.172.1517) - Roman Holowinsky and Kannan Soundararajan, 2010, article, Annals of Mathematics. Proves quantum unique ergodicity for holomorphic Hecke eigenforms by two methods that cover each other's failures.
+- [The subconvexity problem for GL2](https://doi.org/10.1007/s10240-010-0025-8) - Philippe Michel and Akshay Venkatesh, 2010, article, Publications Mathématiques de l'IHÉS. The subconvexity bound for L-functions of GL(2) over any number field, uniform in all aspects, which is the milestone of the volume.
+- [Symmetric power functoriality for holomorphic modular forms](https://doi.org/10.1007/s10240-021-00127-3) - James Newton and Jack A. Thorne, 2021, article, Publications Mathématiques de l'IHÉS. Proves that each symmetric power of a level one holomorphic newform is automorphic.
+
 ## Sources in the plan
 
 Iwaniec and Kowalski, Analytic Number Theory (2004); Cogdell, Kim and Murty, Lectures on Automorphic L-functions (2004); Shahidi, Eisenstein Series and Automorphic L-Functions (2010).
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [Symmetric power functoriality for holomorphic modular forms](https://doi.org/10.1007/s10240-021-00127-3) - James Newton and Jack A. Thorne, 2021, article, Publications Mathématiques de l'IHÉS. Proves that each symmetric power of a level one holomorphic newform is automorphic.
 
 ### Recent research in the plan
 

@@ -14,9 +14,26 @@ Two different varieties can have the same derived category of coherent sheaves, 
 
 **Milestone.** Orlov's representability theorem (1997): every exact equivalence between the derived categories of two smooth projective varieties is a Fourier-Mukai transform.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Fourier-Mukai and Nahm Transforms in Geometry and Mathematical Physics](https://doi.org/10.1007/b11801) - Claudio Bartocci, Ugo Bruzzo and others, 2009, book, Birkhäuser Boston. Treats Fourier-Mukai transforms together with the Nahm transform of instantons, and shows their uses in moduli of sheaves and in mathematical physics.
+- [Fourier-Mukai Transforms in Algebraic Geometry](https://doi.org/10.1093/acprof:oso/9780199296866.001.0001) - D. Huybrechts, 2006, book, Oxford University Press. The standard text on derived categories of coherent sheaves, with Orlov's theorem, the Bondal-Orlov reconstruction and the derived categories of K3 and abelian surfaces.
+
 ## Chapters in the plan
 
 1 The derived category of a variety; 2 Fourier-Mukai transforms; 3 Serre functors and the Bondal-Orlov reconstruction theorem; 4 Exceptional collections and Beilinson's theorem for projective space; 5 Semiorthogonal decompositions; 6 Mukai's equivalence for abelian varieties; 7 Derived equivalences of K3 surfaces; 8 Flops and derived equivalence; 9 Dg enhancements and their uniqueness; 10 Bridgeland stability conditions; 11 Stability conditions on surfaces and threefolds; 12 Kuznetsov components of cubic fourfolds.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Fourier-Mukai Transforms in Algebraic Geometry](https://doi.org/10.1093/acprof:oso/9780199296866.001.0001) - D. Huybrechts, 2006, book, Oxford University Press. The standard text on derived categories of coherent sheaves, with Orlov's theorem, the Bondal-Orlov reconstruction and the derived categories of K3 and abelian surfaces.
+- [Fourier-Mukai and Nahm Transforms in Geometry and Mathematical Physics](https://doi.org/10.1007/b11801) - Claudio Bartocci, Ugo Bruzzo and others, 2009, book, Birkhäuser Boston. Treats Fourier-Mukai transforms together with the Nahm transform of instantons, and shows their uses in moduli of sheaves and in mathematical physics.
+- [Equivalences of derived categories and K3 surfaces](https://doi.org/10.1007/BF02399195) - D. O. Orlov, 1997, article (free), Journal of Mathematical Sciences. The paper that proves that every equivalence of derived categories of smooth projective varieties is a Fourier-Mukai transform, and describes the derived equivalent K3 surfaces.
+- [Stability conditions on triangulated categories](https://doi.org/10.4007/annals.2007.166.317) - Tom Bridgeland, 2007, article (free), Annals of Mathematics. Defines stability conditions on a triangulated category and proves that they form a complex manifold.
+- [Lectures on Bridgeland Stability](https://arxiv.org/abs/1607.01262) - Emanuele Macrì and Benjamin Schmidt, 2017, lecture notes (free), Lecture notes. Free lecture notes that build Bridgeland stability on surfaces step by step, with tilting, the Bogomolov inequality and wall crossing.
 
 ## Sources in the plan
 

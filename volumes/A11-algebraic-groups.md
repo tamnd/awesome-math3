@@ -16,13 +16,39 @@ Matrix groups such as $\mathrm{GL}_n$, $\mathrm{SL}_n$ and the orthogonal and sy
 
 **Milestone.** The isomorphism and existence theorems: split reductive groups over a field correspond one to one to reduced root data.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Algebraic Groups: The Theory of Group Schemes of Finite Type over a Field](https://www.jmilne.org/math/Books/iAG2017.pdf) - J. S. Milne, 2017, book (free), Cambridge University Press. [doi](https://doi.org/10.1017/9781316711736). Treats algebraic groups as group schemes over a field from the start, and reaches the structure and classification of reductive groups; the author gives a free PDF of the text.
+- [Bruhat-Tits Theory: A New Approach](https://doi.org/10.1017/9781108933049) - Tasho Kaletha and Gopal Prasad, 2023, book, Cambridge University Press. Builds the Bruhat-Tits building and the parahoric subgroups of a reductive group over a local field in a new form, the language of the research on p-adic representations.
+- [Pseudo-reductive Groups](https://doi.org/10.1017/CBO9780511661143) - Brian Conrad, Ofer Gabber and others, 2010, book, Cambridge University Press. Classifies the smooth connected affine groups with trivial unipotent radical over imperfect fields, the case where the theory of reductive groups does not apply.
+- [Linear Algebraic Groups](https://doi.org/10.1007/978-0-8176-4840-4) - T. A. Springer, 1998, book, Birkhäuser Boston. Develops linear algebraic groups with varieties in the classical sense, and gives full proofs of the classification of reductive groups over algebraically closed fields and the theory over arbitrary fields.
+- [Linear Algebraic Groups](https://doi.org/10.1007/978-1-4612-0941-6) - Armand Borel, 1991, book, Springer. The second edition of the classical text, with the rationality questions over a ground field, relative root systems and the Borel-Tits structure theory.
+
 ## Chapters in the plan
 
 1 Affine group schemes and Hopf algebras; 2 Linear algebraic groups and their Lie algebras; 3 The Jordan decomposition; 4 Tori and diagonalizable groups; 5 Solvable groups and Borel's fixed point theorem; 6 Borel and parabolic subgroups; 7 Reductive groups and root data; 8 The Bruhat decomposition; 9 The classification over an algebraically closed field; 10 Representations of reductive groups and highest weights; 11 Forms over other fields and Galois cohomology; 12 The Langlands dual group.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Algebraic Groups: The Theory of Group Schemes of Finite Type over a Field](https://www.jmilne.org/math/Books/iAG2017.pdf) - J. S. Milne, 2017, book (free), Cambridge University Press. [doi](https://doi.org/10.1017/9781316711736). Treats algebraic groups as group schemes over a field from the start, and reaches the structure and classification of reductive groups; the author gives a free PDF of the text.
+- [Linear Algebraic Groups](https://doi.org/10.1007/978-1-4612-0941-6) - Armand Borel, 1991, book, Springer. The second edition of the classical text, with the rationality questions over a ground field, relative root systems and the Borel-Tits structure theory.
+- [Linear Algebraic Groups](https://doi.org/10.1007/978-0-8176-4840-4) - T. A. Springer, 1998, book, Birkhäuser Boston. Develops linear algebraic groups with varieties in the classical sense, and gives full proofs of the classification of reductive groups over algebraically closed fields and the theory over arbitrary fields.
+- [Pseudo-reductive Groups](https://doi.org/10.1017/CBO9780511661143) - Brian Conrad, Ofer Gabber and others, 2010, book, Cambridge University Press. Classifies the smooth connected affine groups with trivial unipotent radical over imperfect fields, the case where the theory of reductive groups does not apply.
+- [Bruhat-Tits Theory: A New Approach](https://doi.org/10.1017/9781108933049) - Tasho Kaletha and Gopal Prasad, 2023, book, Cambridge University Press. Builds the Bruhat-Tits building and the parahoric subgroups of a reductive group over a local field in a new form, the language of the research on p-adic representations.
+
 ## Sources in the plan
 
 Milne, Algebraic Groups (2017); Springer, Linear Algebraic Groups (1998); Borel, Linear Algebraic Groups (1991).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Gopal Prasad** - Volumes: [A11](../volumes/A11-algebraic-groups.md), [A21](../volumes/A21-representations-of-p-adic-groups.md). Cited works: 2.
 
 ### Recent research in the plan
 

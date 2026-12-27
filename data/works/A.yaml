@@ -1,0 +1,1230 @@
+# Extra works for the planned volumes of shelf A (Algebra).
+# Each DOI was checked on Crossref, each URL and arXiv identifier was opened.
+
+# A11 Algebraic Groups
+- key: milne2017ag
+  type: book
+  authors: [J. S. Milne]
+  title: "Algebraic Groups: The Theory of Group Schemes of Finite Type over a Field"
+  publisher: Cambridge University Press
+  year: 2017
+  doi: 10.1017/9781316711736
+  url: https://www.jmilne.org/math/Books/iAG2017.pdf
+  open: true
+  volumes: [A11]
+  note: Treats algebraic groups as group schemes over a field from the start, and reaches the structure and classification of reductive groups; the author gives a free PDF of the text.
+  checked: 2026-12-27
+- key: springer1998lag
+  type: book
+  authors: [T. A. Springer]
+  title: Linear Algebraic Groups
+  publisher: Birkhäuser Boston
+  year: 1998
+  doi: 10.1007/978-0-8176-4840-4
+  open: false
+  volumes: [A11]
+  note: Develops linear algebraic groups with varieties in the classical sense, and gives full proofs of the classification of reductive groups over algebraically closed fields and the theory over arbitrary fields.
+  checked: 2026-12-27
+- key: borel1991lag
+  type: book
+  authors: [Armand Borel]
+  title: Linear Algebraic Groups
+  publisher: Springer
+  series: Graduate Texts in Mathematics
+  year: 1991
+  doi: 10.1007/978-1-4612-0941-6
+  open: false
+  volumes: [A11]
+  note: The second edition of the classical text, with the rationality questions over a ground field, relative root systems and the Borel-Tits structure theory.
+  checked: 2026-12-27
+- key: conradgabberprasad2010
+  type: book
+  authors: [Brian Conrad, Ofer Gabber, Gopal Prasad]
+  title: Pseudo-reductive Groups
+  publisher: Cambridge University Press
+  year: 2010
+  doi: 10.1017/CBO9780511661143
+  open: false
+  volumes: [A11]
+  note: Classifies the smooth connected affine groups with trivial unipotent radical over imperfect fields, the case where the theory of reductive groups does not apply.
+  checked: 2026-12-27
+- key: kalethaprasad2023
+  type: book
+  authors: [Tasho Kaletha, Gopal Prasad]
+  title: "Bruhat-Tits Theory: A New Approach"
+  publisher: Cambridge University Press
+  year: 2023
+  doi: 10.1017/9781108933049
+  open: false
+  volumes: [A11, A21]
+  note: Builds the Bruhat-Tits building and the parahoric subgroups of a reductive group over a local field in a new form, the language of the research on p-adic representations.
+  checked: 2026-12-27
+
+# A13 Algebraic K-Theory
+- key: weibel2013kbook
+  type: book
+  authors: [Charles Weibel]
+  title: The K-book
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 145
+  year: 2013
+  doi: 10.1090/gsm/145
+  url: https://sites.math.rutgers.edu/~weibel/Kbook.html
+  open: true
+  volumes: [A13]
+  note: Goes from K0 of rings and the Milnor K-groups to the Quillen constructions and the fundamental theorems; the author gives each chapter as a free PDF.
+  checked: 2026-12-27
+- key: rosenberg1994
+  type: book
+  authors: [Jonathan Rosenberg]
+  title: Algebraic K-Theory and Its Applications
+  publisher: Springer
+  series: Graduate Texts in Mathematics
+  year: 1994
+  doi: 10.1007/978-1-4612-4314-4
+  open: false
+  volumes: [A13]
+  note: A first text on K0, K1 and K2 with many applications to topology and number theory, and a chapter on the higher K-theory of Quillen.
+  checked: 2026-12-27
+- key: milnor1972
+  type: book
+  authors: [John Milnor]
+  title: Introduction to Algebraic K-Theory
+  publisher: Princeton University Press
+  series: Annals of Mathematics Studies 72
+  year: 1972
+  doi: 10.1515/9781400881796
+  open: false
+  volumes: [A13]
+  note: The short classical course on K1 and K2 of rings, with the Steinberg group, the Matsumoto theorem and the symbols on fields that became Milnor K-theory.
+  checked: 2026-12-27
+
+# A14 Lattices and Universal Algebra
+- key: daveypriestley2002
+  type: book
+  authors: [B. A. Davey, H. A. Priestley]
+  title: Introduction to Lattices and Order
+  publisher: Cambridge University Press
+  year: 2002
+  edition: 2
+  doi: 10.1017/CBO9780511809088
+  open: false
+  volumes: [A14]
+  note: A first text on ordered sets, lattices, Boolean algebras and Priestley duality, with many exercises.
+  checked: 2026-12-27
+- key: burrissankappanavar1981
+  type: book
+  authors: [Stanley Burris, H. P. Sankappanavar]
+  title: A Course in Universal Algebra
+  publisher: Springer
+  series: Graduate Texts in Mathematics
+  year: 1981
+  doi: 10.1007/978-1-4613-8130-3
+  url: https://www.math.uwaterloo.ca/~snburris/htdocs/ualg.html
+  open: true
+  volumes: [A14]
+  note: Covers lattices, varieties, Birkhoff's theorems, Mal'cev conditions and Boolean powers; the authors give the updated Millennium Edition as a free PDF.
+  checked: 2026-12-27
+- key: bergman2011ua
+  type: book
+  authors: [Clifford Bergman]
+  title: "Universal Algebra: Fundamentals and Selected Topics"
+  publisher: Chapman and Hall/CRC
+  year: 2011
+  doi: 10.1201/9781439851302
+  open: false
+  volumes: [A14, A22]
+  note: A modern graduate text on universal algebra, with the clones and relational methods that the algebraic approach to constraint satisfaction uses.
+  checked: 2026-12-27
+- key: kearneskiss2012
+  type: article
+  authors: [Keith A. Kearnes, Emil W. Kiss]
+  title: The Shape of Congruence Lattices
+  journal: Memoirs of the American Mathematical Society
+  year: 2012
+  doi: 10.1090/S0065-9266-2012-00667-8
+  open: false
+  volumes: [A14]
+  note: Relates the Mal'cev conditions that a variety satisfies to the shape of the congruence lattices of its algebras, the research form of commutator theory.
+  checked: 2026-12-27
+
+# A15 Finite Group Theory
+- key: isaacs2008fgt
+  type: book
+  authors: [I. Martin Isaacs]
+  title: Finite Group Theory
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 92
+  year: 2008
+  doi: 10.1090/gsm/092
+  open: false
+  volumes: [A15]
+  note: A graduate course on Sylow theory, transfer, Frobenius groups and the subgroup structure of solvable groups, with proofs written for a first reading.
+  checked: 2026-12-27
+- key: kurzweilstellmacher2004
+  type: book
+  authors: [Hans Kurzweil, Bernd Stellmacher]
+  title: "The Theory of Finite Groups: An Introduction"
+  publisher: Springer
+  series: Universitext
+  year: 2004
+  doi: 10.1007/b97433
+  open: false
+  volumes: [A15]
+  note: Goes from the basic theorems to the local methods of the classification, with p-groups, transfer and the theorems of Thompson and Glauberman.
+  checked: 2026-12-27
+- key: dixonmortimer1996
+  type: book
+  authors: [John D. Dixon, Brian Mortimer]
+  title: Permutation Groups
+  publisher: Springer
+  series: Graduate Texts in Mathematics
+  year: 1996
+  doi: 10.1007/978-1-4612-0731-3
+  open: false
+  volumes: [A15]
+  note: Treats primitive permutation groups, the O'Nan-Scott theorem and the consequences of the classification for permutation groups.
+  checked: 2026-12-27
+- key: liebeckobrienshalevtiep2010
+  type: article
+  authors: [Martin W. Liebeck, E. A. O'Brien, Aner Shalev, Pham Huu Tiep]
+  title: The Ore conjecture
+  journal: Journal of the European Mathematical Society
+  year: 2010
+  doi: 10.4171/JEMS/220
+  open: false
+  volumes: [A15, A24]
+  note: Proves that every element of a finite nonabelian simple group is a commutator, with character methods and computer work for the groups of Lie type.
+  checked: 2026-12-27
+
+# A16 Cohen-Macaulay Rings
+- key: brunsherzog1998
+  type: book
+  authors: [Winfried Bruns, H. Jürgen Herzog]
+  title: Cohen-Macaulay Rings
+  publisher: Cambridge University Press
+  year: 1998
+  edition: 2
+  doi: 10.1017/CBO9780511608681
+  open: false
+  volumes: [A16, A27]
+  note: The reference text on depth, Cohen-Macaulay and Gorenstein rings, canonical modules, Stanley-Reisner rings and Hilbert functions.
+  checked: 2026-12-27
+- key: iyengaretal2007
+  type: book
+  authors: [Srikanth B. Iyengar, Graham J. Leuschke, Anton Leykin, Claudia Miller, Ezra Miller, Anurag K. Singh, Uli Walther]
+  title: Twenty-Four Hours of Local Cohomology
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 87
+  year: 2007
+  doi: 10.1090/gsm/087
+  open: false
+  volumes: [A16]
+  note: Lectures that introduce local cohomology from many sides, with sheaves, D-modules, computation and applications to combinatorics.
+  checked: 2026-12-27
+- key: eisenbudschreyer2008
+  type: article
+  authors: [David Eisenbud, Frank-Olaf Schreyer]
+  title: Betti numbers of graded modules and cohomology of vector bundles
+  journal: Journal of the American Mathematical Society
+  volume: 22
+  year: 2008
+  doi: 10.1090/S0894-0347-08-00620-6
+  arxiv: "0712.1843"
+  open: true
+  volumes: [A16]
+  note: Proves the Boij-Söderberg conjectures on the cone of Betti tables of Cohen-Macaulay modules, and finds a duality with the cohomology tables of vector bundles.
+  checked: 2026-12-27
+- key: ananyanhochster2019
+  type: article
+  authors: [Tigran Ananyan, Melvin Hochster]
+  title: Small subalgebras of polynomial rings and Stillman's Conjecture
+  journal: Journal of the American Mathematical Society
+  volume: 33
+  year: 2019
+  doi: 10.1090/jams/932
+  arxiv: "1610.09268"
+  open: true
+  volumes: [A16]
+  note: Proves Stillman's conjecture, a bound on the projective dimension of an ideal that depends only on the number and degrees of its generators.
+  checked: 2026-12-27
+
+# A17 Matrix Analysis
+- key: bhatia2009pdm
+  type: book
+  authors: [Rajendra Bhatia]
+  title: Positive Definite Matrices
+  publisher: Princeton University Press
+  year: 2009
+  doi: 10.1515/9781400827787
+  open: false
+  volumes: [A17]
+  note: Treats positive maps, matrix means and the Riemannian geometry of the cone of positive definite matrices, the sequel to the author's Matrix Analysis.
+  checked: 2026-12-27
+- key: marcusspielmansrivastava2015a
+  type: article
+  authors: [Adam W. Marcus, Daniel A. Spielman, Nikhil Srivastava]
+  title: "Interlacing families I: Bipartite Ramanujan graphs of all degrees"
+  journal: Annals of Mathematics
+  volume: 182
+  year: 2015
+  doi: 10.4007/annals.2015.182.1.7
+  arxiv: "1304.4132"
+  open: true
+  volumes: [A17]
+  note: Introduces the method of interlacing families of real-rooted polynomials and uses it to show that bipartite Ramanujan graphs of every degree exist.
+  checked: 2026-12-27
+- key: marcusspielmansrivastava2015b
+  type: article
+  authors: [Adam W. Marcus, Daniel A. Spielman, Nikhil Srivastava]
+  title: "Interlacing families II: Mixed characteristic polynomials and the Kadison-Singer problem"
+  journal: Annals of Mathematics
+  volume: 182
+  year: 2015
+  doi: 10.4007/annals.2015.182.1.8
+  arxiv: "1306.3969"
+  open: true
+  volumes: [A17]
+  note: Solves the Kadison-Singer problem with bounds on the roots of mixed characteristic polynomials, an argument that uses only linear algebra and real-rooted polynomials.
+  checked: 2026-12-27
+
+# A18 Noncommutative Rings
+- key: mcconnellrobson2001
+  type: book
+  authors: [J. C. McConnell, J. C. Robson]
+  title: Noncommutative Noetherian Rings
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 30
+  year: 2001
+  doi: 10.1090/gsm/030
+  open: false
+  volumes: [A18]
+  note: The reference text on Ore localization, Goldie's theorem, rings of differential operators and Gelfand-Kirillov dimension.
+  checked: 2026-12-27
+- key: goodearlwarfield2004
+  type: book
+  authors: [K. R. Goodearl, R. B. Warfield, Jr.]
+  title: An Introduction to Noncommutative Noetherian Rings
+  publisher: Cambridge University Press
+  year: 2004
+  edition: 2
+  doi: 10.1017/CBO9780511841699
+  open: false
+  volumes: [A18]
+  note: A first course built on examples such as the Weyl algebra and skew polynomial rings, from Goldie's theorem to prime ideals and localization.
+  checked: 2026-12-27
+- key: goldie1958
+  type: article
+  authors: [A. W. Goldie]
+  title: The Structure of Prime Rings Under Ascending Chain Conditions
+  journal: Proceedings of the London Mathematical Society
+  year: 1958
+  doi: 10.1112/plms/s3-8.4.589
+  open: false
+  volumes: [A18]
+  note: The paper that proves the milestone of the volume, that a prime right Goldie ring has a simple Artinian ring of quotients.
+  checked: 2026-12-27
+- key: belovkanelkontsevich2007
+  type: article
+  authors: [A. Belov-Kanel, M. Kontsevich]
+  title: The Jacobian Conjecture is Stably Equivalent to the Dixmier Conjecture
+  journal: Moscow Mathematical Journal
+  volume: 7
+  year: 2007
+  doi: 10.17323/1609-4514-2007-7-2-209-218
+  open: false
+  volumes: [A18]
+  note: Proves by reduction to positive characteristic that the Jacobian conjecture in dimension 2n implies the Dixmier conjecture for the n-th Weyl algebra, so that the two conjectures are stably equivalent.
+  checked: 2026-12-27
+
+# A19 Quiver Representations
+- key: schiffler2014
+  type: book
+  authors: [Ralf Schiffler]
+  title: Quiver Representations
+  publisher: Springer
+  series: CMS Books in Mathematics
+  year: 2014
+  doi: 10.1007/978-3-319-09204-1
+  open: false
+  volumes: [A19]
+  note: A first course that works with representations of quivers in concrete terms, through Auslander-Reiten quivers and the knitting algorithm, before the general theory of algebras.
+  checked: 2026-12-27
+- key: assemsimsonskowronski2006
+  type: book
+  authors: [Ibrahim Assem, Daniel Simson, Andrzej Skowroński]
+  title: "Elements of the Representation Theory of Associative Algebras: Techniques of Representation Theory"
+  publisher: Cambridge University Press
+  year: 2006
+  doi: 10.1017/CBO9780511614309
+  open: false
+  volumes: [A19]
+  note: Treats bound quiver algebras, Auslander-Reiten theory and tilting, and proves Gabriel's theorem and the classification of representation-finite hereditary algebras.
+  checked: 2026-12-27
+- key: auslanderreitensmalo1995
+  type: book
+  authors: [Maurice Auslander, Idun Reiten, Sverre O. Smalø]
+  title: Representation Theory of Artin Algebras
+  publisher: Cambridge University Press
+  year: 1995
+  doi: 10.1017/CBO9780511623608
+  open: false
+  volumes: [A19]
+  note: The text of the founders of almost split sequences, with the functorial methods behind Auslander-Reiten theory.
+  checked: 2026-12-27
+- key: derksenweyman2017
+  type: book
+  authors: [Harm Derksen, Jerzy Weyman]
+  title: An Introduction to Quiver Representations
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 184
+  year: 2017
+  doi: 10.1090/gsm/184
+  open: false
+  volumes: [A19]
+  note: Joins the algebraic and geometric views, with Kac's theorem, semi-invariants of quivers and reflection functors.
+  checked: 2026-12-27
+- key: hauselletellierrodriguezvillegas2013
+  type: article
+  authors: [Tamás Hausel, Emmanuel Letellier, Fernando Rodriguez-Villegas]
+  title: Positivity for Kac polynomials and DT-invariants of quivers
+  journal: Annals of Mathematics
+  volume: 177
+  year: 2013
+  doi: 10.4007/annals.2013.177.3.8
+  arxiv: "1204.2375"
+  open: true
+  volumes: [A19]
+  note: Proves Kac's conjecture that the polynomials that count absolutely indecomposable representations of a quiver have nonnegative coefficients, through the cohomology of quiver varieties.
+  checked: 2026-12-27
+- key: adachiiyamareiten2014
+  type: article
+  authors: [Takahide Adachi, Osamu Iyama, Idun Reiten]
+  title: τ-tilting theory
+  journal: Compositio Mathematica
+  volume: 150
+  year: 2014
+  doi: 10.1112/S0010437X13007422
+  arxiv: "1210.1036"
+  open: true
+  volumes: [A19]
+  note: Introduces support tau-tilting modules, which complete tilting theory so that mutation is always possible, and links them to silting complexes and cluster-tilting objects.
+  checked: 2026-12-27
+
+# A20 Kac-Moody Algebras
+- key: kacraina1988
+  type: book
+  authors: [V. G. Kac, A. K. Raina]
+  title: Bombay Lectures on Highest Weight Representations of Infinite Dimensional Lie Algebras
+  publisher: World Scientific
+  series: Advanced Series in Mathematical Physics
+  year: 1988
+  doi: 10.1142/0476
+  open: false
+  volumes: [A20]
+  note: Short lectures on the Heisenberg and Virasoro algebras and affine Lie algebras, with the boson-fermion correspondence and the oscillator representations; a shorter start than Kac's monograph.
+  checked: 2026-12-27
+- key: chengduncanharvey2014
+  type: article
+  authors: [Miranda C. N. Cheng, John F. R. Duncan, Jeffrey A. Harvey]
+  title: Umbral moonshine
+  journal: Communications in Number Theory and Physics
+  volume: 8
+  year: 2014
+  doi: 10.4310/CNTP.2014.v8.n2.a1
+  arxiv: "1204.2779"
+  open: true
+  volumes: [A20]
+  note: States the umbral moonshine conjectures, which attach mock modular forms to finite groups as the monster is attached to the j-function.
+  checked: 2026-12-27
+- key: duncangriffinono2015
+  type: article
+  authors: [John F. R. Duncan, Michael J. Griffin, Ken Ono]
+  title: Proof of the umbral moonshine conjecture
+  journal: Research in the Mathematical Sciences
+  volume: 2
+  year: 2015
+  doi: 10.1186/s40687-015-0044-7
+  arxiv: "1503.01472"
+  open: true
+  volumes: [A20]
+  note: Proves that the umbral moonshine modules exist for all twenty-three Niemeier lattices, with the theory of mock modular forms.
+  checked: 2026-12-27
+
+# A21 Representations of p-adic Groups
+- key: bushnellhenniart2006
+  type: book
+  authors: [Colin J. Bushnell, Guy Henniart]
+  title: The Local Langlands Conjecture for GL(2)
+  publisher: Springer
+  series: Grundlehren der mathematischen Wissenschaften
+  year: 2006
+  doi: 10.1007/3-540-31511-X
+  open: false
+  volumes: [A21]
+  note: Constructs all smooth irreducible representations of GL(2) over a p-adic field with types, and proves the local Langlands correspondence for this group in full.
+  checked: 2026-12-27
+- key: scholze2013llc
+  type: article
+  authors: [Peter Scholze]
+  title: The Local Langlands Correspondence for GL_n over p-adic fields
+  journal: Inventiones mathematicae
+  volume: 192
+  year: 2013
+  doi: 10.1007/s00222-012-0420-5
+  arxiv: "1010.1540"
+  open: true
+  volumes: [A21]
+  note: Gives a new proof of the local Langlands correspondence for GL(n), with the cohomology of Shimura varieties and a characterization by traces of a test function.
+  checked: 2026-12-27
+- key: gantakeda2011
+  type: article
+  authors: [Wee Teck Gan, Shuichiro Takeda]
+  title: The local Langlands conjecture for GSp(4)
+  journal: Annals of Mathematics
+  volume: 173
+  year: 2011
+  doi: 10.4007/annals.2011.173.3.12
+  arxiv: "0706.0952"
+  open: true
+  volumes: [A21]
+  note: Proves the local Langlands conjecture for GSp(4) through the theta correspondence, the first case beyond GL(n) and its inner forms.
+  checked: 2026-12-27
+- key: kaletha2019
+  type: article
+  authors: [Tasho Kaletha]
+  title: Regular supercuspidal representations
+  journal: Journal of the American Mathematical Society
+  volume: 32
+  year: 2019
+  doi: 10.1090/jams/925
+  arxiv: "1602.03144"
+  open: true
+  volumes: [A21]
+  note: Builds a large class of supercuspidal representations from tame elliptic tori and their characters, and attaches L-packets to them.
+  checked: 2026-12-27
+- key: farguesscholze2021
+  type: preprint
+  authors: [Laurent Fargues, Peter Scholze]
+  title: Geometrization of the local Langlands correspondence
+  year: 2021
+  arxiv: "2102.13459"
+  open: true
+  volumes: [A21]
+  note: Constructs semisimple L-parameters for all smooth irreducible representations of a p-adic reductive group, with sheaves on the stack of G-bundles on the Fargues-Fontaine curve.
+  checked: 2026-12-27
+
+# A12 Geometric Representation Theory
+- key: hottatakeuchitanisaki2008
+  type: book
+  authors: [Ryoshi Hotta, Kiyoshi Takeuchi, Toshiyuki Tanisaki]
+  title: D-Modules, Perverse Sheaves, and Representation Theory
+  publisher: Birkhäuser Boston
+  series: Progress in Mathematics
+  year: 2008
+  doi: 10.1007/978-0-8176-4523-6
+  open: false
+  volumes: [A12]
+  note: Develops D-modules, the Riemann-Hilbert correspondence and perverse sheaves, and ends with Beilinson-Bernstein localization and the proof of the Kazhdan-Lusztig conjecture.
+  checked: 2026-12-27
+- key: chrissginzburg2010
+  type: book
+  authors: [Neil Chriss, Victor Ginzburg]
+  title: Representation Theory and Complex Geometry
+  publisher: Birkhäuser Boston
+  year: 2010
+  doi: 10.1007/978-0-8176-4938-8
+  open: false
+  volumes: [A12]
+  note: Gets Weyl groups, affine Hecke algebras and their modules from the Borel-Moore homology and K-theory of the Steinberg variety; first printed in 1997.
+  checked: 2026-12-27
+- key: achar2021
+  type: book
+  authors: [Pramod Achar]
+  title: Perverse Sheaves and Applications to Representation Theory
+  publisher: American Mathematical Society
+  series: Mathematical Surveys and Monographs 258
+  year: 2021
+  doi: 10.1090/surv/258
+  open: false
+  volumes: [A12]
+  note: A modern text on perverse sheaves with coefficients in any field, which leads to the geometric Satake equivalence and the decomposition theorem with exercises.
+  checked: 2026-12-27
+- key: eliasmakisumithielwilliamson2020
+  type: book
+  authors: [Ben Elias, Shotaro Makisumi, Ulrich Thiel, Geordie Williamson]
+  title: Introduction to Soergel Bimodules
+  publisher: Springer
+  series: RSME Springer Series
+  year: 2020
+  doi: 10.1007/978-3-030-48826-0
+  open: false
+  volumes: [A12]
+  note: Teaches Soergel bimodules and their diagrammatic calculus from the start, and goes to the Hodge theoretic proof of Kazhdan-Lusztig positivity.
+  checked: 2026-12-27
+- key: eliaswilliamson2014
+  type: article
+  authors: [Ben Elias, Geordie Williamson]
+  title: The Hodge theory of Soergel bimodules
+  journal: Annals of Mathematics
+  volume: 180
+  year: 2014
+  doi: 10.4007/annals.2014.180.3.6
+  arxiv: "1212.0791"
+  open: true
+  volumes: [A12]
+  note: Proves Soergel's conjecture and the positivity of Kazhdan-Lusztig polynomials for all Coxeter groups, with a Hodge theory for Soergel bimodules and no geometry.
+  checked: 2026-12-27
+- key: williamson2016
+  type: article
+  authors: [Geordie Williamson]
+  title: Schubert calculus and torsion explosion
+  journal: Journal of the American Mathematical Society
+  year: 2016
+  doi: 10.1090/jams/868
+  arxiv: "1309.5055"
+  open: true
+  volumes: [A12]
+  note: Finds large torsion in the cohomology of Schubert varieties, and so shows that Lusztig's conjecture on modular characters fails for many primes larger than the Coxeter number.
+  checked: 2026-12-27
+
+# A22 Constraint Satisfaction
+- key: krokhinzivny2017
+  type: book
+  editors: [Andrei Krokhin, Stanislav Živný]
+  title: "The Constraint Satisfaction Problem: Complexity and Approximability"
+  publisher: Schloss Dagstuhl, Leibniz-Zentrum für Informatik
+  series: Dagstuhl Follow-Ups 7
+  year: 2017
+  doi: 10.4230/DFU.Vol7.15301
+  url: https://drops.dagstuhl.de/entities/document/10.4230/DFU.Vol7.15301
+  open: true
+  volumes: [A22]
+  note: A free collection of surveys on the algebraic approach to the CSP, with chapters on polymorphisms, valued constraints, approximation and infinite templates.
+  checked: 2026-12-27
+- key: bartokrokhinwillard2017
+  type: incollection
+  authors: [Libor Barto, Andrei Krokhin, Ross Willard]
+  title: Polymorphisms, and How to Use Them
+  booktitle: "The Constraint Satisfaction Problem: Complexity and Approximability"
+  publisher: Schloss Dagstuhl, Leibniz-Zentrum für Informatik
+  series: Dagstuhl Follow-Ups 7
+  year: 2017
+  doi: 10.4230/DFU.Vol7.15301.1
+  url: https://drops.dagstuhl.de/entities/document/10.4230/DFU.Vol7.15301.1
+  open: true
+  volumes: [A22]
+  note: A free survey that explains how polymorphisms decide the complexity of a CSP, with Galois connections, cyclic terms and the bounded width theorem.
+  checked: 2026-12-27
+- key: bodirsky2021
+  type: book
+  authors: [Manuel Bodirsky]
+  title: Complexity of Infinite-Domain Constraint Satisfaction
+  publisher: Cambridge University Press
+  year: 2021
+  doi: 10.1017/9781107337534
+  open: false
+  volumes: [A22]
+  note: Extends the algebraic method to templates with infinite domains through model theory, Ramsey classes and oligomorphic polymorphism clones.
+  checked: 2026-12-27
+- key: zhuk2020
+  type: article
+  authors: [Dmitriy Zhuk]
+  title: A Proof of the CSP Dichotomy Conjecture
+  journal: Journal of the ACM
+  volume: 67
+  year: 2020
+  doi: 10.1145/3402029
+  arxiv: "1704.01914"
+  open: true
+  volumes: [A22]
+  note: The full journal proof that every finite-domain CSP is in P or NP-complete, with an algorithm for templates that have a weak near-unanimity polymorphism.
+  checked: 2026-12-27
+- key: bulatov2017
+  type: inproceedings
+  authors: [Andrei A. Bulatov]
+  title: A Dichotomy Theorem for Nonuniform CSPs
+  booktitle: 2017 IEEE 58th Annual Symposium on Foundations of Computer Science (FOCS)
+  year: 2017
+  doi: 10.1109/FOCS.2017.37
+  arxiv: "1703.03021"
+  open: true
+  volumes: [A22]
+  note: An independent proof of the dichotomy conjecture, found at the same time as Zhuk's, with a different algorithm.
+  checked: 2026-12-27
+
+# A23 Orderable Groups
+- key: clayrolfsen2016
+  type: book
+  authors: [Adam Clay, Dale Rolfsen]
+  title: Ordered Groups and Topology
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 176
+  year: 2016
+  doi: 10.1090/gsm/176
+  arxiv: "1511.05088"
+  open: true
+  volumes: [A23]
+  note: A graduate text on left orderable groups and their uses in topology, with braid groups, the space of orders and the orderability of 3-manifold groups.
+  checked: 2026-12-27
+- key: deroinnavasrivas2014
+  type: preprint
+  authors: [Bertrand Deroin, Andrés Navas, Cristóbal Rivas]
+  title: Groups, Orders, and Dynamics
+  year: 2014
+  arxiv: "1408.5805"
+  open: true
+  volumes: [A23]
+  note: A free monograph that studies orderable groups through their actions on the line, with Conradian orders, the space of orders and Witte Morris's theorem.
+  checked: 2026-12-27
+- key: dehornoydynnikovrolfsenwiest2008
+  type: book
+  authors: [Patrick Dehornoy, Ivan Dynnikov, Dale Rolfsen, Bert Wiest]
+  title: Ordering Braids
+  publisher: American Mathematical Society
+  series: Mathematical Surveys and Monographs 148
+  year: 2008
+  doi: 10.1090/surv/148
+  open: false
+  volumes: [A23]
+  note: Gives many proofs that the braid groups are left orderable, with handle reduction, curve diagrams and the Nielsen-Thurston orders.
+  checked: 2026-12-27
+- key: linnell2010
+  type: article
+  authors: [Peter A. Linnell]
+  title: The space of left orders of a group is either finite or uncountable
+  journal: Bulletin of the London Mathematical Society
+  year: 2010
+  doi: 10.1112/blms/bdq099
+  open: false
+  volumes: [A23]
+  note: Proves that a group has finitely many or uncountably many left orders, a result on the topology of the space of orders.
+  checked: 2026-12-27
+
+# A24 Asymptotic Group Theory
+- key: lubotzkysegal2003
+  type: book
+  authors: [Alexander Lubotzky, Dan Segal]
+  title: Subgroup Growth
+  publisher: Birkhäuser Basel
+  year: 2003
+  doi: 10.1007/978-3-0348-8965-0
+  open: false
+  volumes: [A24]
+  note: Counts the subgroups of finite index of a group, with the characterization of groups of polynomial subgroup growth and many tools from finite and profinite groups.
+  checked: 2026-12-27
+- key: tao2015expansion
+  type: book
+  authors: [Terence Tao]
+  title: Expansion in Finite Simple Groups of Lie Type
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 164
+  year: 2015
+  doi: 10.1090/gsm/164
+  open: false
+  volumes: [A24]
+  note: Lectures on expander graphs from finite simple groups, with product theorems, quasirandom groups and the Bourgain-Gamburd method.
+  checked: 2026-12-27
+- key: taovu2006
+  type: book
+  authors: [Terence Tao, Van H. Vu]
+  title: Additive Combinatorics
+  publisher: Cambridge University Press
+  year: 2006
+  doi: 10.1017/CBO9780511755149
+  open: false
+  volumes: [A24]
+  note: Gives the sum set estimates and approximate group methods that the growth theorems in groups of Lie type use.
+  checked: 2026-12-27
+- key: helfgott2008
+  type: article
+  authors: [Harald A. Helfgott]
+  title: Growth and generation in SL_2(Z/pZ)
+  journal: Annals of Mathematics
+  year: 2008
+  doi: 10.4007/annals.2008.167.601
+  arxiv: "math/0509024"
+  open: true
+  volumes: [A24]
+  note: Proves that every generating set of SL(2) over a prime field grows fast under multiplication, the first product theorem and the start of expansion in groups of Lie type.
+  checked: 2026-12-27
+
+# A25 Hyperbolic and Cubulated Groups
+- key: aschenbrennerfriedlwilton2015
+  type: book
+  authors: [Matthias Aschenbrenner, Stefan Friedl, Henry Wilton]
+  title: 3-Manifold Groups
+  publisher: European Mathematical Society
+  series: EMS Series of Lectures in Mathematics
+  year: 2015
+  doi: 10.4171/154
+  arxiv: "1205.0202"
+  open: true
+  volumes: [A25]
+  note: Collects the properties of fundamental groups of 3-manifolds after geometrization and the work of Agol and Wise, with diagrams that show how the results depend on each other.
+  checked: 2026-12-27
+- key: osin2015
+  type: article
+  authors: [D. Osin]
+  title: Acylindrically hyperbolic groups
+  journal: Transactions of the American Mathematical Society
+  year: 2015
+  doi: 10.1090/tran/6343
+  arxiv: "1304.1246"
+  open: true
+  volumes: [A25]
+  note: Shows that several definitions of groups with hyperbolic features agree, and defines the class of acylindrically hyperbolic groups.
+  checked: 2026-12-27
+- key: dahmaniguirardelosin2016
+  type: article
+  authors: [F. Dahmani, V. Guirardel, D. Osin]
+  title: Hyperbolically embedded subgroups and rotating families in groups acting on hyperbolic spaces
+  journal: Memoirs of the American Mathematical Society
+  year: 2016
+  doi: 10.1090/memo/1156
+  arxiv: "1111.7048"
+  open: true
+  volumes: [A25]
+  note: Introduces hyperbolically embedded subgroups and rotating families, and uses them for small cancellation and Dehn filling in groups that act on hyperbolic spaces.
+  checked: 2026-12-27
+- key: behrstockhagensisto2017
+  type: article
+  authors: [Jason Behrstock, Mark F. Hagen, Alessandro Sisto]
+  title: "Hierarchically hyperbolic spaces I: curve complexes for cubical groups"
+  journal: Geometry & Topology
+  volume: 21
+  year: 2017
+  doi: 10.2140/gt.2017.21.1731
+  arxiv: "1412.2171"
+  open: true
+  volumes: [A25]
+  note: Defines hierarchically hyperbolic spaces, which include mapping class groups and many cubical groups, and builds curve complexes for special cube complexes.
+  checked: 2026-12-27
+
+# A26 Representations of Finite Groups of Lie Type
+- key: dignemichel2020
+  type: book
+  authors: [François Digne, Jean Michel]
+  title: Representations of Finite Groups of Lie Type
+  publisher: Cambridge University Press
+  year: 2020
+  edition: 2
+  doi: 10.1017/9781108673655
+  open: false
+  volumes: [A26]
+  note: A short first text on Harish-Chandra and Deligne-Lusztig induction, with the needed facts on reductive groups and l-adic cohomology.
+  checked: 2026-12-27
+- key: geckmalle2020
+  type: book
+  authors: [Meinolf Geck, Gunter Malle]
+  title: "The Character Theory of Finite Groups of Lie Type: A Guided Tour"
+  publisher: Cambridge University Press
+  year: 2020
+  doi: 10.1017/9781108779081
+  open: false
+  volumes: [A26]
+  note: Surveys Lusztig's classification of the irreducible characters, with Jordan decomposition, unipotent characters and families.
+  checked: 2026-12-27
+- key: navarro2018
+  type: book
+  authors: [Gabriel Navarro]
+  title: Character Theory and the McKay Conjecture
+  publisher: Cambridge University Press
+  year: 2018
+  doi: 10.1017/9781108552790
+  open: false
+  volumes: [A26]
+  note: Leads from basic character theory to the reduction of the McKay conjecture to simple groups, the path to the proof of Cabanes and Späth.
+  checked: 2026-12-27
+- key: delignelusztig1976
+  type: article
+  authors: [P. Deligne, G. Lusztig]
+  title: Representations of Reductive Groups Over Finite Fields
+  journal: Annals of Mathematics
+  year: 1976
+  doi: 10.2307/1971021
+  open: false
+  volumes: [A26]
+  note: The paper that constructs the virtual characters from the l-adic cohomology of Deligne-Lusztig varieties and proves the milestone of the volume.
+  checked: 2026-12-27
+- key: cabanesspath2026
+  type: article
+  authors: [Marc Cabanes, Britta Späth]
+  title: The McKay Conjecture on character degrees
+  journal: Annals of Mathematics
+  year: 2026
+  doi: 10.4007/annals.2026.203.3.5
+  arxiv: "2410.20392"
+  open: true
+  volumes: [A26]
+  note: Completes the proof of the McKay conjecture for all finite groups, with the inductive McKay condition for the last simple groups of Lie type.
+  checked: 2026-12-27
+
+# A27 The Homological Conjectures
+- key: hochster1975
+  type: book
+  authors: [Melvin Hochster]
+  title: Topics in the Homological Theory of Modules over Commutative Rings
+  publisher: American Mathematical Society
+  series: CBMS Regional Conference Series in Mathematics 24
+  year: 1975
+  doi: 10.1090/cbms/024
+  open: false
+  volumes: [A27]
+  note: The lectures that set out the homological conjectures, with big Cohen-Macaulay modules and the reduction to characteristic p.
+  checked: 2026-12-27
+- key: bhatt2017dsc
+  type: article
+  authors: [Bhargav Bhatt]
+  title: On the direct summand conjecture and its derived variant
+  journal: Inventiones mathematicae
+  year: 2017
+  doi: 10.1007/s00222-017-0768-7
+  arxiv: "1608.08882"
+  open: true
+  volumes: [A27]
+  note: A short proof of the derived direct summand conjecture with perfectoid methods, which builds on the work of André.
+  checked: 2026-12-27
+
+# A28 Tensor Rank
+- key: landsberg2017gct
+  type: book
+  authors: [J. M. Landsberg]
+  title: Geometry and Complexity Theory
+  publisher: Cambridge University Press
+  year: 2017
+  doi: 10.1017/9781108183192
+  open: false
+  volumes: [A28]
+  note: Studies the complexity of matrix multiplication and the permanent with algebraic geometry and representation theory, at the level of a graduate course.
+  checked: 2026-12-27
+- key: burgisserclausenshokrollahi1997
+  type: book
+  authors: [Peter Bürgisser, Michael Clausen, Mohammad Amin Shokrollahi]
+  title: Algebraic Complexity Theory
+  publisher: Springer
+  series: Grundlehren der mathematischen Wissenschaften
+  year: 1997
+  doi: 10.1007/978-3-662-03338-8
+  open: false
+  volumes: [A28]
+  note: The reference text on bilinear complexity, border rank, degeneration and the laser method of Coppersmith and Winograd.
+  checked: 2026-12-27
+- key: alexanderhirschowitz1995
+  type: article
+  authors: [J. Alexander, A. Hirschowitz]
+  title: Polynomial interpolation in several variables
+  journal: Journal of Algebraic Geometry
+  year: 1995
+  doi: 10.1090/jag/1311347
+  open: false
+  volumes: [A28]
+  note: Proves which secant varieties of Veronese varieties have the expected dimension, and so gives the generic rank of symmetric tensors.
+  checked: 2026-12-27
+- key: almanvassilevskawilliams2021
+  type: inproceedings
+  authors: [Josh Alman, Virginia Vassilevska Williams]
+  title: A Refined Laser Method and Faster Matrix Multiplication
+  booktitle: Proceedings of the 2021 ACM-SIAM Symposium on Discrete Algorithms (SODA)
+  publisher: Society for Industrial and Applied Mathematics
+  year: 2021
+  doi: 10.1137/1.9781611976465.32
+  arxiv: "2010.05846"
+  open: true
+  volumes: [A28]
+  note: Improves the laser method with a finer analysis of the Coppersmith-Winograd tensor, and gets the bound omega < 2.37286 for the exponent of matrix multiplication.
+  checked: 2026-12-27
+
+# A29 Noncommutative Projective Geometry
+- key: rogalski2014
+  type: notes
+  authors: [D. Rogalski]
+  title: An introduction to Noncommutative Projective Geometry
+  publisher: Lecture notes
+  year: 2014
+  arxiv: "1403.3065"
+  open: true
+  volumes: [A29]
+  note: Free lecture notes that go from graded rings and Artin-Schelter regular algebras to point modules and the noncommutative projective schemes of Artin and Zhang.
+  checked: 2026-12-27
+- key: artinschelter1987
+  type: article
+  authors: [Michael Artin, William F. Schelter]
+  title: Graded algebras of global dimension 3
+  journal: Advances in Mathematics
+  year: 1987
+  doi: 10.1016/0001-8708(87)90034-X
+  open: false
+  volumes: [A29]
+  note: Defines the regular algebras now named after the authors and finds the possible forms of those of global dimension 3.
+  checked: 2026-12-27
+- key: artintatevandenbergh2007
+  type: incollection
+  authors: [Michael Artin, John Tate, M. Van den Bergh]
+  title: Some Algebras Associated to Automorphisms of Elliptic Curves
+  booktitle: The Grothendieck Festschrift
+  publisher: Birkhäuser Boston
+  series: Progress in Mathematics
+  year: 2007
+  doi: 10.1007/978-0-8176-4574-8_3
+  open: false
+  volumes: [A29]
+  note: Classifies the regular algebras of dimension 3 through their point schemes, an elliptic curve with an automorphism in the generic case; first printed in 1990.
+  checked: 2026-12-27
+- key: staffordvandenbergh2001
+  type: article
+  authors: [J. T. Stafford, M. Van den Bergh]
+  title: Noncommutative curves and noncommutative surfaces
+  journal: Bulletin of the American Mathematical Society
+  year: 2001
+  doi: 10.1090/S0273-0979-01-00894-1
+  arxiv: "math/9910082"
+  open: true
+  volumes: [A29]
+  note: A survey of the field, from the classification of noncommutative curves to the work on noncommutative projective planes and quadrics.
+  checked: 2026-12-27
+
+# A30 Cluster Algebras
+- key: fominwilliamszelevinsky2016
+  type: notes
+  authors: [Sergey Fomin, Lauren Williams, Andrei Zelevinsky]
+  title: "Introduction to Cluster Algebras. Chapters 1-3"
+  publisher: Book draft
+  year: 2016
+  arxiv: "1608.05735"
+  open: true
+  volumes: [A30]
+  note: The free first chapters of a textbook on total positivity, mutations of quivers and the definition of cluster algebras.
+  checked: 2026-12-27
+- key: fominwilliamszelevinsky2017
+  type: notes
+  authors: [Sergey Fomin, Lauren Williams, Andrei Zelevinsky]
+  title: "Introduction to Cluster Algebras. Chapters 4-5"
+  publisher: Book draft
+  year: 2017
+  arxiv: "1707.07190"
+  open: true
+  volumes: [A30]
+  note: Continues the free textbook with the Laurent phenomenon and the classification of cluster algebras of finite type by Dynkin diagrams.
+  checked: 2026-12-27
+- key: marsh2014
+  type: book
+  authors: [Robert J. Marsh]
+  title: Lecture Notes on Cluster Algebras
+  publisher: European Mathematical Society
+  series: Zurich Lectures in Advanced Mathematics
+  year: 2014
+  doi: 10.4171/130
+  open: false
+  volumes: [A30]
+  note: Short lecture notes that lead from the definition of cluster algebras to the classification of the cluster algebras of finite type.
+  checked: 2026-12-27
+- key: keller2012cluster
+  type: notes
+  authors: [Bernhard Keller]
+  title: Cluster algebras and derived categories
+  publisher: Lecture notes
+  year: 2012
+  arxiv: "1202.4161"
+  open: true
+  volumes: [A30]
+  note: Free notes that link cluster algebras with derived categories of quivers with potential and with the categorification of cluster mutation.
+  checked: 2026-12-27
+- key: fominzelevinsky2001
+  type: article
+  authors: [Sergey Fomin, Andrei Zelevinsky]
+  title: "Cluster algebras I: Foundations"
+  journal: Journal of the American Mathematical Society
+  year: 2001
+  doi: 10.1090/S0894-0347-01-00385-X
+  arxiv: "math/0104151"
+  open: true
+  volumes: [A30]
+  note: The paper that defines cluster algebras and proves the Laurent phenomenon.
+  checked: 2026-12-27
+- key: fominzelevinsky2003
+  type: article
+  authors: [Sergey Fomin, Andrei Zelevinsky]
+  title: "Cluster algebras II: Finite type classification"
+  journal: Inventiones mathematicae
+  year: 2003
+  doi: 10.1007/s00222-003-0302-y
+  arxiv: "math/0208229"
+  open: true
+  volumes: [A30]
+  note: Proves that cluster algebras of finite type are classified by the Cartan-Killing types, the milestone of the volume.
+  checked: 2026-12-27
+
+# A31 Quantum Groups
+- key: jantzen1995
+  type: book
+  authors: [Jens Carsten Jantzen]
+  title: Lectures on Quantum Groups
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 6
+  year: 1995
+  doi: 10.1090/gsm/006
+  open: false
+  volumes: [A31]
+  note: A first course on the quantized enveloping algebras, with their representations, the PBW basis, the R-matrix and crystal bases.
+  checked: 2026-12-27
+- key: lusztig2010qg
+  type: book
+  authors: [George Lusztig]
+  title: Introduction to Quantum Groups
+  publisher: Birkhäuser Boston
+  year: 2010
+  doi: 10.1007/978-0-8176-4717-9
+  open: false
+  volumes: [A31]
+  note: The author's construction of the canonical basis and its properties in full detail; first printed in 1993.
+  checked: 2026-12-27
+- key: hongkang2002
+  type: book
+  authors: [Jin Hong, Seok-Jin Kang]
+  title: Introduction to Quantum Groups and Crystal Bases
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 42
+  year: 2002
+  doi: 10.1090/gsm/042
+  open: false
+  volumes: [A31]
+  note: Teaches Kashiwara's crystal bases with many examples, with Young tableaux realizations of crystals for the classical Lie algebras.
+  checked: 2026-12-27
+- key: lusztig1990canonical
+  type: article
+  authors: [G. Lusztig]
+  title: Canonical bases arising from quantized enveloping algebras
+  journal: Journal of the American Mathematical Society
+  volume: 3
+  year: 1990
+  doi: 10.1090/S0894-0347-1990-1035415-6
+  open: false
+  volumes: [A31]
+  note: The paper that constructs the canonical basis of the negative part of a quantum group of simply laced type.
+  checked: 2026-12-27
+- key: kashiwara1991
+  type: article
+  authors: [M. Kashiwara]
+  title: On crystal bases of the q-analogue of universal enveloping algebras
+  journal: Duke Mathematical Journal
+  volume: 63
+  year: 1991
+  doi: 10.1215/S0012-7094-91-06321-0
+  open: false
+  volumes: [A31]
+  note: Proves that crystal bases exist and builds the global crystal basis by the method of grand loop induction.
+  checked: 2026-12-27
+
+# A32 Derived Categories
+- key: huybrechts2006fm
+  type: book
+  authors: [D. Huybrechts]
+  title: Fourier-Mukai Transforms in Algebraic Geometry
+  publisher: Oxford University Press
+  year: 2006
+  doi: 10.1093/acprof:oso/9780199296866.001.0001
+  open: false
+  volumes: [A32]
+  note: The standard text on derived categories of coherent sheaves, with Orlov's theorem, the Bondal-Orlov reconstruction and the derived categories of K3 and abelian surfaces.
+  checked: 2026-12-27
+- key: bartoccibruzzohernandezruiperez2009
+  type: book
+  authors: [Claudio Bartocci, Ugo Bruzzo, Daniel Hernández Ruipérez]
+  title: Fourier-Mukai and Nahm Transforms in Geometry and Mathematical Physics
+  publisher: Birkhäuser Boston
+  year: 2009
+  doi: 10.1007/b11801
+  open: false
+  volumes: [A32]
+  note: Treats Fourier-Mukai transforms together with the Nahm transform of instantons, and shows their uses in moduli of sheaves and in mathematical physics.
+  checked: 2026-12-27
+- key: orlov1997
+  type: article
+  authors: [D. O. Orlov]
+  title: Equivalences of derived categories and K3 surfaces
+  journal: Journal of Mathematical Sciences
+  volume: 84
+  year: 1997
+  doi: 10.1007/BF02399195
+  arxiv: "alg-geom/9606006"
+  open: true
+  volumes: [A32]
+  note: The paper that proves that every equivalence of derived categories of smooth projective varieties is a Fourier-Mukai transform, and describes the derived equivalent K3 surfaces.
+  checked: 2026-12-27
+- key: bridgeland2007
+  type: article
+  authors: [Tom Bridgeland]
+  title: Stability conditions on triangulated categories
+  journal: Annals of Mathematics
+  year: 2007
+  doi: 10.4007/annals.2007.166.317
+  arxiv: "math/0212237"
+  open: true
+  volumes: [A32]
+  note: Defines stability conditions on a triangulated category and proves that they form a complex manifold.
+  checked: 2026-12-27
+- key: macrischmidt2017
+  type: notes
+  authors: [Emanuele Macrì, Benjamin Schmidt]
+  title: Lectures on Bridgeland Stability
+  publisher: Lecture notes
+  year: 2017
+  arxiv: "1607.01262"
+  open: true
+  volumes: [A32]
+  note: Free lecture notes that build Bridgeland stability on surfaces step by step, with tilting, the Bogomolov inequality and wall crossing.
+  checked: 2026-12-27
+
+# A33 Trace Methods
+- key: dundasgoodwilliemccarthy2012
+  type: book
+  authors: [Bjørn Ian Dundas, Thomas G. Goodwillie, Randy McCarthy]
+  title: The Local Structure of Algebraic K-Theory
+  publisher: Springer London
+  series: Algebra and Applications
+  year: 2012
+  doi: 10.1007/978-1-4471-4393-2
+  open: false
+  volumes: [A33]
+  note: The reference text on the cyclotomic trace, with the proof that relative K-theory and relative topological cyclic homology agree for nilpotent extensions.
+  checked: 2026-12-27
+- key: nikolausscholze2018
+  type: article
+  authors: [Thomas Nikolaus, Peter Scholze]
+  title: On topological cyclic homology
+  journal: Acta Mathematica
+  volume: 221
+  year: 2018
+  doi: 10.4310/ACTA.2018.v221.n2.a1
+  arxiv: "1707.01799"
+  open: true
+  volumes: [A33]
+  note: Defines topological cyclic homology with the Tate construction and no genuine equivariant homotopy theory, the form in which the volume uses it.
+  checked: 2026-12-27
+- key: bhattmorrowscholze2019
+  type: article
+  authors: [Bhargav Bhatt, Matthew Morrow, Peter Scholze]
+  title: Topological Hochschild homology and integral p-adic Hodge theory
+  journal: Publications mathématiques de l'IHÉS
+  volume: 129
+  year: 2019
+  doi: 10.1007/s10240-019-00106-9
+  arxiv: "1802.03261"
+  open: true
+  volumes: [A33]
+  note: Uses topological Hochschild homology to define and study integral p-adic cohomology theories, an application of trace methods to arithmetic geometry.
+  checked: 2026-12-27
+- key: clausenmathewmorrow2021
+  type: article
+  authors: [Dustin Clausen, Akhil Mathew, Matthew Morrow]
+  title: K-theory and topological cyclic homology of henselian pairs
+  journal: Journal of the American Mathematical Society
+  volume: 34
+  year: 2021
+  doi: 10.1090/jams/961
+  arxiv: "1803.10897"
+  open: true
+  volumes: [A33]
+  note: Proves that the fibre of the cyclotomic trace is rigid for henselian pairs, which gives many new computations of algebraic K-theory.
+  checked: 2026-12-27

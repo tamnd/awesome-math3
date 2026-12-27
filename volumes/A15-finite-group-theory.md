@@ -16,9 +16,26 @@ A3 classifies the groups of order at most 15. This volume gives you the tools wi
 
 **Milestone.** The O'Nan-Scott theorem: a finite primitive permutation group is of affine, almost simple, diagonal, product or twisted wreath type.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Finite Group Theory](https://doi.org/10.1090/gsm/092) - I. Martin Isaacs, 2008, book, American Mathematical Society. A graduate course on Sylow theory, transfer, Frobenius groups and the subgroup structure of solvable groups, with proofs written for a first reading.
+- [The Theory of Finite Groups: An Introduction](https://doi.org/10.1007/b97433) - Hans Kurzweil and Bernd Stellmacher, 2004, book, Springer. Goes from the basic theorems to the local methods of the classification, with p-groups, transfer and the theorems of Thompson and Glauberman.
+- [Permutation Groups](https://doi.org/10.1007/978-1-4612-0731-3) - John D. Dixon and Brian Mortimer, 1996, book, Springer. Treats primitive permutation groups, the O'Nan-Scott theorem and the consequences of the classification for permutation groups.
+
 ## Chapters in the plan
 
 1 Permutation groups, primitivity and multiple transitivity; 2 p-groups; 3 The Schur-Zassenhaus theorem and Hall subgroups of solvable groups; 4 Transfer and Burnside's normal p-complement theorem; 5 Fusion and Alperin's fusion theorem; 6 Frobenius groups and Frobenius's theorem by characters; 7 The Fitting subgroup and the generalized Fitting subgroup; 8 The linear groups $\mathrm{PSL}_n(q)$ and their simplicity; 9 The classical groups as groups of Lie type; 10 The O'Nan-Scott theorem; 11 The classification of the finite simple groups: statement, sporadic groups and uses.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Permutation Groups](https://doi.org/10.1007/978-1-4612-0731-3) - John D. Dixon and Brian Mortimer, 1996, book, Springer. Treats primitive permutation groups, the O'Nan-Scott theorem and the consequences of the classification for permutation groups.
+- [The Theory of Finite Groups: An Introduction](https://doi.org/10.1007/b97433) - Hans Kurzweil and Bernd Stellmacher, 2004, book, Springer. Goes from the basic theorems to the local methods of the classification, with p-groups, transfer and the theorems of Thompson and Glauberman.
+- [Finite Group Theory](https://doi.org/10.1090/gsm/092) - I. Martin Isaacs, 2008, book, American Mathematical Society. A graduate course on Sylow theory, transfer, Frobenius groups and the subgroup structure of solvable groups, with proofs written for a first reading.
+- [The Ore conjecture](https://doi.org/10.4171/JEMS/220) - Martin W. Liebeck, E. A. O'Brien and others, 2010, article, Journal of the European Mathematical Society. Proves that every element of a finite nonabelian simple group is a commutator, with character methods and computer work for the groups of Lie type.
 
 ## Sources in the plan
 

@@ -1,0 +1,142 @@
+- id: mit-18-06-2010
+  title: Linear Algebra
+  number: "18.06"
+  institution: MIT OpenCourseWare
+  instructors: [Gilbert Strang]
+  term: Spring 2010
+  url: https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/
+  materials: [video, problems, solutions, exams]
+  free: true
+  level: undergraduate
+  volumes: [A1]
+  note: The video lectures of Strang on systems, the four subspaces, determinants, eigenvalues and least squares, with problem sets and exams with solutions.
+  checked: 2026-12-27
+- id: mit-18-06sc-2011
+  title: Linear Algebra
+  number: "18.06SC"
+  institution: MIT OpenCourseWare
+  instructors: [Gilbert Strang]
+  term: Fall 2011
+  url: https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/
+  materials: [video, notes, problems, solutions, exams]
+  free: true
+  level: undergraduate
+  volumes: [A1]
+  note: The lectures of 18.06 in three units for self study, from Ax = b and the four subspaces to positive definite matrices, with problem solving videos, problem sets and exams with solutions.
+  checked: 2026-12-27
+- id: mit-18-065-2018
+  title: Matrix Methods in Data Analysis, Signal Processing, and Machine Learning
+  number: "18.065"
+  institution: MIT OpenCourseWare
+  instructors: [Gilbert Strang]
+  term: Spring 2018
+  url: https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/
+  materials: [video, problems]
+  free: true
+  level: undergraduate
+  volumes: [A1, A2]
+  chapters: [A1/13-svd, A1/14-data-pca, A2/13-matrix-analysis, A2/14-numerical-linear-algebra]
+  note: Video lectures by Strang on the singular value decomposition, the closest matrix of rank k, least squares, gradient descent and neural nets, with problems for each lecture.
+  checked: 2026-12-27
+- id: mit-18-700-2013
+  title: Linear Algebra
+  number: "18.700"
+  institution: MIT OpenCourseWare
+  instructors: [David Vogan]
+  term: Fall 2013
+  url: https://ocw.mit.edu/courses/18-700-linear-algebra-fall-2013/
+  materials: [notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [A2]
+  note: A proof based course that follows Axler from vector spaces to the spectral theorem and generalized eigenspaces, with nine problem sets and supplementary notes.
+  checked: 2026-12-27
+- id: mit-18-701-2010
+  title: Algebra I
+  number: "18.701"
+  institution: MIT OpenCourseWare
+  instructors: [Michael Artin]
+  term: Fall 2010
+  url: https://ocw.mit.edu/courses/18-701-algebra-i-fall-2010/
+  materials: [problems]
+  free: true
+  level: undergraduate
+  volumes: [A3, A2]
+  note: The course of Artin on groups, group actions, symmetry groups, the Jordan form, bilinear forms and the spectral theorem, with readings from his Algebra, eleven problem sets and handouts.
+  checked: 2026-12-27
+- id: mit-18-702-2011
+  title: Algebra II
+  number: "18.702"
+  institution: MIT OpenCourseWare
+  instructors: [Michael Artin]
+  term: Spring 2011
+  url: https://ocw.mit.edu/courses/18-702-algebra-ii-spring-2011/
+  materials: [problems]
+  free: true
+  level: undergraduate
+  volumes: [A4, A5, A6, A8]
+  note: The second course of Artin, on group representations, rings, factorization, modules over a ring, field extensions and Galois theory, with a reading for each lecture and nine problem sets.
+  checked: 2026-12-27
+- id: mit-18-705-2008
+  title: Commutative Algebra
+  number: "18.705"
+  institution: MIT OpenCourseWare
+  instructors: [Steven Kleiman]
+  term: Fall 2008
+  url: https://ocw.mit.edu/courses/18-705-commutative-algebra-fall-2008/
+  materials: [problems]
+  free: true
+  level: graduate
+  volumes: [A7]
+  note: A course on Noetherian rings, integral dependence, the Nullstellensatz, localization, primary decomposition, Dedekind domains and dimension theory, with problems from Atiyah and Macdonald and a handout on Noether normalization.
+  checked: 2026-12-27
+- id: mit-18-712-2010
+  title: Introduction to Representation Theory
+  number: "18.712"
+  institution: MIT OpenCourseWare
+  instructors: [Pavel Etingof]
+  term: Fall 2010
+  url: https://ocw.mit.edu/courses/18-712-introduction-to-representation-theory-fall-2010/
+  materials: [notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [A8, A6, A9]
+  note: The lecture notes of Etingof and his students on semisimple algebras, characters of finite groups, Frobenius reciprocity, Schur-Weyl duality and quivers, with weekly homework from the notes.
+  checked: 2026-12-27
+- id: mit-18-745-2020
+  title: Lie Groups and Lie Algebras I
+  number: "18.745"
+  institution: MIT OpenCourseWare
+  instructors: [Pavel Etingof]
+  term: Fall 2020
+  url: https://ocw.mit.edu/courses/18-745-lie-groups-and-lie-algebras-i-fall-2020/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [A9]
+  note: Twenty-six lectures in notes, from the theorems of Engel and Lie and the PBW theorem to root systems, the classification of simple Lie algebras and the Weyl character formula, with problem sets.
+  checked: 2026-12-27
+- id: warwick-tcc-homological-algebra-2016
+  title: Homological Algebra
+  institution: University of Warwick, Taught Course Centre
+  instructors: [David Loeffler]
+  term: October to December 2016
+  url: https://warwick.ac.uk/fac/sci/maths/people/staff/david_loeffler/teaching/homalg/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [A10]
+  note: Board notes of eight lectures on abelian categories, derived functors, Tor and Ext, group cohomology, spectral sequences and the derived category, with four problem sheets.
+  checked: 2026-12-27
+- id: unl-homological-algebra-2023
+  title: Homological Algebra
+  institution: University of Nebraska-Lincoln
+  instructors: [Eloísa Grifo]
+  term: Fall 2023
+  url: https://eloisagrifo.github.io/Teaching/homalg2023/index.html
+  materials: [notes, problems, exams]
+  free: true
+  level: graduate
+  volumes: [A10]
+  note: A first course on complexes, resolutions, Ext and Tor over modules, then abelian categories and spectral sequences, with course notes, problem sets and take-home exams.
+  checked: 2026-12-27

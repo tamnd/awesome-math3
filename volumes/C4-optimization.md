@@ -297,6 +297,7 @@ Key ideas: ε-stationary point, Polyak-Łojasiewicz inequality, Kurdyka-Łojasie
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Hermann Minkowski](https://mathshistory.st-andrews.ac.uk/Biographies/Minkowski/) - 1864 to 1909, Geometry of numbers and quadratic forms. Founded the geometry of numbers with lattices and convex bodies, used it to bound the ideals of a number field, and gave the invariants of rational quadratic forms. Volumes: [N2](../volumes/N2-multivariable-calculus.md), [N6](../volumes/N6-measure.md), [G2](../volumes/G2-classical-geometry.md), [G12](../volumes/G12-lie-groups.md), [G13](../volumes/G13-schemes.md), [T2](../volumes/T2-algebraic-number-theory.md), [T5](../volumes/T5-local-fields.md), [T8](../volumes/T8-diophantine-approximation.md) and 4 more. Cited works: 4.
 - **Boris T. Polyak** - Volumes: [C4](../volumes/C4-optimization.md). Cited works: 5.
 - **Stephen Boyd** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [C4](../volumes/C4-optimization.md). Cited works: 5.
 - **Yurii Nesterov** - Volumes: [C4](../volumes/C4-optimization.md). Cited works: 5.
@@ -308,7 +309,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Philip Wolfe** - Volumes: [C4](../volumes/C4-optimization.md). Cited works: 3.
 - **R. Tyrrell Rockafellar** - Volumes: [C4](../volumes/C4-optimization.md). Cited works: 3.
 - **Rong Ge** - Volumes: [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md). Cited works: 3.
-- **Stephen J. Wright** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [C4](../volumes/C4-optimization.md). Cited works: 3.
 
 ## Recent results
 
