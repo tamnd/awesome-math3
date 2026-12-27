@@ -87,6 +87,16 @@ If a link is dead or an entry is wrong, open an issue with the template "Dead li
 - Give the pull request the labels that fit: `kind/data` for data, `kind/feature` or `kind/fix` for the generator, `kind/ci` for the workflows, and a `shelf/<letter>` label for data of one shelf.
 - The CI workflow must pass.
 
+## Releases
+
+The maintainer makes the releases. A patch version, for example v0.1.1, releases the work that is done during a milestone. A minor version, for example v0.2.0, closes a milestone.
+
+1. Open a pull request with the label `kind/release`. In it, set the version in `pyproject.toml`, and move the items under "Unreleased" in `CHANGELOG.md` to a new section for the version.
+2. Merge the pull request.
+3. Push the tag, for example `git tag v0.1.1 && git push origin v0.1.1`.
+
+The release workflow runs the CI checks again. Then it makes sure that the tag and the version in `pyproject.toml` are the same, and it creates the GitHub release with the notes from `CHANGELOG.md`.
+
 ## Style
 
 Write in plain technical English, in the style of ASD-STE100: short sentences, one subject in each sentence, the active voice, and common words. Do not break a line in the middle of a sentence. Do not use em dashes or en dashes.
