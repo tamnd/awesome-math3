@@ -2,7 +2,7 @@
 
 [Awesome Math 3.0](../README.md) / [Probability and statistics](../shelves/P-probability-and-statistics.md) / P5
 
-Graduate. Status: being written. Size: 475 pages. 6 of 12 chapters written.
+Graduate. Status: being written. Size: 475 pages. 7 of 12 chapters written.
 
 ## Read it
 
@@ -160,16 +160,35 @@ Key ideas: universal code, regret of a code, Krichevsky-Trofimov estimator, Lemp
 - [Asymptotic minimax regret for data compression, gambling, and prediction](https://doi.org/10.1109/18.825803) - Qun Xie and Andrew R. Barron, 2000, article, IEEE Transactions on Information Theory. Finds the asymptotic value of the least worst regret for independent letters.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
+### 7. Channel capacity
+
+[Read the chapter online](https://math3.tamnd.com/read/p5/channel-capacity/).
+
+Key ideas: discrete memoryless channel, channel capacity, Z-channel, symmetric channel, Blahut-Arimoto algorithm, zero-error capacity, redundancy-capacity theorem.
+
+- [Elements of Information Theory](https://doi.org/10.1002/047174882X) - Thomas M. Cover and Joy A. Thomas, 2006, book, Wiley. The standard textbook of information theory, with entropy, typical sequences, data compression and channel capacity.
+- [Information Theory: Coding Theorems for Discrete Memoryless Systems](https://doi.org/10.1017/CBO9780511921889) - Imre Csiszár and János Körner, 2011, book, Cambridge University Press. The standard work on coding theorems for finite alphabets, with sharp exponents and the method of types.
+- [Information Theory: From Coding to Learning](https://doi.org/10.1017/9781108966351) - Yury Polyanskiy and Yihong Wu, 2025, book, Cambridge University Press. A graduate textbook that develops data compression, channel coding and rate-distortion theory with bounds for each block length, and applies information measures to statistics and learning.
+- [A mathematical theory of communication](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x) - Claude E. Shannon, 1948, article, Bell System Technical Journal. Defines the entropy of a source and proves that its messages can be coded with a mean length close to the entropy and no shorter. Part II is in the same volume, pages 623 to 656.
+- [The zero error capacity of a noisy channel](https://doi.org/10.1109/TIT.1956.1056798) - Claude E. Shannon, 1956, article, IRE Transactions on Information Theory. Defines the capacity of a channel if no error is allowed, and gives the code of five words of length 2 for the pentagon.
+- [An algorithm for computing the capacity of arbitrary discrete memoryless channels](https://doi.org/10.1109/TIT.1972.1054753) - Suguru Arimoto, 1972, article, IEEE Transactions on Information Theory. Gives the algorithm for the capacity of a channel with finite alphabets.
+- [Computation of channel capacity and rate-distortion functions](https://doi.org/10.1109/TIT.1972.1054855) - Richard E. Blahut, 1972, article, IEEE Transactions on Information Theory. Gives the algorithm for the capacity and a similar one for the rate distortion function.
+- [On the Shannon capacity of a graph](https://doi.org/10.1109/TIT.1979.1055985) - László Lovász, 1979, article, IEEE Transactions on Information Theory. Defines the theta number of a graph, the value of a semidefinite program, and proves that it bounds the Shannon capacity; it gives the capacity of the pentagon.
+- [Universal prediction](https://doi.org/10.1109/18.720534) - Neri Merhav and Meir Feder, 1998, article, IEEE Transactions on Information Theory. A survey of prediction and coding for unknown sources, with the redundancy-capacity theorem and its strong form for most sources.
+- [Lean-verified lower bounds for the Shannon capacity of odd cycles](https://arxiv.org/abs/2607.29681) - Pjotr Buys, Sven Polak and others, 2026, preprint (free). Gives the lower bound 3.258805 for the Shannon capacity of the cycle of length 7, with a proof in Lean. Preprint of 31 July 2026.
+- [Strengthening Recursive Constructions for Zero-Error Shannon Capacity](https://arxiv.org/abs/2608.30273) - Ravi Tandon, 2026, preprint (free). Gives the lower bound 3.25883262 for the Shannon capacity of the cycle of length 7. Preprint of 31 August 2026.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- **Claude E. Shannon** - Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [N8](../volumes/N8-fourier-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [D3](../volumes/D3-graph-theory.md), [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md) and 4 more. Cited works: 9.
 - **Jacob Ziv** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 3.
 - **Jorma J. Rissanen** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 3.
 - **Sergio Verdú** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 3.
 - **Abraham Lempel** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 2.
 - **Brockway McMillan** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 2.
-- **Claude E. Shannon** - Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [N8](../volumes/N8-fourier-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [D3](../volumes/D3-graph-theory.md), [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md) and 4 more. Cited works: 8.
 - **Ian H. Witten** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 2.
 - **Imre Csiszár** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 2.
 - **Imre Z. Ruzsa** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 2.
@@ -181,6 +200,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
 
+- [Lean-verified lower bounds for the Shannon capacity of odd cycles](https://arxiv.org/abs/2607.29681) - Pjotr Buys, Sven Polak and others, 2026, preprint (free). Gives the lower bound 3.258805 for the Shannon capacity of the cycle of length 7, with a proof in Lean. Preprint of 31 July 2026.
 - [A proof of the most informative Boolean function conjecture](https://arxiv.org/abs/2609.24931) - Zijie Chen, Amin Gohari and others, 2026, preprint (free). Preprint of September 21, 2026. Claims a proof of the Courtade-Kumar conjecture with the help of a computer, and says that Lean has checked the entire proof. We know of no refereed version.
 - [A proof of the asymmetric half-order noise stability conjecture on the Boolean cube](https://arxiv.org/abs/2612.22557) - Vu Khac Ky, 2026, preprint (free). Preprint of December 14, 2026. Claims two inequalities for noisy Boolean functions, and says that the Courtade-Kumar bound follows for every Boolean function. We know of no refereed version.
 - [Dictators are most informative](https://arxiv.org/abs/2609.24184) - Vu Khac Ky and Tuan Tran, 2026, preprint (free). Preprint of September 21, 2026. Claims a proof of the Courtade-Kumar conjecture. We know of no refereed version.
@@ -188,6 +208,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 - [Sharp binary-information contraction on the discrete cube](https://github.com/openai/math/blob/main/preprints/Sharp-binary-information-contraction-on-the-discrete-cube-September-24-2026/main.pdf) - OpenAI, 2026, report (free), OpenAI. Claims a bound for the information that a binary channel keeps after noise, which would prove the Courtade-Kumar conjecture. We know of no refereed version.
 - [Hellinger contraction with arbitrary Boolean output bias](https://github.com/openai/math/blob/main/preprints/Hellinger-contraction-with-arbitrary-Boolean-output-bias-September-24-2026/main.pdf) - OpenAI, 2026, report (free), OpenAI. Claims the Hellinger conjecture for Boolean functions with noise, which would also give the Courtade-Kumar bound. We know of no refereed version.
+- [Strengthening Recursive Constructions for Zero-Error Shannon Capacity](https://arxiv.org/abs/2608.30273) - Ravi Tandon, 2026, preprint (free). Gives the lower bound 3.25883262 for the Shannon capacity of the cycle of length 7. Preprint of 31 August 2026.
 - [On a conjecture of Marton](https://arxiv.org/abs/2311.05762) - W. T. Gowers, Ben Green and others, 2025, article (free), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2025.201.2.5). Proves the polynomial Freiman-Ruzsa conjecture in characteristic 2. The preprint appeared on 9 November 2023, and its second version thanks the Lean project that checked the proof in three weeks.
 - [A constant lower bound for the union-closed sets conjecture](https://arxiv.org/abs/2211.09055) - Justin Gilmer, 2022, preprint (free). Preprint of 16 November 2022. The first constant lower bound, 0.01, by entropy.
 
@@ -203,4 +224,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

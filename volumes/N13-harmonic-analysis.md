@@ -326,7 +326,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Alberto P. Calderón** - Volumes: [N11](../volumes/N11-elliptic-equations.md), [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md). Cited works: 5.
 - **Joshua Zahl** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 4.
 - **Józef Marcinkiewicz** - Volumes: [N13](../volumes/N13-harmonic-analysis.md). Cited works: 4.
-- **Raymond E. A. C. Paley** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D5](../volumes/D5-coding-theory.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md), [P6](../volumes/P6-stochastic-calculus.md). Cited works: 8.
+- **Raymond E. A. C. Paley** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [N24](../volumes/N24-integral-equations.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D5](../volumes/D5-coding-theory.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md) and 1 more. Cited works: 9.
 - **Benjamin Muckenhoupt** - Volumes: [N13](../volumes/N13-harmonic-analysis.md). Cited works: 3.
 - **Guido Weiss** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [N13](../volumes/N13-harmonic-analysis.md). Cited works: 3.
 - **Hong Wang** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 4.
@@ -360,4 +360,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

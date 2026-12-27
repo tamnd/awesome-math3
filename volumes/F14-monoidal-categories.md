@@ -2,7 +2,7 @@
 
 [Awesome Math 3.0](../README.md) / [Foundations](../shelves/F-foundations.md) / F14
 
-Graduate. Status: being written. Size: 451 pages. 7 of 12 chapters written.
+Graduate. Status: being written. Size: 459 pages. 8 of 12 chapters written.
 
 ## Read it
 
@@ -27,9 +27,9 @@ Tensor products of vector spaces, products of sets and composition of functors a
 The books that most chapters of this volume cite.
 
 - [Tensor Categories](https://math.mit.edu/~etingof/egnobookfinal.pdf) - Pavel Etingof, Shlomo Gelaki and others, 2015, book (free), American Mathematical Society. [doi](https://doi.org/10.1090/surv/205). The standard book on monoidal, rigid, braided and fusion categories over a field, with fibre functors and reconstruction. A PDF is on the page of the first author.
+- [Categories for Quantum Theory](https://doi.org/10.1093/oso/9780198739623.001.0001) - Chris Heunen and Jamie Vicary, 2019, book, Oxford University Press. A course on monoidal categories in which string diagrams are the main tool, with dual objects, monoids and Frobenius algebras, and examples from quantum information.
 - [Categories for the Working Mathematician](https://doi.org/10.1007/978-1-4757-4721-8) - Saunders Mac Lane, 1998, book, Springer. The classic text on category theory, by one of its two founders. The second edition adds chapters on symmetric monoidal categories, abelian categories and higher categories.
 - [Category Theory in Context](https://emilyriehl.github.io/files/context.pdf) - Emily Riehl, 2016, book (free), Dover Publications. A first course in category theory with many examples from algebra and topology. The author gives the full text as a free PDF.
-- [Categories for Quantum Theory](https://doi.org/10.1093/oso/9780198739623.001.0001) - Chris Heunen and Jamie Vicary, 2019, book, Oxford University Press. A course on monoidal categories in which string diagrams are the main tool, with dual objects, monoids and Frobenius algebras, and examples from quantum information.
 
 ## Chapters
 
@@ -113,6 +113,29 @@ Key ideas: Yang-Baxter equation, braided monoidal functor, bicharacter, braid gr
 - [Tortile Yang-Baxter operators in tensor categories](https://doi.org/10.1016/0022-4049(91)90039-5) - André Joyal and Ross Street, 1991, article, Journal of Pure and Applied Algebra. One of the first papers with the center of a monoidal category.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
+### 6. Closed, rigid and pivotal categories
+
+[Read the chapter online](https://math3.tamnd.com/read/f14/rigid-categories/).
+
+Key ideas: dual object, rigid category, invertible object, tensor category, compact closed category, pivotal category, categorical trace, categorical dimension and 2 more.
+
+- [Tensor Categories](https://math.mit.edu/~etingof/egnobookfinal.pdf) - Pavel Etingof, Shlomo Gelaki and others, 2015, book (free), American Mathematical Society. [doi](https://doi.org/10.1090/surv/205). The standard book on monoidal, rigid, braided and fusion categories over a field, with fibre functors and reconstruction. A PDF is on the page of the first author.
+- [Categories for Quantum Theory](https://doi.org/10.1093/oso/9780198739623.001.0001) - Chris Heunen and Jamie Vicary, 2019, book, Oxford University Press. A course on monoidal categories in which string diagrams are the main tool, with dual objects, monoids and Frobenius algebras, and examples from quantum information.
+- [Tannakian Categories](https://www.jmilne.org/math/xnotes/tc2018.pdf) - Pierre Deligne and James S. Milne, 1982, chapter (free), Hodge Cycles, Motives, and Shimura Varieties. [doi](https://doi.org/10.1007/978-3-540-38955-2_4). Theorem 2.11 recovers an affine group scheme over a field from its category of finite-dimensional representations with the tensor product and the forgetful functor. The second author has a corrected version of 2018 on his page.
+- [A polynomial invariant for knots via von Neumann algebras](https://doi.org/10.1090/S0273-0979-1985-15304-2) - Vaughan F. R. Jones, 1985, article (free), Bulletin of the American Mathematical Society. Defines a polynomial of a link from a trace on representations of the braid groups.
+- [State models and the Jones polynomial](https://doi.org/10.1016/0040-9383(87)90009-7) - Louis H. Kauffman, 1987, article (free), Topology. Computes the Jones polynomial by a sum over states, where each crossing is replaced by two planar pictures.
+- [Braided compact closed categories with applications to low dimensional topology](https://doi.org/10.1016/0001-8708(89)90018-2) - Peter J. Freyd and David N. Yetter, 1989, article (free), Advances in Mathematics. Studies pivotal categories and braided categories with duals, with examples from tangles.
+- [Spherical categories](https://doi.org/10.1006/aima.1998.1800) - John W. Barrett and Bruce W. Westbury, 1999, article (free), Advances in Mathematics. Introduces the notion of a spherical category, where the left and the right trace agree.
+- [A categorical semantics of quantum protocols](https://arxiv.org/abs/quant-ph/0402130) - Samson Abramsky and Bob Coecke, 2004, paper (free), Proceedings of the 19th Annual IEEE Symposium on Logic in Computer Science. [doi](https://doi.org/10.1109/LICS.2004.1319636). Describes protocols of quantum information such as teleportation in compact closed categories with biproducts.
+- [Standard modules, induction and the structure of the Temperley-Lieb algebra](https://doi.org/10.4310/atmp.2014.v18.n5.a1) - David Ridout and Yvan Saint-Aubin, 2014, article (free), Advances in Theoretical and Mathematical Physics. Section 2 proves that the algebra of pictures and the algebra of generators and relations agree, with the normal form of Jones. Free on arXiv: 1204.4505.
+- [Relations between the 'percolation' and 'colouring' problem and other graph-theoretical problems associated with regular planar lattices: some exact results for the 'percolation' problem](https://doi.org/10.1098/rspa.1971.0067) - H. N. V. Temperley and Elliott H. Lieb, 1971, article, Proceedings of the Royal Society of London. Series A. Solves models on a planar lattice with transfer matrices. The relations of the Temperley-Lieb algebra appear here.
+- [Coherence for compact closed categories](https://doi.org/10.1016/0022-4049(80)90101-2) - G. M. Kelly and M. L. Laplaza, 1980, article, Journal of Pure and Applied Algebra. Describes the free compact closed category on a category. A morphism is given by labelled arcs and loops.
+- [Index for subfactors](https://doi.org/10.1007/BF01389127) - Vaughan F. R. Jones, 1983, article, Inventiones Mathematicae. Finds the possible values of the index of a subfactor and uses algebras with the relations of Temperley and Lieb.
+- [Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels](https://doi.org/10.1103/PhysRevLett.70.1895) - Charles H. Bennett, Gilles Brassard and others, 1993, article, Physical Review Letters. Describes quantum teleportation: a shared pair and a message of two bits transport the state of a quantum bit.
+- [Traced monoidal categories](https://doi.org/10.1017/S0305004100074338) - André Joyal, Ross Street and others, 1996, article, Mathematical Proceedings of the Cambridge Philosophical Society. Introduces traces as a structure on a monoidal category and proves a structure theorem for them.
+- [Temperley-Lieb algebra: from knot theory to logic and computation via quantum mechanics](https://arxiv.org/abs/0910.2737) - Samson Abramsky, 2009, preprint (free). Connects planar matchings with knots, with quantum protocols and with proofs, and tells the history of the algebra.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
 ### 7. Enriched categories
 
 [Read the chapter online](https://math3.tamnd.com/read/f14/enriched-categories/).
@@ -144,14 +167,17 @@ Key ideas: co-Yoneda lemma, tensor product of functors, profunctor, Karoubi enve
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- **André Joyal** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [D2](../volumes/D2-combinatorics.md). Cited works: 6.
 - **G. M. Kelly** - Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md). Cited works: 6.
-- **André Joyal** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [D2](../volumes/D2-combinatorics.md). Cited works: 5.
-- **Ross Street** - Volumes: [F14](../volumes/F14-monoidal-categories.md). Cited works: 4.
+- **Ross Street** - Volumes: [F14](../volumes/F14-monoidal-categories.md). Cited works: 5.
 - **Saunders Mac Lane** - Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md), [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 8.
+- **Bob Coecke** - Volumes: [F14](../volumes/F14-monoidal-categories.md). Cited works: 2.
 - **Christian Kassel** - Volumes: [F14](../volumes/F14-monoidal-categories.md). Cited works: 2.
 - **Emil Artin** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [A3](../volumes/A3-groups.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [N5](../volumes/N5-complex-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [N23](../volumes/N23-special-functions-asymptotics-approximation.md) and 5 more. Cited works: 11.
 - **Jamie Vicary** - Volumes: [F14](../volumes/F14-monoidal-categories.md). Cited works: 2.
+- **Samson Abramsky** - Volumes: [F14](../volumes/F14-monoidal-categories.md). Cited works: 2.
 - **Samuel Eilenberg** - Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md), [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [N20](../volumes/N20-geometric-measure-theory.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 10.
+- **Vaughan F. R. Jones** - Volumes: [F14](../volumes/F14-monoidal-categories.md). Cited works: 2.
 
 ## Recent results
 
@@ -173,4 +199,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

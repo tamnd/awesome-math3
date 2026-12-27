@@ -282,7 +282,7 @@ Key ideas: normal linear model, linear unbiased estimator, best linear unbiased 
 The people whose works this volume cites most, and the people chosen for it.
 
 - [Ronald A. Fisher](https://mathshistory.st-andrews.ac.uk/Biographies/Fisher/) - Volumes: [S21](../volumes/S21-counting-and-probability.md), [S22](../volumes/S22-statistics.md), [A1](../volumes/A1-linear-algebra.md), [D5](../volumes/D5-coding-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md), [C5](../volumes/C5-data-analysis.md). Cited works: 9.
-- **Erich L. Lehmann** - Volumes: [S22](../volumes/S22-statistics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 8.
+- **Erich L. Lehmann** - Volumes: [S22](../volumes/S22-statistics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 9.
 - **C. Radhakrishna Rao** - Volumes: [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 3.
 - [Jerzy Neyman](https://mathshistory.st-andrews.ac.uk/Biographies/Neyman/) - Volumes: [S22](../volumes/S22-statistics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 4.
 - **Stephen M. Stigler** - Volumes: [S14](../volumes/S14-linear-functions.md), [S22](../volumes/S22-statistics.md), [A1](../volumes/A1-linear-algebra.md), [P1](../volumes/P1-probability.md), [P2](../volumes/P2-statistics.md). Cited works: 4.
@@ -290,7 +290,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - [Carl Friedrich Gauss](https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/) - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S14](../volumes/S14-linear-functions.md), [S16](../volumes/S16-euclidean-geometry.md), [S20](../volumes/S20-sequences-and-series.md), [S22](../volumes/S22-statistics.md), [S23](../volumes/S23-vectors-and-complex-numbers.md), [S24](../volumes/S24-precalculus.md), [F1](../volumes/F1-proofs.md) and 23 more. Cited works: 14.
 - **David Freedman** - Volumes: [S13](../volumes/S13-data-and-chance.md), [S14](../volumes/S14-linear-functions.md), [S22](../volumes/S22-statistics.md), [S24](../volumes/S24-precalculus.md), [P2](../volumes/P2-statistics.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 3.
 - **Donald B. Rubin** - Volumes: [P2](../volumes/P2-statistics.md), [C5](../volumes/C5-data-analysis.md). Cited works: 3.
-- **Egon S. Pearson** - Volumes: [S22](../volumes/S22-statistics.md), [P2](../volumes/P2-statistics.md). Cited works: 2.
+- **Egon S. Pearson** - Volumes: [S22](../volumes/S22-statistics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 2.
 - **Gene H. Golub** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N12](../volumes/N12-spectral-theory.md), [P2](../volumes/P2-statistics.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md), [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md) and 1 more. Cited works: 15.
 - **Henry Scheffé** - Volumes: [P2](../volumes/P2-statistics.md), [P3](../volumes/P3-probability-theory.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 3.
 
@@ -320,4 +320,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

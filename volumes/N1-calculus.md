@@ -324,7 +324,7 @@ Key ideas: differential equation, initial value problem, direction field, separa
 The people whose works this volume cites most, and the people chosen for it.
 
 - **Ernst Hairer** - Volumes: [S24](../volumes/S24-precalculus.md), [N1](../volumes/N1-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [C1](../volumes/C1-numerical-analysis.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 5.
-- **G. H. Hardy** - Volumes: [S10](../volumes/S10-integers-and-rational-numbers.md), [S12](../volumes/S12-geometry-and-transformations.md), [F1](../volumes/F1-proofs.md), [N1](../volumes/N1-calculus.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [N12](../volumes/N12-spectral-theory.md) and 7 more. Cited works: 9.
+- **G. H. Hardy** - Volumes: [S10](../volumes/S10-integers-and-rational-numbers.md), [S12](../volumes/S12-geometry-and-transformations.md), [F1](../volumes/F1-proofs.md), [N1](../volumes/N1-calculus.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [N12](../volumes/N12-spectral-theory.md) and 8 more. Cited works: 10.
 - **Gerhard Wanner** - Volumes: [S24](../volumes/S24-precalculus.md), [N1](../volumes/N1-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [C1](../volumes/C1-numerical-analysis.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 5.
 - **Lewis Fry Richardson** - Volumes: [N1](../volumes/N1-calculus.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 2.
 - **Lloyd N. Trefethen** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N1](../volumes/N1-calculus.md), [N3](../volumes/N3-real-analysis.md), [N5](../volumes/N5-complex-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N23](../volumes/N23-special-functions-asymptotics-approximation.md), [P2](../volumes/P2-statistics.md) and 2 more. Cited works: 12.
@@ -337,4 +337,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

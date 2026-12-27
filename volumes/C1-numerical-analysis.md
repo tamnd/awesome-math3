@@ -276,7 +276,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Gene H. Golub** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N12](../volumes/N12-spectral-theory.md), [P2](../volumes/P2-statistics.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md), [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md) and 1 more. Cited works: 15.
 - **Alexander M. Ostrowski** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [T2](../volumes/T2-algebraic-number-theory.md), [T5](../volumes/T5-local-fields.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 7.
 - **C. W. Clenshaw** - Volumes: [C1](../volumes/C1-numerical-analysis.md). Cited works: 2.
-- **Carl Gustav Jacob Jacobi** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N5](../volumes/N5-complex-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [G4](../volumes/G4-manifolds.md), [G6](../volumes/G6-riemann-surfaces.md) and 6 more. Cited works: 10.
+- **Carl Gustav Jacob Jacobi** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N5](../volumes/N5-complex-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [G4](../volumes/G4-manifolds.md), [G6](../volumes/G6-riemann-surfaces.md) and 7 more. Cited works: 10.
 - **Carl Runge** - Volumes: [N4](../volumes/N4-ordinary-differential-equations.md), [C1](../volumes/C1-numerical-analysis.md). Cited works: 2.
 - **Cleve Moler** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N5](../volumes/N5-complex-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N12](../volumes/N12-spectral-theory.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 4.
 - **Germund Dahlquist** - Volumes: [C1](../volumes/C1-numerical-analysis.md). Cited works: 2.
@@ -295,4 +295,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

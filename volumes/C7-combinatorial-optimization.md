@@ -2,11 +2,13 @@
 
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C7
 
-Graduate. Status: being written. Size: 450 pages. 2 of 12 chapters written.
+Graduate. Status: being written. Size: 450 pages. 3 of 12 chapters written.
 
 ## Read it
 
 - [Read online](https://math3.tamnd.com/read/c7/) - The handbook volume on the website, chapter by chapter.
+- [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C7-combinatorial-optimization.pdf) - The handbook volume as one PDF, from the latest release.
+- [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C7-combinatorial-optimization.epub) - The handbook volume as an e-book, from the latest release.
 
 ## Before and after
 
@@ -25,10 +27,8 @@ Paths, flows, matchings, tours and schedules are discrete problems, but the best
 The books that most chapters of this volume cite.
 
 - [Combinatorial Optimization: Theory and Algorithms](https://doi.org/10.1007/978-3-662-56039-6) - Bernhard Korte and Jens Vygen, 2018, book, Springer (Algorithms and Combinatorics 21). A graduate textbook on the subject of this volume. Chapter 1 is an introduction with enumeration, running times and sorting.
-- [Geometric Algorithms and Combinatorial Optimization](https://doi.org/10.1007/978-3-642-97881-4) - Martin Grötschel, László Lovász and others, 1988, book, Springer (Algorithms and Combinatorics 2). The ellipsoid method and its consequences for combinatorial optimization. Chapter 1 fixes the sizes of numbers and the meaning of polynomial and strongly polynomial time.
-- **Geometrie der Zahlen** - Hermann Minkowski, 1896, book (free), B. G. Teubner, Leipzig. In German. Minkowski studies lattices of points with convex bodies, and finds that each convex body with a centre gives a norm. The first part appeared in 1896 and the complete book in 1910.
 - [Combinatorial Optimization: Polyhedra and Efficiency](https://zbmath.org/1041.90001) - Alexander Schrijver, 2003, book, Springer (Algorithms and Combinatorics 24). The reference work of the subject, in three volumes.
-- **Introduction to Linear Optimization** - Dimitris Bertsimas and John N. Tsitsiklis, 1997, book, Athena Scientific. A textbook of linear programming. Chapters 2 to 5 treat the geometry of polyhedra, the simplex method with degeneracy and Bland's rule, duality and sensitivity; later chapters treat networks, the ellipsoid method and interior point methods.
+- [Geometric Algorithms and Combinatorial Optimization](https://doi.org/10.1007/978-3-642-97881-4) - Martin Grötschel, László Lovász and others, 1988, book, Springer (Algorithms and Combinatorics 2). The ellipsoid method and its consequences for combinatorial optimization. Chapter 1 fixes the sizes of numbers and the meaning of polynomial and strongly polynomial time.
 
 ## Chapters
 
@@ -76,15 +76,39 @@ Key ideas: incidence vector, valid inequality, face of a polyhedron, facet, inte
 - [Strongly polynomial linear programming](https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf) - OpenAI, 2026, report (free), OpenAI. Claims a deterministic strongly polynomial algorithm for linear programming. Not refereed.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
+### 3. Shortest paths and spanning trees
+
+[Read the chapter online](https://math3.tamnd.com/read/c7/paths-trees/).
+
+Key ideas: feasible potential, A* search, minimum mean cycle, spanning tree polytope, cut relaxation, minimum-cost arborescence.
+
+- [Combinatorial Optimization: Polyhedra and Efficiency](https://zbmath.org/1041.90001) - Alexander Schrijver, 2003, book, Springer (Algorithms and Combinatorics 24). The reference work of the subject, in three volumes.
+- [Combinatorial Optimization: Theory and Algorithms](https://doi.org/10.1007/978-3-662-56039-6) - Bernhard Korte and Jens Vygen, 2018, book, Springer (Algorithms and Combinatorics 21). A graduate textbook on the subject of this volume. Chapter 1 is an introduction with enumeration, running times and sorting.
+- [On the shortest spanning subtree of a graph and the traveling salesman problem](https://doi.org/10.1090/S0002-9939-1956-0078686-7) - Joseph B. Kruskal, 1956, article (free), Proceedings of the American Mathematical Society. Takes the edges from the lightest up and keeps each edge that closes no cycle, the algorithm of Chapter 11, and proves that it gives the unique minimum spanning tree when the weights are different.
+- [Optimum branchings](https://doi.org/10.6028/jres.071B.032) - Jack Edmonds, 1967, article (free), Journal of Research of the National Bureau of Standards, Section B: Mathematics and Mathematical Physics. A good algorithm for a spanning arborescence with a prescribed root and the largest or smallest total weight.
+- [On two minimax theorems in graph](https://doi.org/10.1016/0095-8956(76)90049-6) - László Lovász, 1976, article (free), Journal of Combinatorial Theory, Series B. Two minimax theorems on directed graphs, one of them on disjoint arborescences.
+- [On the history of combinatorial optimization (till 1960)](https://homepages.cwi.nl/~lex/files/histco.pdf) - Alexander Schrijver, 2005, paper (free), Handbook of Discrete Optimization (Handbooks in Operations Research and Management Science 12). [doi](https://doi.org/10.1016/S0927-0507(05)12001-5). A history with quotations from the sources, of matchings and the assignment problem (Frobenius, Kőnig, Egerváry), shortest paths (Moore) and minimum spanning trees (Borůvka, Jarník, Kruskal, Prim).
+- [Letter to the Editor. A Comment on the Shortest-Route Problem](https://doi.org/10.1287/opre.5.5.724) - George J. Minty, 1957, article, Operations Research. A letter that proposes to build the travel network of strings and to pull two knots apart. Quoted in full in Schrijver's history of combinatorial optimization.
+- [A note on two problems in connexion with graphs](https://doi.org/10.1007/BF01386390) - Edsger W. Dijkstra, 1959, article, Numerische Mathematik. Gives in under three pages an algorithm for the shortest spanning tree and the algorithm for the shortest paths from one vertex that now carries his name.
+- [On the shortest arborescence of a directed graph](https://zbmath.org/3285076) - Yoeng-jin Chu and Tseng-hong Liu, 1965, article, Scientia Sinica. A paper on a shortest arborescence of a digraph, two years before the paper of Edmonds.
+- [A Formal Basis for the Heuristic Determination of Minimum Cost Paths](https://doi.org/10.1109/TSSC.1968.300136) - Peter E. Hart, Nils J. Nilsson and others, 1968, article, IEEE Transactions on Systems Science and Cybernetics. The paper that introduced the A* search. A correction of the same authors appeared in the SIGART Bulletin 37 (1972), pages 28-29.
+- [An algorithm to construct a minimum directed spanning tree in a directed network](https://zbmath.org/3373559) - Frederick Bock, 1971, paper, Developments in Operations Research, Volume 1, Proceedings of the Third Annual Israel Conference on Operations Research, Tel-Aviv 1969. An algorithm for a cheapest spanning tree with directions, from a conference of July 1969.
+- [Matroids and the greedy algorithm](https://doi.org/10.1007/BF01584082) - Jack Edmonds, 1971, article, Mathematical Programming. Shows that the greedy algorithm finds an independent set of largest weight for every choice of weights exactly when the system of independent sets is a matroid, and describes the matroid polytope.
+- [Edge-disjoint branchings](https://zbmath.org/3427360) - Jack Edmonds, 1973, paper, Combinatorial Algorithms (editor R. Rustin), New York. The theorem on arborescences without a common arc.
+- [Packing rooted directed cuts in a weighted directed graph](https://doi.org/10.1007/BF01580218) - Delbert R. Fulkerson, 1974, article, Mathematical Programming. On packings of the cuts around a root in a digraph with weights on the arcs.
+- [A characterization of the minimum cycle mean in a digraph](https://doi.org/10.1016/0012-365X(78)90011-0) - Richard M. Karp, 1978, article, Discrete Mathematics. A formula for the smallest mean cost of a cycle in a digraph.
+- [Covering branchings](https://zbmath.org/3659627) - András Frank, 1979, article, Acta Scientiarum Mathematicarum. On digraphs whose arcs are covered by k branchings.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- **Jack Edmonds** - Volumes: [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D12](../volumes/D12-algorithms.md), [C7](../volumes/C7-combinatorial-optimization.md). Cited works: 7.
 - **Alexander Schrijver** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D12](../volumes/D12-algorithms.md), [C4](../volumes/C4-optimization.md), [C7](../volumes/C7-combinatorial-optimization.md). Cited works: 6.
-- **Jack Edmonds** - Volumes: [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D12](../volumes/D12-algorithms.md), [C7](../volumes/C7-combinatorial-optimization.md). Cited works: 5.
-- **László Lovász** - Volumes: [T5](../volumes/T5-local-fields.md), [T8](../volumes/T8-diophantine-approximation.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md), [D14](../volumes/D14-computational-complexity.md) and 3 more. Cited works: 22.
+- **László Lovász** - Volumes: [T5](../volumes/T5-local-fields.md), [T8](../volumes/T8-diophantine-approximation.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md), [D14](../volumes/D14-computational-complexity.md) and 4 more. Cited works: 23.
+- **Richard M. Karp** - Volumes: [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md), [C6](../volumes/C6-signal-processing.md) and 1 more. Cited works: 10.
 - **Martin Grötschel** - Volumes: [C7](../volumes/C7-combinatorial-optimization.md). Cited works: 2.
-- **Richard M. Karp** - Volumes: [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md), [C6](../volumes/C6-signal-processing.md) and 1 more. Cited works: 9.
 
 ## Recent results
 
@@ -105,4 +129,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

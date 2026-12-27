@@ -114,13 +114,16 @@ Key ideas: message authentication code, unforgeability under chosen messages, po
 
 [Read the chapter online](https://math3.tamnd.com/read/c9/rsa-encryption/).
 
-Key ideas: public-key encryption scheme, key encapsulation mechanism, hybrid encryption, trapdoor permutation, RSA problem, Wiener's attack, Rabin cryptosystem, Goldwasser-Micali cryptosystem and 2 more.
+Key ideas: public-key encryption scheme, key encapsulation mechanism, hybrid encryption, trapdoor permutation, RSA problem, Wiener's attack, OAEP, Rabin cryptosystem and 3 more.
 
 - [A Computational Introduction to Number Theory and Algebra](https://shoup.net/ntb/) - Victor Shoup, 2008, book (free), Cambridge University Press. [doi](https://doi.org/10.1017/CBO9780511814549). Chapter 15 treats subexponential factoring. Section 15.4.2 describes the quadratic sieve and derives its heuristic running time exp((1 + o(1))(log n log log n)^(1/2)), and Section 15.5 states the heuristic time of the number field sieve.
 - [A Graduate Course in Applied Cryptography](https://toc.cryptobook.us/) - Dan Boneh and Victor Shoup, 2023, book (free). Free on the web, version 0.6 of January 2023. Secret-key and public-key cryptography with concrete bounds, attacks, elliptic curves, pairings, lattices and zero-knowledge protocols.
 - [Introduction to Modern Cryptography](https://doi.org/10.1201/9781351133036) - Jonathan Katz and Yehuda Lindell, 2020, book, Chapman and Hall/CRC. Definitions of security by games, proofs by reduction, one-way functions, pseudorandom functions, block ciphers, authentication codes, hash functions, public-key encryption, signatures and the random oracle model.
+- [Optimal asymmetric encryption](https://cseweb.ucsd.edu/~mihir/papers/oaep.pdf) - Mihir Bellare and Phillip Rogaway, 1995, paper (free), Advances in Cryptology: EUROCRYPT '94. [doi](https://doi.org/10.1007/BFb0053428). The full version on the page of Bellare, whose numbering this book cites. Defines OAEP, two rounds of masks with hash functions G and H in front of a trapdoor permutation. Theorem 4.1 proves the semantic security of the basic scheme in the random oracle model, and Theorems 6.1 and 6.2 treat the scheme with the redundancy 0^{k1}, which the paper calls plaintext aware.
 - [A tale of two sieves](https://www.ams.org/notices/199612/pomerance.pdf) - Carl Pomerance, 1996, article (free), Notices of the American Mathematical Society. The history of the quadratic sieve and the number field sieve, written by the inventor of the first. It explains how many congruences x^2 ≡ y^2 (mod n) come from numbers with only small prime factors.
 - [Twenty years of attacks on the RSA cryptosystem](https://crypto.stanford.edu/~dabo/pubs/papers/RSA-survey.pdf) - Dan Boneh, 1999, article (free), Notices of the American Mathematical Society. A survey of attacks on RSA. It states Wiener's theorem for q < p < 2q and d < N^(1/4)/3 with its proof, and states Coppersmith's theorem on small roots of a monic polynomial modulo N with a sketch of the proof by lattice reduction. Zbl 0914.94007.
+- [OAEP reconsidered](https://shoup.net/papers/oaep.pdf) - Victor Shoup, 2001, paper (free), Advances in Cryptology: CRYPTO 2001. [doi](https://doi.org/10.1007/3-540-44647-8_15). The full version of 18 September 2001 shows a gap in the proof of chosen-ciphertext security of OAEP. Theorems 1 and 2 give an oracle relative to which OAEP with a one-way trapdoor permutation is insecure. Theorem 3 proves the variant OAEP+ secure, and Section 7.2 sketches a proof for RSA-OAEP with exponent 3 by Coppersmith's algorithm.
+- [RSA-OAEP is secure under the RSA assumption](https://www.di.ens.fr/david.pointcheval/Documents/Papers/2004_joc.pdf) - Eiichiro Fujisaki, Tatsuaki Okamoto and others, 2004, article (free), Journal of Cryptology. [doi](https://doi.org/10.1007/s00145-002-0204-y). Full version of the CRYPTO 2001 paper. Theorem 1 proves OAEP secure under chosen ciphertexts in the random oracle model for a partial-domain one-way permutation. Lemma 4 shows that partial-domain one-wayness of RSA follows from the RSA assumption, and Theorem 2 gives the bound for RSA-OAEP.
 - [Comparing the difficulty of factorization and discrete logarithm: a 240-digit experiment](https://doi.org/10.1007/978-3-030-56880-1_3) - Fabrice Boudot, Pierrick Gaudry and others, 2020, paper (free), Advances in Cryptology, CRYPTO 2020. Reports the factorization of RSA-240 with the number field sieve, and a discrete logarithm of the same size. The last page reports the factorization of RSA-250, completed in February 2020.
 - [New directions in cryptography](https://doi.org/10.1109/TIT.1976.1055638) - Whitfield Diffie and Martin E. Hellman, 1976, article, IEEE Transactions on Information Theory. The paper that proposed public-key cryptography. It gives the key exchange by powers of a fixed primitive element modulo a prime, whose security rests on the difficulty of discrete logarithms.
 - [A method for obtaining digital signatures and public-key cryptosystems](https://doi.org/10.1145/359340.359342) - Ronald L. Rivest, Adi Shamir and others, 1978, article, Communications of the ACM. The paper that introduced RSA, with the proof of correctness from Euler's theorem and a discussion of how to choose the primes.
@@ -258,18 +261,18 @@ Key ideas: dual of a Euclidean lattice, shortest vector problem, closest vector 
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Mihir Bellare** - Volumes: [C9](../volumes/C9-cryptography.md). Cited works: 6.
+- **Mihir Bellare** - Volumes: [C9](../volumes/C9-cryptography.md). Cited works: 7.
 - **Silvio Micali** - Volumes: [D3](../volumes/D3-graph-theory.md), [C9](../volumes/C9-cryptography.md). Cited works: 7.
 - **Oded Goldreich** - Volumes: [D5](../volumes/D5-coding-theory.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 7.
 - **Shafi Goldwasser** - Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md), [T8](../volumes/T8-diophantine-approximation.md), [C9](../volumes/C9-cryptography.md). Cited works: 6.
+- **Victor Shoup** - Volumes: [C9](../volumes/C9-cryptography.md). Cited works: 5.
 - **Dan Boneh** - Volumes: [C9](../volumes/C9-cryptography.md). Cited works: 4.
 - **Emmanuel Thomé** - Volumes: [T1](../volumes/T1-elementary-number-theory.md), [C9](../volumes/C9-cryptography.md). Cited works: 4.
 - **Paul Zimmermann** - Volumes: [T1](../volumes/T1-elementary-number-theory.md), [C9](../volumes/C9-cryptography.md). Cited works: 4.
+- **Phillip Rogaway** - Volumes: [C9](../volumes/C9-cryptography.md). Cited works: 4.
 - **Pierrick Gaudry** - Volumes: [T1](../volumes/T1-elementary-number-theory.md), [C9](../volumes/C9-cryptography.md). Cited works: 4.
-- **Victor Shoup** - Volumes: [C9](../volumes/C9-cryptography.md). Cited works: 4.
 - **Adi Shamir** - Volumes: [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [F1](../volumes/F1-proofs.md), [T1](../volumes/T1-elementary-number-theory.md), [C9](../volumes/C9-cryptography.md). Cited works: 3.
 - **Angela Robinson** - Volumes: [C9](../volumes/C9-cryptography.md). Cited works: 3.
-- **Arjen K. Lenstra** - Volumes: [T5](../volumes/T5-local-fields.md), [T8](../volumes/T8-diophantine-approximation.md), [C9](../volumes/C9-cryptography.md). Cited works: 3.
 
 ## Recent results
 
@@ -294,4 +297,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

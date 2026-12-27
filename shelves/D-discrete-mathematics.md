@@ -23,7 +23,7 @@ Shelf D holds the mathematics of finite and discrete structures: counting, graph
 - [D8 Additive Combinatorics](../volumes/D8-additive-combinatorics.md) - Graduate, planned; needs D7, N8, N16, A3, P5.
 - [D9 Boolean Functions](../volumes/D9-boolean-functions.md) - Graduate, planned; needs D4.
 - [D13 Posets, Lattices and Matroids](../volumes/D13-posets-lattices-matroids.md) - Graduate, planned; needs D2, D3.
-- [D14 Computational Complexity](../volumes/D14-computational-complexity.md) - Graduate, being written; needs F5, D4, D12. Read: [Read online](https://math3.tamnd.com/read/d14/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D14-computational-complexity.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D14-computational-complexity.epub). 120 works.
+- [D14 Computational Complexity](../volumes/D14-computational-complexity.md) - Graduate, being written; needs F5, D4, D12. Read: [Read online](https://math3.tamnd.com/read/d14/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D14-computational-complexity.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D14-computational-complexity.epub). 138 works.
 - [D15 Randomized Algorithms](../volumes/D15-randomized-algorithms.md) - Graduate, planned; needs D4, D12, P4.
 - [D16 Pseudorandomness](../volumes/D16-pseudorandomness.md) - Graduate, planned; needs D5, D14.
 
@@ -74,4 +74,4 @@ The people of this shelf are on the [people page](../topics/people.md#discrete-m
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

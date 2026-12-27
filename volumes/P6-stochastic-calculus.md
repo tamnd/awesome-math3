@@ -2,7 +2,7 @@
 
 [Awesome Math 3.0](../README.md) / [Probability and statistics](../shelves/P-probability-and-statistics.md) / P6
 
-Graduate. Status: being written. Size: 450 pages. 4 of 12 chapters written.
+Graduate. Status: being written. Size: 450 pages. 5 of 12 chapters written.
 
 ## Read it
 
@@ -113,15 +113,37 @@ Key ideas: Lévy's characterization of Brownian motion, Dambis-Dubins-Schwarz th
 - [A Machine-Checked Itô Calculus for Brownian Motion](https://arxiv.org/abs/2606.15089) - Raphael Coelho, 2026, preprint (free). A preprint of June 13, 2026, revised on June 27, 2026. A Lean 4 development on Mathlib and the BrownianMotion package that builds the Itô integral against Brownian motion on [0, T] as an isometry, proves that it is a continuous martingale, proves Itô's formula for functions in C^3 with bounded derivatives, and extends the integral to a local martingale on [0, ∞). Not refereed when the P6 plan was written.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
+### 5. Strong solutions of stochastic differential equations
+
+[Read the chapter online](https://math3.tamnd.com/read/p6/strong-solutions/).
+
+Key ideas: stochastic differential equation, strong solution, pathwise uniqueness, stochastic flow, geometric Brownian motion, Euler-Maruyama scheme.
+
+- [On stochastic differential equations](https://doi.org/10.1090/memo/0004) - Kiyosi Itô, 1951, book, American Mathematical Society. The memoir of 51 pages that builds the theory of stochastic differential equations driven by Brownian motion; existence and uniqueness under a Lipschitz condition, and the Markov property of the solution.
+- **Stochastic Stability of Differential Equations** - Rafail Z. Has'minskii, 1980, book, Sijthoff and Noordhoff. Translated from the Russian by D. Louvish. Treats the stability and the long time behaviour of stochastic differential equations by Lyapunov functions, with the test for no explosion by a function V with LV at most cV.
+- **Stochastic Flows and Stochastic Differential Equations** - Hiroshi Kunita, 1990, book, Cambridge University Press. A monograph on stochastic flows; the solutions of a stochastic differential equation with smooth coefficients form a flow of homeomorphisms and of diffeomorphisms.
+- [Brownian Motion and Stochastic Calculus](https://doi.org/10.1007/978-1-4612-0949-2) - Ioannis Karatzas and Steven E. Shreve, 1991, book, Springer. A graduate text on continuous martingales, the stochastic integral, Brownian motion and stochastic differential equations; Chapter 1 treats the Doob-Meyer decomposition and continuous square-integrable martingales.
+- [Numerical Solution of Stochastic Differential Equations](https://doi.org/10.1007/978-3-662-12616-5) - Peter E. Kloeden and Eckhard Platen, 1992, book, Springer. The standard work on numerical schemes for stochastic differential equations; Chapter 10 proves the strong orders of the schemes of Euler and Maruyama and of Milstein, and later chapters treat weak orders.
+- [Continuous Martingales and Brownian Motion](https://doi.org/10.1007/978-3-662-06400-9) - Daniel Revuz and Marc Yor, 1999, book, Springer. A graduate treatise on continuous martingales and Brownian motion; Chapter IV builds the bracket of continuous local martingales and the stochastic integral.
+- [Stochastic Differential Equations: An Introduction with Applications](https://doi.org/10.1007/978-3-642-14394-6) - Bernt Øksendal, 2003, book, Springer. An introduction to the Itô integral and stochastic differential equations with applications to filtering, stopping, control and finance; Chapter 5 proves existence and uniqueness for Lipschitz coefficients.
+- [Brownian Motion, Martingales, and Stochastic Calculus](https://doi.org/10.1007/978-3-319-31089-3) - Jean-François Le Gall, 2016, book, Springer. A short graduate text on Brownian motion and stochastic calculus; Chapter 4 treats continuous local martingales, the quadratic variation and continuous semimartingales.
+- [On a stochastic integral equation](https://doi.org/10.3792/pja/1195572371) - Kiyosi Itô, 1946, article (free), Proceedings of the Japan Academy. The first paper on a stochastic integral equation. It solves an equation driven by Brownian motion by successive approximation, with coefficients that satisfy a Lipschitz condition.
+- [Continuous Markov processes and stochastic equations](https://doi.org/10.1007/BF02846028) - Gisiro Maruyama, 1955, article, Rendiconti del Circolo Matematico di Palermo. Studies diffusions as solutions of stochastic equations and approximates them by the scheme with frozen coefficients on each step, the scheme now named after Euler and Maruyama.
+- [On the uniqueness of solutions of stochastic differential equations](https://doi.org/10.1215/kjm/1250523691) - Toshio Yamada and Shinzo Watanabe, 1971, article, Journal of Mathematics of Kyoto University. Proves pathwise uniqueness in dimension one when the diffusion coefficient has a modulus h with the integral of 1/h^2 near 0 infinite, and shows that weak existence with pathwise uniqueness gives a strong solution.
+- [Approximate integration of stochastic differential equations](https://doi.org/10.1137/1119062) - G. N. Milstein, 1974, article, Theory of Probability and Its Applications. The English translation of the paper in Teoriya Veroyatnostei i ee Primeneniya 19, pages 583 to 588, of 1974. Adds a term with the derivative of the diffusion coefficient to the scheme of Euler and Maruyama and gets mean square order 1.
+- [A theory of the term structure of interest rates](https://doi.org/10.2307/1911242) - John C. Cox, Jonathan E. Ingersoll and others, 1985, article, Econometrica. Derives the term structure of interest rates from an equilibrium model; the short rate follows the equation dr = k(theta - r) dt + sigma sqrt(r) dB, now named after the three authors.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Kiyosi Itô** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 3.
-- **Shinzo Watanabe** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 3.
+- **Kiyosi Itô** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 5.
+- **Shinzo Watanabe** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 4.
 - **Burgess Davis** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 2.
 - **D. L. Burkholder** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 2.
-- **Norbert Wiener** - Volumes: [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N12](../volumes/N12-spectral-theory.md), [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [P3](../volumes/P3-probability-theory.md) and 3 more. Cited works: 11.
+- **Hiroshi Kunita** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 2.
+- **Norbert Wiener** - Volumes: [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N12](../volumes/N12-spectral-theory.md), [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [N24](../volumes/N24-integral-equations.md) and 4 more. Cited works: 12.
 - **Paul-André Meyer** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 2.
 
 ## Recent results
@@ -144,4 +166,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

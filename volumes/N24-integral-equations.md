@@ -2,7 +2,7 @@
 
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N24
 
-Graduate. Status: being written. Size: 400 pages. 0 of 12 chapters written.
+Graduate. Status: being written. Size: 400 pages. 1 of 12 chapters written.
 
 ## Read it
 
@@ -20,13 +20,51 @@ An integral equation states a problem in the form that a computer can solve well
 
 **Milestone.** The Gohberg-Krein index theorem: a Toeplitz operator with continuous symbol that does not vanish on the circle is Fredholm, and its index is minus the winding number of the symbol.
 
-## Chapters in the plan
+## Start here
 
-1 Volterra equations and resolvent kernels; 2 Fredholm equations and the Fredholm determinant; 3 Hilbert-Schmidt kernels and eigenfunction expansions; 4 Abel's equation and the Radon transform; 5 Boundary integral equations for Laplace's equation; 6 The Cauchy integral and the Sokhotski-Plemelj formulas; 7 Singular integral equations on curves; 8 The scalar Riemann-Hilbert problem; 9 Wiener-Hopf equations; 10 Toeplitz operators and Szegő's limit theorem; 11 Fredholm index: the theorems of Noether and Gohberg-Krein; 12 Numerical methods: Nyström discretization and fast multipole methods.
+The books that most chapters of this volume cite.
 
-## Sources in the plan
+- [Mittag-Leffler Functions, Related Topics and Applications](https://doi.org/10.1007/978-3-662-61550-8) - Rudolf Gorenflo, Anatoly A. Kilbas and others, 2020, book, Springer. A book on the function of Mittag-Leffler and its relatives, with a chapter on its history.
+- [Volterra Integral Equations: An Introduction to Theory and Applications](https://doi.org/10.1017/9781316162491) - Hermann Brunner, 2017, book, Cambridge University Press. Theory of linear and nonlinear Volterra equations, with weakly singular kernels, functional equations and notes on the history.
+- [Linear Integral Equations](https://doi.org/10.1007/978-1-4614-9593-2) - Rainer Kress, 2014, book, Springer. Integral equations with the Riesz theory, potential theory, singular equations, numerical solution and regularization.
+- [Volterra Integral and Functional Equations](https://doi.org/10.1017/cbo9780511662805) - Gustaf Gripenberg, Stig-Olof Londen and others, 1990, book, Cambridge University Press. Convolution equations on the half-line with the theorems of Paley and Wiener, general kernels, integrodifferential equations and nonlinear equations.
+- [Fourier Transforms in the Complex Domain](https://doi.org/10.1090/coll/019) - Raymond E. A. C. Paley and Norbert Wiener, 1934, book, American Mathematical Society. Characterizes the transforms of square integrable functions that are zero on a half-line or outside a bounded interval, by holomorphic extensions.
 
-Kress, *Linear Integral Equations* (3rd edition, 2014); Muskhelishvili, *Singular Integral Equations* (English edition, 1953); Böttcher and Silbermann, *Analysis of Toeplitz Operators* (2nd edition, 2006).
+## Chapters
+
+### 1. Volterra equations and resolvent kernels
+
+[Read the chapter online](https://math3.tamnd.com/read/n24/volterra-equations/).
+
+Key ideas: resolvent kernel, iterated kernel, Volterra kernel with a weak singularity, Mittag-Leffler function, comparison principle for Volterra equations, Volterra equation of the first kind, Paley-Wiener theorem for Volterra equations, renewal density.
+
+- [Fourier Transforms in the Complex Domain](https://doi.org/10.1090/coll/019) - Raymond E. A. C. Paley and Norbert Wiener, 1934, book, American Mathematical Society. Characterizes the transforms of square integrable functions that are zero on a half-line or outside a bounded interval, by holomorphic extensions.
+- [Volterra Integral and Functional Equations](https://doi.org/10.1017/cbo9780511662805) - Gustaf Gripenberg, Stig-Olof Londen and others, 1990, book, Cambridge University Press. Convolution equations on the half-line with the theorems of Paley and Wiener, general kernels, integrodifferential equations and nonlinear equations.
+- [Linear Integral Equations](https://doi.org/10.1007/978-1-4614-9593-2) - Rainer Kress, 2014, book, Springer. Integral equations with the Riesz theory, potential theory, singular equations, numerical solution and regularization.
+- [Volterra Integral Equations: An Introduction to Theory and Applications](https://doi.org/10.1017/9781316162491) - Hermann Brunner, 2017, book, Cambridge University Press. Theory of linear and nonlinear Volterra equations, with weakly singular kernels, functional equations and notes on the history.
+- [Mittag-Leffler Functions, Related Topics and Applications](https://doi.org/10.1007/978-3-662-61550-8) - Rudolf Gorenflo, Anatoly A. Kilbas and others, 2020, book, Springer. A book on the function of Mittag-Leffler and its relatives, with a chapter on its history.
+- [Fractional Calculus: Integral and Differential Equations of Fractional Order](https://doi.org/10.1007/978-3-7091-2664-6_5) - Rudolf Gorenflo and Francesco Mainardi, 1997, chapter (free), Fractals and Fractional Calculus in Continuum Mechanics. Lecture notes on integrals and derivatives of fractional order, with the function of Mittag-Leffler as the solution of an integral equation of the second kind.
+- [Sopra alcune questioni di inversione di integrali definiti](https://doi.org/10.1007/bf02580504) - Vito Volterra, 1897, article, Annali di Matematica Pura ed Applicata. In Italian. Continues four notes of 1896 on the inversion of definite integrals, with integrals whose two limits both depend on the variable.
+- [Notes on the theory and application of Fourier transforms. III, IV, V, VI, VII](https://doi.org/10.1090/s0002-9947-1933-1501716-9) - Raymond E. A. C. Paley and Norbert Wiener, 1933, article, Transactions of the American Mathematical Society. Five short notes with uses of the Fourier transform. The last one is about the Volterra equation.
+- [On the Integral Equation of Renewal Theory](https://doi.org/10.1214/aoms/1177731708) - Willy Feller, 1941, article, The Annals of Mathematical Statistics. Studies the Volterra equation with a convolution kernel that the rate of replacements in a population satisfies.
+- [Normierte Ringe](https://www.mathnet.ru/eng/sm6046) - Israel Gelfand, 1941, article, Recueil Mathématique (Matematicheskii Sbornik), Nouvelle Série. In German. Founds the theory of commutative normed rings, now Banach algebras. Proves that the spectrum of each element is not empty, the formula for the spectral radius as the limit of the n-th roots of the norms of the powers, and the representation of a commutative normed ring by functions on its maximal ideals.
+- [A renewal theorem](https://doi.org/10.1215/s0012-7094-48-01517-8) - David Blackwell, 1948, article, Duke Mathematical Journal. The theorem on the mean number of renewals in a window far from the start, for non-arithmetic laws of the gaps.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Francesco Mainardi** - Volumes: [N24](../volumes/N24-integral-equations.md). Cited works: 2.
+- **Norbert Wiener** - Volumes: [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N12](../volumes/N12-spectral-theory.md), [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [N24](../volumes/N24-integral-equations.md) and 4 more. Cited works: 12.
+- **Raymond E. A. C. Paley** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [N24](../volumes/N24-integral-equations.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D5](../volumes/D5-coding-theory.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md) and 1 more. Cited works: 9.
+- **Rudolf Gorenflo** - Volumes: [N24](../volumes/N24-integral-equations.md). Cited works: 2.
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
 ### Recent research in the plan
 
@@ -40,4 +78,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

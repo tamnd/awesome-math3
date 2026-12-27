@@ -2,7 +2,7 @@
 
 [Awesome Math 3.0](../README.md) / [Discrete mathematics](../shelves/D-discrete-mathematics.md) / D14
 
-Graduate. Status: being written. Size: 450 pages. 7 of 12 chapters written.
+Graduate. Status: being written. Size: 451 pages. 8 of 12 chapters written.
 
 ## Read it
 
@@ -28,8 +28,9 @@ The books that most chapters of this volume cite.
 
 - [Computational Complexity: A Modern Approach](https://doi.org/10.1017/CBO9780511804090) - Sanjeev Arora and Boaz Barak, 2009, book, Cambridge University Press. A graduate textbook on complexity theory. Chapter 1 counts the steps of Turing machines and of their simulations, Chapter 2 proves the Cook-Levin theorem, and Chapter 3 proves the hierarchy theorems and the theorem of Baker, Gill and Solovay.
 - **Introduction to the Theory of Computation** - Michael Sipser, 2013, book, Cengage Learning. A textbook on automata, computability and complexity. Chapter 7 defines the classes P and NP with Turing machines, proves the Cook-Levin theorem by a tableau, and Chapter 9 proves the time hierarchy theorem and discusses relativization.
+- [Quantum Computation and Quantum Information](https://doi.org/10.1017/CBO9780511976667) - Michael A. Nielsen and Isaac L. Chuang, 2010, book, Cambridge University Press. A textbook, here in the 10th anniversary edition. Chapter 1 introduces quantum bits and the first algorithms, Chapter 4 treats quantum circuits, and Chapter 6 treats quantum search and its limits.
 - [Computational Complexity: A Conceptual Perspective](https://doi.org/10.1017/CBO9780511804106) - Oded Goldreich, 2008, book, Cambridge University Press. A graduate textbook on complexity theory. Chapter 2 treats P, NP, search problems, the optimal search of Levin and sets between P and NP-complete, and Chapter 4 treats the hierarchy theorems.
-- [Combinatorial Mathematics](https://doi.org/10.5948/UPO9781614440147) - Herbert John Ryser, 1963, book, Mathematical Association of America. A short book on combinatorics. It contains the formula for the permanent with 2^n terms.
+- [Classical and Quantum Computation](https://doi.org/10.1090/gsm/047) - A. Yu. Kitaev, A. H. Shen and others, 2002, book, American Mathematical Society. A textbook on classical computation and on quantum computation.
 
 ## Chapters
 
@@ -218,6 +219,32 @@ Key ideas: permanent of a matrix, class #P, parsimonious reduction, #P-complete,
 - [A Fully Polynomial Randomized Approximation Scheme for Perfect Matchings in General Graphs](https://github.com/openai/math/blob/main/preprints/A-Fully-Polynomial-Randomized-Approximation-Scheme-for-Perfect-Matchings-in-General-Graphs-September-23-2026/main.pdf) - OpenAI, 2026, report (free), OpenAI. Claims an approximation scheme for the number of perfect matchings of each finite simple graph. Not refereed.
 - [Paths, trees and grids separate Valiant's hierarchy](https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf) - OpenAI, 2026, report (free), OpenAI. Claims that Valiant's classes VP and VNP are different over every field. Not refereed.
 
+### 8. Quantum computation and BQP
+
+[Read the chapter online](https://math3.tamnd.com/read/d14/quantum/).
+
+Key ideas: qubit, quantum state, quantum measurement, entangled state, no-cloning theorem, quantum gate, quantum circuit, class BQP and 4 more.
+
+- [Classical and Quantum Computation](https://doi.org/10.1090/gsm/047) - A. Yu. Kitaev, A. H. Shen and others, 2002, book, American Mathematical Society. A textbook on classical computation and on quantum computation.
+- [Computational Complexity: A Modern Approach](https://doi.org/10.1017/CBO9780511804090) - Sanjeev Arora and Boaz Barak, 2009, book, Cambridge University Press. A graduate textbook on complexity theory. Chapter 1 counts the steps of Turing machines and of their simulations, Chapter 2 proves the Cook-Levin theorem, and Chapter 3 proves the hierarchy theorems and the theorem of Baker, Gill and Solovay.
+- [Quantum Computation and Quantum Information](https://doi.org/10.1017/CBO9780511976667) - Michael A. Nielsen and Isaac L. Chuang, 2010, book, Cambridge University Press. A textbook, here in the 10th anniversary edition. Chapter 1 introduces quantum bits and the first algorithms, Chapter 4 treats quantum circuits, and Chapter 6 treats quantum search and its limits.
+- [Simulating physics with computers](https://doi.org/10.1007/BF02650179) - Richard P. Feynman, 1982, article, International Journal of Theoretical Physics. A talk on the question if a computer can simulate quantum physics.
+- [A single quantum cannot be cloned](https://doi.org/10.1038/299802a0) - W. K. Wootters and W. H. Zurek, 1982, article, Nature. The no-cloning theorem.
+- [Quantum theory, the Church-Turing principle and the universal quantum computer](https://doi.org/10.1098/rspa.1985.0070) - David Deutsch, 1985, article, Proceedings of the Royal Society of London, Series A. A model of a quantum computer.
+- [A fast quantum mechanical algorithm for database search](https://doi.org/10.1145/237814.237866) - Lov K. Grover, 1996, paper, 28th Annual ACM Symposium on Theory of Computing (STOC). A quantum algorithm that finds a marked item among N items with a number of steps of order the square root of N.
+- [Quantum computability](https://doi.org/10.1137/S0097539795293639) - Leonard M. Adleman, Jonathan DeMarrais and others, 1997, article, SIAM Journal on Computing. Rational amplitudes are enough to define BQP, and with algebraic amplitudes BQP is contained in PP.
+- [Strengths and weaknesses of quantum computing](https://doi.org/10.1137/S0097539796300933) - Charles H. Bennett, Ethan Bernstein and others, 1997, article, SIAM Journal on Computing. Relative to a random oracle NP is not solved by quantum machines in time of smaller order than 2^(n/2). The paper also shows that a machine for BQP can be a subroutine.
+- [Quantum complexity theory](https://doi.org/10.1137/S0097539796300921) - Ethan Bernstein and Umesh Vazirani, 1997, article, SIAM Journal on Computing. The class BQP and an efficient universal quantum Turing machine.
+- [Polynomial-time algorithms for prime factorization and discrete logarithms on a quantum computer](https://doi.org/10.1137/S0097539795293172) - Peter W. Shor, 1997, article, SIAM Journal on Computing. A quantum computer finds the order of a modulo n in polynomial time, and the order gives a factor of n. The conference version appeared in 1994.
+- [On the power of quantum computation](https://doi.org/10.1137/S0097539796298637) - Daniel R. Simon, 1997, article, SIAM Journal on Computing. A problem with an oracle that a quantum computer solves in polynomial time and that needs exponential time on a machine with coins.
+- [Complexity limitations on quantum computation](https://doi.org/10.1006/jcss.1999.1651) - Lance Fortnow and John Rogers, 1999, article, Journal of Computer and System Sciences. BQP is low for PP, and there is an oracle relative to which P = BQP and the polynomial hierarchy is infinite.
+- [Both Toffoli and Controlled-NOT need little help to do universal quantum computing](https://doi.org/10.26421/QIC3.1-7) - Yaoyun Shi, 2003, article, Quantum Information and Computation. Theorem 1.1 shows that the Toffoli gate and any basis-changing real gate on one qubit are universal for quantum computing.
+- [BQP and the polynomial hierarchy](https://doi.org/10.1145/1806689.1806711) - Scott Aaronson, 2010, paper, 42nd Annual ACM Symposium on Theory of Computing (STOC). Relates the question if BQP lies in the polynomial hierarchy to circuits of constant depth, with the problem Fourier checking.
+- [Forrelation: a problem that optimally separates quantum from classical computing](https://doi.org/10.1137/15M1050902) - Scott Aaronson and Andris Ambainis, 2018, article, SIAM Journal on Computing. One quantum query solves Forrelation, and a randomized algorithm needs a number of queries of order at least sqrt(N)/log N.
+- [Oracle separation of BQP and PH](https://doi.org/10.1145/3530258) - Ran Raz and Avishay Tal, 2022, article, Journal of the ACM. An oracle relative to which BQP is not contained in PH.
+- [Product-projection localization and the QAC0 parity lower bound](https://github.com/openai/math/blob/main/preprints/Product-projection-localization-and-the-QAC0-parity-lower-bound-September-24-2026/paper.pdf) - OpenAI, 2026, report (free), OpenAI. Claims that quantum circuits of constant depth with polynomially many qubits, arbitrary gates on one qubit and Toffoli gates of any arity do not compute the parity of their input. Not refereed.
+- [Exact quantum factoring over a fixed finite gate set](https://github.com/openai/math/blob/main/preprints/Exact-quantum-factoring-over-a-fixed-finite-gate-set-September-25-2026/main.pdf) - OpenAI, 2026, report (free), OpenAI. Claims a uniform family of quantum circuits of polynomial size over a fixed finite set of gates that factors every integer with probability one. Not refereed.
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.
@@ -228,10 +255,10 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Richard J. Lipton** - Volumes: [D14](../volumes/D14-computational-complexity.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 6.
 - **Christos H. Papadimitriou** - Volumes: [D14](../volumes/D14-computational-complexity.md). Cited works: 4.
 - **Juris Hartmanis** - Volumes: [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 4.
+- **Lance Fortnow** - Volumes: [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 5.
 - **Stephen A. Cook** - Volumes: [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 5.
 - **Albert R. Meyer** - Volumes: [F5](../volumes/F5-computability.md), [A7](../volumes/A7-commutative-algebra.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 5.
 - **Avi Wigderson** - Volumes: [G17](../volumes/G17-geometric-group-theory.md), [D5](../volumes/D5-coding-theory.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 5.
-- **Lance Fortnow** - Volumes: [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 4.
 - **R. Ryan Williams** - Volumes: [D14](../volumes/D14-computational-complexity.md). Cited works: 3.
 - **Richard E. Stearns** - Volumes: [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 3.
 
@@ -246,11 +273,14 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [A cubic lower bound for border determinantal complexity of the permanent](https://github.com/openai/math/blob/main/preprints/A-cubic-lower-bound-for-border-determinantal-complexity-of-the-permanent-September-24-2026/A-cubic-lower-bound-for-border-determinantal-complexity-of-the-permanent-September-24-2026.pdf) - OpenAI, 2026, report (free), OpenAI. Claims that determinants that approximate the permanent of m x m matrices over the complex numbers have a size of at least a constant times m^3. Not refereed.
 - [A Fully Polynomial Randomized Approximation Scheme for Perfect Matchings in General Graphs](https://github.com/openai/math/blob/main/preprints/A-Fully-Polynomial-Randomized-Approximation-Scheme-for-Perfect-Matchings-in-General-Graphs-September-23-2026/main.pdf) - OpenAI, 2026, report (free), OpenAI. Claims an approximation scheme for the number of perfect matchings of each finite simple graph. Not refereed.
 - [Paths, trees and grids separate Valiant's hierarchy](https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf) - OpenAI, 2026, report (free), OpenAI. Claims that Valiant's classes VP and VNP are different over every field. Not refereed.
+- [Product-projection localization and the QAC0 parity lower bound](https://github.com/openai/math/blob/main/preprints/Product-projection-localization-and-the-QAC0-parity-lower-bound-September-24-2026/paper.pdf) - OpenAI, 2026, report (free), OpenAI. Claims that quantum circuits of constant depth with polynomially many qubits, arbitrary gates on one qubit and Toffoli gates of any arity do not compute the parity of their input. Not refereed.
+- [Exact quantum factoring over a fixed finite gate set](https://github.com/openai/math/blob/main/preprints/Exact-quantum-factoring-over-a-fixed-finite-gate-set-September-25-2026/main.pdf) - OpenAI, 2026, report (free), OpenAI. Claims a uniform family of quantum circuits of polynomial size over a fixed finite set of gates that factors every integer with probability one. Not refereed.
 - [Simulating One-Tape Time in Two-Fifths-Power Space](https://github.com/openai/math/blob/main/preprints/Simulating-One-Tape-Time-in-Two-Fifths-Power-Space-September-25-2026/article.pdf) - OpenAI, 2026, report (free), OpenAI. Claims that a fixed machine with one tape that runs in time T can be simulated in space T^(2/5) up to powers of log T, if a bound T is given in binary. Not refereed.
 - [On the Cook-Mertz Tree Evaluation Procedure](https://doi.org/10.1007/978-3-031-88946-2_6) - Oded Goldreich, 2025, chapter, Computational Complexity and Local Algorithms. A short exposition of the algorithm of Cook and Mertz for the tree evaluation problem.
 - [Simulating Time with Square-Root Space](https://doi.org/10.1145/3717823.3718225) - R. Ryan Williams, 2025, paper, Proceedings of the 57th Annual ACM Symposium on Theory of Computing. Proves that a Turing machine with several tapes that runs in time t can be simulated in space of the order of the square root of t log t, by a reduction to the tree evaluation problem.
 - [Tree Evaluation Is in Space O(log n · log log n)](https://doi.org/10.1145/3618260.3649664) - James Cook and Ian Mertz, 2024, paper, Proceedings of the 56th Annual ACM Symposium on Theory of Computing. Evaluates a tree of functions in little space by adding values to registers that are in use, over a finite field with a polynomial number of elements.
 - [3.1n - o(n) circuit lower bounds for explicit functions](https://doi.org/10.1145/3519935.3519976) - Jiatu Li and Tianqi Yang, 2022, paper, Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing (STOC 2022). A lower bound of 3.1n - o(n) gates with two inputs of any type for explicit functions.
+- [Oracle separation of BQP and PH](https://doi.org/10.1145/3530258) - Ran Raz and Avishay Tal, 2022, article, Journal of the ACM. An oracle relative to which BQP is not contained in PH.
 
 ### Recent research in the plan
 
@@ -264,4 +294,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

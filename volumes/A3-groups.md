@@ -201,7 +201,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Georg Frobenius** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [N4](../volumes/N4-ordinary-differential-equations.md), [G4](../volumes/G4-manifolds.md) and 3 more. Cited works: 15.
 - **Arthur Cayley** - Volumes: [F6](../volumes/F6-category-theory.md), [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [N2](../volumes/N2-multivariable-calculus.md), [N10](../volumes/N10-dynamical-systems.md), [G2](../volumes/G2-classical-geometry.md), [G17](../volumes/G17-geometric-group-theory.md) and 2 more. Cited works: 8.
 - **Hans Zassenhaus** - Volumes: [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [G12](../volumes/G12-lie-groups.md), [T2](../volumes/T2-algebraic-number-theory.md), [T5](../volumes/T5-local-fields.md). Cited works: 5.
-- **Otto Hölder** - Volumes: [A3](../volumes/A3-groups.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N11](../volumes/N11-elliptic-equations.md), [N23](../volumes/N23-special-functions-asymptotics-approximation.md). Cited works: 5.
+- **Otto Hölder** - Volumes: [A3](../volumes/A3-groups.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N11](../volumes/N11-elliptic-equations.md), [N23](../volumes/N23-special-functions-asymptotics-approximation.md). Cited works: 6.
 - **Otto Schreier** - Volumes: [A3](../volumes/A3-groups.md), [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md), [G12](../volumes/G12-lie-groups.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 4.
 - **William Burnside** - Volumes: [A3](../volumes/A3-groups.md), [A8](../volumes/A8-representations-of-finite-groups.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md). Cited works: 3.
 
@@ -213,4 +213,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

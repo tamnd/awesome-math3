@@ -277,7 +277,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Barry Simon** - Volumes: [N12](../volumes/N12-spectral-theory.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 9.
 - **John von Neumann** - Volumes: [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N10](../volumes/N10-dynamical-systems.md), [N12](../volumes/N12-spectral-theory.md) and 10 more. Cited works: 21.
 - **Tosio Kato** - Volumes: [N12](../volumes/N12-spectral-theory.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 5.
-- **Elliott H. Lieb** - Volumes: [N11](../volumes/N11-elliptic-equations.md), [N12](../volumes/N12-spectral-theory.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 6.
+- **Elliott H. Lieb** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [N11](../volumes/N11-elliptic-equations.md), [N12](../volumes/N12-spectral-theory.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 7.
 - **Michael Reed** - Volumes: [N12](../volumes/N12-spectral-theory.md). Cited works: 4.
 - **Erwin Schrödinger** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [N12](../volumes/N12-spectral-theory.md). Cited works: 3.
 - **Hermann Weyl** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A9](../volumes/A9-lie-algebras.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [N11](../volumes/N11-elliptic-equations.md) and 14 more. Cited works: 17.
@@ -303,4 +303,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

@@ -2,7 +2,7 @@
 
 [Awesome Math 3.0](../README.md) / [Probability and statistics](../shelves/P-probability-and-statistics.md) / P7
 
-Graduate. Status: being written. Size: 450 pages. 3 of 12 chapters written.
+Graduate. Status: being written. Size: 450 pages. 4 of 12 chapters written.
 
 ## Read it
 
@@ -30,7 +30,6 @@ The books that most chapters of this volume cite.
 - [Testing Statistical Hypotheses](https://doi.org/10.1007/978-3-030-70578-7) - E. L. Lehmann and Joseph P. Romano, 2022, book, Springer. The standard graduate text on tests, with sufficiency and exponential families in the first chapters.
 - [Asymptotic Statistics](https://doi.org/10.1017/CBO9780511802256) - A. W. van der Vaart, 1998, book, Cambridge University Press. The graduate text on large-sample theory. Chapter 2 has Slutsky's lemma, Chapter 3 the delta method, Chapter 5 the consistency and asymptotic normality of M-estimators and the maximum likelihood estimator, and Corollary 21.5 the asymptotic normality of sample quantiles.
 - [Statistical Methods in Research and Production](https://openlibrary.org/books/OL5337599M) - O. L. Davies and P. L. Goldsmith, 1972, book, Oliver and Boyd. Edited by Davies and Goldsmith. A handbook for the chemical industry, first published in 1947. The source of the thirty yields of dyestuff from six batches.
-- [Detection, Estimation, and Modulation Theory. Part I](https://zbmath.org/0202.18002) - Harry L. Van Trees, 1968, book, John Wiley and Sons. A text on signals in noise. The lower bound for the mean squared error of a random parameter has its name from this book. Reprinted in 2001 (doi 10.1002/0471221082).
 
 ## Chapters
 
@@ -97,23 +96,52 @@ Key ideas: unbiased estimator of zero, nuisance parameter, efficient information
 - [Completeness, similar regions, and unbiased estimation. Part I](https://www.jstor.org/stable/25048038) - E. L. Lehmann and Henry Scheffé, 1950, article, Sankhyā: The Indian Journal of Statistics. Introduces complete statistics and proves that an unbiased function of a complete sufficient statistic has the least variance.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
+### 4. Tests: the Neyman-Pearson lemma and uniformly most powerful tests
+
+[Read the chapter online](https://math3.tamnd.com/read/p7/optimal-tests/).
+
+Key ideas: generalized Neyman-Pearson lemma, unbiased test, uniformly most powerful unbiased test, similar test, Neyman structure, conditional test, maximal invariant, invariant test and 3 more.
+
+- **The Design of Experiments** - Ronald A. Fisher, 1935, book, Oliver and Boyd. Chapter II opens with the lady who claims to taste whether the milk or the tea was added first, tested with 8 cups, 4 of each kind, in a random order.
+- [Statistical Methods in Research and Production](https://openlibrary.org/books/OL5337599M) - O. L. Davies and P. L. Goldsmith, 1972, book, Oliver and Boyd. Edited by Davies and Goldsmith. A handbook for the chemical industry, first published in 1947. The source of the thirty yields of dyestuff from six batches.
+- [Asymptotic Statistics](https://doi.org/10.1017/CBO9780511802256) - A. W. van der Vaart, 1998, book, Cambridge University Press. The graduate text on large-sample theory. Chapter 2 has Slutsky's lemma, Chapter 3 the delta method, Chapter 5 the consistency and asymptotic normality of M-estimators and the maximum likelihood estimator, and Corollary 21.5 the asymptotic normality of sample quantiles.
+- [Testing Statistical Hypotheses](https://doi.org/10.1007/978-3-030-70578-7) - E. L. Lehmann and Joseph P. Romano, 2022, book, Springer. The standard graduate text on tests, with sufficiency and exponential families in the first chapters.
+- [On the problem of the most efficient tests of statistical hypotheses](https://doi.org/10.1098/rsta.1933.0009) - Jerzy Neyman and Egon S. Pearson, 1933, article (free), Philosophical Transactions of the Royal Society of London. Series A, Containing Papers of a Mathematical or Physical Character. Names the errors of the first kind and of the second kind, and finds the test with the highest power for a fixed chance of an error of the first kind.
+- [Invariance, minimax sequential estimation, and continuous time processes](https://doi.org/10.1214/aoms/1177706874) - J. Kiefer, 1957, article (free), The Annals of Mathematical Statistics. Conditions under which a minimax rule can be found among the invariant rules, for general decision problems and for sequential estimation.
+- [E-statistics, group invariance and anytime-valid testing](https://doi.org/10.1214/24-AOS2394) - Muriel Felipe Pérez-Ortiz, Tyron Lardy and others, 2024, article (free), The Annals of Statistics. Tests that stay valid at every time, for models with a group. Section 1 describes the condition of Hunt and Stein on the group and gives examples.
+- [Neue Begründung der Theorie quadratischer Formen von unendlichvielen Veränderlichen](https://doi.org/10.1515/crll.1909.136.210) - Ernst Hellinger, 1909, article, Journal für die reine und angewandte Mathematik. Quadratic forms in infinitely many variables, with the integrals that now carry the name of the author. In German.
+- [Outline of a theory of statistical estimation based on the classical theory of probability](https://doi.org/10.1098/rsta.1937.0005) - Jerzy Neyman, 1937, article, Philosophical Transactions of the Royal Society of London. Series A, Mathematical and Physical Sciences. The theory of confidence intervals, with the confidence level as a property of the method over all samples.
+- [Note on the sampling error of the difference between correlated proportions or percentages](https://doi.org/10.1007/BF02295996) - Quinn McNemar, 1947, article, Psychometrika. The test for two proportions that come from the same persons.
+- [Completeness, similar regions, and unbiased estimation. Part I](https://www.jstor.org/stable/25048038) - E. L. Lehmann and Henry Scheffé, 1950, article, Sankhyā: The Indian Journal of Statistics. Introduces complete statistics and proves that an unbiased function of a complete sufficient statistic has the least variance.
+- [Length of confidence intervals](https://doi.org/10.1080/01621459.1961.10480644) - John W. Pratt, 1961, article, Journal of the American Statistical Association. The mean length of a confidence interval as an integral of the chances to contain false values.
+- [The Fisher, Neyman-Pearson theories of testing hypotheses: one theory or two?](https://doi.org/10.1080/01621459.1993.10476404) - E. L. Lehmann, 1993, article, Journal of the American Statistical Association. Lehmann compares the test of significance of Fisher with the decision rule of Neyman and Pearson, and the long dispute between them, and he argues that the two can be joined into one theory.
+- [Some history of optimality](https://doi.org/10.1214/09-LNMS5703) - E. L. Lehmann, 2009, article, Institute of Mathematical Statistics Lecture Notes - Monograph Series. Lehmann tells how the theory of best tests and estimates grew. Section 6 is on the theorem of Hunt and Stein and says that the F test has the largest least power against each invariant set of alternatives.
+- [Charles Stein and invariance: Beginning with the Hunt-Stein theorem](https://doi.org/10.1214/21-AOS2075) - Morris L. Eaton and Edward I. George, 2021, article, The Annals of Statistics. The history of the theorem of Hunt and Stein and of Stein's later work on invariance.
+- [Global optimality under amenable symmetry constraints](https://arxiv.org/abs/2402.07613) - Peter Orbanz, 2024, preprint (free). When an invariant convex problem has an invariant solution, for amenable groups. Section 5.3 states the theorem of Hunt and Stein.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Erich L. Lehmann** - Volumes: [S22](../volumes/S22-statistics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 8.
+- **Erich L. Lehmann** - Volumes: [S22](../volumes/S22-statistics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 9.
 - **Charles Stein** - Volumes: [P7](../volumes/P7-mathematical-statistics.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 4.
+- [Jerzy Neyman](https://mathshistory.st-andrews.ac.uk/Biographies/Neyman/) - Volumes: [S22](../volumes/S22-statistics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 4.
 - **Bradley Efron** - Volumes: [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md), [P8](../volumes/P8-high-dimensional-probability.md), [C5](../volumes/C5-data-analysis.md). Cited works: 10.
 - **Carl Morris** - Volumes: [P7](../volumes/P7-mathematical-statistics.md). Cited works: 2.
 - **E. J. G. Pitman** - Volumes: [P7](../volumes/P7-mathematical-statistics.md). Cited works: 2.
 - **George Casella** - Volumes: [P1](../volumes/P1-probability.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 3.
 - **Joseph L. Hodges** - Volumes: [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md), [C5](../volumes/C5-data-analysis.md). Cited works: 4.
+- [Ronald A. Fisher](https://mathshistory.st-andrews.ac.uk/Biographies/Fisher/) - Volumes: [S21](../volumes/S21-counting-and-probability.md), [S22](../volumes/S22-statistics.md), [A1](../volumes/A1-linear-algebra.md), [D5](../volumes/D5-coding-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md), [C5](../volumes/C5-data-analysis.md). Cited works: 9.
 
 ## Recent results
 
 Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
 
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+- [Global optimality under amenable symmetry constraints](https://arxiv.org/abs/2402.07613) - Peter Orbanz, 2024, preprint (free). When an invariant convex problem has an invariant solution, for amenable groups. Section 5.3 states the theorem of Hunt and Stein.
+- [E-statistics, group invariance and anytime-valid testing](https://doi.org/10.1214/24-AOS2394) - Muriel Felipe Pérez-Ortiz, Tyron Lardy and others, 2024, article (free), The Annals of Statistics. Tests that stay valid at every time, for models with a group. Section 1 describes the condition of Hunt and Stein on the group and gives examples.
+- [Charles Stein and invariance: Beginning with the Hunt-Stein theorem](https://doi.org/10.1214/21-AOS2075) - Morris L. Eaton and Edward I. George, 2021, article, The Annals of Statistics. The history of the theorem of Hunt and Stein and of Stein's later work on invariance.
 
 ### Recent research in the plan
 
@@ -127,4 +155,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

@@ -2,7 +2,7 @@
 
 > Courses, books, papers, notes and people for learning mathematics alone, from counting to research, in the order of the [Math 3.0 handbook](https://math3.tamnd.com).
 
-The list follows the map of Math 3.0: ten shelves, six levels and 302 volumes, each with the volumes it needs. For the 94 released volumes and the volumes being written, it lists the sources of each of their 1175 chapters: 5,832 books, papers and notes, 1,955 of them free, each with one sentence that says what it gives you. Courses, people and general resources are added by hand, and every link is checked.
+The list follows the map of Math 3.0: ten shelves, six levels and 302 volumes, each with the volumes it needs. For the 94 released volumes and the volumes being written, it lists the sources of each of their 1184 chapters: 5,921 books, papers and notes, 1,983 of them free, each with one sentence that says what it gives you. Courses, people and general resources are added by hand, and every link is checked.
 
 ## Contents
 
@@ -39,9 +39,9 @@ Each path is the list of volumes that a reader needs for a goal, in an order whe
 - [Physicist](https://github.com/tamnd/awesome-math3/blob/main/topics/paths.md#3-physicist) - 35 volumes, about 15,456 pages, ending at C16, C15, G16, G11, G12, C19, N12, N14, C8.
 - [Computer scientist](https://github.com/tamnd/awesome-math3/blob/main/topics/paths.md#4-computer-scientist) - 35 volumes, about 14,985 pages, ending at D14, D15, F7, F5, C9, D4, C7, F6, D5, P5.
 - [Data scientist](https://github.com/tamnd/awesome-math3/blob/main/topics/paths.md#5-data-scientist) - 26 volumes, about 11,483 pages, ending at C12, P7, P8, C13, C5, P5, C17.
-- [Self-learner aiming at algebraic geometry](https://github.com/tamnd/awesome-math3/blob/main/topics/paths.md#6-algebraic-geometry) - 39 volumes, about 17,247 pages, ending at G22, G23, G19, G6.
+- [Self-learner aiming at algebraic geometry](https://github.com/tamnd/awesome-math3/blob/main/topics/paths.md#6-algebraic-geometry) - 39 volumes, about 17,255 pages, ending at G22, G23, G19, G6.
 - [Self-learner aiming at the analysis of PDE](https://github.com/tamnd/awesome-math3/blob/main/topics/paths.md#7-analysis-of-pde) - 23 volumes, about 10,252 pages, ending at N18, N19, N22, N11, N13, N12, N17.
-- [Number theorist aiming at the Langlands program](https://github.com/tamnd/awesome-math3/blob/main/topics/paths.md#8-the-langlands-program) - 43 volumes, about 19,130 pages, ending at X3.
+- [Number theorist aiming at the Langlands program](https://github.com/tamnd/awesome-math3/blob/main/topics/paths.md#8-the-langlands-program) - 43 volumes, about 19,138 pages, ending at X3.
 - [Probabilist](https://github.com/tamnd/awesome-math3/blob/main/topics/paths.md#9-probabilist) - 23 volumes, about 10,008 pages, ending at P9, P10, P12, P13, P14.
 - [Logician](https://github.com/tamnd/awesome-math3/blob/main/topics/paths.md#10-logician) - 28 volumes, about 12,233 pages, ending at F16, F19, F20, F13, F8, F9.
 - [Topologist](https://github.com/tamnd/awesome-math3/blob/main/topics/paths.md#11-topologist) - 34 volumes, about 15,084 pages, ending at G34, X10, G18, G32.
@@ -101,13 +101,13 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 
 ### Graduate (F)
 
-- [F8 Model Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/F8-model-theory.md) - Graduate, planned; needs F2, F3, A5.
+- [F8 Model Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/F8-model-theory.md) - Graduate, being written; needs F2, F3, A5. Read: [online](https://math3.tamnd.com/read/f8/).
 - [F9 Forcing](https://github.com/tamnd/awesome-math3/blob/main/volumes/F9-forcing.md) - Graduate, released; needs F2, G1. Read: [online](https://math3.tamnd.com/read/f9/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing.epub). 114 works.
 - [F10 Topos Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/F10-topos-theory.md) - Graduate, planned; needs F2, F6.
 - [F11 Homotopy Type Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/F11-homotopy-type-theory.md) - Graduate, planned; needs F7, G5.
 - [F12 History of Mathematics](https://github.com/tamnd/awesome-math3/blob/main/volumes/F12-history-of-mathematics.md) - Graduate, planned; needs A5, N5, G2.
 - [F13 Proof Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/F13-proof-theory.md) - Graduate, planned; needs F3, F5, F7.
-- [F14 Monoidal Categories](https://github.com/tamnd/awesome-math3/blob/main/volumes/F14-monoidal-categories.md) - Graduate, being written; needs F6, A8. Read: [online](https://math3.tamnd.com/read/f14/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/F14-monoidal-categories.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/F14-monoidal-categories.epub). 42 works.
+- [F14 Monoidal Categories](https://github.com/tamnd/awesome-math3/blob/main/volumes/F14-monoidal-categories.md) - Graduate, being written; needs F6, A8. Read: [online](https://math3.tamnd.com/read/f14/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/F14-monoidal-categories.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/F14-monoidal-categories.epub). 54 works.
 
 ### Research (F)
 
@@ -198,8 +198,8 @@ Shelf N holds analysis: calculus, real and complex analysis, measure and integra
 - [N19 Microlocal Analysis](https://github.com/tamnd/awesome-math3/blob/main/volumes/N19-microlocal-analysis.md) - Graduate, planned; needs N11, N13, G4.
 - [N20 Geometric Measure Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/N20-geometric-measure-theory.md) - Graduate, released; needs N11, G4. Read: [online](https://math3.tamnd.com/read/n20/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/N20-geometric-measure-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/N20-geometric-measure-theory.epub). 152 works.
 - [N22 Evolution Equations](https://github.com/tamnd/awesome-math3/blob/main/volumes/N22-evolution-equations.md) - Graduate, planned; needs N11, N13.
-- [N23 Special Functions, Asymptotics and Approximation](https://github.com/tamnd/awesome-math3/blob/main/volumes/N23-special-functions-asymptotics-approximation.md) - Graduate, being written; needs N4, N8. Read: [online](https://math3.tamnd.com/read/n23/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/N23-special-functions-asymptotics-approximation.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/N23-special-functions-asymptotics-approximation.epub). 20 works.
-- [N24 Integral Equations](https://github.com/tamnd/awesome-math3/blob/main/volumes/N24-integral-equations.md) - Graduate, being written; needs N8. Read: [online](https://math3.tamnd.com/read/n24/).
+- [N23 Special Functions, Asymptotics and Approximation](https://github.com/tamnd/awesome-math3/blob/main/volumes/N23-special-functions-asymptotics-approximation.md) - Graduate, being written; needs N4, N8. Read: [online](https://math3.tamnd.com/read/n23/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/N23-special-functions-asymptotics-approximation.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/N23-special-functions-asymptotics-approximation.epub). 31 works.
+- [N24 Integral Equations](https://github.com/tamnd/awesome-math3/blob/main/volumes/N24-integral-equations.md) - Graduate, being written; needs N8. Read: [online](https://math3.tamnd.com/read/n24/). 12 works.
 - [N25 Differential and Difference Equations in the Complex Domain](https://github.com/tamnd/awesome-math3/blob/main/volumes/N25-differential-difference-equations-complex-domain.md) - Graduate, planned; needs N23, N24, G5.
 - [N26 Abstract Harmonic Analysis](https://github.com/tamnd/awesome-math3/blob/main/volumes/N26-abstract-harmonic-analysis.md) - Graduate, planned; needs N14, G12.
 - [N27 Smooth Dynamical Systems](https://github.com/tamnd/awesome-math3/blob/main/volumes/N27-smooth-dynamical-systems.md) - Graduate, planned; needs N16, G4.
@@ -262,7 +262,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 - [G13 Schemes](https://github.com/tamnd/awesome-math3/blob/main/volumes/G13-schemes.md) - Graduate, released; needs G7, F6. Read: [online](https://math3.tamnd.com/read/g13/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G13-schemes.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G13-schemes.epub). 55 works.
 - [G14 Cohomology of Schemes](https://github.com/tamnd/awesome-math3/blob/main/volumes/G14-cohomology-of-schemes.md) - Graduate, planned; needs G13, A10.
 - [G15 Complex Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G15-complex-geometry.md) - Graduate, planned; needs G6, G11, N11.
-- [G16 Symplectic Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G16-symplectic-geometry.md) - Graduate, being written; needs G5, C8. Read: [online](https://math3.tamnd.com/read/g16/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G16-symplectic-geometry.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G16-symplectic-geometry.epub). 8 works.
+- [G16 Symplectic Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G16-symplectic-geometry.md) - Graduate, being written; needs G5, C8. Read: [online](https://math3.tamnd.com/read/g16/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G16-symplectic-geometry.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G16-symplectic-geometry.epub). 18 works.
 - [G17 Geometric Group Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/G17-geometric-group-theory.md) - Graduate, released; needs G3, G5, N7. Read: [online](https://math3.tamnd.com/read/g17/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G17-geometric-group-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G17-geometric-group-theory.epub). 156 works.
 - [G18 Low-Dimensional Topology](https://github.com/tamnd/awesome-math3/blob/main/volumes/G18-low-dimensional-topology.md) - Graduate, planned; needs G9, G17.
 - [G19 Étale Cohomology](https://github.com/tamnd/awesome-math3/blob/main/volumes/G19-etale-cohomology.md) - Graduate, planned; needs G14.
@@ -350,7 +350,7 @@ Shelf D holds the mathematics of finite and discrete structures: counting, graph
 - [D8 Additive Combinatorics](https://github.com/tamnd/awesome-math3/blob/main/volumes/D8-additive-combinatorics.md) - Graduate, planned; needs D7, N8, N16, A3, P5.
 - [D9 Boolean Functions](https://github.com/tamnd/awesome-math3/blob/main/volumes/D9-boolean-functions.md) - Graduate, planned; needs D4.
 - [D13 Posets, Lattices and Matroids](https://github.com/tamnd/awesome-math3/blob/main/volumes/D13-posets-lattices-matroids.md) - Graduate, planned; needs D2, D3.
-- [D14 Computational Complexity](https://github.com/tamnd/awesome-math3/blob/main/volumes/D14-computational-complexity.md) - Graduate, being written; needs F5, D4, D12. Read: [online](https://math3.tamnd.com/read/d14/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D14-computational-complexity.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D14-computational-complexity.epub). 120 works.
+- [D14 Computational Complexity](https://github.com/tamnd/awesome-math3/blob/main/volumes/D14-computational-complexity.md) - Graduate, being written; needs F5, D4, D12. Read: [online](https://math3.tamnd.com/read/d14/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D14-computational-complexity.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D14-computational-complexity.epub). 138 works.
 - [D15 Randomized Algorithms](https://github.com/tamnd/awesome-math3/blob/main/volumes/D15-randomized-algorithms.md) - Graduate, planned; needs D4, D12, P4.
 - [D16 Pseudorandomness](https://github.com/tamnd/awesome-math3/blob/main/volumes/D16-pseudorandomness.md) - Graduate, planned; needs D5, D14.
 
@@ -381,9 +381,9 @@ Shelf P holds probability theory and stochastic processes (MSC 60), statistics (
 
 ### Graduate (P)
 
-- [P5 Information Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/P5-information-theory.md) - Graduate, being written; needs P1, N3. Read: [online](https://math3.tamnd.com/read/p5/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/P5-information-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/P5-information-theory.epub). 67 works.
-- [P6 Stochastic Calculus](https://github.com/tamnd/awesome-math3/blob/main/volumes/P6-stochastic-calculus.md) - Graduate, being written; needs P4, N7. Read: [online](https://math3.tamnd.com/read/p6/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/P6-stochastic-calculus.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/P6-stochastic-calculus.epub). 28 works.
-- [P7 Mathematical Statistics](https://github.com/tamnd/awesome-math3/blob/main/volumes/P7-mathematical-statistics.md) - Graduate, being written; needs P2, P8. Read: [online](https://math3.tamnd.com/read/p7/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/P7-mathematical-statistics.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/P7-mathematical-statistics.epub). 37 works.
+- [P5 Information Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/P5-information-theory.md) - Graduate, being written; needs P1, N3. Read: [online](https://math3.tamnd.com/read/p5/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/P5-information-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/P5-information-theory.epub). 74 works.
+- [P6 Stochastic Calculus](https://github.com/tamnd/awesome-math3/blob/main/volumes/P6-stochastic-calculus.md) - Graduate, being written; needs P4, N7. Read: [online](https://math3.tamnd.com/read/p6/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/P6-stochastic-calculus.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/P6-stochastic-calculus.epub). 38 works.
+- [P7 Mathematical Statistics](https://github.com/tamnd/awesome-math3/blob/main/volumes/P7-mathematical-statistics.md) - Graduate, being written; needs P2, P8. Read: [online](https://math3.tamnd.com/read/p7/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/P7-mathematical-statistics.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/P7-mathematical-statistics.epub). 49 works.
 - [P8 High-Dimensional Probability](https://github.com/tamnd/awesome-math3/blob/main/volumes/P8-high-dimensional-probability.md) - Graduate, released; needs P3, N7. Read: [online](https://math3.tamnd.com/read/p8/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/P8-high-dimensional-probability.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/P8-high-dimensional-probability.epub). 141 works.
 
 ### Research (P)
@@ -412,11 +412,11 @@ Shelf C holds the mathematics that computes and the mathematics of the sciences:
 - [C5 Data Analysis](https://github.com/tamnd/awesome-math3/blob/main/volumes/C5-data-analysis.md) - Undergraduate, year 3, released; needs P2, C3, C4, D3. Read: [online](https://math3.tamnd.com/read/c5/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C5-data-analysis.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C5-data-analysis.epub). 143 works.
 - [C6 Signal Processing](https://github.com/tamnd/awesome-math3/blob/main/volumes/C6-signal-processing.md) - Undergraduate, year 4, released; needs N8, C3, P1, C4. Read: [online](https://math3.tamnd.com/read/c6/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C6-signal-processing.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C6-signal-processing.epub). 93 works.
 - [C8 Classical Mechanics](https://github.com/tamnd/awesome-math3/blob/main/volumes/C8-classical-mechanics.md) - Undergraduate, year 4, released; needs N4, G4. Read: [online](https://math3.tamnd.com/read/c8/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C8-classical-mechanics.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C8-classical-mechanics.epub). 63 works.
-- [C9 Cryptography](https://github.com/tamnd/awesome-math3/blob/main/volumes/C9-cryptography.md) - Undergraduate, year 4, being written; needs T4, P1. Read: [online](https://math3.tamnd.com/read/c9/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C9-cryptography.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C9-cryptography.epub). 124 works.
+- [C9 Cryptography](https://github.com/tamnd/awesome-math3/blob/main/volumes/C9-cryptography.md) - Undergraduate, year 4, being written; needs T4, P1. Read: [online](https://math3.tamnd.com/read/c9/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C9-cryptography.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C9-cryptography.epub). 127 works.
 
 ### Graduate (C)
 
-- [C7 Combinatorial Optimization](https://github.com/tamnd/awesome-math3/blob/main/volumes/C7-combinatorial-optimization.md) - Graduate, being written; needs C4, D3, D12. Read: [online](https://math3.tamnd.com/read/c7/). 26 works.
+- [C7 Combinatorial Optimization](https://github.com/tamnd/awesome-math3/blob/main/volumes/C7-combinatorial-optimization.md) - Graduate, being written; needs C4, D3, D12. Read: [online](https://math3.tamnd.com/read/c7/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C7-combinatorial-optimization.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C7-combinatorial-optimization.epub). 38 works.
 - [C10 Numerical PDE](https://github.com/tamnd/awesome-math3/blob/main/volumes/C10-numerical-pde.md) - Graduate, planned; needs N11, C3.
 - [C12 Mathematics of Machine Learning](https://github.com/tamnd/awesome-math3/blob/main/volumes/C12-mathematics-of-machine-learning.md) - Graduate, planned; needs P8, C5.
 - [C13 Monte Carlo Methods](https://github.com/tamnd/awesome-math3/blob/main/volumes/C13-monte-carlo-methods.md) - Graduate, planned; needs P4, C1.
@@ -582,4 +582,4 @@ The list and its data are under [CC0 1.0](https://github.com/tamnd/awesome-math3
 
 ---
 
-Generated from math3-handbook at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from math3-handbook at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
