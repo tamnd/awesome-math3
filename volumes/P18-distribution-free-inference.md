@@ -1,5 +1,7 @@
 # P18 Distribution-Free Inference
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/P18-distribution-free-inference.md).
+
 [Awesome Math 3.0](../README.md) / [Probability and statistics](../shelves/P-probability-and-statistics.md) / P18
 
 Research. Status: planned. Size: 350 pages.

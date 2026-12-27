@@ -1,5 +1,7 @@
 # N48 Quantum Chaos and Scattering Resonances
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N48-quantum-chaos-scattering-resonances.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N48
 
 Research. Status: planned. Size: 400 pages.

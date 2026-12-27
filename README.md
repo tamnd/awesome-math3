@@ -1,5 +1,7 @@
 # Awesome Math 3.0 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+This page in Vietnamese: [Tiếng Việt](https://github.com/tamnd/awesome-math3/blob/main/vi/README.md).
+
 > Courses, books, papers, notes and people for learning mathematics alone, from counting to research, in the order of the [Math 3.0 handbook](https://math3.tamnd.com).
 
 The list follows the map of Math 3.0: ten shelves, six levels and 302 volumes, each with the volumes it needs. For the 94 released volumes and the volumes being written, it lists the sources of each of their 1184 chapters: 6,685 books, papers and notes, 2,277 of them free, each with one sentence that says what it gives you. Courses, people and general resources are added by hand, and every link is checked.

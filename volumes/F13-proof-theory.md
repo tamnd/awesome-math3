@@ -1,5 +1,7 @@
 # F13 Proof Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/F13-proof-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Foundations](../shelves/F-foundations.md) / F13
 
 Graduate. Status: planned. Size: 450 pages.

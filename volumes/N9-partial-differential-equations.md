@@ -1,5 +1,7 @@
 # N9 Partial Differential Equations
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N9-partial-differential-equations.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N9
 
 Undergraduate, year 4. Status: released. Size: 450 pages.

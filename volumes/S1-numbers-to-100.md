@@ -1,5 +1,7 @@
 # S1 Numbers to 100
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/S1-numbers-to-100.md).
+
 [Awesome Math 3.0](../README.md) / [School](../shelves/S-school.md) / S1
 
 Elementary school, grade 1. Status: released. Size: 150 pages.

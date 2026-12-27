@@ -1,5 +1,7 @@
 # G16 Symplectic Geometry
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/G16-symplectic-geometry.md).
+
 [Awesome Math 3.0](../README.md) / [Geometry and topology](../shelves/G-geometry-and-topology.md) / G16
 
 Graduate. Status: being written. Size: 450 pages. 3 of 12 chapters written.

@@ -1,5 +1,7 @@
 # G22 Birational Geometry
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/G22-birational-geometry.md).
+
 [Awesome Math 3.0](../README.md) / [Geometry and topology](../shelves/G-geometry-and-topology.md) / G22
 
 Research. Status: planned. Size: 400 pages.

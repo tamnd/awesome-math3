@@ -1,5 +1,7 @@
 # P4 Stochastic Processes
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/P4-stochastic-processes.md).
+
 [Awesome Math 3.0](../README.md) / [Probability and statistics](../shelves/P-probability-and-statistics.md) / P4
 
 Undergraduate, year 4. Status: released. Size: 455 pages.

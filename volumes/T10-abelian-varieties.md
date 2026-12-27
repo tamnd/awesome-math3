@@ -1,5 +1,7 @@
 # T10 Abelian Varieties
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/T10-abelian-varieties.md).
+
 [Awesome Math 3.0](../README.md) / [Number theory](../shelves/T-number-theory.md) / T10
 
 Graduate. Status: planned. Size: 400 pages.

@@ -1,5 +1,7 @@
 # T8 Diophantine Approximation
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/T8-diophantine-approximation.md).
+
 [Awesome Math 3.0](../README.md) / [Number theory](../shelves/T-number-theory.md) / T8
 
 Graduate. Status: released. Size: 390 pages.

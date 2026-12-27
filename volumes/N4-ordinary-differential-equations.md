@@ -1,5 +1,7 @@
 # N4 Ordinary Differential Equations
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N4-ordinary-differential-equations.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N4
 
 Undergraduate, year 2. Status: released. Size: 427 pages.

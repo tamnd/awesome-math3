@@ -1,5 +1,7 @@
 # G23 Stacks and Moduli
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/G23-stacks-and-moduli.md).
+
 [Awesome Math 3.0](../README.md) / [Geometry and topology](../shelves/G-geometry-and-topology.md) / G23
 
 Research. Status: planned. Size: 450 pages.

@@ -1,5 +1,7 @@
 # G34 Homotopy Groups of Spheres
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/G34-homotopy-groups-of-spheres.md).
+
 [Awesome Math 3.0](../README.md) / [Geometry and topology](../shelves/G-geometry-and-topology.md) / G34
 
 Research. Status: planned. Size: 450 pages.

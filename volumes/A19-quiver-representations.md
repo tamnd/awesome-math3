@@ -1,5 +1,7 @@
 # A19 Quiver Representations
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/A19-quiver-representations.md).
+
 [Awesome Math 3.0](../README.md) / [Algebra](../shelves/A-algebra.md) / A19
 
 Graduate. Status: planned. Size: 400 pages.

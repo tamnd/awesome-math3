@@ -1,5 +1,7 @@
 # P15 High-Dimensional Statistics
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/P15-high-dimensional-statistics.md).
+
 [Awesome Math 3.0](../README.md) / [Probability and statistics](../shelves/P-probability-and-statistics.md) / P15
 
 Research. Status: planned. Size: 450 pages.

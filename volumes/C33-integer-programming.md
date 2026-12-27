@@ -1,5 +1,7 @@
 # C33 Integer Programming
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C33-integer-programming.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C33
 
 Research. Status: planned. Size: 400 pages.

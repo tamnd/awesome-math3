@@ -1,5 +1,7 @@
 # C4 Optimization
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C4-optimization.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C4
 
 Undergraduate, year 3. Status: released. Size: 450 pages.

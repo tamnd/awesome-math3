@@ -1,5 +1,7 @@
 # X8 Homogeneous Dynamics
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/X8-homogeneous-dynamics.md).
+
 [Awesome Math 3.0](../README.md) / [Frontiers](../shelves/X-frontiers.md) / X8
 
 Research. Status: planned. Size: 400 pages.

@@ -1,5 +1,7 @@
 # C40 Black Hole Stability
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C40-black-hole-stability.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C40
 
 Research. Status: planned. Size: 450 pages.

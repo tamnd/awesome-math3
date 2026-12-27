@@ -1,5 +1,7 @@
 # F16 Large Cardinals and Inner Models
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/F16-large-cardinals.md).
+
 [Awesome Math 3.0](../README.md) / [Foundations](../shelves/F-foundations.md) / F16
 
 Research. Status: planned. Size: 450 pages.

@@ -1,5 +1,7 @@
 # G2 Classical Geometry
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/G2-classical-geometry.md).
+
 [Awesome Math 3.0](../README.md) / [Geometry and topology](../shelves/G-geometry-and-topology.md) / G2
 
 Undergraduate, year 2. Status: released. Size: 350 pages.

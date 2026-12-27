@@ -1,5 +1,7 @@
 # C29 Theory of Deep Learning
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C29-theory-of-deep-learning.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C29
 
 Research. Status: planned. Size: 450 pages.

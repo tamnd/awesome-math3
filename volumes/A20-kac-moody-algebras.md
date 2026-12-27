@@ -1,5 +1,7 @@
 # A20 Kac-Moody Algebras
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/A20-kac-moody-algebras.md).
+
 [Awesome Math 3.0](../README.md) / [Algebra](../shelves/A-algebra.md) / A20
 
 Graduate. Status: planned. Size: 400 pages.

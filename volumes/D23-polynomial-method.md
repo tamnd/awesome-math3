@@ -1,5 +1,7 @@
 # D23 Incidence Geometry and the Polynomial Method
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/D23-polynomial-method.md).
+
 [Awesome Math 3.0](../README.md) / [Discrete mathematics](../shelves/D-discrete-mathematics.md) / D23
 
 Research. Status: planned. Size: 350 pages.

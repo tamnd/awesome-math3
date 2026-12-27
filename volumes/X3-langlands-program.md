@@ -1,5 +1,7 @@
 # X3 The Langlands Program
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/X3-langlands-program.md).
+
 [Awesome Math 3.0](../README.md) / [Frontiers](../shelves/X-frontiers.md) / X3
 
 Research. Status: planned. Size: 500 pages.

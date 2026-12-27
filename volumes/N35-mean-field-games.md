@@ -1,5 +1,7 @@
 # N35 Mean Field Games
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N35-mean-field-games.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N35
 
 Research. Status: planned. Size: 400 pages.

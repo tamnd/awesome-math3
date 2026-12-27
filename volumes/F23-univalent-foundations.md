@@ -1,5 +1,7 @@
 # F23 Univalent Foundations
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/F23-univalent-foundations.md).
+
 [Awesome Math 3.0](../README.md) / [Foundations](../shelves/F-foundations.md) / F23
 
 Research. Status: planned. Size: 400 pages.

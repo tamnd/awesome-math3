@@ -1,5 +1,7 @@
 # P8 High-Dimensional Probability
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/P8-high-dimensional-probability.md).
+
 [Awesome Math 3.0](../README.md) / [Probability and statistics](../shelves/P-probability-and-statistics.md) / P8
 
 Graduate. Status: released. Size: 400 pages.

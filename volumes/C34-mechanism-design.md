@@ -1,5 +1,7 @@
 # C34 Mechanism Design
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C34-mechanism-design.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C34
 
 Research. Status: planned. Size: 400 pages.

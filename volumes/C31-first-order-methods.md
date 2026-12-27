@@ -1,5 +1,7 @@
 # C31 First-Order Methods
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C31-first-order-methods.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C31
 
 Research. Status: planned. Size: 400 pages.

@@ -1,5 +1,7 @@
 # G21 Gauge Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/G21-gauge-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Geometry and topology](../shelves/G-geometry-and-topology.md) / G21
 
 Research. Status: planned. Size: 450 pages.

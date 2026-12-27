@@ -1,5 +1,7 @@
 # C14 Quantum Mechanics
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C14-quantum-mechanics.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C14
 
 Graduate. Status: planned. Size: 450 pages.

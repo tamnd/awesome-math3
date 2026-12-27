@@ -1,5 +1,7 @@
 # T1 Elementary Number Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/T1-elementary-number-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Number theory](../shelves/T-number-theory.md) / T1
 
 Undergraduate, year 2. Status: released. Size: 350 pages.

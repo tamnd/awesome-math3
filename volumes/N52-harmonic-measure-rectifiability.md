@@ -1,5 +1,7 @@
 # N52 Harmonic Measure and Rectifiability
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N52-harmonic-measure-rectifiability.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N52
 
 Research. Status: planned. Size: 400 pages.

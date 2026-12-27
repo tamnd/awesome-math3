@@ -1,5 +1,7 @@
 # Frontiers
 
+This page in Vietnamese: [Tiếng Việt](../vi/shelves/X-frontiers.md).
+
 [Awesome Math 3.0](../README.md) / Frontiers
 
 Shelf X holds research programs that no single shelf owns. Each volume joins three or more shelves: its methods come from one part of mathematics and its problems from another, as when Langlands joins number theory, representation theory and geometry, or when Hodge theory proves inequalities about matroids. All volumes are at research level and assume the graduate core of the shelves they join. A research field that lives mainly on one shelf stays there (perfectoid spaces and prismatic cohomology on T, tropical geometry on G, the research of tensor categories on F), and shelf X uses it as a prerequisite.

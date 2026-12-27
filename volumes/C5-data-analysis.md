@@ -1,5 +1,7 @@
 # C5 Data Analysis
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C5-data-analysis.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C5
 
 Undergraduate, year 3. Status: released. Size: 400 pages.

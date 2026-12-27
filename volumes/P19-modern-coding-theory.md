@@ -1,5 +1,7 @@
 # P19 Modern Coding Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/P19-modern-coding-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Probability and statistics](../shelves/P-probability-and-statistics.md) / P19
 
 Research. Status: planned. Size: 400 pages.

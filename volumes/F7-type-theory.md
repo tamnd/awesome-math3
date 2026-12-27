@@ -1,5 +1,7 @@
 # F7 Type Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/F7-type-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Foundations](../shelves/F-foundations.md) / F7
 
 Undergraduate, year 3. Status: released. Size: 435 pages.

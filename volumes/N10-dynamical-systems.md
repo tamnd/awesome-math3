@@ -1,5 +1,7 @@
 # N10 Dynamical Systems
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N10-dynamical-systems.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N10
 
 Undergraduate, year 3. Status: released. Size: 429 pages.

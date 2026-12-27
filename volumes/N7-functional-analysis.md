@@ -1,5 +1,7 @@
 # N7 Functional Analysis
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N7-functional-analysis.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N7
 
 Undergraduate, year 3. Status: released. Size: 450 pages.

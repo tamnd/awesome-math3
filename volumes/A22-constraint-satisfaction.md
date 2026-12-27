@@ -1,5 +1,7 @@
 # A22 Constraint Satisfaction
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/A22-constraint-satisfaction.md).
+
 [Awesome Math 3.0](../README.md) / [Algebra](../shelves/A-algebra.md) / A22
 
 Research. Status: planned. Size: 400 pages.

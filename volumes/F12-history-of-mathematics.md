@@ -1,5 +1,7 @@
 # F12 History of Mathematics
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/F12-history-of-mathematics.md).
+
 [Awesome Math 3.0](../README.md) / [Foundations](../shelves/F-foundations.md) / F12
 
 Graduate. Status: planned. Size: 450 pages.

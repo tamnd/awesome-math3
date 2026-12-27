@@ -1,5 +1,7 @@
 # F8 Model Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/F8-model-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Foundations](../shelves/F-foundations.md) / F8
 
 Graduate. Status: being written. Size: 450 pages. 0 of 13 chapters written.

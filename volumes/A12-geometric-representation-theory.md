@@ -1,5 +1,7 @@
 # A12 Geometric Representation Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/A12-geometric-representation-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Algebra](../shelves/A-algebra.md) / A12
 
 Research. Status: planned. Size: 450 pages.

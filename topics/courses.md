@@ -1,5 +1,7 @@
 # Courses
 
+This page in Vietnamese: [Tiếng Việt](../vi/topics/courses.md).
+
 [Awesome Math 3.0](../README.md) / Courses
 
 University courses with open materials: lecture notes, videos, problem sets and exams. Each course says which volumes it covers. Every link was opened and checked on the date in its record.

@@ -1,5 +1,7 @@
 # T18 The Riemann Zeta Function
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/T18-riemann-zeta-function.md).
+
 [Awesome Math 3.0](../README.md) / [Number theory](../shelves/T-number-theory.md) / T18
 
 Research. Status: planned. Size: 400 pages.

@@ -1,5 +1,7 @@
 # C18 Continuum Mechanics and Fields
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C18-continuum-mechanics-and-fields.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C18
 
 Graduate. Status: planned. Size: 500 pages.

@@ -1,5 +1,7 @@
 # A25 Hyperbolic and Cubulated Groups
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/A25-hyperbolic-cubulated-groups.md).
+
 [Awesome Math 3.0](../README.md) / [Algebra](../shelves/A-algebra.md) / A25
 
 Research. Status: planned. Size: 450 pages.

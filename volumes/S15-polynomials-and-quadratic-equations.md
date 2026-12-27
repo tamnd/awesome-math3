@@ -1,5 +1,7 @@
 # S15 Polynomials and Quadratic Equations
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/S15-polynomials-and-quadratic-equations.md).
+
 [Awesome Math 3.0](../README.md) / [School](../shelves/S-school.md) / S15
 
 High school, grade 9. Status: released. Size: 360 pages.

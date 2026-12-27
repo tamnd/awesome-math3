@@ -1,5 +1,7 @@
 # F5 Computability
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/F5-computability.md).
+
 [Awesome Math 3.0](../README.md) / [Foundations](../shelves/F-foundations.md) / F5
 
 Undergraduate, year 3. Status: released. Size: 400 pages.

@@ -1,5 +1,7 @@
 # C44 Geophysical Fluid Dynamics
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C44-geophysical-fluid-dynamics.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C44
 
 Research. Status: planned. Size: 400 pages.

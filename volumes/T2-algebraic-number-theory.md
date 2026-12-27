@@ -1,5 +1,7 @@
 # T2 Algebraic Number Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/T2-algebraic-number-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Number theory](../shelves/T-number-theory.md) / T2
 
 Undergraduate, year 4. Status: released. Size: 450 pages.

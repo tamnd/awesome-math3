@@ -1,5 +1,7 @@
 # F24 Large-Scale Formalization
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/F24-large-scale-formalization.md).
+
 [Awesome Math 3.0](../README.md) / [Foundations](../shelves/F-foundations.md) / F24
 
 Research. Status: planned. Size: 400 pages.

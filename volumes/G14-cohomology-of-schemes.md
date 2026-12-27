@@ -1,5 +1,7 @@
 # G14 Cohomology of Schemes
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/G14-cohomology-of-schemes.md).
+
 [Awesome Math 3.0](../README.md) / [Geometry and topology](../shelves/G-geometry-and-topology.md) / G14
 
 Graduate. Status: planned. Size: 450 pages.

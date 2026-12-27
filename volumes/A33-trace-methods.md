@@ -1,5 +1,7 @@
 # A33 Trace Methods
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/A33-trace-methods.md).
+
 [Awesome Math 3.0](../README.md) / [Algebra](../shelves/A-algebra.md) / A33
 
 Research. Status: planned. Size: 400 pages.

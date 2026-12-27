@@ -1,5 +1,7 @@
 # C12 Mathematics of Machine Learning
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C12-mathematics-of-machine-learning.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C12
 
 Graduate. Status: planned. Size: 450 pages.

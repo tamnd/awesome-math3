@@ -1,5 +1,7 @@
 # G24 Olympiad Geometry
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/G24-olympiad-geometry.md).
+
 [Awesome Math 3.0](../README.md) / [Geometry and topology](../shelves/G-geometry-and-topology.md) / G24
 
 High school, grades 10 to 12. Status: planned. Size: 350 pages.

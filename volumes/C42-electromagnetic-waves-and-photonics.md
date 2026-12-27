@@ -1,5 +1,7 @@
 # C42 Electromagnetic Waves and Photonics
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C42-electromagnetic-waves-and-photonics.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C42
 
 Research. Status: planned. Size: 400 pages.

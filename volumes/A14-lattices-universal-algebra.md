@@ -1,5 +1,7 @@
 # A14 Lattices and Universal Algebra
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/A14-lattices-universal-algebra.md).
+
 [Awesome Math 3.0](../README.md) / [Algebra](../shelves/A-algebra.md) / A14
 
 Graduate. Status: planned. Size: 400 pages.

@@ -1,5 +1,7 @@
 # S12 Geometry and Transformations
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/S12-geometry-and-transformations.md).
+
 [Awesome Math 3.0](../README.md) / [School](../shelves/S-school.md) / S12
 
 Middle school, grades 7 to 8. Status: released. Size: 300 pages.

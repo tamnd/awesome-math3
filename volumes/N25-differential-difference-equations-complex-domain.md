@@ -1,5 +1,7 @@
 # N25 Differential and Difference Equations in the Complex Domain
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N25-differential-difference-equations-complex-domain.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N25
 
 Graduate. Status: planned. Size: 400 pages.

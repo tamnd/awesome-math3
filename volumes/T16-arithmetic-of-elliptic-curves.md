@@ -1,5 +1,7 @@
 # T16 Arithmetic of Elliptic Curves
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/T16-arithmetic-of-elliptic-curves.md).
+
 [Awesome Math 3.0](../README.md) / [Number theory](../shelves/T-number-theory.md) / T16
 
 Graduate. Status: planned. Size: 400 pages.

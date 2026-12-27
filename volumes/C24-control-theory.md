@@ -1,5 +1,7 @@
 # C24 Control Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C24-control-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C24
 
 Graduate. Status: planned. Size: 450 pages.

@@ -1,5 +1,7 @@
 # S10 Integers and Rational Numbers
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/S10-integers-and-rational-numbers.md).
+
 [Awesome Math 3.0](../README.md) / [School](../shelves/S-school.md) / S10
 
 Middle school, grades 6 to 7. Status: released. Size: 240 pages.

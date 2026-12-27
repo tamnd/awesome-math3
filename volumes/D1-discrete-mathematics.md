@@ -1,5 +1,7 @@
 # D1 Discrete Mathematics
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/D1-discrete-mathematics.md).
+
 [Awesome Math 3.0](../README.md) / [Discrete mathematics](../shelves/D-discrete-mathematics.md) / D1
 
 Undergraduate, year 1. Status: released. Size: 450 pages.

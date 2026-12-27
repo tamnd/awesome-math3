@@ -1,5 +1,7 @@
 # D17 Ramsey Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/D17-ramsey-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Discrete mathematics](../shelves/D-discrete-mathematics.md) / D17
 
 Research. Status: planned. Size: 350 pages.

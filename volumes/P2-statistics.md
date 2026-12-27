@@ -1,5 +1,7 @@
 # P2 Statistics
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/P2-statistics.md).
+
 [Awesome Math 3.0](../README.md) / [Probability and statistics](../shelves/P-probability-and-statistics.md) / P2
 
 Undergraduate, year 2. Status: released. Size: 450 pages.

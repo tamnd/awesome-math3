@@ -1,5 +1,7 @@
 # F2 Logic
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/F2-logic.md).
+
 [Awesome Math 3.0](../README.md) / [Foundations](../shelves/F-foundations.md) / F2
 
 Undergraduate, year 2. Status: released. Size: 400 pages.

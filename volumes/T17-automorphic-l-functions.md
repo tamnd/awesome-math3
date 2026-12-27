@@ -1,5 +1,7 @@
 # T17 Automorphic L-Functions
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/T17-automorphic-l-functions.md).
+
 [Awesome Math 3.0](../README.md) / [Number theory](../shelves/T-number-theory.md) / T17
 
 Research. Status: planned. Size: 450 pages.

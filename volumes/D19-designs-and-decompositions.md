@@ -1,5 +1,7 @@
 # D19 Designs and Decompositions
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/D19-designs-and-decompositions.md).
+
 [Awesome Math 3.0](../README.md) / [Discrete mathematics](../shelves/D-discrete-mathematics.md) / D19
 
 Research. Status: planned. Size: 350 pages.

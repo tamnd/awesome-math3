@@ -1,5 +1,7 @@
 # C36 Mathematics of Evolution
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C36-mathematics-of-evolution.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C36
 
 Research. Status: planned. Size: 400 pages.

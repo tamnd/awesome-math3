@@ -1,5 +1,7 @@
 # C10 Numerical PDE
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C10-numerical-pde.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C10
 
 Graduate. Status: planned. Size: 450 pages.

@@ -1,5 +1,7 @@
 # S8 Patterns, Rules and Data
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/S8-patterns-rules-and-data.md).
+
 [Awesome Math 3.0](../README.md) / [School](../shelves/S-school.md) / S8
 
 Elementary school, grade 5. Status: released. Size: 180 pages.

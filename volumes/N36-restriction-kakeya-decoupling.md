@@ -1,5 +1,7 @@
 # N36 Restriction, Kakeya and Decoupling
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N36-restriction-kakeya-decoupling.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N36
 
 Research. Status: planned. Size: 450 pages.

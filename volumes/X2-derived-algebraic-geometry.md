@@ -1,5 +1,7 @@
 # X2 Derived Algebraic Geometry
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/X2-derived-algebraic-geometry.md).
+
 [Awesome Math 3.0](../README.md) / [Frontiers](../shelves/X-frontiers.md) / X2
 
 Research. Status: planned. Size: 400 pages.

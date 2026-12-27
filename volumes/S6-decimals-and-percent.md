@@ -1,5 +1,7 @@
 # S6 Decimals and Percent
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/S6-decimals-and-percent.md).
+
 [Awesome Math 3.0](../README.md) / [School](../shelves/S-school.md) / S6
 
 Elementary school, grades 4 to 5. Status: released. Size: 200 pages.

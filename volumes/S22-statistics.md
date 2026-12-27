@@ -1,5 +1,7 @@
 # S22 Statistics
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/S22-statistics.md).
+
 [Awesome Math 3.0](../README.md) / [School](../shelves/S-school.md) / S22
 
 High school, grades 11 to 12. Status: released. Size: 300 pages.

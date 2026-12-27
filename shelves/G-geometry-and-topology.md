@@ -1,5 +1,7 @@
 # Geometry and topology
 
+This page in Vietnamese: [Tiếng Việt](../vi/shelves/G-geometry-and-topology.md).
+
 [Awesome Math 3.0](../README.md) / Geometry and topology
 
 Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incidence and convex geometry, general topology, manifolds, differential and Riemannian geometry, algebraic topology and homotopy theory, low-dimensional topology, symplectic geometry, singularities, and algebraic geometry from varieties to stacks. It starts in high school with olympiad geometry (G24). The undergraduate volumes (G1 to G7) give the core that every later volume uses: topology, classical geometry, curves and surfaces, manifolds, algebraic topology, Riemann surfaces and varieties. The graduate volumes (G8 to G19 and G25 to G29) give the core of each branch. The research volumes (G20 to G23 and G30 to G44) are research fields as they stand in 2026. Inside each level the volumes are in code order. Derived algebraic geometry (X2), mirror symmetry (X5), topological field theory (X7), homogeneous dynamics (X8), chromatic homotopy theory (X10) and higher categories (X1) are on shelf X; arithmetic and anabelian geometry are on shelf T; combinatorial and computational geometry are on shelf D.

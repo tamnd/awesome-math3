@@ -1,5 +1,7 @@
 # N31 Kinetic Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N31-kinetic-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N31
 
 Research. Status: planned. Size: 400 pages.

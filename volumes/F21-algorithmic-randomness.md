@@ -1,5 +1,7 @@
 # F21 Algorithmic Randomness
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/F21-algorithmic-randomness.md).
+
 [Awesome Math 3.0](../README.md) / [Foundations](../shelves/F-foundations.md) / F21
 
 Research. Status: planned. Size: 350 pages.

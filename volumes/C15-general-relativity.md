@@ -1,5 +1,7 @@
 # C15 General Relativity
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C15-general-relativity.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C15
 
 Graduate. Status: planned. Size: 400 pages.

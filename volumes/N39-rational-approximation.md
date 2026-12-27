@@ -1,5 +1,7 @@
 # N39 Rational Approximation
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N39-rational-approximation.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N39
 
 Research. Status: planned. Size: 350 pages.

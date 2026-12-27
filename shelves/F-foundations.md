@@ -1,5 +1,7 @@
 # Foundations
 
+This page in Vietnamese: [Tiếng Việt](../vi/shelves/F-foundations.md).
+
 [Awesome Math 3.0](../README.md) / Foundations
 
 Shelf F holds the language and the ground of all other shelves: proof, logic, sets, computability, categories, type theory, formal mathematics in Lean, and the history of mathematics. It is ordered by level. The undergraduate volumes (F1 to F7) teach the tools that every later volume uses: F1 teaches proof, F2 and F3 logic and sets, F4 Lean, F5 computability and incompleteness, F6 category theory, F7 type theory. The graduate volumes (F8 to F14) are the core of each branch of mathematical logic and of category theory, and the history of mathematics to 1900. The research volumes (F15 to F25) are research fields as they stand in 2026: two in set theory, two in model theory, two in computability, one in proof theory, one in univalent foundations, one in formalized mathematics, one in tensor categories, and one in the history of modern mathematics. The research of higher categories and of categorical methods across shelves is on shelf X (X1, X7, X12).

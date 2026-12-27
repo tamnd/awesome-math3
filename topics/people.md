@@ -1,5 +1,7 @@
 # People
 
+This page in Vietnamese: [Tiếng Việt](../vi/topics/people.md).
+
 [Awesome Math 3.0](../README.md) / People
 
 The mathematicians behind each shelf: the people that the handbook cites in at least three works, the people with a MacTutor biography in the handbook, and the people chosen by hand. Each person is under the shelf where most of their cited work is. A link goes to the person's own page or to their MacTutor biography.

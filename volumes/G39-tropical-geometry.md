@@ -1,5 +1,7 @@
 # G39 Tropical Geometry
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/G39-tropical-geometry.md).
+
 [Awesome Math 3.0](../README.md) / [Geometry and topology](../shelves/G-geometry-and-topology.md) / G39
 
 Research. Status: planned. Size: 400 pages.

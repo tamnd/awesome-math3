@@ -1,5 +1,7 @@
 # S14 Linear Functions
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/S14-linear-functions.md).
+
 [Awesome Math 3.0](../README.md) / [School](../shelves/S-school.md) / S14
 
 Middle school, grade 8. Status: released. Size: 300 pages.

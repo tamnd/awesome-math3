@@ -1,5 +1,7 @@
 # A27 The Homological Conjectures
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/A27-homological-conjectures.md).
+
 [Awesome Math 3.0](../README.md) / [Algebra](../shelves/A-algebra.md) / A27
 
 Research. Status: planned. Size: 400 pages.

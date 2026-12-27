@@ -1,5 +1,7 @@
 # G27 Dimension and Continua
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/G27-dimension-and-continua.md).
+
 [Awesome Math 3.0](../README.md) / [Geometry and topology](../shelves/G-geometry-and-topology.md) / G27
 
 Graduate. Status: planned. Size: 350 pages.

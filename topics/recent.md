@@ -1,5 +1,7 @@
 # Recent results
 
+This page in Vietnamese: [Tiếng Việt](../vi/topics/recent.md).
+
 [Awesome Math 3.0](../README.md) / Recent results
 
 The 406 cited papers, preprints and reports from 2020 on, the newest first. A note that says the work is not refereed means that no journal has yet checked it; read it with care.

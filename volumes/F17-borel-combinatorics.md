@@ -1,5 +1,7 @@
 # F17 Descriptive Set Theory and Borel Combinatorics
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/F17-borel-combinatorics.md).
+
 [Awesome Math 3.0](../README.md) / [Foundations](../shelves/F-foundations.md) / F17
 
 Research. Status: planned. Size: 400 pages.

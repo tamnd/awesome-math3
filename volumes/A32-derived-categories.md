@@ -1,5 +1,7 @@
 # A32 Derived Categories
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/A32-derived-categories.md).
+
 [Awesome Math 3.0](../README.md) / [Algebra](../shelves/A-algebra.md) / A32
 
 Research. Status: planned. Size: 400 pages.

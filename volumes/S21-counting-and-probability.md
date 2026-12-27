@@ -1,5 +1,7 @@
 # S21 Counting and Probability
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/S21-counting-and-probability.md).
+
 [Awesome Math 3.0](../README.md) / [School](../shelves/S-school.md) / S21
 
 High school, grades 11 to 12. Status: released. Size: 320 pages.

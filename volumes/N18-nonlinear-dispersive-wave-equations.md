@@ -1,5 +1,7 @@
 # N18 Nonlinear Dispersive and Wave Equations
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N18-nonlinear-dispersive-wave-equations.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N18
 
 Research. Status: planned. Size: 450 pages.

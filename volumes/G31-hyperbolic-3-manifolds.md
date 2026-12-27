@@ -1,5 +1,7 @@
 # G31 Hyperbolic 3-Manifolds
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/G31-hyperbolic-3-manifolds.md).
+
 [Awesome Math 3.0](../README.md) / [Geometry and topology](../shelves/G-geometry-and-topology.md) / G31
 
 Research. Status: planned. Size: 450 pages.

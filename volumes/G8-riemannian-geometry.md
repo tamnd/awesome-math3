@@ -1,5 +1,7 @@
 # G8 Riemannian Geometry
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/G8-riemannian-geometry.md).
+
 [Awesome Math 3.0](../README.md) / [Geometry and topology](../shelves/G-geometry-and-topology.md) / G8
 
 Graduate. Status: released. Size: 450 pages.

@@ -1,5 +1,7 @@
 # Probability and statistics
 
+This page in Vietnamese: [Tiếng Việt](../vi/shelves/P-probability-and-statistics.md).
+
 [Awesome Math 3.0](../README.md) / Probability and statistics
 
 Shelf P holds probability theory and stochastic processes (MSC 60), statistics (MSC 62), and information and coding theory (MSC 94). It starts with P1 in the first year, builds measure-theoretic probability, stochastic processes and the first statistics in the undergraduate years, reaches four graduate volumes (information theory, stochastic calculus, mathematical statistics and high-dimensional probability), and ends with eleven research volumes, each on one active field. Codes P1 to P11 come from the first roadmap; P12 to P19 are new. Inside each level the volumes are in code order; the level is always read from the block, never from the code.

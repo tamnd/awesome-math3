@@ -1,5 +1,7 @@
 # Books
 
+This page in Vietnamese: [Tiếng Việt](../vi/topics/books.md).
+
 [Awesome Math 3.0](../README.md) / Books
 
 The 1,447 books that the handbook cites, each under the shelf of the first volume that cites it, the most cited first.

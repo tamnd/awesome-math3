@@ -1,5 +1,7 @@
 # C23 Mathematical Biology
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C23-mathematical-biology.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C23
 
 Graduate. Status: planned. Size: 450 pages.

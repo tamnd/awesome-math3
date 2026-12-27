@@ -1,5 +1,7 @@
 # S16 Euclidean Geometry
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/S16-euclidean-geometry.md).
+
 [Awesome Math 3.0](../README.md) / [School](../shelves/S-school.md) / S16
 
 High school, grades 9 to 10. Status: released. Size: 380 pages.

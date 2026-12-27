@@ -1,5 +1,7 @@
 # X14 Arithmetic Quantum Chaos
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/X14-arithmetic-quantum-chaos.md).
+
 [Awesome Math 3.0](../README.md) / [Frontiers](../shelves/X-frontiers.md) / X14
 
 Research. Status: planned. Size: 400 pages.

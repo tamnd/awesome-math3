@@ -1,5 +1,7 @@
 # C26 Randomized Numerical Linear Algebra
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C26-randomized-numerical-linear-algebra.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C26
 
 Research. Status: planned. Size: 350 pages.

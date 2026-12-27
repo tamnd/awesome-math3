@@ -1,5 +1,7 @@
 # S2 Adding and Subtracting
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/S2-adding-and-subtracting.md).
+
 [Awesome Math 3.0](../README.md) / [School](../shelves/S-school.md) / S2
 
 Elementary school, grades 1 to 2. Status: released. Size: 170 pages.

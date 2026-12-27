@@ -1,5 +1,7 @@
 # D8 Additive Combinatorics
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/D8-additive-combinatorics.md).
+
 [Awesome Math 3.0](../README.md) / [Discrete mathematics](../shelves/D-discrete-mathematics.md) / D8
 
 Graduate. Status: planned. Size: 400 pages.

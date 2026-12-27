@@ -1,5 +1,7 @@
 # N14 Operator Algebras
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N14-operator-algebras.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N14
 
 Graduate. Status: planned. Size: 450 pages.

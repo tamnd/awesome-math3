@@ -1,5 +1,7 @@
 # C21 Game Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/C21-game-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Computation and applications](../shelves/C-computation-and-applications.md) / C21
 
 Graduate. Status: planned. Size: 400 pages.

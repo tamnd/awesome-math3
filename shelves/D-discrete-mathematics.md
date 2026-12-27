@@ -1,5 +1,7 @@
 # Discrete mathematics
 
+This page in Vietnamese: [Tiếng Việt](../vi/shelves/D-discrete-mathematics.md).
+
 [Awesome Math 3.0](../README.md) / Discrete mathematics
 
 Shelf D holds the mathematics of finite and discrete structures: counting, graphs, order and lattices, matroids, designs and codes, extremal, probabilistic, algebraic and additive combinatorics, discrete geometry, and the theory of computation (algorithms, complexity and pseudorandomness, MSC 68Q, 68R and 68W). It starts with D1 in the first year and a problem-solving volume for strong school students, goes through the undergraduate core of combinatorics, graph theory and algorithms, reaches eight graduate volumes, and ends with eleven research volumes, each on one active field. Codes D1 to D10 come from the first roadmap; D11 to D26 are new. Inside each level the volumes are in code order; the level is always read from the block, never from the code.

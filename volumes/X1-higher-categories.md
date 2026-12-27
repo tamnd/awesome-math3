@@ -1,5 +1,7 @@
 # X1 Higher Categories
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/X1-higher-categories.md).
+
 [Awesome Math 3.0](../README.md) / [Frontiers](../shelves/X-frontiers.md) / X1
 
 Research. Status: planned. Size: 450 pages.

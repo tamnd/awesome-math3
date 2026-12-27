@@ -1,5 +1,7 @@
 # G6 Riemann Surfaces
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/G6-riemann-surfaces.md).
+
 [Awesome Math 3.0](../README.md) / [Geometry and topology](../shelves/G-geometry-and-topology.md) / G6
 
 Undergraduate, year 4. Status: released. Size: 400 pages.

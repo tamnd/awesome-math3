@@ -1,5 +1,7 @@
 # G7 Algebraic Varieties
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/G7-algebraic-varieties.md).
+
 [Awesome Math 3.0](../README.md) / [Geometry and topology](../shelves/G-geometry-and-topology.md) / G7
 
 Undergraduate, year 4. Status: released. Size: 467 pages.

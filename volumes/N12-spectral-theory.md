@@ -1,5 +1,7 @@
 # N12 Spectral Theory
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/N12-spectral-theory.md).
+
 [Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N12
 
 Graduate. Status: released. Size: 413 pages.

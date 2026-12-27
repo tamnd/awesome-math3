@@ -1,5 +1,7 @@
 # T12 Galois Representations
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/T12-galois-representations.md).
+
 [Awesome Math 3.0](../README.md) / [Number theory](../shelves/T-number-theory.md) / T12
 
 Research. Status: planned. Size: 450 pages.

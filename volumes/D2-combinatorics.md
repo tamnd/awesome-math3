@@ -1,5 +1,7 @@
 # D2 Combinatorics
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/D2-combinatorics.md).
+
 [Awesome Math 3.0](../README.md) / [Discrete mathematics](../shelves/D-discrete-mathematics.md) / D2
 
 Undergraduate, year 2. Status: released. Size: 400 pages.

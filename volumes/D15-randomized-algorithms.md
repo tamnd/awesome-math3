@@ -1,5 +1,7 @@
 # D15 Randomized Algorithms
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/D15-randomized-algorithms.md).
+
 [Awesome Math 3.0](../README.md) / [Discrete mathematics](../shelves/D-discrete-mathematics.md) / D15
 
 Graduate. Status: planned. Size: 400 pages.

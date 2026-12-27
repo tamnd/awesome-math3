@@ -1,5 +1,7 @@
 # X15 Vertex Algebras and Moonshine
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/X15-vertex-algebras-and-moonshine.md).
+
 [Awesome Math 3.0](../README.md) / [Frontiers](../shelves/X-frontiers.md) / X15
 
 Research. Status: planned. Size: 400 pages.

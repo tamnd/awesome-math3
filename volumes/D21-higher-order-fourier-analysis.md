@@ -1,5 +1,7 @@
 # D21 Higher-Order Fourier Analysis
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/D21-higher-order-fourier-analysis.md).
+
 [Awesome Math 3.0](../README.md) / [Discrete mathematics](../shelves/D-discrete-mathematics.md) / D21
 
 Research. Status: planned. Size: 400 pages.

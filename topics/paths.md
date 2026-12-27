@@ -1,5 +1,7 @@
 # Reading paths
 
+This page in Vietnamese: [Tiếng Việt](../vi/topics/paths.md).
+
 [Awesome Math 3.0](../README.md) / Reading paths
 
 A reading path is the list of volumes that one kind of reader needs, in an order where each volume comes after the volumes it needs. Drop a volume whose subject you know. The paths come from the roadmap of the handbook.

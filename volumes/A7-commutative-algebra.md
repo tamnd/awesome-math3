@@ -1,5 +1,7 @@
 # A7 Commutative Algebra
 
+This page in Vietnamese: [Tiếng Việt](../vi/volumes/A7-commutative-algebra.md).
+
 [Awesome Math 3.0](../README.md) / [Algebra](../shelves/A-algebra.md) / A7
 
 Undergraduate, year 4. Status: released. Size: 450 pages.
