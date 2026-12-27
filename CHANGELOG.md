@@ -4,6 +4,10 @@ All important changes to this list and its tools are in this file. The format fo
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-27
+
+This release closes milestone M2, the resources and the people.
+
 ### Added
 
 - 60 general resources in `data/resources.yaml`, in eight groups: search, reference works, questions, history, formal mathematics, software, open textbooks and open courses.
@@ -32,5 +36,6 @@ This release closes milestone M1, the generator and the first pages.
 
 - The build gives the same pages on Linux and on macOS.
 
-[Unreleased]: https://github.com/tamnd/awesome-math3/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/tamnd/awesome-math3/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/tamnd/awesome-math3/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/tamnd/awesome-math3/releases/tag/v0.1.0
