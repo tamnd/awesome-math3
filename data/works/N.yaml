@@ -18,7 +18,7 @@
   doi: 10.1007/978-1-4612-6188-9
   open: false
   volumes: [N14]
-  note: The first volume of the reference text, on Banach and C*-algebras, the density theorems, normal states, tensor products and the type classification of von Neumann algebras.
+  note: The first volume, on Banach and C*-algebras, the density theorems, normal states, tensor products and the type classification of von Neumann algebras.
   checked: 2026-12-27
 - key: kadisonringrose1997
   type: book
@@ -188,7 +188,7 @@
   doi: 10.1007/978-3-540-49938-1
   open: false
   volumes: [N19]
-  note: The third volume of the reference text, on the calculus of pseudodifferential operators, elliptic boundary problems, symplectic geometry and the propagation of singularities; this edition reprints the 1985 text.
+  note: The third volume, on the calculus of pseudodifferential operators, elliptic boundary problems, symplectic geometry and the propagation of singularities; this edition reprints the 1985 text.
   checked: 2026-12-27
 - key: hormander2009
   type: book
@@ -536,7 +536,7 @@
   doi: 10.1090/ulect/038
   open: false
   volumes: [N29]
-  note: The short classic course on quasiconformal maps, with the measurable Riemann mapping theorem and Teichmüller spaces, and new chapters on their later uses in dynamics.
+  note: A short course on quasiconformal maps, with the measurable Riemann mapping theorem and Teichmüller spaces, and new chapters on their later uses in dynamics.
   checked: 2026-12-27
 - key: ransford1995
   type: book
@@ -1328,7 +1328,7 @@
   doi: 10.1007/978-3-662-10451-4
   open: false
   volumes: [N45]
-  note: The second volume of the reference text, on left Hilbert algebras, Tomita-Takesaki theory, weights, crossed products and the structure of type III factors.
+  note: The second volume, on left Hilbert algebras, Tomita-Takesaki theory, weights, crossed products and the structure of type III factors.
   checked: 2026-12-27
 - key: takesaki2003b
   type: book
@@ -1340,7 +1340,7 @@
   doi: 10.1007/978-3-662-10453-8
   open: false
   volumes: [N45]
-  note: The third volume of the reference text, on approximately finite dimensional algebras, the Connes classification of injective factors and automorphisms of factors.
+  note: The third volume, on approximately finite dimensional algebras, the Connes classification of injective factors and automorphisms of factors.
   checked: 2026-12-27
 - key: voiculescudykemanica1992
   type: book

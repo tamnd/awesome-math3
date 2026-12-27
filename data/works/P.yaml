@@ -93,7 +93,7 @@
   doi: 10.1017/cbo9781107295513
   open: false
   volumes: [P11]
-  note: The standard text on stochastic evolution equations in Hilbert spaces, with Wiener processes, stochastic convolutions, mild solutions, invariant measures and the semigroup method for linear and semilinear equations.
+  note: A text on stochastic evolution equations in Hilbert spaces, with Wiener processes, stochastic convolutions, mild solutions, invariant measures and the semigroup method for linear and semilinear equations.
   checked: 2026-12-27
 - key: hairer2014
   type: article
@@ -330,7 +330,7 @@
   isbn: '9780521895606'
   open: false
   volumes: [P16]
-  note: The reference for structural causal models, causal graphs, the do-calculus, the back-door and front-door criteria and counterfactuals.
+  note: A book on structural causal models, causal graphs, the do-calculus, the back-door and front-door criteria and counterfactuals.
   checked: 2026-12-27
 - key: hernanrobins2020
   type: book
@@ -435,7 +435,7 @@
   isbn: '9783031066481'
   open: false
   volumes: [P18]
-  note: The reference text on conformal prediction, with validity under exchangeability, conformal predictive distributions, Venn predictors and online testing of exchangeability.
+  note: A book on conformal prediction, with validity under exchangeability, conformal predictive distributions, Venn predictors and online testing of exchangeability.
   checked: 2026-12-27
 - key: angelopoulosbates2023
   type: article
@@ -506,7 +506,7 @@
   doi: 10.1017/CBO9780511791338
   open: false
   volumes: [P19]
-  note: The standard text on LDPC and turbo codes under iterative decoding, with density evolution, EXIT charts and threshold computations on the erasure and general channels.
+  note: A text on LDPC and turbo codes under iterative decoding, with density evolution, EXIT charts and threshold computations on the erasure and general channels.
   checked: 2026-12-27
 - key: guruswamirudrasudan2025
   type: book

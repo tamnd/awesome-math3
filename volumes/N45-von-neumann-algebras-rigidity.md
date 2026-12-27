@@ -18,8 +18,8 @@ Connes proved that all injective II_1 factors with separable predual are isomorp
 
 The books that most chapters of this volume cite.
 
-- [Theory of Operator Algebras II](https://doi.org/10.1007/978-3-662-10451-4) - Masamichi Takesaki, 2003, book, Springer. The second volume of the reference text, on left Hilbert algebras, Tomita-Takesaki theory, weights, crossed products and the structure of type III factors.
-- [Theory of Operator Algebras III](https://doi.org/10.1007/978-3-662-10453-8) - Masamichi Takesaki, 2003, book, Springer. The third volume of the reference text, on approximately finite dimensional algebras, the Connes classification of injective factors and automorphisms of factors.
+- [Theory of Operator Algebras II](https://doi.org/10.1007/978-3-662-10451-4) - Masamichi Takesaki, 2003, book, Springer. The second volume, on left Hilbert algebras, Tomita-Takesaki theory, weights, crossed products and the structure of type III factors.
+- [Theory of Operator Algebras III](https://doi.org/10.1007/978-3-662-10453-8) - Masamichi Takesaki, 2003, book, Springer. The third volume, on approximately finite dimensional algebras, the Connes classification of injective factors and automorphisms of factors.
 - [Free Random Variables](https://doi.org/10.1090/crmm/001) - Dan Voiculescu, Kenneth Dykema and others, 1992, book, American Mathematical Society. The first book on free probability, with free independence, the R-transform, free central limit theorems and random matrix models for free group factors.
 
 ## Chapters in the plan
@@ -31,8 +31,8 @@ The books that most chapters of this volume cite.
 Works that the handbook does not cite yet, chosen for this volume.
 
 - [Free Random Variables](https://doi.org/10.1090/crmm/001) - Dan Voiculescu, Kenneth Dykema and others, 1992, book, American Mathematical Society. The first book on free probability, with free independence, the R-transform, free central limit theorems and random matrix models for free group factors.
-- [Theory of Operator Algebras II](https://doi.org/10.1007/978-3-662-10451-4) - Masamichi Takesaki, 2003, book, Springer. The second volume of the reference text, on left Hilbert algebras, Tomita-Takesaki theory, weights, crossed products and the structure of type III factors.
-- [Theory of Operator Algebras III](https://doi.org/10.1007/978-3-662-10453-8) - Masamichi Takesaki, 2003, book, Springer. The third volume of the reference text, on approximately finite dimensional algebras, the Connes classification of injective factors and automorphisms of factors.
+- [Theory of Operator Algebras II](https://doi.org/10.1007/978-3-662-10451-4) - Masamichi Takesaki, 2003, book, Springer. The second volume, on left Hilbert algebras, Tomita-Takesaki theory, weights, crossed products and the structure of type III factors.
+- [Theory of Operator Algebras III](https://doi.org/10.1007/978-3-662-10453-8) - Masamichi Takesaki, 2003, book, Springer. The third volume, on approximately finite dimensional algebras, the Connes classification of injective factors and automorphisms of factors.
 - [An introduction to II_1 factors](https://www.math.ucla.edu/~popa/Books/IIun2026.pdf) - Claire Anantharaman and Sorin Popa, 2026, lecture notes (free). A book draft on II_1 factors, from von Neumann algebras and group measure space factors to amenability, property (T), Cartan subalgebras and the deformation and rigidity method.
 
 ## Sources in the plan

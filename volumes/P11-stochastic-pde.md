@@ -19,7 +19,7 @@ Many models of physics are PDEs driven by noise so rough that their nonlinear te
 The books that most chapters of this volume cite.
 
 - [A Course on Rough Paths](https://doi.org/10.1007/978-3-030-41556-3) - Peter K. Friz and Martin Hairer, 2020, book, Springer. A course that solves rough differential equations driven by Brownian motion and other rough signals, and then gives a first introduction to regularity structures for singular stochastic PDEs.
-- [Stochastic Equations in Infinite Dimensions](https://doi.org/10.1017/cbo9781107295513) - Giuseppe Da Prato and Jerzy Zabczyk, 2014, book, Cambridge University Press. The standard text on stochastic evolution equations in Hilbert spaces, with Wiener processes, stochastic convolutions, mild solutions, invariant measures and the semigroup method for linear and semilinear equations.
+- [Stochastic Equations in Infinite Dimensions](https://doi.org/10.1017/cbo9781107295513) - Giuseppe Da Prato and Jerzy Zabczyk, 2014, book, Cambridge University Press. A text on stochastic evolution equations in Hilbert spaces, with Wiener processes, stochastic convolutions, mild solutions, invariant measures and the semigroup method for linear and semilinear equations.
 
 ## Chapters in the plan
 
@@ -29,7 +29,7 @@ The books that most chapters of this volume cite.
 
 Works that the handbook does not cite yet, chosen for this volume.
 
-- [Stochastic Equations in Infinite Dimensions](https://doi.org/10.1017/cbo9781107295513) - Giuseppe Da Prato and Jerzy Zabczyk, 2014, book, Cambridge University Press. The standard text on stochastic evolution equations in Hilbert spaces, with Wiener processes, stochastic convolutions, mild solutions, invariant measures and the semigroup method for linear and semilinear equations.
+- [Stochastic Equations in Infinite Dimensions](https://doi.org/10.1017/cbo9781107295513) - Giuseppe Da Prato and Jerzy Zabczyk, 2014, book, Cambridge University Press. A text on stochastic evolution equations in Hilbert spaces, with Wiener processes, stochastic convolutions, mild solutions, invariant measures and the semigroup method for linear and semilinear equations.
 - [A Course on Rough Paths](https://doi.org/10.1007/978-3-030-41556-3) - Peter K. Friz and Martin Hairer, 2020, book, Springer. A course that solves rough differential equations driven by Brownian motion and other rough signals, and then gives a first introduction to regularity structures for singular stochastic PDEs.
 - [A theory of regularity structures](https://arxiv.org/abs/1303.5113) - Martin Hairer, 2014, article (free), Inventiones mathematicae. [doi](https://doi.org/10.1007/s00222-014-0505-4). The paper that gives a solution theory for singular stochastic PDEs such as the KPZ equation and the dynamical Phi4 model in three dimensions, with renormalisation done by a structure of local expansions.
 

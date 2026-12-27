@@ -19,7 +19,7 @@ Shannon proved that capacity is reachable but gave no practical code. This volum
 The books that most chapters of this volume cite.
 
 - [Essential Coding Theory](https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/) - Venkatesan Guruswami, Atri Rudra and others, 2025, book (free). A free draft textbook on codes from the combinatorial and algorithmic view, with bounds, Reed-Solomon codes, list decoding, concatenation, expander codes and local decoding.
-- [Modern Coding Theory](https://doi.org/10.1017/CBO9780511791338) - Tom Richardson and Rüdiger Urbanke, 2008, book, Cambridge University Press. The standard text on LDPC and turbo codes under iterative decoding, with density evolution, EXIT charts and threshold computations on the erasure and general channels.
+- [Modern Coding Theory](https://doi.org/10.1017/CBO9780511791338) - Tom Richardson and Rüdiger Urbanke, 2008, book, Cambridge University Press. A text on LDPC and turbo codes under iterative decoding, with density evolution, EXIT charts and threshold computations on the erasure and general channels.
 
 ## Chapters in the plan
 
@@ -30,7 +30,7 @@ The books that most chapters of this volume cite.
 Works that the handbook does not cite yet, chosen for this volume.
 
 - [Essential Coding Theory](https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/) - Venkatesan Guruswami, Atri Rudra and others, 2025, book (free). A free draft textbook on codes from the combinatorial and algorithmic view, with bounds, Reed-Solomon codes, list decoding, concatenation, expander codes and local decoding.
-- [Modern Coding Theory](https://doi.org/10.1017/CBO9780511791338) - Tom Richardson and Rüdiger Urbanke, 2008, book, Cambridge University Press. The standard text on LDPC and turbo codes under iterative decoding, with density evolution, EXIT charts and threshold computations on the erasure and general channels.
+- [Modern Coding Theory](https://doi.org/10.1017/CBO9780511791338) - Tom Richardson and Rüdiger Urbanke, 2008, book, Cambridge University Press. A text on LDPC and turbo codes under iterative decoding, with density evolution, EXIT charts and threshold computations on the erasure and general channels.
 - [Asymptotically good Quantum and locally testable classical LDPC codes](https://doi.org/10.1145/3519935.3520017) - Pavel Panteleev and Gleb Kalachev, 2022, paper (free), Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing. Constructs quantum LDPC codes with linear dimension and distance and classical LDPC codes that are locally testable with constant rate, distance and locality.
 
 ## Sources in the plan

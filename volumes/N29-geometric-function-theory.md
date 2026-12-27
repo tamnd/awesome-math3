@@ -20,7 +20,7 @@ This volume returns to complex analysis with the tools of measure and harmonic a
 
 The books that most chapters of this volume cite.
 
-- [Lectures on Quasiconformal Mappings](https://doi.org/10.1090/ulect/038) - Lars V. Ahlfors, 2006, book, American Mathematical Society. The short classic course on quasiconformal maps, with the measurable Riemann mapping theorem and Teichmüller spaces, and new chapters on their later uses in dynamics.
+- [Lectures on Quasiconformal Mappings](https://doi.org/10.1090/ulect/038) - Lars V. Ahlfors, 2006, book, American Mathematical Society. A short course on quasiconformal maps, with the measurable Riemann mapping theorem and Teichmüller spaces, and new chapters on their later uses in dynamics.
 - [Harmonic Measure](https://doi.org/10.1017/CBO9780511546617) - John B. Garnett and Donald E. Marshall, 2005, book, Cambridge University Press. A graduate text on harmonic measure in plane domains, with extremal distance, the theorems of Makarov and Jones and Wolff, and many exercises.
 - [Potential Theory in the Complex Plane](https://doi.org/10.1017/CBO9780511623776) - Thomas Ransford, 1995, book, Cambridge University Press. A first text on potential theory in the plane, with subharmonic functions, the Dirichlet problem, capacity and harmonic measure, and their uses in complex analysis.
 - [Boundary Behaviour of Conformal Maps](https://doi.org/10.1007/978-3-662-02770-7) - Christian Pommerenke, 1992, book, Springer. Studies how a conformal map of the disk behaves at the boundary, with quasidisks, John domains, harmonic measure and the integral means spectrum.
@@ -36,7 +36,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 - [Boundary Behaviour of Conformal Maps](https://doi.org/10.1007/978-3-662-02770-7) - Christian Pommerenke, 1992, book, Springer. Studies how a conformal map of the disk behaves at the boundary, with quasidisks, John domains, harmonic measure and the integral means spectrum.
 - [Potential Theory in the Complex Plane](https://doi.org/10.1017/CBO9780511623776) - Thomas Ransford, 1995, book, Cambridge University Press. A first text on potential theory in the plane, with subharmonic functions, the Dirichlet problem, capacity and harmonic measure, and their uses in complex analysis.
 - [Harmonic Measure](https://doi.org/10.1017/CBO9780511546617) - John B. Garnett and Donald E. Marshall, 2005, book, Cambridge University Press. A graduate text on harmonic measure in plane domains, with extremal distance, the theorems of Makarov and Jones and Wolff, and many exercises.
-- [Lectures on Quasiconformal Mappings](https://doi.org/10.1090/ulect/038) - Lars V. Ahlfors, 2006, book, American Mathematical Society. The short classic course on quasiconformal maps, with the measurable Riemann mapping theorem and Teichmüller spaces, and new chapters on their later uses in dynamics.
+- [Lectures on Quasiconformal Mappings](https://doi.org/10.1090/ulect/038) - Lars V. Ahlfors, 2006, book, American Mathematical Society. A short course on quasiconformal maps, with the measurable Riemann mapping theorem and Teichmüller spaces, and new chapters on their later uses in dynamics.
 
 ## Sources in the plan
 

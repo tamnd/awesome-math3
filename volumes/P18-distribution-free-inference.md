@@ -18,7 +18,7 @@ A prediction from a neural network comes with no error bar. Conformal prediction
 
 The books that most chapters of this volume cite.
 
-- [Algorithmic Learning in a Random World](https://doi.org/10.1007/978-3-031-06649-8) - Vladimir Vovk, Alexander Gammerman and others, 2022, book, Springer. The reference text on conformal prediction, with validity under exchangeability, conformal predictive distributions, Venn predictors and online testing of exchangeability.
+- [Algorithmic Learning in a Random World](https://doi.org/10.1007/978-3-031-06649-8) - Vladimir Vovk, Alexander Gammerman and others, 2022, book, Springer. A book on conformal prediction, with validity under exchangeability, conformal predictive distributions, Venn predictors and online testing of exchangeability.
 
 ## Chapters in the plan
 
@@ -28,7 +28,7 @@ The books that most chapters of this volume cite.
 
 Works that the handbook does not cite yet, chosen for this volume.
 
-- [Algorithmic Learning in a Random World](https://doi.org/10.1007/978-3-031-06649-8) - Vladimir Vovk, Alexander Gammerman and others, 2022, book, Springer. The reference text on conformal prediction, with validity under exchangeability, conformal predictive distributions, Venn predictors and online testing of exchangeability.
+- [Algorithmic Learning in a Random World](https://doi.org/10.1007/978-3-031-06649-8) - Vladimir Vovk, Alexander Gammerman and others, 2022, book, Springer. A book on conformal prediction, with validity under exchangeability, conformal predictive distributions, Venn predictors and online testing of exchangeability.
 - [Controlling the false discovery rate via knockoffs](https://doi.org/10.1214/15-AOS1337) - Rina Foygel Barber and Emmanuel J. Candès, 2015, article (free), The Annals of Statistics. Introduces the knockoff filter, which selects variables in linear regression with exact false discovery rate control in finite samples.
 - [Distribution-Free Predictive Inference for Regression](https://doi.org/10.1080/01621459.2017.1307116) - Jing Lei, Max G'Sell and others, 2018, article (free), Journal of the American Statistical Association. Studies full and split conformal prediction intervals for regression, proves their coverage and length properties and uses them for variable importance.
 - [Conformal Prediction: A Gentle Introduction](https://doi.org/10.1561/2200000101) - Anastasios N. Angelopoulos and Stephen Bates, 2023, article (free), Foundations and Trends in Machine Learning. A hands-on introduction to split conformal prediction and conformal risk control, with worked examples and code for classification and regression.

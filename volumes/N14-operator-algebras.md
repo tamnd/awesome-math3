@@ -24,7 +24,7 @@ The books that most chapters of this volume cite.
 - [Fundamentals of the Theory of Operator Algebras. Volume I: Elementary Theory](https://doi.org/10.1090/gsm/015) - Richard V. Kadison and John R. Ringrose, 1997, book, American Mathematical Society. A slow and complete start from Banach spaces to C*-algebras, states, the GNS construction and von Neumann algebras, with many exercises; this edition reprints the 1983 text.
 - [Fundamentals of the Theory of Operator Algebras. Volume II: Advanced Theory](https://doi.org/10.1090/gsm/016) - Richard V. Kadison and John R. Ringrose, 1997, book, American Mathematical Society. The second volume treats the comparison of projections, the type classification, traces, crossed products and the modular theory of Tomita and Takesaki; this edition reprints the 1986 text.
 - [C*-Algebras and Operator Theory](https://doi.org/10.1016/C2009-0-22289-6) - Gerard J. Murphy, 1990, book, Elsevier. A first course on C*-algebras, from spectral theory and the Gelfand representation to the GNS construction, von Neumann algebras and K-theory, with exercises at the end of each chapter.
-- [Theory of Operator Algebras I](https://doi.org/10.1007/978-1-4612-6188-9) - Masamichi Takesaki, 1979, book, Springer. The first volume of the reference text, on Banach and C*-algebras, the density theorems, normal states, tensor products and the type classification of von Neumann algebras.
+- [Theory of Operator Algebras I](https://doi.org/10.1007/978-1-4612-6188-9) - Masamichi Takesaki, 1979, book, Springer. The first volume, on Banach and C*-algebras, the density theorems, normal states, tensor products and the type classification of von Neumann algebras.
 
 ## Chapters in the plan
 
@@ -34,7 +34,7 @@ The books that most chapters of this volume cite.
 
 Works that the handbook does not cite yet, chosen for this volume.
 
-- [Theory of Operator Algebras I](https://doi.org/10.1007/978-1-4612-6188-9) - Masamichi Takesaki, 1979, book, Springer. The first volume of the reference text, on Banach and C*-algebras, the density theorems, normal states, tensor products and the type classification of von Neumann algebras.
+- [Theory of Operator Algebras I](https://doi.org/10.1007/978-1-4612-6188-9) - Masamichi Takesaki, 1979, book, Springer. The first volume, on Banach and C*-algebras, the density theorems, normal states, tensor products and the type classification of von Neumann algebras.
 - [C*-Algebras and Operator Theory](https://doi.org/10.1016/C2009-0-22289-6) - Gerard J. Murphy, 1990, book, Elsevier. A first course on C*-algebras, from spectral theory and the Gelfand representation to the GNS construction, von Neumann algebras and K-theory, with exercises at the end of each chapter.
 - [Fundamentals of the Theory of Operator Algebras. Volume I: Elementary Theory](https://doi.org/10.1090/gsm/015) - Richard V. Kadison and John R. Ringrose, 1997, book, American Mathematical Society. A slow and complete start from Banach spaces to C*-algebras, states, the GNS construction and von Neumann algebras, with many exercises; this edition reprints the 1983 text.
 - [Fundamentals of the Theory of Operator Algebras. Volume II: Advanced Theory](https://doi.org/10.1090/gsm/016) - Richard V. Kadison and John R. Ringrose, 1997, book, American Mathematical Society. The second volume treats the comparison of projections, the type classification, traces, crossed products and the modular theory of Tomita and Takesaki; this edition reprints the 1986 text.
