@@ -1,0 +1,21 @@
+# Changelog
+
+All important changes to this list and its tools are in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html). A minor version closes a milestone. A patch version releases the work that is done during a milestone.
+
+## [Unreleased]
+
+### Added
+
+- The generator `tools/awesome.py` reads the data of the handbook at a locked commit and writes the README, 10 shelf pages, 302 volume pages and 8 topic pages.
+- The commands `build`, `check`, `links`, `sync` and `stats`.
+- The checks of the data: the schemas, the notes, the URLs, the dates and the links between the pages.
+- A CI workflow that checks the data, builds the pages, runs the tests and ruff, and runs awesome-lint on the README.
+- A release workflow that creates a GitHub release from a version tag, with the notes from this file.
+- Dependabot for the actions and the uv lock, two issue forms and a pull request template.
+- The guide for contributors in `CONTRIBUTING.md`.
+
+### Fixed
+
+- The build gives the same pages on Linux and on macOS.
+
+[Unreleased]: https://github.com/tamnd/awesome-math3/commits/main
