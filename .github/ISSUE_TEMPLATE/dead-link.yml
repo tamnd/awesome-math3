@@ -1,0 +1,26 @@
+name: Dead or wrong link
+description: Report a link that does not open, or that opens the wrong page.
+title: "Link: "
+labels: [links/dead]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page of the list
+      description: The page where you found the link, for example volumes/A1-linear-algebra.md.
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: The link that does not work.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What happens when you open the link. Give a new link if you know one.
+    validations:
+      required: true

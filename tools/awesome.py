@@ -35,6 +35,7 @@ HANDBOOK_REPO = "tamnd/math3-handbook"
 SITE = "https://math3.tamnd.com"
 RELEASE_DOWNLOAD = f"https://github.com/{HANDBOOK_REPO}/releases/latest/download"
 LIST_REPO = "https://github.com/tamnd/awesome-math3"
+BLOB = f"{LIST_REPO}/blob/main/"
 GENERATED_DIRS = ["shelves", "volumes", "topics"]
 USER_AGENT = f"awesome-math3-linkcheck/1.0 (+{LIST_REPO})"
 SPARSE = ["/roadmap.yaml", "/docs/plan/roadmap/", "/content/*/volume.yaml", "/content/*/*/chapter.yaml", "/refs/", "/concepts/", "/style/banned.yaml"]
@@ -230,7 +231,7 @@ class Handbook:
         self.shelf_intro: dict[str, str] = {}
         self.plans: dict[str, dict[str, str]] = {}
         for letter in self.shelves:
-            files = glob.glob(os.path.join(self.root, "docs/plan/roadmap", f"{letter}-*.md"))
+            files = sorted(glob.glob(os.path.join(self.root, "docs/plan/roadmap", f"{letter}-*.md")))
             if not files:
                 continue
             text = open(files[0], encoding="utf-8").read()
@@ -302,14 +303,14 @@ class Handbook:
 
     def _load_refs(self):
         self.refs: dict[str, dict] = {}
-        for f in glob.glob(os.path.join(self.root, "refs/*.yaml")):
+        for f in sorted(glob.glob(os.path.join(self.root, "refs/*.yaml"))):
             r = load_yaml(f)
             if isinstance(r, dict) and "key" in r:
                 self.refs[r["key"]] = r
 
     def _load_concepts(self):
         self.concepts: dict[str, str] = {}
-        for f in glob.glob(os.path.join(self.root, "concepts/*.yaml")):
+        for f in sorted(glob.glob(os.path.join(self.root, "concepts/*.yaml"))):
             for c in load_yaml(f) or []:
                 if isinstance(c, dict) and "id" in c:
                     t = c.get("term") or {}
@@ -460,7 +461,9 @@ class Model:
                 matches = [p for p in by_family.get(family(subject), []) if same_person(self.person_name[p], subject)]
                 pid = matches[0] if len(matches) == 1 else "name:" + subject
             self.person_name.setdefault(pid, subject)
-            self.mactutor.setdefault(pid, url)
+            # a person can have a biography and a quotations page: link the shorter URL, the biography
+            if pid not in self.mactutor or (len(url), url) < (len(self.mactutor[pid]), self.mactutor[pid]):
+                self.mactutor[pid] = url
             self.bio_volumes[pid] |= set(self.work_volumes.get(k) or [])
         # the volumes of a person
         self.person_volumes: dict[str, list[str]] = {}
@@ -708,7 +711,7 @@ class Pages:
         text = re.sub(r"\n{3,}", "\n\n", text)
         self.files[path] = text
 
-    def footer(self) -> list[str]:
+    def footer(self, link: bool = True) -> list[str]:
         lock = self.m.data.lock
         commit = (lock.get("commit") or self.hb.head() or "unknown")[:7]
         when = lock.get("date", "")
@@ -720,11 +723,12 @@ class Pages:
             except ValueError:
                 day = ""
         rel = f", release {lock['release']}" if lock.get("release") else ""
+        source = f"[math3-handbook](https://github.com/{HANDBOOK_REPO})" if link else "math3-handbook"
         return [
             "",
             "---",
             "",
-            f"Generated from [math3-handbook](https://github.com/{HANDBOOK_REPO}) at commit `{commit}`{day}{rel}. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.",
+            f"Generated from {source} at commit `{commit}`{day}{rel}. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.",
         ]
 
     def build(self):
@@ -771,15 +775,14 @@ class Pages:
         L += [
             "- [Across the shelves](#across-the-shelves)",
             "- [General resources](#general-resources)",
-            "- [Contributing](#contributing)",
             "",
             "## How to use this list",
             "",
-            "1. **Find your path.** Pick the reading path below that fits your goal, or the volume you want to reach.",
-            "2. **Drop what you know.** Skip a volume whose subject you know. Each volume page says what it needs.",
-            "3. **Open the volume page.** It links the handbook volume, then the books, papers, courses and people for each chapter.",
-            '4. **Read with one book beside you.** Read the handbook volume, and keep one of the books under "Start here" open for a second view.',
-            "5. **Use a course for practice.** The courses give lectures, problem sets and exams with solutions.",
+            "First, pick the reading path below that fits your goal, or the volume you want to reach. Skip a volume whose subject you know. Each volume page says what it needs.",
+            "",
+            'Then open the volume page. It links the handbook volume, then the books, papers, courses and people for each chapter. Read the handbook volume, and keep one of the books under "Start here" open for a second view.',
+            "",
+            "Use a course for practice. The courses give lectures, problem sets and exams with solutions.",
             "",
             "## Reading paths",
             "",
@@ -832,13 +835,11 @@ class Pages:
             "",
             "Additions are welcome. Read the [contributing guide](CONTRIBUTING.md) first: each entry is a record in `data/`, its link must be opened and checked, and the pages are generated. The structure and the references come from [math3-handbook](https://github.com/tamnd/math3-handbook); a change to them goes there.",
             "",
-            "## License",
-            "",
-            "[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)",
-            "",
             "The list and its data are under [CC0 1.0](LICENSE). The tools are under the [MIT license](LICENSE-CODE).",
         ]
-        L += self.footer()
+        L += self.footer(link=False)
+        # awesome-lint asks for full URLs in the list items of the README
+        L = [re.sub(r"\]\((?![a-z]+:|#)([^)]+)\)", lambda mm: f"]({BLOB}{mm.group(1)})", line) for line in L]
         self.put("README.md", L)
 
     def volume_line(self, code: str, prefix: str, short: bool = False) -> str:
@@ -1367,7 +1368,10 @@ def check_internal_links(files: dict[str, str]) -> list[str]:
     for path, text in files.items():
         base = os.path.dirname(path)
         for target in re.findall(r"\]\(([^)\s]+)\)", text):
-            if re.match(r"[a-z]+:", target):
+            if target.startswith(BLOB):
+                file, _, frag = target[len(BLOB) :].partition("#")
+                target = os.path.relpath(file, base or ".") + (f"#{frag}" if frag else "")
+            elif re.match(r"[a-z]+:", target):
                 continue
             file, _, frag = target.partition("#")
             dest = os.path.normpath(os.path.join(base, file)) if file else path
