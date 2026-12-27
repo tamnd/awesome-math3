@@ -261,6 +261,7 @@ Key ideas: dual of a Euclidean lattice, shortest vector problem, closest vector 
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Michael O. Rabin](https://en.wikipedia.org/wiki/Michael_O._Rabin) - 1931 to 2026, Automata, algorithms and cryptography. Wrote with Dana Scott the paper on finite automata and their decision problems, found the Miller-Rabin randomized primality test, and gave a signature scheme that is as hard to break as factoring. Volumes: [F5](../volumes/F5-computability.md), [A5](../volumes/A5-galois-theory.md), [T1](../volumes/T1-elementary-number-theory.md), [D2](../volumes/D2-combinatorics.md), [D12](../volumes/D12-algorithms.md), [C9](../volumes/C9-cryptography.md). Cited works: 6.
 - **Mihir Bellare** - Volumes: [C9](../volumes/C9-cryptography.md). Cited works: 7.
 - **Silvio Micali** - Volumes: [D3](../volumes/D3-graph-theory.md), [C9](../volumes/C9-cryptography.md). Cited works: 7.
 - **Oded Goldreich** - Volumes: [D5](../volumes/D5-coding-theory.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 7.
@@ -272,7 +273,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Phillip Rogaway** - Volumes: [C9](../volumes/C9-cryptography.md). Cited works: 4.
 - **Pierrick Gaudry** - Volumes: [T1](../volumes/T1-elementary-number-theory.md), [C9](../volumes/C9-cryptography.md). Cited works: 4.
 - **Adi Shamir** - Volumes: [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [F1](../volumes/F1-proofs.md), [T1](../volumes/T1-elementary-number-theory.md), [C9](../volumes/C9-cryptography.md). Cited works: 3.
-- **Angela Robinson** - Volumes: [C9](../volumes/C9-cryptography.md). Cited works: 3.
 
 ## Recent results
 

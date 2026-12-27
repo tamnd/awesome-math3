@@ -250,6 +250,7 @@ Key ideas: combinatorial game, normal play, impartial game, P-position, N-positi
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Ernst Zermelo](https://mathshistory.st-andrews.ac.uk/Biographies/Zermelo/) - 1871 to 1953, Set theory. Used the axiom of choice to prove that every set can be well ordered, and in 1908 published the first axioms of set theory, which Skolem and Fraenkel later improved. Volumes: [F1](../volumes/F1-proofs.md), [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md), [N16](../volumes/N16-ergodic-theory.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 6.
 - **Richard K. Guy** - Volumes: [S20](../volumes/S20-sequences-and-series.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 5.
 - **Paul Erdős** - Volumes: [F2](../volumes/F2-logic.md), [F9](../volumes/F9-forcing.md), [N16](../volumes/N16-ergodic-theory.md), [G1](../volumes/G1-topology.md), [T1](../volumes/T1-elementary-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md) and 6 more. Cited works: 52.
 - **John Horton Conway** - Volumes: [S20](../volumes/S20-sequences-and-series.md), [G2](../volumes/G2-classical-geometry.md), [G8](../volumes/G8-riemannian-geometry.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 5.

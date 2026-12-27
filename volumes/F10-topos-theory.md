@@ -16,9 +16,26 @@ A topos is a universe of sets that vary, over a space, a site or a logical theor
 
 **Milestone.** Every geometric theory has a classifying topos; as the first use, Cohen's independence of the continuum hypothesis as a fact about a topos of sheaves.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Theories, Sites, Toposes](https://doi.org/10.1093/oso/9780198758914.001.0001) - Olivia Caramello, 2018, book, Oxford University Press. Shows how one classifying topos can have many sites, and uses this to move results between different theories of the same topos.
+- [Higher Topos Theory](https://doi.org/10.1515/9781400830558) - Jacob Lurie, 2009, book, Princeton University Press. Builds the theory of infinity-categories with quasicategories and defines infinity-toposes, which F10 meets as the higher form of a Grothendieck topos.
+- [Sketches of an Elephant: A Topos Theory Compendium](https://doi.org/10.1093/oso/9780198515982.001.0001) - Peter T. Johnstone, 2002, book, Oxford University Press. The reference work on topos theory, which treats toposes from the sides of categories, geometry and logic, with classifying toposes and geometric morphisms.
+
 ## Chapters in the plan
 
 1 Presheaf categories as universes of varying sets; 2 Grothendieck topologies and sites; 3 Sheaves on a site and sheafification; 4 Giraud's theorem; 5 Elementary toposes and the subobject classifier; 6 Internal logic and Kripke-Joyal semantics; 7 Geometric morphisms and points; 8 Lawvere-Tierney topologies; 9 Forcing as sheaves: Cohen's topos; 10 Geometric theories and classifying toposes; 11 Realizability and the effective topos; 12 Toposes in Mathlib.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Sketches of an Elephant: A Topos Theory Compendium](https://doi.org/10.1093/oso/9780198515982.001.0001) - Peter T. Johnstone, 2002, book, Oxford University Press. The reference work on topos theory, which treats toposes from the sides of categories, geometry and logic, with classifying toposes and geometric morphisms.
+- [Higher Topos Theory](https://doi.org/10.1515/9781400830558) - Jacob Lurie, 2009, book, Princeton University Press. Builds the theory of infinity-categories with quasicategories and defines infinity-toposes, which F10 meets as the higher form of a Grothendieck topos.
+- [Theories, Sites, Toposes](https://doi.org/10.1093/oso/9780198758914.001.0001) - Olivia Caramello, 2018, book, Oxford University Press. Shows how one classifying topos can have many sites, and uses this to move results between different theories of the same topos.
+- [Pyknotic objects, I. Basic notions](https://arxiv.org/abs/1904.09966) - Clark Barwick and Peter Haine, 2019, preprint (free). Defines pyknotic sets as sheaves on a site of compact spaces, a variant of the condensed sets of Clausen and Scholze, and gives their first properties.
 
 ## Sources in the plan
 

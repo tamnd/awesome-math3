@@ -20,9 +20,25 @@ Since 2020, research mathematics has been checked by computer within months of i
 
 1 What a formal proof is worth: trusted kernels and the de Bruijn criterion; 2 The four colour theorem and the odd order theorem in Coq; 3 Flyspeck and the Kepler conjecture; 4 Libraries at scale: the design of Mathlib, its algebraic hierarchy and its maintenance; 5 Blueprints and dependency graphs; 6 The liquid tensor experiment; 7 The polynomial Freiman-Ruzsa theorem, from proof to formal proof in weeks; 8 Fermat's Last Theorem in Lean: the plan and the state of the project; 9 Collaborative mathematics: the equational theories project; 10 Proofs that need computation: certified computation and the busy beaver value BB(5); 11 Automation in large projects; 12 Open problems of the field.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [What is the point of computers? A question for pure mathematicians](https://doi.org/10.4171/ICM2022/166) - Kevin Buzzard, 2023, paper (free), International Congress of Mathematicians, 2022 July 6-14. An ICM 2022 address that argues computer proof assistants will help prove theorems in pure mathematics and help teach it, with examples from Lean and Mathlib.
+- [Mathematics and the formal turn](https://doi.org/10.1090/bull/1832) - Jeremy Avigad, 2024, article (free), Bulletin of the American Mathematical Society. A survey of the ways that formal proof, proof assistants and related tools can help mathematicians, from checking proofs to search and the communication of mathematics.
+- [The Equational Theories Project: Advancing Collaborative Mathematical Research at Scale](https://arxiv.org/abs/2512.07087) - Matthew Bolan, Joachim Breitner and others, 2025, preprint (free). Reports how a large online team settled all 22,028,942 implications between 4694 equational laws of magmas, with human and automated proofs checked in Lean.
+
 ## Sources in the plan
 
 Avigad, Mathematics and the formal turn, Bull. AMS (2024); Buzzard, What is the point of computers? A question for pure mathematicians (ICM 2022); The mathlib Community, The Lean Mathematical Library (CPP 2020).
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [The Equational Theories Project: Advancing Collaborative Mathematical Research at Scale](https://arxiv.org/abs/2512.07087) - Matthew Bolan, Joachim Breitner and others, 2025, preprint (free). Reports how a large online team settled all 22,028,942 implications between 4694 equational laws of magmas, with human and automated proofs checked in Lean.
+- [Mathematics and the formal turn](https://doi.org/10.1090/bull/1832) - Jeremy Avigad, 2024, article (free), Bulletin of the American Mathematical Society. A survey of the ways that formal proof, proof assistants and related tools can help mathematicians, from checking proofs to search and the communication of mathematics.
+- [What is the point of computers? A question for pure mathematicians](https://doi.org/10.4171/ICM2022/166) - Kevin Buzzard, 2023, paper (free), International Congress of Mathematicians, 2022 July 6-14. An ICM 2022 address that argues computer proof assistants will help prove theorems in pure mathematics and help teach it, with examples from Lean and Mathlib.
 
 ### Recent research in the plan
 

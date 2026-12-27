@@ -146,12 +146,19 @@ Key ideas: overestimate, underestimate.
 - **How to Solve It: A New Aspect of Mathematical Method** - George Polya, 2014, book, Princeton University Press. With a foreword by John H. Conway. The first edition appeared in 1945.
 - **Elementary and Middle School Mathematics: Teaching Developmentally** - John A. Van de Walle, Karen S. Karp and others, 2019, book, Pearson. For teachers. The early number chapters build more and less, part and whole, and the facts to 20 with ten frames, number bonds and games.
 
+## Courses
+
+- [Illustrative Mathematics Grade 4](https://im.kendallhunt.com/K5/teachers/grade-4/units.html) - Illustrative Mathematics and Kendall Hunt, notes, problems (free). An open grade 4 course on factors and multiples, place value to a million, rounding, multi-digit multiplication and division, equivalent fractions, tenths and hundredths, and angles, with lessons and practice problems.
+- [4th grade math](https://www.khanacademy.org/math/cc-fourth-grade-math) - Khan Academy, exams, problems, video (free). Units on place value and rounding, multi-digit multiplication and long division, factors, multiples and primes, equivalent fractions, fraction addition, angles, plane figures, area and perimeter, with unit tests.
+- [Arithmetic](https://www.khanacademy.org/math/arithmetic) - Khan Academy, exams, problems, video (free). One course of 19 units from intro multiplication and division through place value to a million, fractions, decimals and powers of ten, with practice and unit tests.
+- [Maths, Key Stage 2](https://www.thenational.academy/teachers/programmes/maths-primary/units?keystages=ks2) - Oak National Academy, notes, problems, video (free). The open maths units for years 3 to 6 in England on column methods, times tables, place value to 8 digits, fractions, decimals, percentages, area and angles, each lesson with a video, a worksheet and quizzes.
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Hung-Hsi Wu](https://math.berkeley.edu/~wu/) - School mathematics for teachers. Berkeley mathematician who wrote the AMS books for teachers, from Understanding Numbers in Elementary School Mathematics to Pre-Calculus, Calculus, and Beyond, that the School volumes follow for whole numbers, fractions and algebra. Volumes: [S1](../volumes/S1-numbers-to-100.md), [S2](../volumes/S2-adding-and-subtracting.md), [S4](../volumes/S4-big-numbers.md), [S5](../volumes/S5-fractions.md), [S6](../volumes/S6-decimals-and-percent.md), [S8](../volumes/S8-patterns-rules-and-data.md), [S9](../volumes/S9-ratio-and-rate.md), [S10](../volumes/S10-integers-and-rational-numbers.md) and 4 more. Cited works: 4.
 - **Thomas L. Heath** - Volumes: [S4](../volumes/S4-big-numbers.md), [S6](../volumes/S6-decimals-and-percent.md), [S7](../volumes/S7-shapes-area-and-volume.md), [S9](../volumes/S9-ratio-and-rate.md), [S12](../volumes/S12-geometry-and-transformations.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S16](../volumes/S16-euclidean-geometry.md), [S18](../volumes/S18-exponentials-and-logarithms.md) and 10 more. Cited works: 4.
-- **Hung-Hsi Wu** - Volumes: [S1](../volumes/S1-numbers-to-100.md), [S2](../volumes/S2-adding-and-subtracting.md), [S4](../volumes/S4-big-numbers.md), [S5](../volumes/S5-fractions.md), [S6](../volumes/S6-decimals-and-percent.md), [S8](../volumes/S8-patterns-rules-and-data.md), [S9](../volumes/S9-ratio-and-rate.md), [S10](../volumes/S10-integers-and-rational-numbers.md) and 4 more. Cited works: 4.
 
 ## Formal mathematics
 

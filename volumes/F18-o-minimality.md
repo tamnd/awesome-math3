@@ -14,9 +14,25 @@ A definable set in an o-minimal structure has few rational points unless it cont
 
 **Milestone.** The Pila-Wilkie counting theorem, and its use in Pila's proof (2011) of the André-Oort conjecture for products of modular curves.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Point-Counting and the Zilber-Pink Conjecture](https://doi.org/10.1017/9781009170314) - Jonathan Pila, 2022, book, Cambridge University Press. Proves the Pila-Wilkie counting theorem for rational points on definable sets and uses it for the Manin-Mumford and André-Oort conjectures and for the conditional cases of Zilber-Pink.
+- [Some Problems of Unlikely Intersections in Arithmetic and Geometry](https://doi.org/10.1515/9781400842711) - Umberto Zannier, 2012, book, Princeton University Press. Lecture notes on unlikely intersections in tori, abelian varieties and Shimura varieties, with the point-counting method of Pila and Zannier and appendixes by David Masser.
+- [Tame Topology and O-minimal Structures](https://doi.org/10.1017/CBO9780511525919) - Lou van den Dries, 1998, book, Cambridge University Press. A book on o-minimal structures, with cell decomposition, dimension and Euler characteristic, and triangulation of definable sets.
+
 ## Chapters in the plan
 
 1 O-minimal structures and cell decomposition; 2 Wilkie's theorem: the real exponential field is o-minimal; 3 Restricted analytic functions and the structure $\mathbb{R}_{\mathrm{an},\exp}$; 4 The Pila-Wilkie counting theorem; 5 The Pila-Zannier strategy and the Manin-Mumford conjecture; 6 Special points on modular curves and André-Oort for $\mathbb{C}^n$; 7 Shimura varieties and definable fundamental domains; 8 André-Oort for $\mathcal{A}_g$ and for all Shimura varieties; 9 Functional transcendence: the Ax-Schanuel theorem; 10 O-minimal GAGA and the algebraicity of Hodge loci; 11 Effective counting and complex cellular structures; 12 The Zilber-Pink conjecture: what is proved and what is claimed.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Tame Topology and O-minimal Structures](https://doi.org/10.1017/CBO9780511525919) - Lou van den Dries, 1998, book, Cambridge University Press. A book on o-minimal structures, with cell decomposition, dimension and Euler characteristic, and triangulation of definable sets.
+- [Some Problems of Unlikely Intersections in Arithmetic and Geometry](https://doi.org/10.1515/9781400842711) - Umberto Zannier, 2012, book, Princeton University Press. Lecture notes on unlikely intersections in tori, abelian varieties and Shimura varieties, with the point-counting method of Pila and Zannier and appendixes by David Masser.
+- [Point-Counting and the Zilber-Pink Conjecture](https://doi.org/10.1017/9781009170314) - Jonathan Pila, 2022, book, Cambridge University Press. Proves the Pila-Wilkie counting theorem for rational points on definable sets and uses it for the Manin-Mumford and André-Oort conjectures and for the conditional cases of Zilber-Pink.
 
 ## Sources in the plan
 

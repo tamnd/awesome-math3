@@ -259,7 +259,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Thomas L. Heath** - Volumes: [S4](../volumes/S4-big-numbers.md), [S6](../volumes/S6-decimals-and-percent.md), [S7](../volumes/S7-shapes-area-and-volume.md), [S9](../volumes/S9-ratio-and-rate.md), [S12](../volumes/S12-geometry-and-transformations.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S16](../volumes/S16-euclidean-geometry.md), [S18](../volumes/S18-exponentials-and-logarithms.md) and 10 more. Cited works: 4.
 - **Doris Schattschneider** - Volumes: [G2](../volumes/G2-classical-geometry.md). Cited works: 2.
 - **Henri Poincaré** - Volumes: [A9](../volumes/A9-lie-algebras.md), [N2](../volumes/N2-multivariable-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md), [G1](../volumes/G1-topology.md), [G2](../volumes/G2-classical-geometry.md), [G3](../volumes/G3-curves-and-surfaces.md) and 8 more. Cited works: 18.
-- **Jeremy J. Gray** - Volumes: [N3](../volumes/N3-real-analysis.md), [N5](../volumes/N5-complex-analysis.md), [G2](../volumes/G2-classical-geometry.md). Cited works: 4.
+- **Jeremy J. Gray** - Volumes: [F15](../volumes/F15-history-of-modern-mathematics.md), [N3](../volumes/N3-real-analysis.md), [N5](../volumes/N5-complex-analysis.md), [G2](../volumes/G2-classical-geometry.md). Cited works: 5.
 - **Marcel Berger** - Volumes: [G2](../volumes/G2-classical-geometry.md), [G8](../volumes/G8-riemannian-geometry.md). Cited works: 3.
 
 ## Recent results

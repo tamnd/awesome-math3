@@ -352,6 +352,7 @@ Key ideas: left preconditioning, right preconditioning, split preconditioning, f
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Alan M. Turing](https://mathshistory.st-andrews.ac.uk/Biographies/Turing/) - 1912 to 1954, Computability and computer science. Defined the Turing machine and the computable numbers in his 1936 paper on the Entscheidungsproblem, the model of computation that the computability and algorithm volumes start from. Volumes: [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md), [D12](../volumes/D12-algorithms.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 4.
 - **Gene H. Golub** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N12](../volumes/N12-spectral-theory.md), [P2](../volumes/P2-statistics.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md), [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md) and 1 more. Cited works: 15.
 - **Zdeněk Strakoš** - Volumes: [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 7.
 - **Christopher C. Paige** - Volumes: [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 6.
@@ -363,7 +364,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Youcef Saad** - Volumes: [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 4.
 - **Anne Greenbaum** - Volumes: [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
 - **Beresford N. Parlett** - Volumes: [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
-- **Friedrich L. Bauer** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
 
 ## Recent results
 

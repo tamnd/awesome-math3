@@ -309,6 +309,8 @@ Key ideas: dual graph, plane triangulation, maximal planar graph, subdivision, t
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Georges Gonthier](https://en.wikipedia.org/wiki/Georges_Gonthier) - Formal proof. Led the formal proofs in Coq of the four colour theorem and of the Feit-Thompson odd order theorem. Volumes: [F1](../volumes/F1-proofs.md), [F4](../volumes/F4-formal-mathematics.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md). Cited works: 3.
+- [Jan Mycielski](https://en.wikipedia.org/wiki/Jan_Mycielski) - 1932 to 2025, Set theory and graph theory. Gave the Mycielskian, which embeds a graph in a larger graph with higher chromatic number and no new triangles, and studied the axiom of determinacy with Steinhaus and Swierczkowski. Volumes: [F9](../volumes/F9-forcing.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md). Cited works: 4.
 - **Paul Erdős** - Volumes: [F2](../volumes/F2-logic.md), [F9](../volumes/F9-forcing.md), [N16](../volumes/N16-ergodic-theory.md), [G1](../volumes/G1-topology.md), [T1](../volumes/T1-elementary-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md) and 6 more. Cited works: 52.
 - **William Thomas Tutte** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md). Cited works: 7.
 - **László Lovász** - Volumes: [T5](../volumes/T5-local-fields.md), [T8](../volumes/T8-diophantine-approximation.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md), [D14](../volumes/D14-computational-complexity.md) and 4 more. Cited works: 23.
@@ -319,8 +321,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Claude Berge** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md). Cited works: 3.
 - **Herbert S. Wilf** - Volumes: [F1](../volumes/F1-proofs.md), [A8](../volumes/A8-representations-of-finite-groups.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md), [D3](../volumes/D3-graph-theory.md), [D12](../volumes/D12-algorithms.md). Cited works: 7.
 - **John Adrian Bondy** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 4.
-- **Neil Robertson** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md). Cited works: 3.
-- **Noga Alon** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [P3](../volumes/P3-probability-theory.md), [P5](../volumes/P5-information-theory.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 19.
 
 ## Formal mathematics
 

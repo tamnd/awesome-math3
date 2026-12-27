@@ -287,6 +287,7 @@ Key ideas: machine epsilon, backward stable, Hessenberg matrix, Krylov subspace,
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Gregory H. Moore](https://russell.humanities.mcmaster.ca/our-work/collected-papers/) - History of logic and set theory. Wrote the history of Zermelo's axiom of choice that the set theory volume cites, and papers on the history of the axioms of linear algebra, of homeomorphism and of open and closed sets. Volumes: [F3](../volumes/F3-set-theory.md), [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N3](../volumes/N3-real-analysis.md), [G1](../volumes/G1-topology.md). Cited works: 5.
 - **Georg Frobenius** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [N4](../volumes/N4-ordinary-differential-equations.md), [G4](../volumes/G4-manifolds.md) and 3 more. Cited works: 15.
 - **James H. Wilkinson** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 8.
 - **Renfei Zhou** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md). Cited works: 3.
@@ -298,7 +299,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Helmut Wielandt** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [N12](../volumes/N12-spectral-theory.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 4.
 - **J. G. F. Francis** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 2.
 - **Josh Alman** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md). Cited works: 2.
-- **Matej Balog** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
 
 ## Recent results
 

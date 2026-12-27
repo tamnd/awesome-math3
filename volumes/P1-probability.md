@@ -290,6 +290,7 @@ Key ideas: pseudorandom generator, alias table, rejection sampler, Monte Carlo e
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Georg Cantor](https://mathshistory.st-andrews.ac.uk/Biographies/Cantor/) - 1845 to 1918, Set theory and real analysis. Founded set theory, proved that the rational and algebraic numbers are countable but the real numbers are not, and built the transfinite ordinal and cardinal numbers. Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [F3](../volumes/F3-set-theory.md), [F4](../volumes/F4-formal-mathematics.md), [A5](../volumes/A5-galois-theory.md), [N1](../volumes/N1-calculus.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md) and 3 more. Cited works: 9.
 - [Francis Galton](https://mathshistory.st-andrews.ac.uk/Biographies/Galton/) - Volumes: [S13](../volumes/S13-data-and-chance.md), [S14](../volumes/S14-linear-functions.md), [S22](../volumes/S22-statistics.md), [D2](../volumes/D2-combinatorics.md), [P1](../volumes/P1-probability.md), [P2](../volumes/P2-statistics.md), [P4](../volumes/P4-stochastic-processes.md). Cited works: 4.
 - **George Marsaglia** - Volumes: [P1](../volumes/P1-probability.md). Cited works: 3.
 - [Abraham de Moivre](https://mathshistory.st-andrews.ac.uk/Biographies/De_Moivre/) - Volumes: [S21](../volumes/S21-counting-and-probability.md), [S22](../volumes/S22-statistics.md), [S23](../volumes/S23-vectors-and-complex-numbers.md), [N1](../volumes/N1-calculus.md), [P1](../volumes/P1-probability.md). Cited works: 2.
@@ -301,7 +302,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Mervin E. Muller** - Volumes: [N6](../volumes/N6-measure.md), [P1](../volumes/P1-probability.md). Cited works: 2.
 - **Nicholas Metropolis** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [N10](../volumes/N10-dynamical-systems.md), [P1](../volumes/P1-probability.md), [P4](../volumes/P4-stochastic-processes.md). Cited works: 3.
 - [Pierre-Simon Laplace](https://mathshistory.st-andrews.ac.uk/Biographies/Laplace/) - Volumes: [S21](../volumes/S21-counting-and-probability.md), [S22](../volumes/S22-statistics.md), [N1](../volumes/N1-calculus.md), [N2](../volumes/N2-multivariable-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N9](../volumes/N9-partial-differential-equations.md), [P1](../volumes/P1-probability.md), [P2](../volumes/P2-statistics.md) and 1 more. Cited works: 5.
-- **Stephen M. Stigler** - Volumes: [S14](../volumes/S14-linear-functions.md), [S22](../volumes/S22-statistics.md), [A1](../volumes/A1-linear-algebra.md), [P1](../volumes/P1-probability.md), [P2](../volumes/P2-statistics.md). Cited works: 4.
 
 ## Formal mathematics
 

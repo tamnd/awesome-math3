@@ -20,9 +20,25 @@ Model theory studies the sets that a first-order formula can define, and from th
 
 **Milestone.** Morley's categoricity theorem: a countable theory that has exactly one model of some uncountable size has exactly one model of every uncountable size.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [A Course in Model Theory](https://doi.org/10.1017/CBO9781139015417) - Katrin Tent and Martin Ziegler, 2012, book, Cambridge University Press. A short graduate course that covers the basics of model theory and then goes on to stability, forking and Morley rank, for both F8 and F19.
+- [Model Theory: An Introduction](https://doi.org/10.1007/b98860) - David Marker, 2002, book, Springer. A first graduate text that goes from compactness and quantifier elimination for algebraically closed and real closed fields to types, countable models and Morley's categoricity theorem.
+- [Model Theory](https://doi.org/10.1017/CBO9780511551574) - Wilfrid Hodges, 1993, book, Cambridge University Press. A large reference book on model theory, with full proofs of the constructions of models such as ultraproducts, back and forth, and saturated models.
+
 ## Chapters in the plan
 
 1 Structures, theories and elementary maps; 2 Compactness and its first uses; 3 Ultraproducts and Łoś's theorem; 4 Quantifier elimination; 5 Algebraically closed fields, the Lefschetz principle and the Ax-Grothendieck theorem; 6 Real closed fields and Tarski's theorem; 7 Types, saturation and homogeneous models; 8 Omitting types and countable models; 9 Fraïssé limits and the random graph; 10 Morley rank and totally transcendental theories; 11 Morley's categoricity theorem; 12 Stability and forking; 13 O-minimal structures and cell decomposition.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Model Theory](https://doi.org/10.1017/CBO9780511551574) - Wilfrid Hodges, 1993, book, Cambridge University Press. A large reference book on model theory, with full proofs of the constructions of models such as ultraproducts, back and forth, and saturated models.
+- [Model Theory: An Introduction](https://doi.org/10.1007/b98860) - David Marker, 2002, book, Springer. A first graduate text that goes from compactness and quantifier elimination for algebraically closed and real closed fields to types, countable models and Morley's categoricity theorem.
+- [A Course in Model Theory](https://doi.org/10.1017/CBO9781139015417) - Katrin Tent and Martin Ziegler, 2012, book, Cambridge University Press. A short graduate course that covers the basics of model theory and then goes on to stability, forking and Morley rank, for both F8 and F19.
 
 ## Sources in the plan
 

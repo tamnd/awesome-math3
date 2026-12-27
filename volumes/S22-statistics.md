@@ -198,10 +198,18 @@ Key ideas: truncated axis, pictogram, Simpson's paradox, post hoc fallacy, Bonfe
 - [The Interpretation of Interaction in Contingency Tables](https://doi.org/10.1111/j.2517-6161.1951.tb00088.x) - E. H. Simpson, 1951, article, Journal of the Royal Statistical Society, Series B. Discusses tables of three variables in which an association inside each part differs from the association in the combined table, the effect now called Simpson's paradox.
 - [Sex Bias in Graduate Admissions: Data from Berkeley](https://doi.org/10.1126/science.187.4175.398) - P. J. Bickel, E. A. Hammel and others, 1975, article, Science. The admissions to the graduate school of the University of California, Berkeley, in the autumn of 1973. The chapter uses the counts of the six largest departments as given in the data set UCBAdmissions of R.
 
+## Courses
+
+- [AP/College Statistics](https://www.khanacademy.org/math/ap-statistics) - Khan Academy, exams, problems, video (free). Five units on one-variable data and data collection, probability and random variables, inference for proportions and means, and regression, with practice and unit tests.
+- [Statistics and probability](https://www.khanacademy.org/math/statistics-probability) - Khan Academy, exams, problems, video (free). Units on data displays, spread, normal distributions, regression, study design, probability, counting, random variables, sampling distributions, confidence intervals and significance tests, with unit tests.
+- [Introductory Statistics 2e](https://openstax.org/details/books/introductory-statistics-2e) - OpenStax, Rice University, book, problems, solutions (free). A free textbook on sampling and data, descriptive statistics, the normal distribution, the central limit theorem, confidence intervals, hypothesis tests and linear regression, with labs and solutions to exercises.
+- [Statistics](https://openstax.org/details/books/statistics) - OpenStax, Rice University, book, problems, solutions (free). A free statistics textbook written with high school teachers, on sampling, descriptive statistics, probability, the normal curve, confidence intervals, hypothesis tests and regression, with labs and solutions to exercises.
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [William Sealy Gosset](https://mathshistory.st-andrews.ac.uk/Biographies/Gosset/) - 1876 to 1937, Statistics. Chemist at the Guinness brewery who invented the t-test for small samples and published it under the name Student in The probable error of a mean (1908). Volumes: [S22](../volumes/S22-statistics.md), [P1](../volumes/P1-probability.md), [P2](../volumes/P2-statistics.md). Cited works: 1.
 - [Francis Galton](https://mathshistory.st-andrews.ac.uk/Biographies/Galton/) - Volumes: [S13](../volumes/S13-data-and-chance.md), [S14](../volumes/S14-linear-functions.md), [S22](../volumes/S22-statistics.md), [D2](../volumes/D2-combinatorics.md), [P1](../volumes/P1-probability.md), [P2](../volumes/P2-statistics.md), [P4](../volumes/P4-stochastic-processes.md). Cited works: 4.
 - [Jerzy Neyman](https://mathshistory.st-andrews.ac.uk/Biographies/Neyman/) - Volumes: [S22](../volumes/S22-statistics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 4.
 - [Ronald A. Fisher](https://mathshistory.st-andrews.ac.uk/Biographies/Fisher/) - Volumes: [S21](../volumes/S21-counting-and-probability.md), [S22](../volumes/S22-statistics.md), [A1](../volumes/A1-linear-algebra.md), [D5](../volumes/D5-coding-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md), [C5](../volumes/C5-data-analysis.md). Cited works: 9.

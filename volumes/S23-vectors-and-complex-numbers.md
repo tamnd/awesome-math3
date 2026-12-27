@@ -181,10 +181,20 @@ Key ideas: fundamental theorem of algebra.
 - [François Viète](https://mathshistory.st-andrews.ac.uk/Biographies/Viete/) - John J. O'Connor and Edmund F. Robertson, 2000, web page (free).
 - [Albert Girard](https://mathshistory.st-andrews.ac.uk/Biographies/Girard_Albert/) - John J. O'Connor and Edmund F. Robertson, 2010, web page (free).
 
+## Courses
+
+- [Complex numbers, Precalculus](https://www.khanacademy.org/math/precalculus/x9e81a4f98389efdf:complex) - Khan Academy, exams, problems, video (free). One unit on the complex plane, conjugates and division, modulus and angle, polar form, multiplying in polar form and powers of complex numbers, with practice and a unit test.
+- [Vectors, Precalculus](https://www.khanacademy.org/math/precalculus/x9e81a4f98389efdf:vectors) - Khan Academy, exams, problems, video (free). One unit on vector components, magnitude, scaling, adding and subtracting vectors and magnitude and direction form, with practice and a unit test; it does not cover the dot product.
+- [Precalculus 2e](https://openstax.org/details/books/precalculus-2e) - OpenStax, Rice University, book, problems, solutions (free). A free textbook on functions, trigonometry, vectors, polar coordinates and the polar form of complex numbers, conic sections, parametric equations and a first chapter on limits and derivatives, with answers to the exercises.
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Richard Rusczyk](https://aopsacademy.org/about) - Born 1971, Problem solving and school algebra. Founded Art of Problem Solving in 2003 and wrote or co-wrote its Prealgebra, Introduction to Algebra, Introduction to Geometry, Intermediate Algebra and Precalculus books, which the School volumes cite from ratio to precalculus. Volumes: [S9](../volumes/S9-ratio-and-rate.md), [S10](../volumes/S10-integers-and-rational-numbers.md), [S11](../volumes/S11-expressions-and-equations.md), [S12](../volumes/S12-geometry-and-transformations.md), [S13](../volumes/S13-data-and-chance.md), [S14](../volumes/S14-linear-functions.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S16](../volumes/S16-euclidean-geometry.md) and 5 more. Cited works: 5.
+- [François Viète](https://mathshistory.st-andrews.ac.uk/Biographies/Viete/) - 1540 to 1603, Algebra and algebraic notation. Introduced the first systematic algebraic notation in In artem analyticam isagoge, with letters for known and unknown quantities, which is the start of writing equations with letters. Volumes: [S8](../volumes/S8-patterns-rules-and-data.md), [S11](../volumes/S11-expressions-and-equations.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S23](../volumes/S23-vectors-and-complex-numbers.md).
+- [Niccolò Tartaglia](https://mathshistory.st-andrews.ac.uk/Biographies/Tartaglia/) - 1500 to 1557, Algebra and cubic equations. Found the algebraic solution of cubic equations, which Cardan later published in his Ars Magna. Volumes: [S17](../volumes/S17-functions-and-graphs.md), [S23](../volumes/S23-vectors-and-complex-numbers.md).
+- [Rafael Bombelli](https://mathshistory.st-andrews.ac.uk/Biographies/Bombelli/) - Born 1526, Algebra and complex numbers. Wrote an influential Algebra, with its first three books published in 1572, that made free use of negative numbers and complex numbers. Volumes: [S17](../volumes/S17-functions-and-graphs.md), [S23](../volumes/S23-vectors-and-complex-numbers.md).
 - **Gilbert Strang** - Volumes: [S23](../volumes/S23-vectors-and-complex-numbers.md), [A1](../volumes/A1-linear-algebra.md), [C5](../volumes/C5-data-analysis.md). Cited works: 4.
 
 ## Formal mathematics

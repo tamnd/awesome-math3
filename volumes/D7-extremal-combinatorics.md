@@ -408,6 +408,7 @@ Key ideas: independent set of a hypergraph, maximum codegree, container, fingerp
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Saharon Shelah](https://mathshistory.st-andrews.ac.uk/Biographies/Shelah/) - Born 1945, Model theory and set theory. Created stability theory and the theory of proper forcing, showed that the Whitehead problem is independent of the axioms of set theory, and wrote Cardinal Arithmetic on possible cofinalities. Volumes: [F9](../volumes/F9-forcing.md), [A10](../volumes/A10-homological-algebra.md), [D7](../volumes/D7-extremal-combinatorics.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 8.
 - **Paul Erdős** - Volumes: [F2](../volumes/F2-logic.md), [F9](../volumes/F9-forcing.md), [N16](../volumes/N16-ergodic-theory.md), [G1](../volumes/G1-topology.md), [T1](../volumes/T1-elementary-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md) and 6 more. Cited works: 52.
 - **Zoltán Füredi** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 16.
 - **Peter Frankl** - Volumes: [A1](../volumes/A1-linear-algebra.md), [D7](../volumes/D7-extremal-combinatorics.md), [P5](../volumes/P5-information-theory.md), [C5](../volumes/C5-data-analysis.md). Cited works: 13.
@@ -419,7 +420,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Vojtěch Rödl** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 7.
 - **Alexander A. Razborov** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 7.
 - **Endre Szemerédi** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 9.
-- **Wojciech Samotij** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 5.
 
 ## Recent results
 

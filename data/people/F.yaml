@@ -1,0 +1,383 @@
+- id: cantor-georg
+  name: Georg Cantor
+  born: 1845
+  died: 1918
+  shelves: [F, A, N, P]
+  volumes: [F1, F2, F3, F4, A5, N1, N3, N6, N8, P1, P3]
+  field: Set theory and real analysis
+  note: Founded set theory, proved that the rational and algebraic numbers are countable but the real numbers are not, and built the transfinite ordinal and cardinal numbers.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Cantor/
+    genealogy: https://www.mathgenealogy.org/id.php?id=29561
+  checked: 2026-12-27
+- id: tarski-alfred
+  name: Alfred Tarski
+  born: 1901
+  died: 1983
+  shelves: [F, S, N, G]
+  volumes: [S16, F2, F3, F5, F9, N6, N16, G17]
+  field: Logic, set theory and measure
+  note: Defined truth in formal languages, showed that the first-order theory of the real numbers is decidable, and with Banach proved that a sphere can be cut into finitely many pieces that form two equal spheres.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Tarski/
+    genealogy: https://www.mathgenealogy.org/id.php?id=13347
+  checked: 2026-12-27
+- id: godel-kurt
+  name: Kurt Gödel
+  born: 1906
+  died: 1978
+  shelves: [F]
+  volumes: [F1, F2, F3, F5, F7, F9]
+  field: Logic and set theory
+  note: Proved the completeness of first-order logic and the incompleteness of arithmetic, and showed that the axiom of choice and the generalized continuum hypothesis are consistent with the other axioms of set theory.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Godel/
+    genealogy: https://www.mathgenealogy.org/id.php?id=19539
+  checked: 2026-12-27
+- id: rabin-michael
+  name: Michael O. Rabin
+  aliases: [M. O. Rabin]
+  born: 1931
+  died: 2026
+  shelves: [F, A, T, D, C]
+  volumes: [F5, A5, T1, D2, D12, C9]
+  field: Automata, algorithms and cryptography
+  note: Wrote with Dana Scott the paper on finite automata and their decision problems, found the Miller-Rabin randomized primality test, and gave a signature scheme that is as hard to break as factoring.
+  links:
+    wikipedia: https://en.wikipedia.org/wiki/Michael_O._Rabin
+    genealogy: https://www.mathgenealogy.org/id.php?id=8023
+  checked: 2026-12-27
+- id: skolem-thoralf
+  name: Thoralf Skolem
+  born: 1887
+  died: 1963
+  shelves: [F, A, T]
+  volumes: [F2, F5, F9, A6, T2, T8]
+  field: Logic, set theory and number theory
+  note: Gave the Löwenheim-Skolem theorem and Skolem's paradox, improved Zermelo's axioms of set theory, built arithmetic on recursive definitions, and constructed a nonstandard model of arithmetic.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Skolem/
+    genealogy: https://www.mathgenealogy.org/id.php?id=18237
+  checked: 2026-12-27
+- id: turing-alan
+  name: Alan M. Turing
+  aliases: [A. M. Turing]
+  born: 1912
+  died: 1954
+  shelves: [F, D, C]
+  volumes: [F2, F5, F7, D12, C1, C3]
+  field: Computability and computer science
+  note: Defined the Turing machine and the computable numbers in his 1936 paper on the Entscheidungsproblem, the model of computation that the computability and algorithm volumes start from.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Turing/
+    genealogy: https://www.mathgenealogy.org/id.php?id=8014
+  checked: 2026-12-27
+- id: mac-lane-saunders
+  name: Saunders Mac Lane
+  born: 1909
+  died: 2005
+  shelves: [F, A, G]
+  volumes: [F6, F14, A6, A10, G5]
+  field: Category theory and homological algebra
+  note: Introduced categories, functors and natural transformations with Eilenberg in 1945, and wrote Homology, Categories for the Working Mathematician and, with Moerdijk, Sheaves in Geometry and Logic.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/MacLane/
+    genealogy: https://www.mathgenealogy.org/id.php?id=834
+  checked: 2026-12-27
+- id: solovay-robert
+  name: Robert M. Solovay
+  aliases: [R. M. Solovay, R. Solovay, Robert Solovay]
+  born: 1938
+  shelves: [F, T, D]
+  volumes: [F5, F9, T1, D12, D14]
+  field: Set theory and computability
+  note: Built a model of set theory in which every set of reals is Lebesgue measurable, showed with Martin that Martin's axiom is consistent, and found the Solovay-Strassen primality test.
+  links:
+    institution: https://math.berkeley.edu/people/faculty/robert-m-solovay
+    wikipedia: https://en.wikipedia.org/wiki/Robert_M._Solovay
+    genealogy: https://www.mathgenealogy.org/id.php?id=6522
+  checked: 2026-12-27
+- id: zermelo-ernst
+  name: Ernst Zermelo
+  born: 1871
+  died: 1953
+  shelves: [F, N, D]
+  volumes: [F1, F3, F9, N16, D11]
+  field: Set theory
+  note: Used the axiom of choice to prove that every set can be well ordered, and in 1908 published the first axioms of set theory, which Skolem and Fraenkel later improved.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Zermelo/
+    genealogy: https://www.mathgenealogy.org/id.php?id=46828
+  checked: 2026-12-27
+- id: moore-gregory
+  name: Gregory H. Moore
+  shelves: [F, A, N, G]
+  volumes: [F3, A1, A2, N3, G1]
+  field: History of logic and set theory
+  note: Wrote the history of Zermelo's axiom of choice that the set theory volume cites, and papers on the history of the axioms of linear algebra, of homeomorphism and of open and closed sets.
+  links:
+    institution: https://russell.humanities.mcmaster.ca/our-work/collected-papers/
+  checked: 2026-12-27
+- id: shelah-saharon
+  name: Saharon Shelah
+  aliases: [S. Shelah]
+  born: 1945
+  shelves: [F, A, D, P]
+  volumes: [F9, A10, D7, P8]
+  field: Model theory and set theory
+  note: Created stability theory and the theory of proper forcing, showed that the Whitehead problem is independent of the axioms of set theory, and wrote Cardinal Arithmetic on possible cofinalities.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Shelah/
+    genealogy: https://www.mathgenealogy.org/id.php?id=22575
+  checked: 2026-12-27
+- id: church-alonzo
+  name: Alonzo Church
+  born: 1903
+  died: 1995
+  shelves: [F]
+  volumes: [F2, F4, F5, F7]
+  field: Logic and lambda calculus
+  note: Created the lambda calculus, stated Church's thesis, proved that first-order logic is undecidable, and wrote The Calculi of Lambda-Conversion.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Church/
+    genealogy: https://www.mathgenealogy.org/id.php?id=8011
+  checked: 2026-12-27
+- id: kuratowski-kazimierz
+  name: Kazimierz Kuratowski
+  aliases: [Casimir Kuratowski]
+  born: 1896
+  died: 1980
+  shelves: [F, N, G]
+  volumes: [F3, F14, N3, G1]
+  field: Topology and set theory
+  note: Defined a topological space by closure axioms, treated a function as a set of ordered pairs, wrote Topologie, and proved that a graph is planar when it has no subgraph homeomorphic to K5 or K3,3.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Kuratowski/
+    genealogy: https://www.mathgenealogy.org/id.php?id=24546
+  checked: 2026-12-27
+- id: ackermann-wilhelm
+  name: Wilhelm Ackermann
+  born: 1896
+  died: 1962
+  shelves: [F, D]
+  volumes: [F3, F5, F7, D12]
+  field: Logic and proof theory
+  note: Gave a recursive function that is not primitive recursive, wrote with Hilbert the logic text Grundzüge der theoretischen Logik, and gave consistency proofs for arithmetic and set theory.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Ackermann/
+    genealogy: https://www.mathgenealogy.org/id.php?id=7396
+  checked: 2026-12-27
+- id: van-doorn-floris
+  name: Floris van Doorn
+  shelves: [F, G]
+  volumes: [F3, F7, F9, G9]
+  field: Formalized mathematics
+  note: Leads the Formalized Mathematics group in Bonn, co-wrote the Lean system description, and worked on the Lean proofs of the independence of the continuum hypothesis (Flypitch) and of sphere eversion.
+  links:
+    homepage: https://florisvandoorn.com/
+  checked: 2026-12-27
+- id: gentzen-gerhard
+  name: Gerhard Gentzen
+  born: 1909
+  died: 1945
+  shelves: [F]
+  volumes: [F1, F2, F3, F7]
+  field: Proof theory
+  note: Introduced natural deduction and the sequent calculus, and gave a consistency proof for the arithmetic of the natural numbers with induction.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Gentzen/
+    genealogy: https://www.mathgenealogy.org/id.php?id=52969
+  checked: 2026-12-27
+- id: gonthier-georges
+  name: Georges Gonthier
+  shelves: [F, D]
+  volumes: [F1, F4, D1, D3]
+  field: Formal proof
+  note: Led the formal proofs in Coq of the four colour theorem and of the Feit-Thompson odd order theorem.
+  links:
+    wikipedia: https://en.wikipedia.org/wiki/Georges_Gonthier
+  checked: 2026-12-27
+- id: lambek-joachim
+  name: Joachim Lambek
+  aliases: [J. Lambek]
+  born: 1922
+  died: 2014
+  shelves: [F, A]
+  volumes: [F5, F6, F7, A6]
+  field: Category theory, logic and algebra
+  note: Linked typed lambda calculus with cartesian closed categories, wrote with Philip Scott the Introduction to Higher Order Categorical Logic, and described how to program an infinite abacus.
+  links:
+    wikipedia: https://en.wikipedia.org/wiki/Joachim_Lambek
+    genealogy: https://www.mathgenealogy.org/id.php?id=13401
+  checked: 2026-12-27
+- id: de-moura-leonardo
+  name: Leonardo de Moura
+  born: 1971
+  shelves: [F]
+  volumes: [F1, F3, F4, F7]
+  field: Automated reasoning and theorem proving
+  note: Created the Lean theorem prover and the Z3 solver, and co-wrote the Lean system papers and Theorem Proving in Lean 4 that the formal mathematics volumes use.
+  links:
+    homepage: https://leodemoura.github.io/
+    wikipedia: https://en.wikipedia.org/wiki/Leonardo_de_Moura
+    genealogy: https://www.mathgenealogy.org/id.php?id=156818
+  checked: 2026-12-27
+- id: myhill-john
+  name: John Myhill
+  aliases: [J. Myhill]
+  born: 1923
+  died: 1987
+  shelves: [F]
+  volumes: [F4, F5, F7, F9]
+  field: Logic and computability
+  note: Proved the Myhill isomorphism theorem of computability and, with Nerode, the theorem that characterizes regular languages, and showed with Goodman that the axiom of choice implies excluded middle.
+  links:
+    wikipedia: https://en.wikipedia.org/wiki/John_Myhill
+    genealogy: https://www.mathgenealogy.org/id.php?id=13713
+  checked: 2026-12-27
+- id: kleene-stephen
+  name: Stephen Cole Kleene
+  aliases: [S. C. Kleene, Stephen C. Kleene]
+  born: 1909
+  died: 1994
+  shelves: [F, D]
+  volumes: [F5, F7, D2]
+  field: Recursion theory
+  note: Developed recursion theory, with the arithmetical hierarchy, degrees of computability, finite automata and regular sets, and recursive realizability, and wrote Introduction to Metamathematics.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Kleene/
+    genealogy: https://www.mathgenealogy.org/id.php?id=8012
+  checked: 2026-12-27
+- id: post-emil
+  name: Emil L. Post
+  born: 1897
+  died: 1954
+  shelves: [F]
+  volumes: [F1, F2, F5]
+  field: Logic and computability
+  note: Proved propositional logic complete with truth tables, proposed a machine model of computation in 1936, studied recursively enumerable sets and degrees of unsolvability, and showed the word problem for semigroups unsolvable.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Post/
+    genealogy: https://www.mathgenealogy.org/id.php?id=37357
+  checked: 2026-12-27
+- id: davis-martin
+  name: Martin Davis
+  born: 1928
+  died: 2023
+  shelves: [F, D]
+  volumes: [F2, F5, D12]
+  field: Computability and logic
+  note: Worked with Putnam and Julia Robinson on Hilbert's tenth problem, explained its negative solution in a paper, and wrote the textbook Computability and Unsolvability.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Davis/
+    genealogy: https://www.mathgenealogy.org/id.php?id=8018
+  checked: 2026-12-27
+- id: barendregt-henk
+  name: Henk Barendregt
+  aliases: [Henk P. Barendregt]
+  born: 1947
+  shelves: [F]
+  volumes: [F4, F5, F7]
+  field: Lambda calculus and type theory
+  note: Wrote the monograph The Lambda Calculus, its Syntax and Semantics, and a sequel on typed lambda calculi that gives the lambda cube, a classification of type systems.
+  links:
+    homepage: https://www.cs.ru.nl/~henk/
+    institution: https://www.ru.nl/en/people/barendregt-h
+    wikipedia: https://en.wikipedia.org/wiki/Henk_Barendregt
+    genealogy: https://www.mathgenealogy.org/id.php?id=49847
+  checked: 2026-12-27
+- id: commelin-johan
+  name: Johan Commelin
+  shelves: [F, G, T]
+  volumes: [F4, G13, T5]
+  field: Arithmetic geometry and formalized mathematics
+  note: Directs the Mathlib Initiative and co-wrote the Lean formalizations of perfectoid spaces, Witt vectors and the Liquid Tensor Experiment.
+  links:
+    institution: https://leanprover-community.github.io/teams/moderation.html
+  checked: 2026-12-27
+- id: curry-haskell
+  name: Haskell B. Curry
+  aliases: [H. B. Curry]
+  born: 1900
+  died: 1982
+  shelves: [F]
+  volumes: [F4, F5, F7]
+  field: Combinatory logic
+  note: Developed combinatory logic in papers from the 1930s and in the book Combinatory Logic, written with Robert Feys.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Curry/
+    genealogy: https://www.mathgenealogy.org/id.php?id=7398
+  checked: 2026-12-27
+- id: martin-lof-per
+  name: Per Martin-Löf
+  born: 1942
+  shelves: [F]
+  volumes: [F4, F5, F7]
+  field: Type theory and logic
+  note: Developed intuitionistic type theory as a constructive foundation of mathematics, and gave a definition of random sequences, now called Martin-Löf randomness.
+  links:
+    institution: https://www.su.se/english/profiles/pml-1.181801
+    wikipedia: https://en.wikipedia.org/wiki/Per_Martin-L%C3%B6f
+    genealogy: https://www.mathgenealogy.org/id.php?id=20640
+  checked: 2026-12-27
+- id: mycielski-jan
+  name: Jan Mycielski
+  born: 1932
+  died: 2025
+  shelves: [F, D]
+  volumes: [F9, D1, D3]
+  field: Set theory and graph theory
+  note: Gave the Mycielskian, which embeds a graph in a larger graph with higher chromatic number and no new triangles, and studied the axiom of determinacy with Steinhaus and Swierczkowski.
+  links:
+    wikipedia: https://en.wikipedia.org/wiki/Jan_Mycielski
+    genealogy: https://www.mathgenealogy.org/id.php?id=25278
+  checked: 2026-12-27
+- id: putnam-hilary
+  name: Hilary Putnam
+  born: 1926
+  died: 2016
+  shelves: [F, D]
+  volumes: [F2, F5, D12]
+  field: Philosophy, logic and computability
+  note: Worked with Davis and Julia Robinson toward the proof that Hilbert's tenth problem is unsolvable, and with Davis gave the Davis-Putnam procedure for the satisfiability problem.
+  links:
+    wikipedia: https://en.wikipedia.org/wiki/Hilary_Putnam
+    genealogy: https://www.mathgenealogy.org/id.php?id=13387
+  checked: 2026-12-27
+- id: scott-dana
+  name: Dana Scott
+  aliases: [D. Scott, Dana S. Scott]
+  born: 1932
+  shelves: [F, D]
+  volumes: [F5, F9, D2]
+  field: Logic, set theory and semantics
+  note: Shared the Turing Award with Rabin for their work on finite automata, proved that a measurable cardinal contradicts the axiom of constructibility, and used Boolean-valued models to prove the continuum hypothesis independent.
+  links:
+    institution: https://www.cmu.edu/math/people/faculty/scott.html
+    wikipedia: https://en.wikipedia.org/wiki/Dana_Scott
+    genealogy: https://www.mathgenealogy.org/id.php?id=8024
+  checked: 2026-12-27
+- id: cohen-paul
+  name: Paul J. Cohen
+  born: 1934
+  died: 2007
+  shelves: [F]
+  volumes: [F1, F3, F9]
+  field: Set theory
+  note: Invented forcing and used it to prove that the axiom of choice and the continuum hypothesis are independent of the other axioms of set theory, work for which he received a Fields Medal.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Cohen/
+    genealogy: https://www.mathgenealogy.org/id.php?id=6479
+  checked: 2026-12-27
+- id: rosser-j-barkley
+  name: J. Barkley Rosser
+  born: 1907
+  died: 1989
+  shelves: [F]
+  volumes: [F2, F5, F7]
+  field: Logic and lambda calculus
+  note: Proved with Church the Church-Rosser theorem of the lambda calculus, showed with Kleene that the original lambda calculus is inconsistent, and strengthened Gödel's first incompleteness theorem by Rosser's trick.
+  links:
+    wikipedia: https://en.wikipedia.org/wiki/J._Barkley_Rosser
+    genealogy: https://www.mathgenealogy.org/id.php?id=8013
+  checked: 2026-12-27

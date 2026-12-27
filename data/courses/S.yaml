@@ -1,0 +1,472 @@
+- id: khan-kindergarten-math
+  title: Kindergarten math
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/cc-kindergarten-math
+  materials: [video, problems, exams]
+  free: true
+  level: elementary
+  volumes: [S1]
+  note: Short videos and practice on counting, comparing numbers, adding and subtracting within ten, measurement and flat shapes, with unit tests and a course challenge.
+  checked: 2026-12-27
+- id: khan-1st-grade-math
+  title: 1st grade math
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/cc-1st-grade-math
+  materials: [video, problems, exams]
+  free: true
+  level: elementary
+  volumes: [S1]
+  note: Three units on place value with tens and ones up to 100, addition and subtraction within 20 and 100, and measurement, data and shapes, with unit tests.
+  checked: 2026-12-27
+- id: khan-2nd-grade-math
+  title: 2nd grade math
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/cc-2nd-grade-math
+  materials: [video, problems, exams]
+  free: true
+  level: elementary
+  volumes: [S2]
+  note: Units on place value to 1,000, adding and subtracting within 20, 100 and 1,000, money and time, length measurement, data and shapes, with unit tests.
+  checked: 2026-12-27
+- id: khan-3rd-grade-math
+  title: 3rd grade math
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/cc-third-grade-math
+  materials: [video, problems, exams]
+  free: true
+  level: elementary
+  volumes: [S3]
+  note: Videos and practice on multiplication as equal groups and arrays, times tables, division, two-step word problems, area by counting squares and bar graphs, with unit tests.
+  checked: 2026-12-27
+- id: khan-4th-grade-math
+  title: 4th grade math
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/cc-fourth-grade-math
+  materials: [video, problems, exams]
+  free: true
+  level: elementary
+  volumes: [S4, S5, S7]
+  note: Units on place value and rounding, multi-digit multiplication and long division, factors, multiples and primes, equivalent fractions, fraction addition, angles, plane figures, area and perimeter, with unit tests.
+  checked: 2026-12-27
+- id: khan-5th-grade-math
+  title: 5th grade math
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/cc-fifth-grade-math
+  materials: [video, problems, exams]
+  free: true
+  level: elementary
+  volumes: [S5, S6, S8]
+  note: Units on decimal place value and decimal arithmetic, fractions with unlike denominators, multiplying and dividing fractions, volume, the coordinate plane, patterns and rules, and line plots, with unit tests.
+  checked: 2026-12-27
+- id: khan-arithmetic
+  title: Arithmetic
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/arithmetic
+  materials: [video, problems, exams]
+  free: true
+  level: elementary
+  volumes: [S3, S4, S5, S6]
+  note: One course of 19 units from intro multiplication and division through place value to a million, fractions, decimals and powers of ten, with practice and unit tests.
+  checked: 2026-12-27
+- id: khan-basic-geometry
+  title: Basic geometry and measurement
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/basic-geo
+  materials: [video, problems, exams]
+  free: true
+  level: middle
+  volumes: [S7, S12]
+  note: Units on area and perimeter, angles, plane figures, volume, nets, circles, cylinders, cones and spheres, scale, the Pythagorean theorem and transformations, with practice and unit tests.
+  checked: 2026-12-27
+- id: khan-6th-grade-math
+  title: 6th grade math
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/cc-sixth-grade-math
+  materials: [video, problems, exams]
+  free: true
+  level: middle
+  volumes: [S9, S10, S13]
+  note: Units on ratios, rates and percentages, exponents, negative numbers, the coordinate plane, and data displays such as dot plots, histograms and box plots with mean, median and IQR, with unit tests.
+  checked: 2026-12-27
+- id: khan-7th-grade-math
+  title: 7th grade math
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/cc-seventh-grade-math
+  materials: [video, problems, exams]
+  free: true
+  level: middle
+  volumes: [S9, S10, S11, S13]
+  note: Units on proportional relationships, percent problems, integer and rational number arithmetic, expressions, equations and inequalities, scale drawings, and simple and compound probability with samples, with unit tests.
+  checked: 2026-12-27
+- id: khan-8th-grade-math
+  title: 8th grade math
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/cc-eighth-grade-math
+  materials: [video, problems, exams]
+  free: true
+  level: middle
+  volumes: [S11, S12, S14]
+  note: Units on roots and irrational numbers, equations with one unknown, linear functions and slope, systems of equations, angles, the Pythagorean theorem, volume of cones and spheres, transformations and trend lines.
+  checked: 2026-12-27
+- id: khan-pre-algebra
+  title: Pre-algebra
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/pre-algebra
+  materials: [video, problems, exams]
+  free: true
+  level: middle
+  volumes: [S10, S11]
+  note: Units on factors, multiples and prime factorization, exponents and order of operations, variables and expressions, one-step to multi-step equations and inequalities, with practice and unit tests.
+  checked: 2026-12-27
+- id: khan-algebra-1
+  title: Algebra 1
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/algebra
+  materials: [video, problems, exams]
+  free: true
+  level: high
+  volumes: [S14, S15]
+  note: Video lessons and practice on linear equations and graphs, systems, two-variable inequalities, exponents and radicals, factoring quadratics and quadratic functions and equations, with unit tests.
+  checked: 2026-12-27
+- id: khan-high-school-geometry
+  title: High school geometry
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/geometry
+  materials: [video, problems, exams]
+  free: true
+  level: high
+  volumes: [S16]
+  note: Units on transformations, congruence and similarity proofs, right triangles, analytic geometry, circles and solids, with videos, practice and unit tests.
+  checked: 2026-12-27
+- id: khan-algebra-2
+  title: Algebra 2
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/algebra2
+  materials: [video, problems, exams]
+  free: true
+  level: high
+  volumes: [S17, S18]
+  note: Units on polynomial factoring, division and graphs, transformations of functions, rational exponents and radicals, exponential models and logarithms, with videos, practice and unit tests.
+  checked: 2026-12-27
+- id: khan-trigonometry
+  title: Trigonometry
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/trigonometry
+  materials: [video, problems, exams]
+  free: true
+  level: high
+  volumes: [S19]
+  note: Four units on right triangle trigonometry, the unit circle and trig graphs, the laws of sines and cosines, and trig identities and equations, with unit tests.
+  checked: 2026-12-27
+- id: khan-series-and-induction
+  title: Series & induction, Algebra (all content)
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/algebra-home/alg-series-and-induction
+  materials: [video, problems]
+  free: true
+  level: high
+  volumes: [S20]
+  note: One unit on sigma notation, arithmetic and geometric sequences and series, sums of squares, infinite geometric series and proof by induction, with videos and practice sets.
+  checked: 2026-12-27
+- id: khan-precalculus
+  title: Precalculus
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/precalculus
+  materials: [video, problems, exams]
+  free: true
+  level: high
+  volumes: [S17, S20, S21, S24]
+  note: Units on composite and inverse functions, rational functions, conic sections, probability and combinatorics, series with the binomial theorem, and limits, with videos, practice and unit tests.
+  checked: 2026-12-27
+- id: khan-precalculus-vectors
+  title: Vectors, Precalculus
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/precalculus/x9e81a4f98389efdf:vectors
+  materials: [video, problems, exams]
+  free: true
+  level: high
+  volumes: [S23]
+  chapters: [S23/01-arrows-that-add, S23/02-coordinates]
+  note: One unit on vector components, magnitude, scaling, adding and subtracting vectors and magnitude and direction form, with practice and a unit test; it does not cover the dot product.
+  checked: 2026-12-27
+- id: khan-precalculus-complex-numbers
+  title: Complex numbers, Precalculus
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/precalculus/x9e81a4f98389efdf:complex
+  materials: [video, problems, exams]
+  free: true
+  level: high
+  volumes: [S23]
+  chapters: [S23/06-square-minus-one, S23/07-complex-plane, S23/08-polar-form, S23/09-de-moivre]
+  note: One unit on the complex plane, conjugates and division, modulus and angle, polar form, multiplying in polar form and powers of complex numbers, with practice and a unit test.
+  checked: 2026-12-27
+- id: khan-ap-precalculus
+  title: AP/College Precalculus
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/ap-precalculus
+  materials: [video, problems, exams]
+  free: true
+  level: high
+  volumes: [S18, S24]
+  note: Units on polynomial and rational functions, exponential and logarithmic functions and models, trigonometric and polar functions, and parametric functions, vectors and matrices, with unit tests.
+  checked: 2026-12-27
+- id: khan-statistics-probability
+  title: Statistics and probability
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/statistics-probability
+  materials: [video, problems, exams]
+  free: true
+  level: high
+  volumes: [S21, S22]
+  note: Units on data displays, spread, normal distributions, regression, study design, probability, counting, random variables, sampling distributions, confidence intervals and significance tests, with unit tests.
+  checked: 2026-12-27
+- id: khan-ap-statistics
+  title: AP/College Statistics
+  institution: Khan Academy
+  url: https://www.khanacademy.org/math/ap-statistics
+  materials: [video, problems, exams]
+  free: true
+  level: high
+  volumes: [S22]
+  note: Five units on one-variable data and data collection, probability and random variables, inference for proportions and means, and regression, with practice and unit tests.
+  checked: 2026-12-27
+- id: im-k5-grade-1
+  title: Illustrative Mathematics Grade 1
+  institution: Illustrative Mathematics and Kendall Hunt
+  url: https://im.kendallhunt.com/K5/teachers/grade-1/units.html
+  materials: [notes, problems]
+  free: true
+  level: elementary
+  volumes: [S1]
+  note: An open grade 1 course in eight units on adding and subtracting within 20, numbers to 99 as tens and ones, length, shapes and time, with lesson pages and practice problems.
+  checked: 2026-12-27
+- id: im-k5-grade-2
+  title: Illustrative Mathematics Grade 2
+  institution: Illustrative Mathematics and Kendall Hunt
+  url: https://im.kendallhunt.com/K5/teachers/grade-2/units.html
+  materials: [notes, problems]
+  free: true
+  level: elementary
+  volumes: [S2]
+  note: An open grade 2 course on adding and subtracting within 100 and 1000, numbers to 1000, metric and customary length, time, money, picture data and first equal groups, with lessons and practice problems.
+  checked: 2026-12-27
+- id: im-k5-grade-3
+  title: Illustrative Mathematics Grade 3
+  institution: Illustrative Mathematics and Kendall Hunt
+  url: https://im.kendallhunt.com/K5/teachers/grade-3/units.html
+  materials: [notes, problems]
+  free: true
+  level: elementary
+  volumes: [S3, S5, S7]
+  note: An open grade 3 course on multiplication and division, arrays, area as multiplication, scaled bar graphs, fractions on the number line and perimeter, with lessons and practice problems.
+  checked: 2026-12-27
+- id: im-k5-grade-4
+  title: Illustrative Mathematics Grade 4
+  institution: Illustrative Mathematics and Kendall Hunt
+  url: https://im.kendallhunt.com/K5/teachers/grade-4/units.html
+  materials: [notes, problems]
+  free: true
+  level: elementary
+  volumes: [S4, S5, S6, S7]
+  note: An open grade 4 course on factors and multiples, place value to a million, rounding, multi-digit multiplication and division, equivalent fractions, tenths and hundredths, and angles, with lessons and practice problems.
+  checked: 2026-12-27
+- id: im-k5-grade-5
+  title: Illustrative Mathematics Grade 5
+  institution: Illustrative Mathematics and Kendall Hunt
+  url: https://im.kendallhunt.com/K5/teachers/grade-5/units.html
+  materials: [notes, problems]
+  free: true
+  level: elementary
+  volumes: [S5, S6, S7, S8]
+  note: An open grade 5 course on volume, multiplying and dividing fractions, decimal operations to thousandths, the coordinate plane and numerical patterns, with lessons and practice problems.
+  checked: 2026-12-27
+- id: oak-maths-ks1
+  title: Maths, Key Stage 1
+  institution: Oak National Academy
+  url: https://www.thenational.academy/teachers/programmes/maths-primary/units?keystages=ks1
+  materials: [video, notes, problems]
+  free: true
+  level: elementary
+  volumes: [S1, S2]
+  note: The open maths units for years 1 and 2 in England, from counting to 20 and composing numbers to 2-digit addition, coins and time, each lesson with slides, a video, a worksheet and quizzes.
+  checked: 2026-12-27
+- id: oak-maths-ks2
+  title: Maths, Key Stage 2
+  institution: Oak National Academy
+  url: https://www.thenational.academy/teachers/programmes/maths-primary/units?keystages=ks2
+  materials: [video, notes, problems]
+  free: true
+  level: elementary
+  volumes: [S3, S4, S5, S6, S7]
+  note: The open maths units for years 3 to 6 in England on column methods, times tables, place value to 8 digits, fractions, decimals, percentages, area and angles, each lesson with a video, a worksheet and quizzes.
+  checked: 2026-12-27
+- id: im-6-8-grade-6
+  title: Illustrative Mathematics Grade 6
+  institution: Illustrative Mathematics and Kendall Hunt
+  url: https://im.kendallhunt.com/MS/students/1/index.html
+  materials: [notes, problems]
+  free: true
+  level: middle
+  volumes: [S9, S10, S11, S13]
+  note: An open grade 6 course on ratios, unit rates and percentages, dividing fractions, decimals, expressions and equations, negative numbers and the coordinate plane, and data distributions, with lesson summaries and practice problems.
+  checked: 2026-12-27
+- id: im-6-8-grade-7
+  title: Illustrative Mathematics Grade 7
+  institution: Illustrative Mathematics and Kendall Hunt
+  url: https://im.kendallhunt.com/MS/students/2/index.html
+  materials: [notes, problems]
+  free: true
+  level: middle
+  volumes: [S9, S10, S11, S12, S13]
+  note: An open grade 7 course on scale drawings, proportional relationships, percent change, rational number arithmetic, equations and inequalities, angles and prisms, and probability and sampling, with lesson summaries and practice problems.
+  checked: 2026-12-27
+- id: im-6-8-grade-8
+  title: Illustrative Mathematics Grade 8
+  institution: Illustrative Mathematics and Kendall Hunt
+  url: https://im.kendallhunt.com/MS/students/3/index.html
+  materials: [notes, problems]
+  free: true
+  level: middle
+  volumes: [S12, S14]
+  note: An open grade 8 course on rigid transformations, similarity and slope, linear equations and systems, functions, cones and spheres, scatter plots, exponents and the Pythagorean theorem, with lesson summaries and practice problems.
+  checked: 2026-12-27
+- id: oak-maths-ks3
+  title: Maths, Key Stage 3
+  institution: Oak National Academy
+  url: https://www.thenational.academy/teachers/programmes/maths-secondary/units?keystages=ks3
+  materials: [video, notes, problems]
+  free: true
+  level: middle
+  volumes: [S9, S10, S11, S12, S13, S14]
+  note: The open maths units for years 7 to 9 in England on integers, fractions and ratio, equations, linear graphs, transformations, data, probability and Pythagoras' theorem, each lesson with a video, a worksheet and quizzes.
+  checked: 2026-12-27
+- id: openstax-prealgebra-2e
+  title: Prealgebra 2e
+  institution: OpenStax, Rice University
+  url: https://openstax.org/details/books/prealgebra-2e
+  materials: [book, problems, solutions]
+  free: true
+  level: middle
+  volumes: [S9, S10, S11]
+  note: A free textbook on whole numbers, integers, fractions, decimals, percents, ratios and first equations, with worked examples and answers to the exercises.
+  checked: 2026-12-27
+- id: openstax-elementary-algebra-2e
+  title: Elementary Algebra 2e
+  institution: OpenStax, Rice University
+  url: https://openstax.org/details/books/elementary-algebra-2e
+  materials: [book, problems, solutions]
+  free: true
+  level: high
+  volumes: [S11, S14, S15]
+  note: A free textbook on linear equations and inequalities, graphs of lines, systems, polynomials, factoring, radicals and quadratic equations, with worked examples and answers to the exercises.
+  checked: 2026-12-27
+- id: openstax-algebra-1
+  title: Algebra 1
+  institution: OpenStax, Rice University
+  url: https://openstax.org/details/books/algebra-1
+  materials: [book, problems]
+  free: true
+  level: high
+  volumes: [S14, S15]
+  note: A free high school algebra course in nine units, from linear equations, inequalities and systems through functions and exponential growth to polynomials, quadratic functions and quadratic equations.
+  checked: 2026-12-27
+- id: im-hs-algebra-1
+  title: Illustrative Mathematics Algebra 1
+  institution: Illustrative Mathematics and Kendall Hunt
+  url: https://im.kendallhunt.com/HS/students/1/index.html
+  materials: [notes, problems]
+  free: true
+  level: high
+  volumes: [S14, S15]
+  note: An open high school course on statistics of one and two variables, linear equations, inequalities and systems, functions, exponential functions and quadratic functions and equations, with lesson summaries and practice problems.
+  checked: 2026-12-27
+- id: im-hs-geometry
+  title: Illustrative Mathematics Geometry
+  institution: Illustrative Mathematics and Kendall Hunt
+  url: https://im.kendallhunt.com/HS/students/2/index.html
+  materials: [notes, problems]
+  free: true
+  level: high
+  volumes: [S16]
+  note: An open high school geometry course on constructions, congruence proofs, similarity, right triangle trigonometry, solids, coordinate proofs, circles and conditional probability, with lesson summaries and practice problems.
+  checked: 2026-12-27
+- id: oak-maths-ks4-higher
+  title: Maths, Key Stage 4, Higher
+  institution: Oak National Academy
+  url: https://www.thenational.academy/teachers/programmes/maths-secondary/units?keystages=ks4&tiers=higher
+  materials: [video, notes, problems]
+  free: true
+  level: high
+  volumes: [S15, S16, S19]
+  note: The open GCSE higher tier maths units for years 10 and 11 in England on index laws, surds, similarity, circle theorems, trigonometry, vectors and conditional probability, each lesson with a video, a worksheet and quizzes.
+  checked: 2026-12-27
+- id: openstax-intermediate-algebra-2e
+  title: Intermediate Algebra 2e
+  institution: OpenStax, Rice University
+  url: https://openstax.org/details/books/intermediate-algebra-2e
+  materials: [book, problems, solutions]
+  free: true
+  level: high
+  volumes: [S15, S17, S18, S20]
+  note: A free textbook on functions, polynomial and rational functions, radicals, quadratic functions, exponential and logarithmic functions, conics and sequences, series and the binomial theorem, with answers to the exercises.
+  checked: 2026-12-27
+- id: im-hs-algebra-2
+  title: Illustrative Mathematics Algebra 2
+  institution: Illustrative Mathematics and Kendall Hunt
+  url: https://im.kendallhunt.com/HS/students/3/index.html
+  materials: [notes, problems]
+  free: true
+  level: high
+  volumes: [S17, S18]
+  note: An open high school course on sequences, polynomials and rational functions, complex numbers and rational exponents, exponential and logarithmic functions, transformations, trigonometric functions and statistical inference, with lesson summaries and practice problems.
+  checked: 2026-12-27
+- id: openstax-algebra-and-trigonometry-2e
+  title: Algebra and Trigonometry 2e
+  institution: OpenStax, Rice University
+  url: https://openstax.org/details/books/algebra-and-trigonometry-2e
+  materials: [book, problems, solutions]
+  free: true
+  level: high
+  volumes: [S17, S18, S19, S20, S21]
+  note: A free textbook on functions, polynomial and rational functions, exponentials and logarithms, the unit circle, identities, trigonometric equations, and sequences, counting and probability, with answers to the exercises.
+  checked: 2026-12-27
+- id: openstax-precalculus-2e
+  title: Precalculus 2e
+  institution: OpenStax, Rice University
+  url: https://openstax.org/details/books/precalculus-2e
+  materials: [book, problems, solutions]
+  free: true
+  level: high
+  volumes: [S19, S23, S24]
+  note: A free textbook on functions, trigonometry, vectors, polar coordinates and the polar form of complex numbers, conic sections, parametric equations and a first chapter on limits and derivatives, with answers to the exercises.
+  checked: 2026-12-27
+- id: openstax-contemporary-mathematics
+  title: Contemporary Mathematics
+  institution: OpenStax, Rice University
+  url: https://openstax.org/details/books/contemporary-mathematics
+  materials: [book, problems, solutions]
+  free: true
+  level: high
+  volumes: [S21]
+  note: A free textbook whose chapter 7 covers counting, permutations, combinations, tree diagrams, conditional probability, the binomial distribution and expected value, with answers to the exercises.
+  checked: 2026-12-27
+- id: openstax-statistics
+  title: Statistics
+  institution: OpenStax, Rice University
+  url: https://openstax.org/details/books/statistics
+  materials: [book, problems, solutions]
+  free: true
+  level: high
+  volumes: [S22]
+  note: A free statistics textbook written with high school teachers, on sampling, descriptive statistics, probability, the normal curve, confidence intervals, hypothesis tests and regression, with labs and solutions to exercises.
+  checked: 2026-12-27
+- id: openstax-introductory-statistics-2e
+  title: Introductory Statistics 2e
+  institution: OpenStax, Rice University
+  url: https://openstax.org/details/books/introductory-statistics-2e
+  materials: [book, problems, solutions]
+  free: true
+  level: high
+  volumes: [S22]
+  note: A free textbook on sampling and data, descriptive statistics, the normal distribution, the central limit theorem, confidence intervals, hypothesis tests and linear regression, with labs and solutions to exercises.
+  checked: 2026-12-27

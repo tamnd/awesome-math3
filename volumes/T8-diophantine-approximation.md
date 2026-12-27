@@ -327,6 +327,7 @@ Key ideas: Gallagher's zero-one law, Duffin-Schaeffer theorem, Duffin-Schaeffer 
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Thoralf Skolem](https://mathshistory.st-andrews.ac.uk/Biographies/Skolem/) - 1887 to 1963, Logic, set theory and number theory. Gave the Löwenheim-Skolem theorem and Skolem's paradox, improved Zermelo's axioms of set theory, built arithmetic on recursive definitions, and constructed a nonstandard model of arithmetic. Volumes: [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md), [F9](../volumes/F9-forcing.md), [A6](../volumes/A6-modules.md), [T2](../volumes/T2-algebraic-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 5.
 - **Alan Baker** - Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 11.
 - **Kurt Mahler** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [G12](../volumes/G12-lie-groups.md), [T2](../volumes/T2-algebraic-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 7.
 - **Wolfgang M. Schmidt** - Volumes: [T8](../volumes/T8-diophantine-approximation.md). Cited works: 5.
@@ -338,7 +339,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Alexander O. Gelfond** - Volumes: [T8](../volumes/T8-diophantine-approximation.md). Cited works: 3.
 - **Harold Davenport** - Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T3](../volumes/T3-analytic-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 6.
 - **J. W. S. Cassels** - Volumes: [G12](../volumes/G12-lie-groups.md), [T4](../volumes/T4-elliptic-curves.md), [T5](../volumes/T5-local-fields.md), [T8](../volumes/T8-diophantine-approximation.md), [C9](../volumes/C9-cryptography.md). Cited works: 6.
-- **Michael A. Bennett** - Volumes: [T8](../volumes/T8-diophantine-approximation.md). Cited works: 3.
 
 ## Recent results
 

@@ -296,6 +296,7 @@ Key ideas: generic chaining, admissible sequence, gamma_2 functional, growth con
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Saharon Shelah](https://mathshistory.st-andrews.ac.uk/Biographies/Shelah/) - Born 1945, Model theory and set theory. Created stability theory and the theory of proper forcing, showed that the Whitehead problem is independent of the axioms of set theory, and wrote Cardinal Arithmetic on possible cofinalities. Volumes: [F9](../volumes/F9-forcing.md), [A10](../volumes/A10-homological-algebra.md), [D7](../volumes/D7-extremal-combinatorics.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 8.
 - **Michel Talagrand** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 13.
 - **Roman Vershynin** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [C5](../volumes/C5-data-analysis.md), [C6](../volumes/C6-signal-processing.md). Cited works: 7.
 - **Joel A. Tropp** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [P8](../volumes/P8-high-dimensional-probability.md), [C3](../volumes/C3-numerical-linear-algebra.md), [C5](../volumes/C5-data-analysis.md), [C6](../volumes/C6-signal-processing.md). Cited works: 6.
@@ -307,7 +308,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Vladimir N. Sudakov** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 3.
 - **Artur Buchholz** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 2.
 - **Aryeh Dvoretzky** - Volumes: [P2](../volumes/P2-statistics.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 3.
-- **Assaf Naor** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 2.
 
 ## Recent results
 

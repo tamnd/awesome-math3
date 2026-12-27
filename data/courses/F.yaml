@@ -1,0 +1,231 @@
+- id: mit-6-042j-2015
+  title: Mathematics for Computer Science
+  number: "6.042J"
+  institution: MIT OpenCourseWare
+  instructors: [Albert R. Meyer, Adam Chlipala]
+  term: Spring 2015
+  url: https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/
+  materials: [video, notes, problems, exams, book]
+  free: true
+  level: undergraduate
+  volumes: [F1]
+  chapters: [F1/01-statements, F1/02-quantifiers, F1/03-proofs, F1/04-sets, F1/05-functions, F1/06-relations, F1/07-induction, F1/09-primes-congruences, F1/10-cardinality]
+  note: Video lectures, an open textbook, problem sets and exams on propositions, quantifiers, proof methods, sets, functions, relations, induction, modular arithmetic and infinite sets.
+  checked: 2026-12-27
+- id: fordham-mechanics-of-proof
+  title: The Mechanics of Proof
+  number: "Math 2001"
+  institution: Fordham University
+  instructors: [Heather Macbeth]
+  url: https://hrmacbeth.github.io/math2001/
+  materials: [book, code, problems]
+  free: true
+  level: undergraduate
+  volumes: [F1, F4]
+  chapters: [F1/03-proofs, F1/04-sets, F1/05-functions, F1/06-relations, F1/07-induction, F1/09-primes-congruences, F1/12-lean-proofs, F4/03-tactic-and-term-proofs]
+  note: Online book with exercises and paired Lean code, written for Fordham's Math 2001, that teaches proofs by calculation, logic, parity, induction, number theory, functions, sets and relations on paper and in Lean.
+  checked: 2026-12-27
+- id: imperial-formalising-mathematics-2024
+  title: Formalising Mathematics
+  institution: Imperial College London
+  instructors: [Kevin Buzzard]
+  url: https://www.ma.imperial.ac.uk/~buzzard/xena/formalising-mathematics-2024/
+  materials: [notes, code, problems]
+  free: true
+  level: undergraduate
+  volumes: [F4]
+  chapters: [F4/01-lean-and-the-editor, F4/03-tactic-and-term-proofs, F4/04-structures-and-classes, F4/07-automation, F4/08-sets-functions-quotients]
+  note: Course handbook in Lean 4 with installation notes, Lean tips and a tactic reference, plus a repository of Lean exercise sheets that use mathlib, for final year undergraduates.
+  checked: 2026-12-27
+- id: mit-24-241-2009
+  title: Logic I
+  number: "24.241"
+  institution: MIT OpenCourseWare
+  instructors: [Ephraim Glick]
+  term: Fall 2009
+  url: https://ocw.mit.edu/courses/24-241-logic-i-fall-2009/
+  materials: [notes, problems, solutions, exams]
+  free: true
+  level: undergraduate
+  volumes: [F2]
+  chapters: [F2/01-propositional-formulas, F2/03-propositional-deduction, F2/04-propositional-completeness, F2/05-first-order-languages, F2/06-first-order-deduction, F2/07-first-order-completeness]
+  note: Lecture slides, problem sets with solutions and exams on sentential and predicate logic, truth tables, formal derivations, and soundness and completeness proofs for both systems.
+  checked: 2026-12-27
+- id: oxford-c1-2-2025
+  title: Gödel's Incompleteness Theorems
+  number: "C1.2"
+  institution: University of Oxford
+  instructors: [Robin Knight]
+  term: Hilary 2025-26
+  url: https://courses.maths.ox.ac.uk/course/view.php?id=6162
+  materials: [notes, problems, solutions]
+  free: true
+  level: graduate
+  volumes: [F2, F5]
+  chapters: [F2/10-peano-arithmetic, F2/11-incompleteness, F5/09-incompleteness-theorems, F5/10-arithmetical-hierarchy]
+  note: Lecture notes and problem sheets with solutions on Gödel numbering, the diagonal lemma, undefinability of truth, the arithmetical hierarchy, both incompleteness theorems, Löb's theorem and provability logic.
+  checked: 2026-12-27
+- id: oxford-b1-2-2025
+  title: Set Theory
+  number: "B1.2"
+  institution: University of Oxford
+  instructors: [Martin Bays]
+  term: Hilary 2025-26
+  url: https://courses.maths.ox.ac.uk/course/view.php?id=6100
+  materials: [notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [F3]
+  chapters: [F3/01-paradoxes-axioms, F3/02-relations-naturals, F3/03-well-orders-ordinals, F3/04-transfinite-recursion, F3/05-ordinal-arithmetic, F3/06-cardinals, F3/07-axiom-of-choice]
+  note: Lecture notes, four problem sheets and handouts on the axioms, the natural numbers and recursion, ordinals and ordinal arithmetic, cardinals, and the Axiom of Choice with Zorn's Lemma and well ordering.
+  checked: 2026-12-27
+- id: oxford-c1-4-2025
+  title: Axiomatic Set Theory
+  number: "C1.4"
+  institution: University of Oxford
+  instructors: [Robin Knight]
+  term: Michaelmas 2025-26
+  url: https://courses.maths.ox.ac.uk/course/view.php?id=6127
+  materials: [notes, problems, solutions]
+  free: true
+  level: graduate
+  volumes: [F3, F9]
+  chapters: [F3/10-cumulative-hierarchy, F9/01-models-absoluteness, F9/02-constructible-universe, F9/03-choice-gch-in-l]
+  note: Lecture notes and problem sheets with solutions on absoluteness, the cumulative hierarchy, reflection, and Gödel's constructible universe, up to the proof that V=L implies AC and GCH.
+  checked: 2026-12-27
+- id: bonn-models-of-set-theory-2013
+  title: Models of set theory
+  number: "V4A4"
+  institution: University of Bonn
+  instructors: [Peter Koepke]
+  term: Summer 2013
+  url: https://www.math.uni-bonn.de/ag/logik/teaching/2013SS/models_of_set_theory_1.shtml
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [F9]
+  chapters: [F9/04-forcing-posets, F9/05-forcing-theorem, F9/06-independence-of-ch, F9/08-easton]
+  note: Lecture notes and weekly problem sheets that build generic extensions by forcing, prove the independence of CH, study independence in cardinal arithmetic and use symmetric submodels where choice fails.
+  checked: 2026-12-27
+- id: cornell-math-6870-2022
+  title: Set Theory
+  number: "MATH 6870"
+  institution: Cornell University
+  instructors: [Justin Moore]
+  term: Spring 2022
+  url: https://pi.math.cornell.edu/~justin/6870/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [F9, F3]
+  chapters: [F3/09-filters-clubs, F9/04-forcing-posets, F9/05-forcing-theorem, F9/06-independence-of-ch, F9/07-chain-conditions, F9/09-martins-axiom]
+  note: Course page with lecture notes, homework and a lecture schedule on clubs and stationary sets, Martin's Axiom, forcing and the ccc, the failure of CH, iterated forcing and the Solovay model.
+  checked: 2026-12-27
+- id: mit-18-404j-2020
+  title: Theory of Computation
+  number: "18.404J"
+  institution: MIT OpenCourseWare
+  instructors: [Michael Sipser]
+  term: Fall 2020
+  url: https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/
+  materials: [video, notes, problems, exams]
+  free: true
+  level: undergraduate
+  volumes: [F5]
+  chapters: [F5/02-turing-machines, F5/06-halting-problem, F5/07-reductions, F5/08-computably-enumerable, F5/14-time]
+  note: Video lectures, slides, problem sets and exams on Turing machines, decidability, the halting problem, reducibility, the recursion theorem, time complexity, P and NP, and space complexity.
+  checked: 2026-12-27
+- id: cmu-15-317-2023
+  title: Constructive Logic
+  number: "15-317"
+  institution: Carnegie Mellon University
+  instructors: [Frank Pfenning]
+  term: Spring 2023
+  url: https://www.cs.cmu.edu/~fp/courses/15317-s23/
+  materials: [notes, problems, solutions, exams, code]
+  free: true
+  level: undergraduate
+  volumes: [F7]
+  chapters: [F7/03-curry-howard, F7/04-cut-elimination]
+  note: Lecture notes, assignments, recitation solutions, exams and checker code on natural deduction, harmony, proofs as programs, sequent calculus, cut elimination, focusing, logic programming and linear logic.
+  checked: 2026-12-27
+- id: cmu-15-814-2021
+  title: Types and Programming Languages
+  number: "15-814"
+  institution: Carnegie Mellon University
+  instructors: [Frank Pfenning]
+  term: Fall 2021
+  url: https://www.cs.cmu.edu/~fp/courses/15814-f21/
+  materials: [notes, problems, solutions, exams, code]
+  free: true
+  level: graduate
+  volumes: [F7, F5]
+  chapters: [F7/01-untyped-lambda, F7/02-simple-types, F7/03-curry-howard, F7/05-system-f, F5/05-lambda-calculus]
+  note: Lecture notes, assignments, past midterms with solutions and code on the untyped lambda calculus, subject reduction, parametric polymorphism, recursive types, parametricity, types as propositions and linear types.
+  checked: 2026-12-27
+- id: oplss-2015
+  title: "Oregon Programming Languages Summer School 2015: Types, Logic, Semantics, and Verification"
+  institution: University of Oregon
+  term: June 15-27, 2015
+  url: https://www.cs.uoregon.edu/research/summerschool/summer15/curriculum.html
+  materials: [video, notes]
+  free: true
+  level: graduate
+  volumes: [F7]
+  chapters: [F7/03-curry-howard, F7/04-cut-elimination, F7/07-dependent-types, F7/08-inductive-types, F7/11-identity-types]
+  note: Lecture videos and notes, including Pfenning on proof theory and cut elimination, Harper on extensional and intensional Martin-Löf type theory, and Dybjer on inductive and inductive-recursive definitions.
+  checked: 2026-12-27
+- id: mit-18-s097-2019
+  title: Applied Category Theory
+  number: "18.S097"
+  institution: MIT OpenCourseWare
+  instructors: [David I. Spivak, Brendan Fong]
+  term: January IAP 2019
+  url: https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/
+  materials: [video, book, problems]
+  free: true
+  level: undergraduate
+  volumes: [F6, F14]
+  chapters: [F6/01-categories, F6/02-functors, F6/05-limits, F6/06-adjunctions, F6/12-sheaves, F14/01-monoidal-categories, F14/03-string-diagrams, F14/07-enriched-categories]
+  note: Lecture videos, the Seven Sketches textbook and three problem sets on orders and adjunctions, monoidal preorders and enrichment, functors and limits, profunctors, monoidal categories, props, operads and sheaves.
+  checked: 2026-12-27
+- id: oxford-c2-7-2025
+  title: Category Theory
+  number: "C2.7"
+  institution: University of Oxford
+  instructors: [Andre Henriques]
+  term: Michaelmas 2025-26
+  url: https://courses.maths.ox.ac.uk/course/view.php?id=6124
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [F6]
+  chapters: [F6/01-categories, F6/02-functors, F6/03-equivalences, F6/04-yoneda, F6/05-limits, F6/06-adjunctions, F6/08-monads]
+  note: Lecture notes and problem sheets on categories, functors, equivalences, adjunctions, representables and the Yoneda lemma, limits and colimits, and monads with the Barr-Beck theorem.
+  checked: 2026-12-27
+- id: baez-applied-category-theory-course
+  title: Applied Category Theory Course
+  institution: Online course
+  instructors: [John Baez]
+  url: https://math.ucr.edu/home/baez/act_course/
+  materials: [notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [F6, F14]
+  chapters: [F6/01-categories, F6/02-functors, F6/06-adjunctions, F6/11-kan-extensions, F14/01-monoidal-categories, F14/03-string-diagrams, F14/07-enriched-categories]
+  note: 77 online lectures with puzzles on the first four chapters of Seven Sketches, from Galois connections and enriched categories to functors, Kan extensions, monoidal categories, string diagrams and compact closed categories.
+  checked: 2026-12-27
+- id: mit-18-769-2009
+  title: "Topics in Lie Theory: Tensor Categories"
+  number: "18.769"
+  institution: MIT OpenCourseWare
+  instructors: [Pavel Etingof]
+  term: Spring 2009
+  url: https://ocw.mit.edu/courses/18-769-topics-in-lie-theory-tensor-categories-spring-2009/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [F14]
+  chapters: [F14/01-monoidal-categories, F14/02-coherence, F14/04-hopf-algebras]
+  note: Full lecture notes and problem sets on monoidal categories and functors, MacLane's coherence theorem, rigid and spherical categories, Hopf algebras and quantum groups, fusion categories and module categories.
+  checked: 2026-12-27

@@ -218,6 +218,8 @@ Key ideas: topology of pointwise convergence, topology of compact convergence, c
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Kazimierz Kuratowski](https://mathshistory.st-andrews.ac.uk/Biographies/Kuratowski/) - 1896 to 1980, Topology and set theory. Defined a topological space by closure axioms, treated a function as a set of ordered pairs, wrote Topologie, and proved that a graph is planar when it has no subgraph homeomorphic to K5 or K3,3. Volumes: [F3](../volumes/F3-set-theory.md), [F14](../volumes/F14-monoidal-categories.md), [N3](../volumes/N3-real-analysis.md), [G1](../volumes/G1-topology.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md). Cited works: 6.
+- [Gregory H. Moore](https://russell.humanities.mcmaster.ca/our-work/collected-papers/) - History of logic and set theory. Wrote the history of Zermelo's axiom of choice that the set theory volume cites, and papers on the history of the axioms of linear algebra, of homeomorphism and of open and closed sets. Volumes: [F3](../volumes/F3-set-theory.md), [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N3](../volumes/N3-real-analysis.md), [G1](../volumes/G1-topology.md). Cited works: 5.
 - **Andrey Tychonoff** - Volumes: [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [G1](../volumes/G1-topology.md). Cited works: 4.
 - **Paul Alexandroff** - Volumes: [G1](../volumes/G1-topology.md). Cited works: 3.
 - **Paul Urysohn** - Volumes: [G1](../volumes/G1-topology.md). Cited works: 3.

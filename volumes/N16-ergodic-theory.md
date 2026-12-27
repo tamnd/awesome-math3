@@ -344,6 +344,8 @@ Key ideas: measure-preserving action, Følner sequence, amenable group, invarian
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Alfred Tarski](https://mathshistory.st-andrews.ac.uk/Biographies/Tarski/) - 1901 to 1983, Logic, set theory and measure. Defined truth in formal languages, showed that the first-order theory of the real numbers is decidable, and with Banach proved that a sphere can be cut into finitely many pieces that form two equal spheres. Volumes: [S16](../volumes/S16-euclidean-geometry.md), [F2](../volumes/F2-logic.md), [F3](../volumes/F3-set-theory.md), [F5](../volumes/F5-computability.md), [F9](../volumes/F9-forcing.md), [N6](../volumes/N6-measure.md), [N16](../volumes/N16-ergodic-theory.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 9.
+- [Ernst Zermelo](https://mathshistory.st-andrews.ac.uk/Biographies/Zermelo/) - 1871 to 1953, Set theory. Used the axiom of choice to prove that every set can be well ordered, and in 1908 published the first axioms of set theory, which Skolem and Fraenkel later improved. Volumes: [F1](../volumes/F1-proofs.md), [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md), [N16](../volumes/N16-ergodic-theory.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 6.
 - **Harry Furstenberg** - Volumes: [N16](../volumes/N16-ergodic-theory.md). Cited works: 8.
 - **Donald S. Ornstein** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 7.
 - **Benjamin Weiss** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 6.
@@ -354,8 +356,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Yakov G. Sinai** - Volumes: [N16](../volumes/N16-ergodic-theory.md). Cited works: 5.
 - **Vladimir A. Rokhlin** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [G9](../volumes/G9-differential-topology.md). Cited works: 5.
 - **Roy L. Adler** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md). Cited works: 3.
-- **Thierry de la Rue** - Volumes: [N16](../volumes/N16-ergodic-theory.md). Cited works: 3.
-- **Yitzhak Katznelson** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md). Cited works: 4.
 
 ## Recent results
 
