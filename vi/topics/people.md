@@ -649,6 +649,7 @@ Những nhà toán học đứng sau mỗi kệ sách: những người mà bộ
 - **Michael Luby** - Các tập: [D4](../volumes/D4-probabilistic-method.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Số công trình được trích dẫn: 5.
 - **Albert R. Meyer** - Các tập: [F5](../volumes/F5-computability.md), [A7](../volumes/A7-commutative-algebra.md), [D14](../volumes/D14-computational-complexity.md). Số công trình được trích dẫn: 5.
 - **Carsten Thomassen** - Các tập: [G5](../volumes/G5-algebraic-topology.md), [G17](../volumes/G17-geometric-group-theory.md), [D3](../volumes/D3-graph-theory.md). Số công trình được trích dẫn: 5.
+- **R. Ryan Williams** - Các tập: [D14](../volumes/D14-computational-complexity.md), [D24](../volumes/D24-circuit-and-proof-complexity.md), [D26](../volumes/D26-fine-grained-complexity.md). Số công trình được trích dẫn: 5.
 - **John Adrian Bondy** - Các tập: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D7](../volumes/D7-extremal-combinatorics.md). Số công trình được trích dẫn: 4.
 - **Andries E. Brouwer** - Các tập: [D3](../volumes/D3-graph-theory.md), [D5](../volumes/D5-coding-theory.md), [D7](../volumes/D7-extremal-combinatorics.md). Số công trình được trích dẫn: 4.
 - **Fan R. K. Chung** - Các tập: [D7](../volumes/D7-extremal-combinatorics.md), [P5](../volumes/P5-information-theory.md), [C5](../volumes/C5-data-analysis.md). Số công trình được trích dẫn: 4.
@@ -680,7 +681,6 @@ Những nhà toán học đứng sau mỗi kệ sách: những người mà bộ
 - **Neil J. A. Sloane** - Các tập: [D2](../volumes/D2-combinatorics.md), [D5](../volumes/D5-coding-theory.md). Số công trình được trích dẫn: 6.
 - **Richard K. Guy** - Các tập: [S20](../volumes/S20-sequences-and-series.md), [D11](../volumes/D11-olympiad-combinatorics.md). Số công trình được trích dẫn: 5.
 - **Robert Morris** - Các tập: [D1](../volumes/D1-discrete-mathematics.md), [D7](../volumes/D7-extremal-combinatorics.md). Số công trình được trích dẫn: 5.
-- **R. Ryan Williams** - Các tập: [D14](../volumes/D14-computational-complexity.md), [D26](../volumes/D26-fine-grained-complexity.md). Số công trình được trích dẫn: 5.
 - **Gabriel A. Dirac** - Các tập: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md). Số công trình được trích dẫn: 4.
 - **Venkatesan Guruswami** - Các tập: [D5](../volumes/D5-coding-theory.md), [P19](../volumes/P19-modern-coding-theory.md). Số công trình được trích dẫn: 4.
 - **Svante Janson** - Các tập: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Số công trình được trích dẫn: 4.

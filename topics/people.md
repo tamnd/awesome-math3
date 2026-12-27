@@ -649,6 +649,7 @@ The mathematicians behind each shelf: the people that the handbook cites in at l
 - **Michael Luby** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 5.
 - **Albert R. Meyer** - Volumes: [F5](../volumes/F5-computability.md), [A7](../volumes/A7-commutative-algebra.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 5.
 - **Carsten Thomassen** - Volumes: [G5](../volumes/G5-algebraic-topology.md), [G17](../volumes/G17-geometric-group-theory.md), [D3](../volumes/D3-graph-theory.md). Cited works: 5.
+- **R. Ryan Williams** - Volumes: [D14](../volumes/D14-computational-complexity.md), [D24](../volumes/D24-circuit-and-proof-complexity.md), [D26](../volumes/D26-fine-grained-complexity.md). Cited works: 5.
 - **John Adrian Bondy** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 4.
 - **Andries E. Brouwer** - Volumes: [D3](../volumes/D3-graph-theory.md), [D5](../volumes/D5-coding-theory.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 4.
 - **Fan R. K. Chung** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md), [P5](../volumes/P5-information-theory.md), [C5](../volumes/C5-data-analysis.md). Cited works: 4.
@@ -680,7 +681,6 @@ The mathematicians behind each shelf: the people that the handbook cites in at l
 - **Neil J. A. Sloane** - Volumes: [D2](../volumes/D2-combinatorics.md), [D5](../volumes/D5-coding-theory.md). Cited works: 6.
 - **Richard K. Guy** - Volumes: [S20](../volumes/S20-sequences-and-series.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 5.
 - **Robert Morris** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 5.
-- **R. Ryan Williams** - Volumes: [D14](../volumes/D14-computational-complexity.md), [D26](../volumes/D26-fine-grained-complexity.md). Cited works: 5.
 - **Gabriel A. Dirac** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md). Cited works: 4.
 - **Venkatesan Guruswami** - Volumes: [D5](../volumes/D5-coding-theory.md), [P19](../volumes/P19-modern-coding-theory.md). Cited works: 4.
 - **Svante Janson** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 4.

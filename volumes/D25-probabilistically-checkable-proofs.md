@@ -25,6 +25,7 @@ A proof can be written so that a verifier who reads three random bits of it catc
 Works that the handbook does not cite yet, chosen for this volume.
 
 - [Locally testable codes with constant rate, distance, and locality](https://doi.org/10.1145/3519935.3520024) - Irit Dinur, Shai Evra and others, 2022, paper (free), Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing (STOC 2022). Builds the first locally testable codes with constant rate, distance and locality, from a two-dimensional left-right Cayley complex.
+- [The PCP theorem by gap amplification](https://doi.org/10.1145/1236457.1236459) - Irit Dinur, 2007, article, Journal of the ACM. A combinatorial proof of the PCP theorem: a transformation of constraint graphs that doubles the unsat value, by powering on expanders and composition with an assignment tester. Also builds short proofs for SAT that are checked with a constant number of queries.
 - [On the Unique Games Conjecture (Invited Survey)](https://doi.org/10.1109/CCC.2010.19) - Subhash Khot, 2010, paper, 2010 IEEE 25th Annual Conference on Computational Complexity. A survey of the Unique Games Conjecture, its consequences for the hardness of approximation and the attempts to prove or refute it.
 - [Subexponential Algorithms for Unique Games and Related Problems](https://doi.org/10.1145/2775105) - Sanjeev Arora, Boaz Barak and others, 2015, article, Journal of the ACM. Gives an algorithm for Unique Games and related problems such as small set expansion that runs in subexponential time.
 - [Pseudorandom sets in Grassmann graph have near-perfect expansion](https://doi.org/10.4007/annals.2023.198.1.1) - Subhash Khot, Dor Minzer and others, 2023, article, Annals of Mathematics. Proves that sets in the Grassmann graph with no local structure expand almost fully, which completes the proof of the 2-to-2 games theorem.
@@ -38,6 +39,7 @@ Arora and Barak, Computational Complexity (2009), chapters 11, 18 and 22; Dinur,
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- **Irit Dinur** - Volumes: [D14](../volumes/D14-computational-complexity.md), [D16](../volumes/D16-pseudorandomness.md), [D25](../volumes/D25-probabilistically-checkable-proofs.md). Cited works: 3.
 - **Subhash Khot** - Volumes: [D9](../volumes/D9-boolean-functions.md), [D25](../volumes/D25-probabilistically-checkable-proofs.md). Cited works: 2.
 
 ## Recent results

@@ -34,7 +34,7 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 - [F16 Large Cardinals and Inner Models](../volumes/F16-large-cardinals.md) - Nghiên cứu, đã lên kế hoạch; cần F9. 2 tài liệu.
 - [F17 Descriptive Set Theory and Borel Combinatorics](../volumes/F17-borel-combinatorics.md) - Nghiên cứu, đã lên kế hoạch; cần F9, D3, N16. 4 tài liệu.
 - [F18 O-Minimality and Diophantine Geometry](../volumes/F18-o-minimality.md) - Nghiên cứu, đã lên kế hoạch; cần F8, G7, T7. 3 tài liệu.
-- [F19 Stability and Neostability](../volumes/F19-neostability.md) - Nghiên cứu, đã lên kế hoạch; cần F8, D7. 2 tài liệu.
+- [F19 Stability and Neostability](../volumes/F19-neostability.md) - Nghiên cứu, đã lên kế hoạch; cần F8, D7. 4 tài liệu.
 - [F20 Reverse Mathematics](../volumes/F20-reverse-mathematics.md) - Nghiên cứu, đã lên kế hoạch; cần F13, G1. 3 tài liệu.
 - [F21 Algorithmic Randomness](../volumes/F21-algorithmic-randomness.md) - Nghiên cứu, đã lên kế hoạch; cần F5, P3. 3 tài liệu.
 - [F22 Proof Mining](../volumes/F22-proof-mining.md) - Nghiên cứu, đã lên kế hoạch; cần F13, N7. 3 tài liệu.

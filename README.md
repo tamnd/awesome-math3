@@ -117,7 +117,7 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 - [F16 Large Cardinals and Inner Models](https://github.com/tamnd/awesome-math3/blob/main/volumes/F16-large-cardinals.md) - Research, planned; needs F9. 2 works.
 - [F17 Descriptive Set Theory and Borel Combinatorics](https://github.com/tamnd/awesome-math3/blob/main/volumes/F17-borel-combinatorics.md) - Research, planned; needs F9, D3, N16. 4 works.
 - [F18 O-Minimality and Diophantine Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/F18-o-minimality.md) - Research, planned; needs F8, G7, T7. 3 works.
-- [F19 Stability and Neostability](https://github.com/tamnd/awesome-math3/blob/main/volumes/F19-neostability.md) - Research, planned; needs F8, D7. 2 works.
+- [F19 Stability and Neostability](https://github.com/tamnd/awesome-math3/blob/main/volumes/F19-neostability.md) - Research, planned; needs F8, D7. 4 works.
 - [F20 Reverse Mathematics](https://github.com/tamnd/awesome-math3/blob/main/volumes/F20-reverse-mathematics.md) - Research, planned; needs F13, G1. 3 works.
 - [F21 Algorithmic Randomness](https://github.com/tamnd/awesome-math3/blob/main/volumes/F21-algorithmic-randomness.md) - Research, planned; needs F5, P3. 3 works.
 - [F22 Proof Mining](https://github.com/tamnd/awesome-math3/blob/main/volumes/F22-proof-mining.md) - Research, planned; needs F13, N7. 3 works.
@@ -366,8 +366,8 @@ Shelf D holds the mathematics of finite and discrete structures: counting, graph
 - [D21 Higher-Order Fourier Analysis](https://github.com/tamnd/awesome-math3/blob/main/volumes/D21-higher-order-fourier-analysis.md) - Research, planned; needs D8. 6 works.
 - [D22 Spectral Graph Theory and Expanders](https://github.com/tamnd/awesome-math3/blob/main/volumes/D22-spectral-graph-theory.md) - Research, planned; needs D16. 6 works.
 - [D23 Incidence Geometry and the Polynomial Method](https://github.com/tamnd/awesome-math3/blob/main/volumes/D23-polynomial-method.md) - Research, planned; needs D7, G5. 6 works.
-- [D24 Circuit and Proof Complexity](https://github.com/tamnd/awesome-math3/blob/main/volumes/D24-circuit-and-proof-complexity.md) - Research, planned; needs D9, D14. 5 works.
-- [D25 Probabilistically Checkable Proofs](https://github.com/tamnd/awesome-math3/blob/main/volumes/D25-probabilistically-checkable-proofs.md) - Research, planned; needs D9, D16. 5 works.
+- [D24 Circuit and Proof Complexity](https://github.com/tamnd/awesome-math3/blob/main/volumes/D24-circuit-and-proof-complexity.md) - Research, planned; needs D9, D14. 6 works.
+- [D25 Probabilistically Checkable Proofs](https://github.com/tamnd/awesome-math3/blob/main/volumes/D25-probabilistically-checkable-proofs.md) - Research, planned; needs D9, D16. 6 works.
 - [D26 Fine-Grained Complexity](https://github.com/tamnd/awesome-math3/blob/main/volumes/D26-fine-grained-complexity.md) - Research, planned; needs D14, D15. 5 works.
 
 ## Probability and statistics

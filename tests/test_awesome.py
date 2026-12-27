@@ -159,3 +159,15 @@ def test_link_report_lists_dead_and_blocked_links(tmp_path):
     assert "- [ ] `data/resources.yaml:x`: https://example.org/a (404) [archive](https://web.archive.org/web/https://example.org/a)" in text
     assert "- `data/resources.yaml:y`: https://example.org/b (403)" in text
     assert "\u2014" not in text
+
+
+def test_a_curated_key_that_the_handbook_cites_keeps_its_curated_volumes():
+    _, _, m, files = aw.generate(HANDBOOK)
+    key = "williams2014"
+    assert key in m.hb.refs and key not in m.extra_keys
+    assert {"D14", "D24"} <= set(m.work_volumes[key])
+    planned = next(v for k, v in files.items() if k.startswith("volumes/D24-"))
+    assert m.works[key]["title"].split(":")[0] in planned
+    written = next(v for k, v in files.items() if k.startswith("volumes/D14-"))
+    more = written.split("## More works")[1].split("\n## ")[0] if "## More works" in written else ""
+    assert key not in more and m.works[key]["title"].split(":")[0] not in more

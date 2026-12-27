@@ -34,7 +34,7 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 - [F16 Large Cardinals and Inner Models](../volumes/F16-large-cardinals.md) - Research, planned; needs F9. 2 works.
 - [F17 Descriptive Set Theory and Borel Combinatorics](../volumes/F17-borel-combinatorics.md) - Research, planned; needs F9, D3, N16. 4 works.
 - [F18 O-Minimality and Diophantine Geometry](../volumes/F18-o-minimality.md) - Research, planned; needs F8, G7, T7. 3 works.
-- [F19 Stability and Neostability](../volumes/F19-neostability.md) - Research, planned; needs F8, D7. 2 works.
+- [F19 Stability and Neostability](../volumes/F19-neostability.md) - Research, planned; needs F8, D7. 4 works.
 - [F20 Reverse Mathematics](../volumes/F20-reverse-mathematics.md) - Research, planned; needs F13, G1. 3 works.
 - [F21 Algorithmic Randomness](../volumes/F21-algorithmic-randomness.md) - Research, planned; needs F5, P3. 3 works.
 - [F22 Proof Mining](../volumes/F22-proof-mining.md) - Research, planned; needs F13, N7. 3 works.

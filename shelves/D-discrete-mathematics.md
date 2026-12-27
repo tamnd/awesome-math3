@@ -39,8 +39,8 @@ Shelf D holds the mathematics of finite and discrete structures: counting, graph
 - [D21 Higher-Order Fourier Analysis](../volumes/D21-higher-order-fourier-analysis.md) - Research, planned; needs D8. 6 works.
 - [D22 Spectral Graph Theory and Expanders](../volumes/D22-spectral-graph-theory.md) - Research, planned; needs D16. 6 works.
 - [D23 Incidence Geometry and the Polynomial Method](../volumes/D23-polynomial-method.md) - Research, planned; needs D7, G5. 6 works.
-- [D24 Circuit and Proof Complexity](../volumes/D24-circuit-and-proof-complexity.md) - Research, planned; needs D9, D14. 5 works.
-- [D25 Probabilistically Checkable Proofs](../volumes/D25-probabilistically-checkable-proofs.md) - Research, planned; needs D9, D16. 5 works.
+- [D24 Circuit and Proof Complexity](../volumes/D24-circuit-and-proof-complexity.md) - Research, planned; needs D9, D14. 6 works.
+- [D25 Probabilistically Checkable Proofs](../volumes/D25-probabilistically-checkable-proofs.md) - Research, planned; needs D9, D16. 6 works.
 - [D26 Fine-Grained Complexity](../volumes/D26-fine-grained-complexity.md) - Research, planned; needs D14, D15. 5 works.
 
 ## Most cited books

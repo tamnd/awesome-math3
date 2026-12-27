@@ -39,8 +39,8 @@ Shelf D holds the mathematics of finite and discrete structures: counting, graph
 - [D21 Higher-Order Fourier Analysis](../volumes/D21-higher-order-fourier-analysis.md) - Nghiên cứu, đã lên kế hoạch; cần D8. 6 tài liệu.
 - [D22 Spectral Graph Theory and Expanders](../volumes/D22-spectral-graph-theory.md) - Nghiên cứu, đã lên kế hoạch; cần D16. 6 tài liệu.
 - [D23 Incidence Geometry and the Polynomial Method](../volumes/D23-polynomial-method.md) - Nghiên cứu, đã lên kế hoạch; cần D7, G5. 6 tài liệu.
-- [D24 Circuit and Proof Complexity](../volumes/D24-circuit-and-proof-complexity.md) - Nghiên cứu, đã lên kế hoạch; cần D9, D14. 5 tài liệu.
-- [D25 Probabilistically Checkable Proofs](../volumes/D25-probabilistically-checkable-proofs.md) - Nghiên cứu, đã lên kế hoạch; cần D9, D16. 5 tài liệu.
+- [D24 Circuit and Proof Complexity](../volumes/D24-circuit-and-proof-complexity.md) - Nghiên cứu, đã lên kế hoạch; cần D9, D14. 6 tài liệu.
+- [D25 Probabilistically Checkable Proofs](../volumes/D25-probabilistically-checkable-proofs.md) - Nghiên cứu, đã lên kế hoạch; cần D9, D16. 6 tài liệu.
 - [D26 Fine-Grained Complexity](../volumes/D26-fine-grained-complexity.md) - Nghiên cứu, đã lên kế hoạch; cần D14, D15. 5 tài liệu.
 
 ## Sách được trích dẫn nhiều nhất
