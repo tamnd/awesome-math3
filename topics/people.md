@@ -504,6 +504,7 @@ The mathematicians behind each shelf: the people that the handbook cites in at l
 - **Andrei Andreevich Markov** - Volumes: [N6](../volumes/N6-measure.md), [T1](../volumes/T1-elementary-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 3.
 - **James S. Milne** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [T6](../volumes/T6-class-field-theory.md), [T10](../volumes/T10-abelian-varieties.md). Cited works: 3.
 - **Akshay Venkatesh** - Volumes: [T13](../volumes/T13-rational-points.md), [T17](../volumes/T17-automorphic-l-functions.md), [T20](../volumes/T20-arithmetic-statistics.md). Cited works: 3.
+- **Umberto Zannier** - Volumes: [F18](../volumes/F18-o-minimality.md), [T8](../volumes/T8-diophantine-approximation.md), [T21](../volumes/T21-heights-unlikely-intersections.md). Cited works: 3.
 - **Jan-Hendrik Evertse** - Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 5.
 - [Trygve Nagell](https://en.wikipedia.org/wiki/Trygve_Nagell) - 1895 to 1988, Diophantine equations. Proved that rational torsion points on an elliptic curve with integer coefficients have integer coordinates, and solved the equation x^2 + 7 = 2^n of Ramanujan. Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md). Cited works: 5.
 - [Leonard Carlitz](https://mathshistory.st-andrews.ac.uk/Biographies/Carlitz/) - 1907 to 1999, Arithmetic of polynomials over finite fields. Introduced the action of polynomials over a finite field that carries his name, with its exponential and its division polynomials, and proved that there are infinitely many irregular primes. Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T5](../volumes/T5-local-fields.md). Cited works: 4.
@@ -513,7 +514,6 @@ The mathematicians behind each shelf: the people that the handbook cites in at l
 - **Kálmán Győry** - Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 3.
 - **L. J. Mordell** - Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md). Cited works: 3.
 - **Ludwig Stickelberger** - Volumes: [A3](../volumes/A3-groups.md), [T2](../volumes/T2-algebraic-number-theory.md). Cited works: 3.
-- **Umberto Zannier** - Volumes: [F18](../volumes/F18-o-minimality.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 3.
 - [Diophantus of Alexandria](https://mathshistory.st-andrews.ac.uk/Biographies/Diophantus/) - Volumes: [S11](../volumes/S11-expressions-and-equations.md), [T4](../volumes/T4-elliptic-curves.md). Cited works: 1.
 - **Yann Bugeaud** - Volumes: [T8](../volumes/T8-diophantine-approximation.md). Cited works: 5.
 - **Wolfgang M. Schmidt** - Volumes: [T8](../volumes/T8-diophantine-approximation.md). Cited works: 5.

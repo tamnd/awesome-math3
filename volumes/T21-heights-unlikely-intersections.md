@@ -18,6 +18,7 @@ A curve inside its Jacobian meets the torsion points only finitely often; points
 
 The books that most chapters of this volume cite.
 
+- [Some Problems of Unlikely Intersections in Arithmetic and Geometry](https://doi.org/10.1515/9781400842711) - Umberto Zannier, 2012, book, Princeton University Press. Lecture notes on unlikely intersections in tori, abelian varieties and Shimura varieties, with the point-counting method of Pila and Zannier and appendixes by David Masser.
 - [The Arithmetic of Dynamical Systems](https://doi.org/10.1007/978-0-387-69904-2) - Joseph H. Silverman, 2007, book, Springer. Arithmetic dynamics on the projective line, with canonical heights, preperiodic points, dynamical moduli spaces and the analogy with elliptic curves.
 
 ## Chapters in the plan
@@ -29,6 +30,7 @@ The books that most chapters of this volume cite.
 Works that the handbook does not cite yet, chosen for this volume.
 
 - [The Arithmetic of Dynamical Systems](https://doi.org/10.1007/978-0-387-69904-2) - Joseph H. Silverman, 2007, book, Springer. Arithmetic dynamics on the projective line, with canonical heights, preperiodic points, dynamical moduli spaces and the analogy with elliptic curves.
+- [Some Problems of Unlikely Intersections in Arithmetic and Geometry](https://doi.org/10.1515/9781400842711) - Umberto Zannier, 2012, book, Princeton University Press. Lecture notes on unlikely intersections in tori, abelian varieties and Shimura varieties, with the point-counting method of Pila and Zannier and appendixes by David Masser.
 - [Positivité et discrétion des points algébriques des courbes](https://doi.org/10.2307/120987) - Emmanuel Ullmo, 1998, article, Annals of Mathematics. In French. The proof of the Bogomolov conjecture for curves in their Jacobians.
 - [Equidistribution of small points on abelian varieties](https://doi.org/10.2307/120986) - Shou-Wu Zhang, 1998, article, Annals of Mathematics. Proves the equidistribution of small points on abelian varieties and the Bogomolov conjecture, the milestone of the volume.
 - [The André-Oort conjecture for A_g](https://doi.org/10.4007/annals.2018.187.2.2) - Jacob Tsimerman, 2018, article, Annals of Mathematics. Completes the proof of the André-Oort conjecture for the moduli space of principally polarized abelian varieties, with the averaged Colmez conjecture as input.

@@ -34,7 +34,7 @@ Shelf T holds number theory: elementary, algebraic, analytic and arithmetic, and
 - [T18 The Riemann Zeta Function](../volumes/T18-riemann-zeta-function.md) - Research, planned; needs T3, P9. 3 works.
 - [T19 The Circle Method](../volumes/T19-circle-method.md) - Research, planned; needs T3, N13. 5 works.
 - [T20 Arithmetic Statistics](../volumes/T20-arithmetic-statistics.md) - Research, planned; needs T16, P1. 7 works.
-- [T21 Heights and Unlikely Intersections](../volumes/T21-heights-unlikely-intersections.md) - Research, planned; needs T8, T10. 6 works.
+- [T21 Heights and Unlikely Intersections](../volumes/T21-heights-unlikely-intersections.md) - Research, planned; needs T8, T10. 7 works.
 - [T22 Transcendence and Periods](../volumes/T22-transcendence-and-periods.md) - Research, planned; needs T8, G14. 5 works.
 
 ## Most cited books
