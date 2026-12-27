@@ -366,7 +366,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [On the Duffin-Schaeffer conjecture](https://doi.org/10.4007/annals.2020.192.1.5) - Dimitris Koukoulopoulos và James Maynard, 2020, bài báo, Annals of Mathematics. Proves the conjecture of Duffin and Schaeffer.
 - [The irrationality measure of π is at most 7.103205334137…](https://doi.org/10.2140/moscow.2020.9.407) - Doron Zeilberger và Wadim Zudilin, 2020, bài báo (miễn phí), Moscow Journal of Combinatorics and Number Theory. The introduction names the authors of the earlier bounds, from Mahler's 42 in 1953 on.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The proof of the Duffin-Schaeffer conjecture (Koukoulopoulos and Maynard, 2020); Schmidt's conjecture on badly approximable points (Badziahin, Pollington and Velani, 2011); the Littlewood conjecture, open, with its exceptional set of Hausdorff dimension zero (Einsiedler, Katok and Lindenstrauss, 2006) (X8); applications of the subspace theorem to recurrence sequences and integral points (Corvaja and Zannier).
 

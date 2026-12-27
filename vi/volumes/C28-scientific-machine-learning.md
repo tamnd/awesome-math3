@@ -43,7 +43,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [Neural Operator: Learning Maps Between Function Spaces With Applications to PDEs](https://jmlr.org/papers/v24/21-1524.html) - Nikola Kovachki, Zongyi Li và cs., 2023, bài báo (miễn phí), Journal of Machine Learning Research. Defines neural operators, including the Fourier neural operator, and proves that they approximate continuous nonlinear operators between function spaces, the milestone of the volume.
 - [Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators](https://doi.org/10.1038/s42256-021-00302-5) - Lu Lu, Pengzhan Jin và cs., 2021, bài báo, Nature Machine Intelligence. Introduces the DeepONet, a branch and trunk network built on the Chen-Chen universal approximation theorem for operators, and tests it on ODE and PDE solution operators.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Chen and Chen (1995) proved universal approximation of operators. Raissi, Perdikaris and Karniadakis (2019) introduced physics-informed neural networks. E and Yu (2018) introduced the deep Ritz method, and Han, Jentzen and E (2018) solved high-dimensional PDEs by deep learning. Lu, Jin, Pang, Zhang and Karniadakis (2021) introduced DeepONets, and Li et al. (2021) Fourier neural operators. Kovachki et al. (2023) gave the general theory of neural operators. Lanthaler, Mishra and Karniadakis (2022) proved error bounds for DeepONets, and Lanthaler and Stuart proved a curse of parametric complexity. Grohs, Hornung, Jentzen and von Wurstemberger proved that networks overcome the curse of dimensionality for Black-Scholes PDEs. Lam et al. (2023) built GraphCast for medium-range weather.
 

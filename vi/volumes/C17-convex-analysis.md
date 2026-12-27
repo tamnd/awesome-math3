@@ -43,7 +43,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Rockafellar, *Convex Analysis* (1970); Bauschke and Combettes, *Convex Analysis and Monotone Operator Theory in Hilbert Spaces* (2nd edition, 2017); Nesterov and Nemirovski, *Interior-Point Polynomial Algorithms in Convex Programming* (1994); Ben-Tal and Nemirovski, *Lectures on Modern Convex Optimization* (2001).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Santos (2012) disproved the Hirsch conjecture. Cohen, Lee and Song (2019) solved linear programs in the time of matrix multiplication. Scheiderer (2018) proved that not every convex semialgebraic set is a spectrahedral shadow. Bubeck and Eldan (2019) proved that the entropic barrier is self-concordant with near-optimal parameter. Allamigeon, Benchimol, Gaubert and Joswig (2018) proved that log-barrier interior point methods are not strongly polynomial. As of December 2026 no refereed proof settles Smale's ninth problem, a strongly polynomial algorithm for linear programming, or the generalized Lax conjecture. Preprints of OpenAI claim such an algorithm (November 2026) and a counterexample to the Lax conjecture (September 2026).
 

@@ -49,7 +49,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 - **Shiri Artstein-Avidan** - Các tập: [N46](../volumes/N46-asymptotic-geometric-analysis.md), [G42](../volumes/G42-asymptotic-convex-geometry.md). Số công trình được trích dẫn: 2.
 - **Vitali Milman** - Các tập: [N46](../volumes/N46-asymptotic-geometric-analysis.md), [G42](../volumes/G42-asymptotic-convex-geometry.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Klartag (Inventiones, 2007): the central limit theorem for convex bodies. Bennett, Carbery, Christ and Tao (GAFA, 2008): finiteness of Brascamp-Lieb constants. Figalli, Maggi and Pratelli (Inventiones, 2010): quantitative isoperimetric inequality by transport. Eldan (GAFA, 2013): stochastic localization. Iriyeh and Shibata (Duke, 2020): the Mahler conjecture for symmetric bodies in ℝ^3. Chen (GAFA, 2021): an almost constant bound in the KLS conjecture. Figalli and Zhang (2022): sharp stability for the Sobolev inequality. Klartag (2023): logarithmic bounds for the KLS and slicing problems. Guan (2024): a bound on the stochastic localization process. Klartag and Lehec (preprint, December 2024): resolution of Bourgain's slicing problem.
 

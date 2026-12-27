@@ -296,7 +296,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [The conjectures of Leopoldt and Gross-Kuz'min](https://github.com/openai/math/blob/main/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf) - OpenAI, 2026, báo cáo (miễn phí), OpenAI. Claims both conjectures for each number field and each prime. Not refereed.
 - [Formalizing the ring of Witt vectors](https://doi.org/10.1145/3437992.3439919) - Johan Commelin và Robert Y. Lewis, 2021, bài báo hội nghị, CPP 2021: Proceedings of the 10th ACM SIGPLAN International Conference on Certified Programs and Proofs. Describes the construction of the ring of Witt vectors in Lean, with the isomorphism between the Witt vectors over F_p and the p-adic integers.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Scholze's tilting equivalence (2012) between perfectoid fields of characteristic 0 and of characteristic $p$, which extends the theorem of Fontaine and Wintenberger (T14); the ramification theory of local fields with imperfect residue field (Abbes and Saito); the formalization of Witt vectors (Commelin and Lewis, 2021) and of local fields in Mathlib.
 

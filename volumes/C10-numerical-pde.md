@@ -54,7 +54,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Alexandre Ern** - Volumes: [C10](../volumes/C10-numerical-pde.md). Cited works: 3.
 - **Jean-Luc Guermond** - Volumes: [C10](../volumes/C10-numerical-pde.md). Cited works: 3.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Arnold, Falk and Winther (2006, 2010) built finite element exterior calculus. Beirão da Veiga, Brezzi, Cangiani, Manzini, Marini and Russo (2013) introduced the virtual element method, and Di Pietro, Ern and Lemaire (2014) the hybrid high-order method. Carstensen, Feischl, Page and Praetorius (2014) gave axioms for optimal adaptive methods. Hughes, Cottrell and Bazilevs (2005) started isogeometric analysis, and Cockburn, Gopalakrishnan and Lazarov (2009) the hybridizable discontinuous Galerkin method.
 

@@ -44,7 +44,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Garnett and Marshall, *Harmonic Measure* (2005); Pommerenke, *Boundary Behaviour of Conformal Maps* (1992); Ahlfors, *Lectures on Quasiconformal Mappings* (2nd edition, 2006); Ransford, *Potential Theory in the Complex Plane* (1995).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Bishop (Acta Mathematica, 2015) introduced quasiconformal folding to build entire functions with given properties. Nazarov, Tolsa and Volberg (Acta Mathematica, 2014) proved that boundedness of the Riesz transform implies rectifiability in codimension 1. Azzam, Hofmann, Martell, Mayboroda, Mourgoglou, Tolsa and Volberg (GAFA, 2016) proved that absolute continuity of harmonic measure with respect to surface measure implies rectifiability.
 

@@ -72,7 +72,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, phần mềm (miễn phí). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Klöckner, Barnett, Greengard and O'Neil (2013) gave quadrature by expansion (QBX) for singular layer potentials. Deift, Its and Krasovsky (Annals of Mathematics, 2011) proved the Fisher-Hartwig asymptotics of Toeplitz determinants with Riemann-Hilbert methods. Fast multipole methods, first given by Greengard and Rokhlin (1987), now solve boundary integral equations with millions of unknowns.
 

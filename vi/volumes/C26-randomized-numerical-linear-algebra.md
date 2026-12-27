@@ -46,7 +46,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 
 - [Randomized numerical linear algebra: Foundations and algorithms](https://doi.org/10.1017/S0962492920000021) - Per-Gunnar Martinsson và Joel A. Tropp, 2020, bài báo (miễn phí), Acta Numerica. A survey of the field that covers random embeddings, the randomized range finder and SVD, trace estimation, Nystrom approximation, sketched least squares and Krylov methods, with proofs and error bounds.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Halko, Martinsson and Tropp (2011) analysed the randomized SVD, and Martinsson and Tropp (2020) surveyed the field. Clarkson and Woodruff (2013) gave sparse embeddings in input-sparsity time, and Nelson and Nguyen (2013) gave OSNAP. Avron, Maymounkov and Toledo (2010) built Blendenpik for least squares. Musco and Musco (2015) proved gap-free bounds for block Krylov methods. Meyer, Musco, Musco and Woodruff (2021) gave Hutch++. Chen, Epperly, Tropp and Webber introduced randomly pivoted Cholesky. Peng and Vempala (2021) solved sparse linear systems faster than matrix multiplication. Kyng and Sachdeva (2016) gave a simple approximate Gaussian elimination for Laplacians. Banks, Garza-Vargas, Kulkarni and Srivastava proved that the eigenproblem can be solved in nearly matrix multiplication time. The exponent ω of matrix multiplication is below 2.372 by papers from 2023 and 2024. Preprints of OpenAI of October and November 2026, not refereed, claim ω ≤ 9/4 and ω = 9/4.
 

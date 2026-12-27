@@ -45,7 +45,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 
 - [K-stability of Fano varieties: an algebro-geometric approach](https://arxiv.org/abs/2011.10477) - Chenyang Xu, 2021, bài báo (miễn phí), EMS Surveys in Mathematical Sciences. [doi](https://doi.org/10.4171/emss/51). A survey of the algebraic theory of K-stability, with valuations, the beta and delta invariants, boundedness and the construction of the K-moduli space, chapters 6 to 10 of G40.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Kähler-Einstein metrics on K-polystable Fano manifolds (Chen, Donaldson and Sun, 2015; Tian, 2015) and a variational proof (Berman, Boucksom and Jonsson, 2021). Uniqueness of K-polystable degenerations (Blum and Xu, 2019). Boundedness of K-semistable Fano varieties (Jiang, 2020). Positivity of the CM line bundle (Xu and Zhuang, 2020). Finite generation for valuations that compute stability thresholds (Liu, Xu and Zhuang, 2022), which completes the projectivity of K-moduli. Existence of constant scalar curvature Kähler metrics under properness (Chen and Cheng, 2021). The Calabi problem for smooth Fano threefolds (Araujo and others, 2023). Open: the Yau-Tian-Donaldson conjecture for constant scalar curvature metrics in general.
 

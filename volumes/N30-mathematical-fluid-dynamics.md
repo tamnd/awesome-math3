@@ -47,7 +47,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [Convex integration constructions in hydrodynamics](https://doi.org/10.1090/bull/1713) - Tristan Buckmaster and Vlad Vicol, 2021, article, Bulletin of the American Mathematical Society. A survey of convex integration for the Euler and Navier-Stokes equations, from the h-principle to the Onsager conjecture and weak solutions that are not unique.
 
-### Recent research in the plan
+## Recent research in the plan
 
 De Lellis and Székelyhidi (2009, 2013): convex integration for the Euler equations. Isett (Annals of Mathematics, 2018): Onsager's conjecture. Buckmaster, De Lellis, Székelyhidi and Vicol (CPAM, 2019): dissipative Hölder solutions with energy profile. Buckmaster and Vicol (Annals of Mathematics, 2019): nonuniqueness of weak solutions of Navier-Stokes. Albritton, Brué and Colombo (Annals of Mathematics, 2022): nonuniqueness of Leray-Hopf solutions with a force. Kiselev and Šverák (Annals of Mathematics, 2014): double exponential growth of the vorticity gradient for 2D Euler in a disc. Elgindi (Annals of Mathematics, 2021): finite-time blow-up of C^{1,α} solutions of 3D Euler. Chen and Hou (preprints from 2022): computer-assisted proof of blow-up for 3D Euler with a boundary. Merle, Raphaël, Rodnianski and Szeftel (Annals of Mathematics, 2022): implosion for compressible fluids. Bedrossian and Masmoudi (2015) and Ionescu and Jia (Acta Mathematica, 2023): inviscid damping. Open: global regularity for 3D Navier-Stokes.
 

@@ -291,7 +291,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [Liquid tensor experiment](https://doi.org/10.1080/10586458.2021.1926016) - Peter Scholze, 2022, bài báo, Experimental Mathematics. The challenge to formalize the main theorem on liquid real vector spaces of Clausen and Scholze, first posted on the Xena blog on 5 December 2020, in a slightly edited form.
 - [Formalising perfectoid spaces](https://doi.org/10.1145/3372885.3373830) - Kevin Buzzard, Johan Commelin và cs., 2020, bài báo hội nghị, Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs. Describes a formal definition of perfectoid spaces in Lean, and what the authors learned about writing modern definitions in a proof assistant.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Schemes, their morphisms and the valuative criteria in Mathlib, and the definition of perfectoid spaces in Lean (Buzzard, Commelin and Massot, 2020). The Liquid Tensor Experiment, which checked a theorem of Clausen and Scholze in Lean (2022). Condensed mathematics (Clausen and Scholze) as a common setting for algebraic and analytic geometry.
 

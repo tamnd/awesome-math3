@@ -53,7 +53,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [Mechanism Design and Approximation](https://jasonhartline.com/MDnA/) - Jason D. Hartline, 2025, lecture notes (free). A free book draft from a Northwestern graduate course that sets out Bayesian optimal mechanism design and the theory of approximately optimal mechanisms, such as posted prices and prior-independent auctions.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Daskalakis, Deckelbaum and Tzamos (2017) gave strong duality for multi-item auctions. Hart and Nisan showed that selling items separately can lose most of the revenue for correlated values. Babaioff, Immorlica, Lucier and Weinberg (2014) proved that the better of selling separately and as a bundle gets a constant fraction of the optimal revenue for additive buyers. Chawla, Hartline, Malec and Sivan (2010) linked posted prices to prophet inequalities. Roughgarden (2015) introduced smoothness to bound the price of anarchy. Milgrom and Segal (2020) described the design of the FCC incentive auction. Babichenko and Rubinstein (2017) proved communication lower bounds for approximate Nash equilibrium. Kamenica and Gentzkow (2011) founded Bayesian persuasion. Dütting, Feng, Narasimhan, Parkes and Ravindranath (2019) learned auctions with neural networks (RegretNet). The optimal auction for two items with independent values has no general description.
 

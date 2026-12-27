@@ -55,7 +55,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [A new proof of Friedman's second eigenvalue theorem and its extension to random lifts](https://doi.org/10.24033/asens.2450) - Charles Bordenave, 2020, article (free), Annales scientifiques de l'École normale supérieure. A new proof of Friedman's theorem that random regular graphs are almost Ramanujan, with an extension to random lifts of graphs.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Marcus, Spielman and Srivastava (2015) built bipartite Ramanujan graphs of every degree and solved the Kadison-Singer problem. Batson, Spielman and Srivastava (2012) proved that every graph has a spectral sparsifier with a linear number of edges. Bordenave (2020) gave a new proof of Friedman's theorem. Anari, Liu, Oveis Gharan and Vinzant (2019) used high-dimensional expanders to prove the Mihail-Vazirani conjecture. Huang (2019) proved the sensitivity conjecture through the spectrum of a signed cube. High-dimensional expanders gave locally testable codes with constant rate, distance and locality and good quantum LDPC codes (2022). As of December 2026 no refereed construction is known of explicit Ramanujan graphs of every degree that are not bipartite; a preprint of OpenAI of September 2026 claims one.
 

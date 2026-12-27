@@ -20,7 +20,7 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 
 ### Graduate
 
-- [F8 Model Theory](../volumes/F8-model-theory.md) - Graduate, being written; needs F2, F3, A5. Read: [Read online](https://math3.tamnd.com/read/f8/). 3 works.
+- [F8 Model Theory](../volumes/F8-model-theory.md) - Graduate, being written; needs F2, F3, A5. Read: [Read online](https://math3.tamnd.com/read/f8/). 3 works, 1 course.
 - [F9 Forcing](../volumes/F9-forcing.md) - Graduate, released; needs F2, G1. Read: [Read online](https://math3.tamnd.com/read/f9/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing.epub), [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing-vi.pdf), [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing-vi.epub). 114 works, 3 courses.
 - [F10 Topos Theory](../volumes/F10-topos-theory.md) - Graduate, planned; needs F2, F6. 4 works.
 - [F11 Homotopy Type Theory](../volumes/F11-homotopy-type-theory.md) - Graduate, planned; needs F7, G5. 5 works.
@@ -86,6 +86,7 @@ The books that the chapters of this shelf cite most often.
 - [C1.4 Axiomatic Set Theory](https://courses.maths.ox.ac.uk/course/view.php?id=6127) - University of Oxford, Robin Knight, Michaelmas 2025-26, notes, problems, solutions (free). Lecture notes and problem sheets with solutions on absoluteness, the cumulative hierarchy, reflection, and Gödel's constructible universe, up to the proof that V=L implies AC and GCH. For [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md).
 - [C2.7 Category Theory](https://courses.maths.ox.ac.uk/course/view.php?id=6124) - University of Oxford, Andre Henriques, Michaelmas 2025-26, notes, problems (free). Lecture notes and problem sheets on categories, functors, equivalences, adjunctions, representables and the Yoneda lemma, limits and colimits, and monads with the Barr-Beck theorem. For [F6](../volumes/F6-category-theory.md).
 - [C1.2 Gödel's Incompleteness Theorems](https://courses.maths.ox.ac.uk/course/view.php?id=6162) - University of Oxford, Robin Knight, Hilary 2026, notes, problems, solutions (free). Lecture notes and problem sheets with solutions on Gödel numbering, the diagonal lemma, undefinability of truth, the arithmetical hierarchy, both incompleteness theorems, Löb's theorem and provability logic. For [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md).
+- [C1.1 Model Theory](https://courses.maths.ox.ac.uk/course/view.php?id=6128) - University of Oxford, Jamshid Derakhshan, Michaelmas 2025, notes, problems (free). Lecture notes and four problem sheets on compactness, ultraproducts, types and saturation, omitting types, the Ryll-Nardzewski theorem, model completeness and quantifier elimination, with algebraically and real closed fields as the main examples. For [F8](../volumes/F8-model-theory.md).
 
 ## Resources
 

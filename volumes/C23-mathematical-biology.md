@@ -55,7 +55,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **James Keener** - Volumes: [C23](../volumes/C23-mathematical-biology.md). Cited works: 2.
 - **James Sneyd** - Volumes: [C23](../volumes/C23-mathematical-biology.md). Cited works: 2.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Britton, Ball and Trapman (2020) showed that population heterogeneity lowers the herd immunity level. Janson, Luczak and Windridge (2014) proved a law of large numbers for SIR epidemics on random graphs. Blanchet, Dolbeault and Perthame (2006) proved the 8π threshold for the Keller-Segel system in two dimensions. Hamel, Nolen, Roquejoffre and Ryzhik (2013) gave a short PDE proof of Bramson's logarithmic delay for Fisher-KPP fronts. Raspopovic, Marcon, Russo and Sharpe (2014) gave evidence that digit patterning follows a Turing mechanism.
 

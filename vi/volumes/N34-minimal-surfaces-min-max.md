@@ -52,7 +52,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 
 - [On the multiplicity one conjecture in min-max theory](https://arxiv.org/abs/1901.01173) - Xin Zhou, 2020, bài báo (miễn phí), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2020.192.3.3). Proves the multiplicity one conjecture of Marques and Neves for generic metrics, with a prescribed mean curvature version of min-max theory.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Marques and Neves (Annals of Mathematics, 2014): the Willmore conjecture. Wickramasekera (Annals of Mathematics, 2014): regularity and compactness for stable codimension 1 varifolds. De Lellis and Spadaro: a new proof of Almgren's regularity theorem. Liokumovich, Marques and Neves (2018): the Weyl law for the volume spectrum. Irie, Marques and Neves (2018) and Song: Yau's conjecture on infinitely many minimal surfaces. Chodosh and Mantoulidis (Annals of Mathematics, 2020): the Allen-Cahn approach in dimension 3 and the multiplicity one conjecture there. Zhou (Annals of Mathematics, 2020): the multiplicity one conjecture in min-max theory. Chodosh and Li, Chodosh, Li, Minter and Stryker, and Mazet (2021 to 2024): stable minimal hypersurfaces in ℝ^4, ℝ^5 and ℝ^6 are flat. Chodosh, Mantoulidis and Schulze: generic regularity of area minimizers in dimensions 9 and 10.
 

@@ -47,7 +47,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Emily Riehl** - Volumes: [F6](../volumes/F6-category-theory.md), [F11](../volumes/F11-homotopy-type-theory.md), [F14](../volumes/F14-monoidal-categories.md), [F23](../volumes/F23-univalent-foundations.md). Cited works: 3.
 - **Michael Shulman** - Volumes: [F7](../volumes/F7-type-theory.md), [F11](../volumes/F11-homotopy-type-theory.md), [F23](../volumes/F23-univalent-foundations.md). Cited works: 4.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The simplicial model (Kapulkin and Lumsdaine, after Voevodsky; published 2021); cubical type theory (Cohen, Coquand, Huber and Mörtberg, 2018), Huber's canonicity theorem and Cubical Agda; Shulman's univalent universes in every (∞,1)-topos (2019); the homotopy-theoretic Blakers-Massey theorem proved in type theory (Favonia, Finster, Licata and Lumsdaine, 2016); Brunerie's $\pi_4(S^3) \simeq \mathbb{Z}/2$ (2016) and the computation of the Brunerie number (Ljungström and Mörtberg); synthetic ∞-categories (Riehl and Shulman, 2017); synthetic algebraic geometry (Cherubini, Coquand and Hutzler); higher observational type theory, in progress; the UniMath library in Rocq (formerly Coq).
 

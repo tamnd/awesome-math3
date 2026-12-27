@@ -46,7 +46,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Alain Connes** - Volumes: [N49](../volumes/N49-noncommutative-geometry.md). Cited works: 2.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Lafforgue (Inventiones, 2002): Banach KK-theory and the Baum-Connes conjecture for many groups with property (T). Higson, Lafforgue and Skandalis (GAFA, 2002): counterexamples to the Baum-Connes conjecture with coefficients. Chamseddine, Connes and Marcolli (2007): gravity and the standard model with neutrino mixing from the spectral action. Connes (2013): the reconstruction theorem for commutative spectral triples. Connes and Consani: the arithmetic site. Connes and van Suijlekom: spectral truncations and operator systems. As of December 2026 no refereed proof settles the Baum-Connes conjecture without coefficients for all discrete groups; preprints of OpenAI of September 2026 claim counterexamples.
 

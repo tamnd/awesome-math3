@@ -296,7 +296,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [The conjectures of Leopoldt and Gross-Kuz'min](https://github.com/openai/math/blob/main/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf) - OpenAI, 2026, report (free), OpenAI. Claims both conjectures for each number field and each prime. Not refereed.
 - [Formalizing the ring of Witt vectors](https://doi.org/10.1145/3437992.3439919) - Johan Commelin and Robert Y. Lewis, 2021, paper, CPP 2021: Proceedings of the 10th ACM SIGPLAN International Conference on Certified Programs and Proofs. Describes the construction of the ring of Witt vectors in Lean, with the isomorphism between the Witt vectors over F_p and the p-adic integers.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Scholze's tilting equivalence (2012) between perfectoid fields of characteristic 0 and of characteristic $p$, which extends the theorem of Fontaine and Wintenberger (T14); the ramification theory of local fields with imperfect residue field (Abbes and Saito); the formalization of Witt vectors (Commelin and Lewis, 2021) and of local fields in Mathlib.
 

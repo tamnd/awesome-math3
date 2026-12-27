@@ -40,7 +40,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Silverman, The Arithmetic of Elliptic Curves (2009); Silverman, Advanced Topics in the Arithmetic of Elliptic Curves (1994); Cassels, Lectures on Elliptic Curves (1991).
 
-### Recent research in the plan
+## Recent research in the plan
 
 The average size of 2-Selmer groups (Bhargava and Shankar, 2015) and the proof that a positive proportion of elliptic curves satisfy the rank part of the Birch and Swinnerton-Dyer conjecture (Bhargava, Skinner and Zhang, 2014) (T20); the Poonen-Rains model of Selmer groups (2012); the distribution of 2-Selmer groups in quadratic twist families and Goldfeld's conjecture for congruent numbers (Smith); elliptic curves of large rank, up to the curve of rank at least 29 of Elkies and Klagsbrun (2024).
 

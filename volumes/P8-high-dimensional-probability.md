@@ -325,7 +325,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Matrix concentration inequalities and free probability](https://arxiv.org/abs/2108.06312) - Afonso S. Bandeira, March T. Boedihardjo and others, 2023, article (free), Inventiones mathematicae. [doi](https://doi.org/10.1007/s00222-023-01204-6). Bounds for Gaussian matrices in which the logarithm of the dimension has a small factor when the coefficients do not commute.
 - [Singularity of random Bernoulli matrices](https://doi.org/10.4007/annals.2020.191.2.6) - Konstantin Tikhomirov, 2020, article, Annals of Mathematics. A square matrix of n times n random signs is singular with the probability (1/2 + o(1))^n.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Talagrand received the Abel Prize in 2024, in part for this theory. Chen (2021) proved that the Kannan-Lovász-Simonovits constant grows more slowly than any power of the dimension, Klartag (2023) improved the bound to a power of log n, and Klartag and Lehec (2024), building on work of Guan, proved Bourgain's slicing conjecture. Bandeira, Boedihardjo and van Handel (2023) found sharp matrix concentration inequalities through intrinsic freeness. Park and Pham (2022) proved Talagrand's selector process conjecture. The Kannan-Lovász-Simonovits conjecture itself is open.
 

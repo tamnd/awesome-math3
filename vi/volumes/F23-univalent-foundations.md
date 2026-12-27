@@ -47,7 +47,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 - **Emily Riehl** - Các tập: [F6](../volumes/F6-category-theory.md), [F11](../volumes/F11-homotopy-type-theory.md), [F14](../volumes/F14-monoidal-categories.md), [F23](../volumes/F23-univalent-foundations.md). Số công trình được trích dẫn: 3.
 - **Michael Shulman** - Các tập: [F7](../volumes/F7-type-theory.md), [F11](../volumes/F11-homotopy-type-theory.md), [F23](../volumes/F23-univalent-foundations.md). Số công trình được trích dẫn: 4.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The simplicial model (Kapulkin and Lumsdaine, after Voevodsky; published 2021); cubical type theory (Cohen, Coquand, Huber and Mörtberg, 2018), Huber's canonicity theorem and Cubical Agda; Shulman's univalent universes in every (∞,1)-topos (2019); the homotopy-theoretic Blakers-Massey theorem proved in type theory (Favonia, Finster, Licata and Lumsdaine, 2016); Brunerie's $\pi_4(S^3) \simeq \mathbb{Z}/2$ (2016) and the computation of the Brunerie number (Ljungström and Mörtberg); synthetic ∞-categories (Riehl and Shulman, 2017); synthetic algebraic geometry (Cherubini, Coquand and Hutzler); higher observational type theory, in progress; the UniMath library in Rocq (formerly Coq).
 

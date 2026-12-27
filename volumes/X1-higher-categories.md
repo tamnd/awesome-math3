@@ -53,7 +53,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Jacob Lurie** - Volumes: [F10](../volumes/F10-topos-theory.md), [X1](../volumes/X1-higher-categories.md), [X2](../volumes/X2-derived-algebraic-geometry.md), [X7](../volumes/X7-topological-field-theory.md), [X10](../volumes/X10-chromatic-homotopy-theory.md). Cited works: 5.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Lurie's Higher Topos Theory (2009), Higher Algebra (2017 version) and the online book Kerodon; the unicity theorem for theories of (∞,n)-categories of Barwick and Schommer-Pries (2021); the model-independent treatment of Riehl and Verity in Elements of ∞-Category Theory (2022); Cisinski's Higher Categories and Homotopical Algebra (2019) and the synthetic approach of Cisinski, Cnossen, Nguyen and Walde; the theory of enriched ∞-categories of Gepner and Haugseng (2015); quasi-categories and Kan complexes in Mathlib, with the nerve of a category and the homotopy category of a quasi-category.
 

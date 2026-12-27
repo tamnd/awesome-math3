@@ -42,7 +42,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Vaughan, The Hardy-Littlewood Method (1997); Davenport, Analytic Methods for Diophantine Equations and Diophantine Inequalities (2005); Browning, Quantitative Arithmetic of Projective Varieties (2009).
 
-### Recent research in the plan
+## Recent research in the plan
 
 The main conjecture in Vinogradov's mean value theorem, by decoupling (Bourgain, Demeter and Guth, 2016) and, for degree 3 and then all degrees, by efficient congruencing (Wooley); the ternary Goldbach conjecture (Helfgott, 2013); quadratic forms and systems of forms in many variables (Myerson); cubic forms in 14 variables (Heath-Brown, 2007); the dimension growth conjecture for rational points on hypersurfaces; the binary Goldbach conjecture, open.
 

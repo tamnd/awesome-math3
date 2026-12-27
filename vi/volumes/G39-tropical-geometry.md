@@ -39,7 +39,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Maclagan and Sturmfels, Introduction to Tropical Geometry (2015); Mikhalkin, Enumerative tropical algebraic geometry in R^2 (2005); Cox, Little and Schenck, Toric Varieties (2011).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The correspondence theorem (Mikhalkin, 2005). Riemann-Roch for graphs (Baker and Norine, 2007). A tropical proof of the Brill-Noether theorem (Cools, Draisma, Payne and Robeva, 2012). The tropicalization of the moduli of curves (Abramovich, Caporaso and Payne, 2015) and the top weight cohomology of M_g (Chan, Galatius and Payne, 2021). The maximal rank conjecture for quadrics (Jensen and Payne). Canonical bases for cluster algebras from scattering diagrams (Gross, Hacking, Keel and Kontsevich, 2018). Hodge theory for matroids (Adiprasito, Huh and Katz, 2018), whose home is D6.
 

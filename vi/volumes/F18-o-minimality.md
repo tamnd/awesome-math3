@@ -40,7 +40,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 van den Dries, Tame Topology and O-minimal Structures (1998); Pila, Point-Counting and the Zilber-Pink Conjecture (2022); Zannier, Some Problems of Unlikely Intersections in Arithmetic and Geometry (2012).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Pila's proof of André-Oort for $\mathbb{C}^n$ (2011); Tsimerman's proof of André-Oort for $\mathcal{A}_g$ (2018), with the averaged Colmez formula of Andreatta, Goren, Howard and Madapusi Pera and of Yuan and Zhang; the proof of the André-Oort conjecture for all Shimura varieties by Pila, Shankar and Tsimerman, with Esnault and Groechenig (2021 preprint); the Ax-Schanuel theorem for Shimura varieties (Mok, Pila and Tsimerman, 2019); the algebraicity of Hodge loci by Bakker, Klingler and Tsimerman (2020) and o-minimal GAGA (Bakker, Brunebarbe and Tsimerman); the complex cellular structures of Binyamini and Novikov (2019) and effective Pila-Wilkie bounds. As of December 2026 no refereed proof is known of the Zilber-Pink conjecture. Preprints of OpenAI claim it for abelian varieties (September 2026) and for complex mixed Shimura varieties (December 2026).
 

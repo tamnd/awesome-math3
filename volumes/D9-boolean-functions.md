@@ -56,7 +56,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Pseudorandom sets in Grassmann graph have near-perfect expansion](https://doi.org/10.4007/annals.2023.198.1.1) - Subhash Khot, Dor Minzer and others, 2023, article, Annals of Mathematics. Proves that sets in the Grassmann graph with no local structure expand almost fully, which completes the proof of the 2-to-2 games theorem.
 - [Concentration on the Boolean hypercube via pathwise stochastic analysis](https://doi.org/10.1007/s00222-022-01135-8) - Ronen Eldan and Renan Gross, 2022, article, Inventiones Mathematicae. Proves a conjecture of Talagrand, a lower bound on the sum of square roots of the influences of a Boolean function in terms of its variance, by stochastic analysis on the cube.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Huang (2019) proved the sensitivity conjecture with a two-page argument on signed adjacency matrices of the cube. Eldan and Gross (2022) proved Talagrand's conjecture on the sum of square roots of influences by stochastic analysis. The Kahn-Kalai conjecture was proved by Park and Pham (2022). Khot, Minzer and Safra (2018) used the analysis of functions on the Grassmann graph to prove the 2-to-2 games theorem. The Fourier entropy-influence conjecture and the Aaronson-Ambainis conjecture are open.
 

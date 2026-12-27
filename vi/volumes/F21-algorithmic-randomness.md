@@ -45,7 +45,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **André Nies** - Các tập: [F21](../volumes/F21-algorithmic-randomness.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Randomness and differentiability (Brattka, Miller and Nies, 2016); the effective Birkhoff ergodic theorem for Martin-Löf random points (Bienvenu, Day, Hoyrup, Mezhirov and Shen, 2012); the solution of the covering problem for K-trivial sets through density randomness (Day and Miller, 2015); the point-to-set principle (J. Lutz and N. Lutz, 2018) and its uses for projection and Furstenberg-type theorems by N. Lutz, Stull and others; the books of Nies (2009) and Downey and Hirschfeldt (2010), which fixed the field.
 

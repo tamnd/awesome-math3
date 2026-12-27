@@ -42,7 +42,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Zworski, *Semiclassical Analysis* (2012); Dyatlov and Zworski, *Mathematical Theory of Scattering Resonances* (2019); Zelditch, *Eigenfunctions of the Laplacian on a Riemannian Manifold* (2017); Borthwick, *Spectral Theory of Infinite-Area Hyperbolic Surfaces* (2nd edition, 2016).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Lindenstrauss (Annals of Mathematics, 2006): arithmetic quantum unique ergodicity. Anantharaman (Annals of Mathematics, 2008): entropy bounds for eigenfunctions on manifolds of negative curvature. Soundararajan (Annals of Mathematics, 2010): no escape of mass for Hecke-Maass forms. Faure and Sjöstrand (2011): upper bounds on the density of Ruelle resonances for Anosov flows. Dyatlov and Zahl (GAFA, 2016): spectral gaps and additive energy. Dyatlov and Zworski (2016): meromorphic continuation of the Ruelle zeta function. Bourgain and Dyatlov (Annals of Mathematics, 2018): the fractal uncertainty principle in one dimension. Dyatlov and Jin (2018): full support of semiclassical measures on hyperbolic surfaces. Dyatlov, Jin and Nonnenmacher: control of eigenfunctions on surfaces of variable negative curvature. Open: the quantum unique ergodicity conjecture.
 

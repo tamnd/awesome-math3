@@ -54,7 +54,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Smooth mixing Anosov flows in dimension three are exponentially mixing](https://arxiv.org/abs/2006.04293) - Masato Tsujii and Zhiyuan Zhang, 2023, article (free), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2023.197.1.2). Proves that a smooth topologically mixing Anosov flow on a 3-manifold mixes at an exponential rate, with transfer operators on anisotropic spaces.
 - [Measures of maximal entropy for surface diffeomorphisms](https://arxiv.org/abs/1811.02240) - Jérôme Buzzi, Sylvain Crovisier and others, 2022, article (free), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2022.195.2.2). Proves that a smooth surface diffeomorphism with positive entropy has finitely many ergodic measures of maximal entropy, and only one in the topologically transitive case.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Sarig (Journal of the AMS, 2013) built countable Markov partitions for surface diffeomorphisms with positive entropy. Buzzi, Crovisier and Sarig (Annals of Mathematics, 2022) proved that C^∞ surface diffeomorphisms with positive entropy have finitely many ergodic measures of maximal entropy. Tsujii and Zhang proved exponential mixing for 3-dimensional Anosov flows that are not suspensions.
 

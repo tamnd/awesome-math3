@@ -51,7 +51,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Cédric Villani** - Volumes: [N21](../volumes/N21-optimal-transport.md), [N31](../volumes/N31-kinetic-theory.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 4.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Figalli, Maggi and Pratelli (Inventiones, 2010): a sharp quantitative Wulff inequality by transport. De Philippis and Figalli (Inventiones, 2013): W^{2,1} regularity for the Monge-Ampère equation. Ambrosio, Gigli and Savaré (Duke, 2014): metric measure spaces with Riemannian Ricci curvature bounded from below. Erbar, Kuwada and Sturm (Inventiones, 2015): the entropic curvature-dimension condition and Bochner's inequality. Cavalletti and Mondino (Inventiones, 2017): the sharp Lévy-Gromov isoperimetric inequality on spaces with Ricci curvature bounded below. Cuturi (2013): Sinkhorn distances for fast computation. Mei, Montanari and Nguyen, and Chizat and Bach (2018): training of wide neural networks as a Wasserstein gradient flow.
 

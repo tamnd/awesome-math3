@@ -374,7 +374,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Bernoulli shifts with bases of equal entropy are isomorphic](https://doi.org/10.3934/jmd.2022011) - Brandon Seward, 2022, article (free), Journal of Modern Dynamics. Proves the theorem of Ornstein for the Bernoulli shifts of all countably infinite groups. The introduction tells the history from the question of von Neumann on.
 - [Joinings in Ergodic Theory](https://doi.org/10.1007/978-3-642-27737-5_300-2) - Thierry de la Rue, 2020, chapter, Encyclopedia of Complexity and Systems Science. A survey of joinings and their use in the classification of systems.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Host and Kra (Annals of Mathematics, 2005) proved that multiple ergodic averages converge in L^2. Green and Tao (Annals of Mathematics, 2008) proved that the primes contain arbitrarily long arithmetic progressions. Einsiedler, Katok and Lindenstrauss (Annals of Mathematics, 2006) proved that the set of exceptions to Littlewood's conjecture has Hausdorff dimension zero.
 

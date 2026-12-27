@@ -331,7 +331,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [A formal proof of the independence of the continuum hypothesis](https://doi.org/10.1145/3372885.3373826) - Jesse Michael Han and Floris van Doorn, 2020, article (free), Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020). The Flypitch project. Boolean-valued models in Lean give both directions of the independence of the continuum hypothesis from ZFC.
 - [The Lean mathematical library](https://doi.org/10.1145/3372885.3373824) - The mathlib Community, 2020, article (free), Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020). The design of Mathlib, its type classes and its conventions for names.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The theorem of Asperó and Schindler (2021) that Martin's maximum ++ implies Woodin's axiom (*), which joins two programs that decide the size of the continuum as $\aleph_2$; Malliaris and Shelah's proof that the cardinal characteristics $\mathfrak{p}$ and $\mathfrak{t}$ are equal (2016); Goldberg's Ultrapower Axiom; Woodin's HOD dichotomy and the Ultimate L program; the formal proofs of the independence of CH in Lean 3 (the Flypitch project of Han and van Doorn) and in Isabelle/ZF (Gunther, Pagano, Sánchez Terraf and Steinberg).
 

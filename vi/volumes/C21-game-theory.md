@@ -43,7 +43,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Maschler, Solan and Zamir, *Game Theory* (2013); Osborne and Rubinstein, *A Course in Game Theory* (1994); Mas-Colell, Whinston and Green, *Microeconomic Theory* (1995).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Daskalakis, Goldberg and Papadimitriou (2009) and Chen, Deng and Teng (2009) proved that computing a Nash equilibrium is PPAD-complete, and Rubinstein (2016) extended hardness to approximate equilibria. Aziz and Mackenzie (2016) gave a bounded protocol for envy-free cake cutting. Chaudhury, Garg and Mehlhorn (2020) proved that EFX allocations exist for three agents. Roth and Shapley (2012) and Milgrom and Wilson (2020) received the Nobel Prize for matching and auction theory.
 

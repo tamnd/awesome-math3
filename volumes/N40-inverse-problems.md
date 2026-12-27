@@ -45,7 +45,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Gunther Uhlmann** - Volumes: [N40](../volumes/N40-inverse-problems.md). Cited works: 2.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Astala and Päivärinta (Annals of Mathematics, 2006): Calderón's problem in the plane for bounded conductivities. Haberman and Tataru (Duke, 2013) and Haberman (2015): uniqueness for conductivities of low regularity. Caro and Rogers: uniqueness for Lipschitz conductivities. Uhlmann and Vasy (Inventiones, 2016): local inversion of the geodesic X-ray transform. Kurylev, Lassas and Uhlmann (Inventiones, 2018): nonlinear waves determine the topology and geometry of a spacetime. Stefanov, Uhlmann and Vasy (2021): local and global boundary rigidity. Paternain, Salo and Uhlmann (2023): a book on geometric inverse problems in dimension 2.
 

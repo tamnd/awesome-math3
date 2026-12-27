@@ -41,7 +41,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Tent and Ziegler, A Course in Model Theory (2012); Simon, A Guide to NIP Theories (2015); Pillay, Geometric Stability Theory (1996).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Hrushovski's model theory of approximate subgroups (2012) and the structure theorem of Breuillard, Green and Tao (2012); the regularity lemma for stable graphs (Malliaris and Shelah, 2014) and for distal structures (Chernikov and Starchenko); Kim-independence in NSOP1 theories (Kaplan and Ramsey, 2020); the theorems of Malliaris and Shelah on Keisler's order, including that SOP2 theories are maximal (2016); the non-archimedean tame topology of Hrushovski and Loeser (2016); the question whether every NIP group has a good theory of generic types, open in general.
 

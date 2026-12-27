@@ -59,7 +59,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Quasipolynomial bounds on the inverse theorem for the Gowers U^{s+1}\[N\]-norm](https://arxiv.org/abs/2402.17994) - James Leng, Ashwin Sah and others, 2024, preprint (free). Proves the inverse theorem for all Gowers norms on the integers with quasipolynomial bounds, the input to the new bounds for Szemerédi's theorem.
 - [Breaking the logarithmic barrier in Roth's theorem on arithmetic progressions](https://arxiv.org/abs/2007.03528) - Thomas F. Bloom and Olof Sisask, 2020, preprint (free). Proves that a set of integers without three-term progressions has density below a power of log N greater than one, past the logarithmic barrier.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Bloom and Sisask (2020) broke the logarithmic barrier for Roth's theorem, and Kelley and Meka (2023) proved a quasi-polynomial bound for sets without three-term progressions. Gowers, Green, Manners and Tao proved the polynomial Freiman-Ruzsa conjecture over F_2^n and other groups of bounded torsion (2023), and a team led by Tao checked the proof in Lean in about three weeks. Leng, Sah and Sawhney (2024) gave the first quasi-polynomial inverse theorem for all Gowers norms and new bounds for Szemerédi's theorem. The sum-product exponent was raised past Solymosi's 4/3 (2009) by a series of small gains. The polynomial Freiman-Ruzsa conjecture over the integers is open.
 

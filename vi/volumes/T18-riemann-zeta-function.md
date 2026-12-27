@@ -38,7 +38,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Titchmarsh, The Theory of the Riemann Zeta-Function (1986); Ivić, The Riemann Zeta-Function (1985); Montgomery and Vaughan, Multiplicative Number Theory I (2007).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 A new large value estimate for Dirichlet polynomials and the improved zero-density bound of Guth and Maynard (2024); the proof that the de Bruijn-Newman constant is non-negative (Rodgers and Tao, 2020); sharp conditional bounds for moments (Soundararajan, 2009; Harper, 2013); the Fyodorov-Hiary-Keating conjecture on maxima in short intervals (Arguin, Bourgade and Radziwiłł); more than five twelfths of the zeros on the critical line (Pratt, Robles, Zaharescu and Zeindler, 2020); the verification of the Riemann hypothesis up to height $3 \cdot 10^{12}$ (Platt and Trudgian, 2021).
 

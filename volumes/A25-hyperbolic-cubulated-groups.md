@@ -45,7 +45,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **D. Osin** - Volumes: [A25](../volumes/A25-hyperbolic-cubulated-groups.md). Cited works: 2.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Agol's virtual Haken theorem (2013) with Groves and Manning; the surface subgroup theorem (Kahn and Markovic, 2012); Wise's structure theory of groups with a quasiconvex hierarchy (2021); acylindrically hyperbolic groups (Osin, 2016) and hyperbolically embedded subgroups (Dahmani, Guirardel and Osin, 2017); hierarchically hyperbolic spaces (Behrstock, Hagen and Sisto, 2017). As of December 2026 no refereed answer is known to the question of whether every hyperbolic group is residually finite; a preprint of OpenAI of September 2026 claims a counterexample.
 

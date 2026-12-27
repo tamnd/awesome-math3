@@ -103,7 +103,7 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 
 ### Graduate (F)
 
-- [F8 Model Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/F8-model-theory.md) - Graduate, being written; needs F2, F3, A5. Read: [online](https://math3.tamnd.com/read/f8/). 3 works.
+- [F8 Model Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/F8-model-theory.md) - Graduate, being written; needs F2, F3, A5. Read: [online](https://math3.tamnd.com/read/f8/). 3 works, 1 course.
 - [F9 Forcing](https://github.com/tamnd/awesome-math3/blob/main/volumes/F9-forcing.md) - Graduate, released; needs F2, G1. Read: [online](https://math3.tamnd.com/read/f9/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing.epub). 114 works, 3 courses.
 - [F10 Topos Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/F10-topos-theory.md) - Graduate, planned; needs F2, F6. 4 works.
 - [F11 Homotopy Type Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/F11-homotopy-type-theory.md) - Graduate, planned; needs F7, G5. 5 works.

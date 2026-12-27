@@ -49,7 +49,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 
 - [The unbounded denominators conjecture](https://doi.org/10.1090/jams/1053) - Frank Calegari, Vesselin Dimitrov và cs., 2025, bài báo, Journal of the American Mathematical Society. Proves that a modular form for a noncongruence subgroup has Fourier coefficients with unbounded denominators, by arithmetic holonomy bounds.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Viazovska's solution of the sphere packing problem in dimension 8 (2017) and, with Cohn, Kumar, Miller and Radchenko, in dimension 24 (2017), by modular forms; the unbounded denominators conjecture (Calegari, Dimitrov and Tang, 2021); the formalization of Fermat's Last Theorem in Lean, a project led by Buzzard since 2024, which needs this theory; modularity of elliptic curves over real quadratic fields (T12).
 

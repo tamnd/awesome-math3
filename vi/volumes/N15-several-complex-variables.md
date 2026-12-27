@@ -42,7 +42,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Hörmander, *An Introduction to Complex Analysis in Several Variables* (3rd edition, 1990); Krantz, *Function Theory of Several Complex Variables* (2nd edition, 1992); Range, *Holomorphic Functions and Integral Representations in Several Complex Variables* (1986).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Błocki (Inventiones, 2013) proved the Suita conjecture in the plane case with the ∂̄-method. Guan and Zhou (Annals of Mathematics, 2015) proved the Ohsawa-Takegoshi theorem with the optimal constant, and also proved Demailly's strong openness conjecture (2015). Berndtsson (Annals of Mathematics, 2009) proved the positivity of direct image bundles.
 

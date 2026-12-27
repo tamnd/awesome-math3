@@ -53,7 +53,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [Benign overfitting in linear regression](https://doi.org/10.1073/pnas.1907378117) - Peter L. Bartlett, Philip M. Long and others, 2020, article (free), Proceedings of the National Academy of Sciences. Gives conditions on the covariance spectrum under which the minimum norm interpolating estimator in linear regression has small prediction risk.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Candès and Recht (2009) and Candès and Tao (2010) proved that matrix completion by convex optimization reaches near-optimal sample size. Bayati and Montanari (2011) proved the state evolution of approximate message passing, which gives the exact asymptotic risk of the lasso. Javanmard and Montanari, van de Geer and others, and Zhang and Zhang (2014) built confidence intervals from the debiased lasso. Bartlett, Long, Lugosi and Tsigler (2020) found when interpolating least squares generalizes. Hopkins (2018) and others developed the low-degree method for computational lower bounds. Buhai, Hsieh, Jain and Kothari (preprint, 2025) proved that the quasi-polynomial form of the low-degree conjecture is false. For which problems the low-degree prediction is correct is open.
 

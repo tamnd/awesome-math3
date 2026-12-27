@@ -59,7 +59,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [Resolution of the Oberwolfach problem](https://doi.org/10.4171/JEMS/1060) - Stefan Glock, Felix Joos và cs., 2021, bài báo (miễn phí), Journal of the European Mathematical Society. Decomposes the complete graph on 2n + 1 vertices into copies of any given 2-factor for all large n, and with it settles the Hamilton-Waterloo problem for large n.
 - [A proof of Ringel's conjecture](https://doi.org/10.1007/s00039-021-00576-2) - Richard Montgomery, Alexey Pokrovskiy và cs., 2021, bài báo (miễn phí), Geometric and Functional Analysis. Proves for large n that every tree with n edges packs 2n + 1 times into the complete graph on 2n + 1 vertices.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Keevash (2014) proved the existence conjecture for designs, and Glock, Kühn, Lo and Osthus gave a proof by iterative absorption. Montgomery, Pokrovskiy and Sudakov (2021) proved Ringel's conjecture for large n. Glock, Joos, Kim, Kühn and Osthus (2021) solved the Oberwolfach problem for large n. Kang, Kelly, Kühn, Methuku and Osthus (2023) proved the Erdős-Faber-Lovász conjecture for large n. Kwan, Sah, Sawhney and Simkin (2022) proved Erdős's conjecture on Steiner triple systems of high girth. Simkin (2021) found the asymptotics of the number of n-queens configurations. Montgomery (2023) proved that every large Latin square of order n has a partial transversal of size n - 1.
 

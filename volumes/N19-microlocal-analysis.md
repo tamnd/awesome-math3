@@ -50,7 +50,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Lars Hörmander** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N13](../volumes/N13-harmonic-analysis.md), [N15](../volumes/N15-several-complex-variables.md), [N19](../volumes/N19-microlocal-analysis.md). Cited works: 6.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Vasy (Inventiones, 2013) gave a microlocal theory of the wave equation on asymptotically hyperbolic and Kerr-de Sitter spaces. Hintz and Vasy (Acta Mathematica, 2018) proved the nonlinear stability of slowly rotating Kerr-de Sitter black holes. Dyatlov and Zworski (2016) proved the meromorphic continuation of Ruelle zeta functions with microlocal methods.
 

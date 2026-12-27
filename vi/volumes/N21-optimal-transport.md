@@ -51,7 +51,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **Cédric Villani** - Các tập: [N21](../volumes/N21-optimal-transport.md), [N31](../volumes/N31-kinetic-theory.md), [P8](../volumes/P8-high-dimensional-probability.md). Số công trình được trích dẫn: 4.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Figalli, Maggi and Pratelli (Inventiones, 2010): a sharp quantitative Wulff inequality by transport. De Philippis and Figalli (Inventiones, 2013): W^{2,1} regularity for the Monge-Ampère equation. Ambrosio, Gigli and Savaré (Duke, 2014): metric measure spaces with Riemannian Ricci curvature bounded from below. Erbar, Kuwada and Sturm (Inventiones, 2015): the entropic curvature-dimension condition and Bochner's inequality. Cavalletti and Mondino (Inventiones, 2017): the sharp Lévy-Gromov isoperimetric inequality on spaces with Ricci curvature bounded below. Cuturi (2013): Sinkhorn distances for fast computation. Mei, Montanari and Nguyen, and Chizat and Bach (2018): training of wide neural networks as a Wasserstein gradient flow.
 

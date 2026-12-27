@@ -52,7 +52,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Idun Reiten** - Volumes: [A10](../volumes/A10-homological-algebra.md), [A19](../volumes/A19-quiver-representations.md). Cited works: 3.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The positivity of Kac polynomials (Hausel, Letellier and Rodriguez-Villegas, 2013); tau-tilting theory (Adachi, Iyama and Reiten, 2014) and the classification of tau-tilting finite algebras; quantum groups from Hall algebras of complexes (Bridgeland, 2013); stability conditions and wall crossing for quiver representations; cluster categories (A30).
 

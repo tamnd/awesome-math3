@@ -59,7 +59,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [Geometrization of the local Langlands correspondence](https://arxiv.org/abs/2102.13459) - Laurent Fargues and Peter Scholze, 2021, preprint (free). Constructs semisimple L-parameters for all smooth irreducible representations of a p-adic reductive group, with sheaves on the stack of G-bundles on the Fargues-Fontaine curve.
 
-### Recent research in the plan
+## Recent research in the plan
 
 A new proof of the local Langlands correspondence for $\mathrm{GL}_n$ (Scholze, 2013); the local Langlands correspondence for $\mathrm{GSp}_4$ (Gan and Takeda, 2011); the construction of regular supercuspidal representations (Kaletha, 2019) and the exhaustion results of Fintzen for tame groups; the geometrization of local Langlands by Fargues and Scholze (2021); Bruhat-Tits theory in the new form of Kaletha and Prasad (2023).
 

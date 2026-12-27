@@ -50,7 +50,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [Locally testable codes with constant rate, distance, and locality](https://doi.org/10.1145/3519935.3520024) - Irit Dinur, Shai Evra và cs., 2022, bài báo hội nghị (miễn phí), Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing (STOC 2022). Builds the first locally testable codes with constant rate, distance and locality, from a two-dimensional left-right Cayley complex.
 - [MIP*=RE](https://arxiv.org/abs/2001.04383) - Zhengfeng Ji, Anand Natarajan và cs., 2020, bản thảo (miễn phí). Proves that multiprover interactive proofs with entangled provers can verify every recursively enumerable language, which gives a negative answer to Tsirelson's problem.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Arora, Barak and Steurer (2010) gave a subexponential algorithm for Unique Games. Khot, Minzer and Safra (2018) proved the 2-to-2 games theorem. Ji, Natarajan, Vidick, Wright and Yuen (2020) proved MIP* = RE. Dinur, Evra, Livne, Lubotzky and Mozes, and Panteleev and Kalachev (2022), built locally testable codes with constant rate, distance and locality. Gap-ETH gave tight inapproximability results in parameterized complexity. PCPs of linear size with constant queries are open. As of December 2026 no refereed proof is known of the Unique Games Conjecture; a preprint of OpenAI of September 2026 claims one.
 

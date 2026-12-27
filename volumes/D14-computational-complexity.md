@@ -290,7 +290,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [3.1n - o(n) circuit lower bounds for explicit functions](https://doi.org/10.1145/3519935.3519976) - Jiatu Li and Tianqi Yang, 2022, paper, Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing (STOC 2022). A lower bound of 3.1n - o(n) gates with two inputs of any type for explicit functions.
 - [Oracle separation of BQP and PH](https://doi.org/10.1145/3530258) - Ran Raz and Avishay Tal, 2022, article, Journal of the ACM. An oracle relative to which BQP is not contained in PH.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Babai (2016) put graph isomorphism in quasi-polynomial time. Raz and Tal (2019) gave an oracle relative to which BQP is not in the polynomial hierarchy. Ji, Natarajan, Vidick, Wright and Yuen (2020) proved MIP* = RE, which answers Tsirelson's problem and the Connes embedding problem in the negative. Cook and Mertz (2024) solved tree evaluation in space O(log n log log n), and Williams (2025) used their method to show that time t can be simulated in space about sqrt(t log t). Huang (2019) proved the sensitivity conjecture. P versus NP, P versus PSPACE and BPP versus P are open.
 

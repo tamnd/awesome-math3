@@ -42,7 +42,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Anderson, Guionnet and Zeitouni, An Introduction to Random Matrices (2010); Erdős and Yau, A Dynamical Approach to Random Matrix Theory (2017); Tao, Topics in Random Matrix Theory (2012).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Tao and Vu (2010) proved the circular law under a second moment. Tikhomirov (2020) proved that a random n by n sign matrix is singular with probability (1/2 + o(1))^n. Bordenave and Collins (2019) proved strong convergence for random permutation matrices, and Hide and Magee (2023) used strong convergence to show that random covers of hyperbolic surfaces have near-optimal spectral gap. Cipolloni, Erdős and Schröder proved eigenstate thermalization for Wigner matrices (2021). Delocalization of eigenvectors of random band matrices in the expected range of band widths was proved in work of 2024 and 2025.
 

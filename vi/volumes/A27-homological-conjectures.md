@@ -39,7 +39,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Hochster, Topics in the Homological Theory of Modules over Commutative Rings (1975); Bruns and Herzog, Cohen-Macaulay Rings (1998); Scholze, Perfectoid Spaces (2012).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 André's proof of the direct summand conjecture and the existence of big Cohen-Macaulay algebras (2018); Bhatt's derived proof of the direct summand theorem (2018) and his theorem that the absolute integral closure of an excellent local domain of mixed characteristic is Cohen-Macaulay modulo $p$ (2020); perfectoid singularities and multiplier ideals in mixed characteristic (Ma and Schwede); the minimal model program for threefolds in mixed characteristic by Bhatt, Ma, Patakfalvi, Schwede, Tucker, Waldron and Witaszek. As of December 2026 no refereed proof is known of Serre's positivity conjecture for intersection multiplicities in ramified mixed characteristic; a preprint of OpenAI of September 2026 claims one.
 

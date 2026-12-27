@@ -39,7 +39,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Lawler, Conformally Invariant Processes in the Plane (2005); Berestycki and Powell, Gaussian Free Field and Liouville Quantum Gravity (2025); Le Gall and Miermont, Scaling limits of random trees and planar maps (Clay Math. Proc., 2012).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Le Gall (2013) and Miermont (2013) proved that random quadrangulations converge to the Brownian map. Duplantier, Miller and Sheffield (2021) built the mating of trees bijection. Kupiainen, Rhodes and Vargas (2020) proved the DOZZ formula for Liouville conformal field theory, and Guillarmou, Kupiainen, Rhodes and Vargas proved the conformal bootstrap for it. Ding, Dubédat, Dunlap and Falconet (2020) proved tightness of Liouville first passage percolation, and Gwynne and Miller (2021) proved existence and uniqueness of the LQG metric. As of December 2026 no refereed proof is known that most natural random planar map models converge to LQG under conformal embedding. Preprints of OpenAI of September 2026 claim it for critical Fortuin-Kasteleyn maps with q at most 4.
 

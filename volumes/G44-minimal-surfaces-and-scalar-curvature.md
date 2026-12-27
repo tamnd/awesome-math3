@@ -45,7 +45,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [Four Lectures on Scalar Curvature](https://arxiv.org/abs/1908.10612) - Misha Gromov, 2023, chapter (free), Perspectives in Scalar Curvature, Volume 1. [doi](https://doi.org/10.1142/9789811273223_0001). Long lectures that collect the methods for scalar curvature, with Dirac operators and index theory next to minimal hypersurfaces and mu-bubbles.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The Willmore conjecture (Marques and Neves, 2014). Embedded minimal tori in S^3 are Clifford tori (Brendle, 2013). The Weyl law for the volume spectrum (Liokumovich, Marques and Neves, 2018), density of minimal hypersurfaces for generic metrics (Irie, Marques and Neves, 2018) and their equidistribution (Marques, Neves and Song, 2019). Infinitely many minimal hypersurfaces in every closed manifold of dimension 3 to 7, Yau's conjecture (Song, 2023). The multiplicity one conjecture of min-max theory (Zhou, 2020) and the Allen-Cahn approach in dimension 3 (Chodosh and Mantoulidis, 2020). Generalized soap bubbles and the topology of manifolds with positive scalar curvature (Chodosh and Li, 2024), and the stable Bernstein theorem in R^4 (Chodosh and Li). Gromov's conjectures on scalar curvature, for example the bounds on the width of bands, are not proved in general. Preprints of OpenAI of September and October 2026, not refereed, claim two others, on Urysohn width and on simplicial volume.
 

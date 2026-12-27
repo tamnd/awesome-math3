@@ -42,7 +42,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Hughes and Piper, Projective Planes (1973); Beutelspacher and Rosenbaum, Projective Geometry (1998); Van Maldeghem, Generalized Polygons (1998); Abramenko and Brown, Buildings (2008).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 A second proof that no projective plane of order 10 exists, by a SAT solver with a checkable certificate (Bright, Cheung, Stevens, Kotsireas and Ganesh, 2021). The classification of Moufang polygons (Tits and Weiss, 2002) and the theory of descent in buildings (Mühlherr, Petersson and Weiss, 2015). Ramanujan complexes, built as quotients of Bruhat-Tits buildings (Lubotzky, Samuels and Vishne, 2005), and their use for high-dimensional expanders. Open: does every finite projective plane have prime power order, and is every finite plane of prime order Desarguesian?
 

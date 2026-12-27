@@ -45,7 +45,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 
 - [Spectral Independence in High-Dimensional Expanders and Applications to the Hardcore Model](https://arxiv.org/abs/2001.00303) - Nima Anari, Kuikui Liu và cs., 2020, bài báo hội nghị (miễn phí), 2020 IEEE 61st Annual Symposium on Foundations of Computer Science (FOCS). [doi](https://doi.org/10.1109/focs46700.2020.00125). The paper that defines spectral independence and uses local spectral expanders to prove fast mixing of Glauber dynamics for the hardcore model up to the uniqueness threshold.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Lubetzky and Sly proved cutoff on random regular graphs (2010) and for the Ising model on the lattice at high temperature (2013). Anari, Liu and Oveis Gharan (2020) introduced spectral independence, and Chen, Liu and Vigoda (2021) proved optimal mixing of Glauber dynamics up to the uniqueness threshold. Salez proved cutoff for non-negatively curved Markov chains (2024). Whether Glauber dynamics for proper q-colourings mixes fast for all q at least Delta + 2 is open. Carlson and Vigoda (preprint, 2024) proved it for q at least 1.809 Delta when Delta is at least 125, below the older bound 11 Delta / 6.
 

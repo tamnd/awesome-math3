@@ -311,7 +311,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [The Structure of the Conjugate Locus of a General Point on Ellipsoids and Certain Liouville Manifolds](https://arxiv.org/abs/1901.06123) - Jin-ichi Itoh and Kazuyoshi Kiyohara, 2021, article (free), Arnold Mathematical Journal. [doi](https://doi.org/10.1007/s40598-020-00153-9). Treats ellipsoids of higher dimension. The introduction states the theorem of 2004 on the four cusps in dimension 2, with references to Jacobi's texts.
 - [New curvature conditions for the Bochner technique](https://doi.org/10.1007/s00222-020-01003-3) - Peter Petersen and Matthias Wink, 2021, article, Inventiones mathematicae. Bounds Betti numbers by the sum of the lowest eigenvalues of the curvature operator. The introduction reviews the earlier results.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The differentiable sphere theorem (Brendle and Schoen, 2009): a compact manifold with pointwise 1/4-pinched sectional curvature is diffeomorphic to a spherical space form; G20 gives the proof. A complete manifold of nonnegative Ricci curvature whose fundamental group is not finitely generated (Bruè, Naber and Semola, 2023), against a conjecture of Milnor; G41 gives the structure of the construction. Open: Hopf's question whether S^2 × S^2 carries a metric of positive sectional curvature, and the wider question of which manifolds carry positive sectional curvature.
 

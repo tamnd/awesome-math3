@@ -43,7 +43,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Planar graphs have bounded queue-number](https://doi.org/10.1145/3385731) - Vida Dujmović, Gwenaël Joret and others, 2020, article, Journal of the ACM. Proves the product structure theorem, that every planar graph is a subgraph of a strong product of a graph of bounded treewidth and a path, and uses it to bound the queue-number.
 - [A survey of chi-boundedness](https://doi.org/10.1002/jgt.22601) - Alex Scott and Paul Seymour, 2020, article, Journal of Graph Theory. A survey of the graph classes whose chromatic number is bounded by a function of the clique number, and of the open problems on them.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Chekuri and Chuzhoy (2016) proved the excluded grid theorem with polynomial bounds. Norin, Postle and Song (2019) broke the t sqrt(log t) barrier for Hadwiger's conjecture, and Delcourt and Postle (2021) improved the bound to O(t log log t). Bonnet, Kim, Thomassé and Watrigant (2020) introduced twin-width, which unifies many tractable classes. Dujmović, Joret, Micek, Morin, Ueckerdt and Wood (2020) proved the product structure theorem for planar graphs and solved the queue number problem with it. Nguyen, Scott and Seymour proved the Erdős-Hajnal conjecture for graphs with no induced five-vertex path (2023). Briański, Davies and Walczak (2023) found chi-bounded classes that are not polynomially chi-bounded. An almost-linear-time algorithm for minor testing appeared in 2024. The Erdős-Hajnal conjecture is open. As of December 2026 no refereed proof settles Hadwiger's conjecture; a preprint of OpenAI of September 2026 claims counterexamples.
 

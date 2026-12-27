@@ -44,7 +44,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Meyer, Hall and Offin, *Introduction to Hamiltonian Dynamical Systems and the N-Body Problem* (2nd edition, 2009); Binney and Tremaine, *Galactic Dynamics* (2nd edition, 2008); Vallis, *Atmospheric and Oceanic Fluid Dynamics* (2nd edition, 2017); Aki and Richards, *Quantitative Seismology* (2nd edition, 2002).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Albouy and Kaloshin (2012) proved that the five-body problem in the plane has finitely many central configurations for generic masses, after Hampton and Moeckel (2006) did four bodies. Lemou, Méhats and Raphaël (2012) proved orbital stability of galactic models. Cao and Titi (2007) proved global regularity for the primitive equations. Delplace, Marston and Venaille (2017) explained equatorial waves by topology. Hasselmann received the Nobel Prize in 2021 for stochastic climate models.
 

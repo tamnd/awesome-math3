@@ -337,7 +337,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [A positive resolution of De Giorgi's conjecture in dimension eight](https://github.com/openai/math/blob/main/preprints/De-Giorgis-conjecture-in-dimension-eight-September-26-2026/article.pdf) - OpenAI, 2026, report (free), OpenAI. Claims a proof of the conjecture of De Giorgi in dimension 8 without an additional condition. Not refereed.
 - [Stable solutions to semilinear elliptic equations are smooth up to dimension 9](https://doi.org/10.4310/ACTA.2020.v224.n2.a1) - Xavier Cabré, Alessio Figalli and others, 2020, article (free), Acta Mathematica. Bounds for stable solutions up to dimension 9, the largest dimension in which they can hold.
 
-### Recent research in the plan
+## Recent research in the plan
 
 De Giorgi's conjecture on monotone solutions of the Allen-Cahn equation: Savin (2009) proved it in dimensions up to 8 under a limit condition, and del Pino, Kowalczyk and Wei (2011) found a counterexample in dimension 9. Armstrong, Kuusi and Mourrat (2019) gave a quantitative theory of stochastic homogenization. Nadirashvili and Vlăduţ built singular solutions of fully nonlinear elliptic equations in dimension 5 and higher. Cabré, Figalli, Ros-Oton and Serra (Acta Mathematica, 2020) proved that stable solutions of semilinear equations are smooth up to dimension 9.
 

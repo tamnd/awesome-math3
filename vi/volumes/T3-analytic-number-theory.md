@@ -256,7 +256,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [Uniform exclusion of Landau-Siegel zeros](https://github.com/openai/math/blob/main/preprints/Uniform-exclusion-of-Landau-Siegel-zeros-October-1-2026/paper.pdf) - OpenAI, 2026, báo cáo (miễn phí), OpenAI. Claims an absolute constant c > 0 such that each real zero beta of a real primitive character modulo q satisfies (1 - beta) log q >= c. Not refereed.
 - [Algebraic independence of odd zeta values](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf) - OpenAI, 2026, báo cáo (miễn phí), OpenAI. Claims that pi, zeta(3), zeta(5), zeta(7) and so on are algebraically independent over Q. Not refereed.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Bounded gaps between primes (Zhang, 2013; Maynard, 2015), which rest on a distribution of primes in progressions beyond the reach of Bombieri-Vinogradov (T9); the large value estimate for Dirichlet polynomials of Guth and Maynard (2024), the first improvement of Ingham's zero-density bound in 80 years (T18); the multiplicative functions in short intervals of Matomäki and Radziwiłł (2016); Helfgott's proof of the ternary Goldbach conjecture (2013) (T19). Dirichlet's theorem and a weak prime number theorem are in Mathlib.
 

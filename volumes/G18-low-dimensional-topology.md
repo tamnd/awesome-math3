@@ -44,7 +44,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Rolfsen, Knots and Links (1976); Lickorish, An Introduction to Knot Theory (1997); Hempel, 3-Manifolds (1976); Thurston, Three-Dimensional Geometry and Topology (1997); Gompf and Stipsicz, 4-Manifolds and Kirby Calculus (1999).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Every closed hyperbolic 3-manifold has a finite cover that fibres over the circle (Agol, 2013, with Wise), the subject of G31. The Conway knot is not slice (Piccirillo, 2020). The 4-dimensional light bulb theorem (Gabai, 2020). A complete account of Freedman's disc embedding theorem (Behrens, Kalmár, Kim, Powell and Ray, 2021). Open: the slice-ribbon conjecture. As of December 2026 no refereed proof settles the smooth 4-dimensional Poincaré conjecture; a preprint of OpenAI of December 2026 claims that it is false (`openai2026k`).
 

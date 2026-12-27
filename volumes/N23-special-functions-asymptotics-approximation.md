@@ -116,7 +116,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 - [NIST Digital Library of Mathematical Functions](https://dlmf.nist.gov) - F. W. J. Olver, A. B. Olde Daalhuis and others, 2026, web page (free), National Institute of Standards and Technology. Chapter 8 gives the incomplete gamma functions, with the continued fraction of 8.9, and the incomplete beta function, with the continued fraction of 8.17(v). Chapter 9 gives the Airy functions, with the asymptotic forms of 9.7. Chapter 10 gives the Bessel functions, with the series for Y_0 in 10.8, the generating function in 10.12, the asymptotic forms in 10.17 and the zeros in 10.21. Section 18.5 gives the Rodrigues formulas of the classical orthogonal polynomials. Chapter 19 gives the elliptic integrals and Chapter 20 the theta functions. The year is the year of access.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The NIST Digital Library of Mathematical Functions (2010) replaced Abramowitz and Stegun as the standard reference. Deift, Its and Krasovsky (Annals of Mathematics, 2011) proved the Fisher-Hartwig asymptotics of Toeplitz determinants. Nakatsukasa, Sète and Trefethen (2018) gave the AAA algorithm for rational approximation.
 

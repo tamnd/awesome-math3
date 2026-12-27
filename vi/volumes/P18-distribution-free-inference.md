@@ -54,7 +54,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [Conformal Prediction: A Gentle Introduction](https://doi.org/10.1561/2200000101) - Anastasios N. Angelopoulos và Stephen Bates, 2023, bài báo (miễn phí), Foundations and Trends in Machine Learning. A hands-on introduction to split conformal prediction and conformal risk control, with worked examples and code for classification and regression.
 - [Game-Theoretic Statistics and Safe Anytime-Valid Inference](https://doi.org/10.1214/23-STS894) - Aaditya Ramdas, Peter Grünwald và cs., 2023, bài báo (miễn phí), Statistical Science. A survey of e-values, test martingales and confidence sequences, which give tests and intervals that stay valid when you stop sampling at any time.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Lei, G'Sell, Rinaldo, Tibshirani and Wasserman (2018) set out split conformal prediction for regression, and Barber, Candès, Ramdas and Tibshirani (2021) introduced the jackknife+. Barber and Candès (2015) introduced knockoffs, and Candès, Fan, Janson and Lv (2018) model-X knockoffs. Vovk and Wang (2021) set out the theory of e-values, and Wang and Ramdas (2022) the e-BH procedure. Ramdas, Grünwald, Vovk and Shafer (2023) surveyed game-theoretic statistics and safe anytime-valid inference.
 

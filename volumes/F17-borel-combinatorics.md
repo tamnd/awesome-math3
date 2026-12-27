@@ -46,7 +46,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Borel combinatorics of locally finite graphs](https://doi.org/10.1017/9781009036214.008) - Oleg Pikhurko, 2021, chapter (free), Surveys in Combinatorics 2021. A survey of Borel, measurable and Baire measurable colorings, matchings and equidecompositions of locally finite graphs, free on arXiv.
 - [Descriptive Graph Combinatorics](https://math.berkeley.edu/~marks/papers/combinatorics20book.pdf) - Alexander S. Kechris and Andrew S. Marks, 2020, preprint (free). A free survey of Borel and measurable colorings, matchings and paradoxical decompositions of definable graphs, with open problems.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Marks's determinacy approach to Borel combinatorics (2016); the Borel circle squaring of Marks and Unger (2017) and the measurable one of Grabowski, Máthé and Pikhurko (2017); Bernshteyn's bridge between the LOCAL model of distributed computing and descriptive combinatorics; the proof that Borel actions of groups of polynomial growth give hyperfinite equivalence relations, through Borel asymptotic dimension (Conley, Jackson, Marks, Seward and Tucker-Drob); Weiss's question whether every Borel action of a countable amenable group is hyperfinite, open; Martin's conjecture on Turing invariant functions, open, with partial results since 2020.
 

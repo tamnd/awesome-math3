@@ -48,7 +48,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Apostolos Giannopoulos** - Volumes: [N46](../volumes/N46-asymptotic-geometric-analysis.md), [G42](../volumes/G42-asymptotic-convex-geometry.md). Cited works: 3.
 
-### Recent research in the plan
+## Recent research in the plan
 
 A central limit theorem for convex sets (Klartag, 2007). Stochastic localization and the reduction of KLS to the thin-shell problem up to polylogarithmic factors (Eldan, 2013), with Lee and Vempala (2017). An almost constant bound in the KLS conjecture (Chen, 2021). Polylogarithmic bounds for slicing and KLS (Klartag and Lehec, 2022) and the bound of order √(log n) (Klartag, 2023). Guan's bound (2024) and the solution of the slicing problem (Klartag and Lehec, 2024). The Gaussian correlation inequality (Royen, 2014). Mahler's conjecture for symmetric bodies in dimension 3 (Iriyeh and Shibata, 2020). Open, at the time of writing: the KLS conjecture with an absolute constant. As of December 2026 no refereed proof is known of Mahler's conjecture in dimension 4 and above; preprints of OpenAI of September 2026 claim it in every dimension.
 

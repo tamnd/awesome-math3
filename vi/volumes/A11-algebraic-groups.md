@@ -52,7 +52,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **Gopal Prasad** - Các tập: [A11](../volumes/A11-algebraic-groups.md), [A21](../volumes/A21-representations-of-p-adic-groups.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The classification of pseudo-reductive groups over imperfect fields (Conrad, Gabber and Prasad, 2010), which completed the structure theory of smooth affine groups; a new approach to Bruhat-Tits theory by Kaletha and Prasad (2023); the essential dimension of algebraic groups, which counts the parameters needed to describe torsors; the representation theory of reductive groups in positive characteristic, where the character formula of simple modules is still open for small primes (see A12 and A26).
 

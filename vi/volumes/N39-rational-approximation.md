@@ -42,7 +42,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Saff and Totik, *Logarithmic Potentials with External Fields* (1997); Trefethen, *Approximation Theory and Approximation Practice* (2nd edition, 2019); Baker and Graves-Morris, *Padé Approximants* (2nd edition, 1996); Petrushev and Popov, *Rational Approximation of Real Functions* (1987).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Stahl (Acta Mathematica, 2003): the sharp asymptotic of best rational approximation of x^α on [0, 1]. Nakatsukasa and Freund (2016): Zolotarev functions for the polar decomposition and the symmetric eigenvalue problem. Nakatsukasa, Sète and Trefethen (2018): the AAA algorithm. Gopal and Trefethen (2019): lightning solvers for Laplace's equation with root-exponential convergence. Nakatsukasa and Trefethen: an algorithm for real and complex minimax rational approximation. Trefethen, Nakatsukasa and Weideman: exponential clustering of poles near singularities in rational approximation and quadrature.
 

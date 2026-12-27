@@ -46,7 +46,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Steve Zelditch** - Volumes: [N48](../volumes/N48-quantum-chaos-scattering-resonances.md), [X14](../volumes/X14-arithmetic-quantum-chaos.md). Cited works: 2.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Arithmetic quantum unique ergodicity for compact arithmetic surfaces (Lindenstrauss, 2006) and no escape of mass on the modular surface (Soundararajan, 2010); quantum unique ergodicity for holomorphic Hecke eigenforms (Holowinsky and Soundararajan, 2010); quantum variance and its link to central values of L-functions; bounds for sup norms of Hecke-Maass forms; quantum unique ergodicity on large regular graphs and for joint quasimodes (Brooks and Lindenstrauss, 2014); the analytic side, entropy bounds and the fractal uncertainty principle, is in N48. Open: quantum unique ergodicity for non-arithmetic surfaces, and effective rates in the arithmetic case.
 

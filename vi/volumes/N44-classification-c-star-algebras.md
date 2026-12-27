@@ -48,7 +48,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **Wilhelm Winter** - Các tập: [N44](../volumes/N44-classification-c-star-algebras.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Winter (Inventiones, 2012): nuclear dimension and Z-stability. Elliott, Gong, Lin and Niu (2015): classification of simple C*-algebras of finite decomposition rank. Tikuisis, White and Winter (Annals of Mathematics, 2017): quasidiagonality of nuclear C*-algebras. Castillejos, Evington, Tikuisis, White and Winter (Inventiones, 2021): nuclear dimension of simple C*-algebras. Carrión, Gabe, Schafhauser, Tikuisis and White (2023): classification of homomorphisms into simple Z-stable C*-algebras, which gives a new proof of the classification theorem. Open: whether every separable nuclear C*-algebra satisfies the UCT.
 

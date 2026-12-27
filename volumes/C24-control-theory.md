@@ -44,7 +44,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Sontag, *Mathematical Control Theory* (2nd edition, 1998); Zhou, Doyle and Glover, *Robust and Optimal Control* (1996); Coron, *Control and Nonlinearity* (2007); Liberzon, *Calculus of Variations and Optimal Control Theory* (2012).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Fazel, Ge, Kakade and Mesbahi (2018) proved that policy gradient converges globally for the linear quadratic regulator. Dean, Mania, Matni, Recht and Tu (2020) gave sample complexity bounds for learning LQR. Control barrier functions give safety guarantees for nonlinear systems, and Koopman operator methods turn nonlinear control into linear algebra. Coron's return method proves controllability for nonlinear PDEs where linearization fails.
 

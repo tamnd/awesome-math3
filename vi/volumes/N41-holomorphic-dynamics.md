@@ -39,7 +39,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Milnor, *Dynamics in One Complex Variable* (3rd edition, 2006); Carleson and Gamelin, *Complex Dynamics* (1993); McMullen, *Complex Dynamics and Renormalization* (1994); Branner and Fagella, *Quasiconformal Surgery in Holomorphic Dynamics* (2014).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Kozlovski, Shen and van Strien (Annals of Mathematics, 2007): density of hyperbolicity for real polynomials. Rottenfusser, Rückert, Rempe and Schleicher (Annals of Mathematics, 2011): dynamic rays of entire functions of bounded type. Buff and Chéritat (Annals of Mathematics, 2012): quadratic Julia sets of positive area. Bishop (Acta Mathematica, 2015): quasiconformal folding and an entire function with a wandering domain in the Eremenko-Lyubich class. Astorg, Buff, Dujardin, Peters and Raissy (Annals of Mathematics, 2016): a polynomial map of ℂ^2 with a wandering Fatou component. Avila and Lyubich (Annals of Mathematics, 2022): Feigenbaum Julia sets of positive area. Open: local connectivity of the Mandelbrot set (MLC).
 

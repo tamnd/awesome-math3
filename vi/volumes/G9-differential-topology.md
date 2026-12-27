@@ -320,7 +320,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [Formalising the h-Principle and Sphere Eversion](https://arxiv.org/abs/2210.07746) - Floris van Doorn, Patrick Massot và cs., 2023, bài báo hội nghị (miễn phí), Proceedings of the 12th ACM SIGPLAN International Conference on Certified Programs and Proofs. [doi](https://doi.org/10.1145/3573105.3575688). Describes a proof in Lean of a local h-principle with parameters for open and ample relations of first order, and of the sphere eversion as its consequence.
 - [Convex integration theory without integration](https://arxiv.org/abs/1909.04908) - Mélanie Theillière, 2022, bài báo (miễn phí), Mathematische Zeitschrift. [doi](https://doi.org/10.1007/s00209-021-02785-9). Replaces the integral of convex integration by an explicit formula, the corrugation process, that adds a small fast term to the map.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The sphere eversion, through Gromov's h-principle, checked in Lean (Massot, Nash and van Doorn). C^1 isometric embeddings of the flat square torus in R^3, built by convex integration and drawn on a computer (Borrelli, Jabrane, Lazarus and Thibert, 2012). The odd dimensions in which the sphere has a unique smooth structure are 1, 3, 5 and 61 (Wang and Xu, 2017). The Kervaire invariant problem, closed in its last dimension, 126, by Lin, Wang and Xu (2024); this fixes the order of many groups of homotopy spheres. As of December 2026 no refereed proof settles the smooth Poincaré conjecture in dimension 4; a preprint of OpenAI of December 2026 claims that it is false (`openai2026k`).
 

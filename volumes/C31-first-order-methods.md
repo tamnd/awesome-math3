@@ -53,7 +53,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [Acceleration Methods](https://doi.org/10.1561/2400000036) - Alexandre d'Aspremont, Damien Scieur and others, 2021, article (free), Foundations and Trends in Optimization. A monograph on acceleration, from Chebyshev methods and Nesterov's method to the optimized gradient method, restarts and proximal variants, with proofs built from performance estimation.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Drori and Teboulle (2014) introduced performance estimation, and Taylor, Hendrickx and Glineur (2017) made it exact. Kim and Fessler (2016) found the optimized gradient method. Altschuler and Parrilo (2023) and Grimmer (2023) proved that long step sizes speed up gradient descent. Carmon, Duchi, Hinder and Sidford (2020) proved lower bounds for finding stationary points. Lee, Simchowitz, Jordan and Recht (2016) proved that gradient descent avoids strict saddles, and Jin, Ge, Netrapalli, Kakade and Jordan (2017) escaped them in polynomial time. Attouch, Bolte and Svaiter (2013) and Bolte, Sabach and Teboulle (2014) proved convergence under the Kurdyka-Łojasiewicz property. Reddi, Kale and Kumar (2018) proved that Adam can fail to converge. Variance reduction (SAG, SVRG, SAGA) and Katyusha (Allen-Zhu 2017) gave optimal finite-sum rates. Bauschke, Bolte and Teboulle (2017) and Lu, Freund and Nesterov (2018) introduced relative smoothness. Su, Boyd and Candès (2016) gave the ODE limit of acceleration.
 

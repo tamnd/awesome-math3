@@ -44,7 +44,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Schneider, Convex Bodies: The Brunn-Minkowski Theory (2014); Ziegler, Lectures on Polytopes (1995); Gruber, Convex and Discrete Geometry (2007); Barvinok, A Course in Convexity (2002).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 A counterexample to the Hirsch conjecture on the diameter of polytopes (Santos, 2012). The g-conjecture for simplicial spheres (Adiprasito, 2018; another proof by Papadakis and Petrotou). The extremal polytopes of the Alexandrov-Fenchel inequality (Shenfeld and van Handel, 2023). The log-Brunn-Minkowski inequality in the plane and its conjecture in higher dimensions (Böröczky, Lutwak, Yang and Zhang, 2012). Mahler's conjecture for symmetric bodies in dimension 3 (Iriyeh and Shibata, 2020). As of December 2026 no refereed proof is known of these two conjectures in every dimension; preprints of OpenAI of September 2026 claim both. G42 continues in high dimension.
 

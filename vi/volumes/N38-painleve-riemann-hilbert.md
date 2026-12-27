@@ -47,7 +47,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **Percy Deift** - Các tập: [N38](../volumes/N38-painleve-riemann-hilbert.md), [D4](../volumes/D4-probabilistic-method.md), [P8](../volumes/P8-high-dimensional-probability.md). Số công trình được trích dẫn: 4.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Deift, Its and Krasovsky (2008): asymptotics of the Airy kernel determinant with the constant term. Deift, Its and Krasovsky (Annals of Mathematics, 2011): the Fisher-Hartwig asymptotics of Toeplitz and Hankel determinants. Gamayun, Iorgov and Lisovyy (2012): the tau function of Painlevé VI as a sum of conformal blocks. Borghese, Jenkins and McLaughlin (2018): soliton resolution for the focusing NLS by the ∂̄ steepest descent method. Its, Lisovyy and Tykhyy: connection formulas for Painlevé tau functions through irregular conformal blocks. Sakai (2001): the classification of discrete Painlevé equations by rational surfaces, the frame for present work on discrete equations.
 

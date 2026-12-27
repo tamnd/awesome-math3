@@ -47,7 +47,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 
 - [Reinforcement Learning: Theory and Algorithms](https://rltheorybook.github.io/) - Alekh Agarwal, Nan Jiang và cs., 2022, bài giảng (miễn phí). Free lecture notes on the theory of reinforcement learning, with sample complexity, exploration, linear MDPs, Bellman rank and policy gradient convergence, close to the research chapters of the volume.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Azar, Munos and Kappen (2013) found the sample complexity with a generative model, and Agarwal, Kakade and Yang (2020) completed it. Jaksch, Ortner and Auer (2010) introduced UCRL2. Jin, Allen-Zhu, Bubeck and Jordan (2018) proved that Q-learning with exploration bonuses is efficient, and Jin, Yang, Wang and Jordan (2020) solved linear MDPs. Agarwal, Kakade, Lee and Mahajan (2021) proved global convergence of policy gradient methods. Fazel, Ge, Kakade and Mesbahi (2018) did the same for LQR. Weisz, Amortila and Szepesvári (2021) and Du, Kakade, Wang and Yang (2020) proved exponential lower bounds when only the optimal value is linear. Jin, Liu and Miryoosefi (2021) introduced Bellman eluder dimension, and Foster, Kakade, Qian and Rakhlin (2021) the decision-estimation coefficient. Bhandari, Russo and Singal (2018) gave finite-time bounds for TD learning.
 

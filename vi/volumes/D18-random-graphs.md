@@ -49,7 +49,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [Non-concentration of the chromatic number of a random graph](https://doi.org/10.1090/jams/957) - Annika Heckel, 2021, bài báo (miễn phí), Journal of the American Mathematical Society. Shows that the chromatic number of G(n, 1/2) is not concentrated on fewer than n^(1/4 - epsilon) consecutive values for infinitely many n, which addresses a long-standing question of Erdős.
 - [A new proof of Friedman's second eigenvalue theorem and its extension to random lifts](https://doi.org/10.24033/asens.2450) - Charles Bordenave, 2020, bài báo (miễn phí), Annales scientifiques de l'École normale supérieure. A new proof of Friedman's theorem that random regular graphs are almost Ramanujan, with an extension to random lifts of graphs.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Frankston, Kahn, Narayanan and Park (2021) proved the fractional expectation threshold conjecture, and Park and Pham (2022) proved the Kahn-Kalai conjecture and Talagrand's selector process conjecture. Ding, Sly and Sun (2015) determined the satisfiability threshold of random k-SAT for large k. Heckel (2021) proved that, for some n, the chromatic number of G(n, 1/2) is not concentrated on fewer than n^(1/4 - epsilon) values, and Heckel and Riordan raised this to n^(1/2 - epsilon). The detection threshold of the stochastic block model was settled between 2014 and 2018 by Mossel, Neeman and Sly and by Massoulié, and the case of more communities led to computational and statistical gaps. Bordenave (2020) gave a new proof of Friedman's theorem that random regular graphs are almost Ramanujan.
 

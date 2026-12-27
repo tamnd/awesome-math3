@@ -42,7 +42,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Chow and Knopf, The Ricci Flow: An Introduction (2004); Morgan and Tian, Ricci Flow and the Poincaré Conjecture (2007); Brendle, Ricci Flow and the Sphere Theorem (2010); Mantegazza, Lecture Notes on Mean Curvature Flow (2011).
 
-### Recent research in the plan
+## Recent research in the plan
 
 The differentiable sphere theorem by Ricci flow (Brendle and Schoen, 2009). The uniqueness of the Bryant soliton among 3-dimensional steady solitons (Brendle, 2013) and the classification of 3-dimensional κ-solutions (Brendle, 2020). Ricci flow with surgery for manifolds with positive isotropic curvature (Brendle, 2019). The uniqueness of Ricci flow through singularities in dimension 3 (Bamler and Kleiner, 2022) and a compactness and partial regularity theory for Ricci flows in all dimensions (Bamler). Generic singularities of mean curvature flow (Colding and Minicozzi, 2012) and the classification of embedded self-shrinkers of genus 0 in R^3 (Brendle, 2016). Mean curvature flow with generic initial data (Chodosh, Choi, Mantoulidis and Schulze) and the multiplicity one conjecture for mean curvature flow of surfaces (Bamler and Kleiner, 2023).
 

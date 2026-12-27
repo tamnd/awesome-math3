@@ -356,7 +356,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Restriction estimates using decoupling theorems and two-ends Furstenberg inequalities](https://arxiv.org/abs/2411.08871) - Hong Wang and Shukun Wu, 2024, preprint (free). Theorem 0.2 proves the bound of the restriction conjecture in three dimensions for exponents above 22/7.
 - [A Kakeya maximal function estimate in four dimensions using planebrushes](https://doi.org/10.4171/RMI/1219) - Nets Hawk Katz and Joshua Zahl, 2021, article, Revista Matemática Iberoamericana. Besicovitch sets in dimension 4 have Hausdorff dimension at least 3.059.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Bourgain and Demeter (Annals of Mathematics, 2015) proved the l^2 decoupling theorem. Hytönen (Annals of Mathematics, 2012) proved the A_2 conjecture on the sharp weighted bound for Calderón-Zygmund operators. Wang and Zahl (2025) proved the Kakeya set conjecture in ℝ^3.
 

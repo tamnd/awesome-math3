@@ -41,7 +41,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Blekherman, Parrilo and Thomas (editors), *Semidefinite Optimization and Convex Algebraic Geometry* (2013); Lasserre, *Moments, Positive Polynomials and Their Applications* (2010); Marshall, *Positive Polynomials and Sums of Squares* (2008); Barak and Steurer, *Proofs, Beliefs, and Algorithms through the Lens of Sum-of-Squares* (lecture notes).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Blekherman (2006) proved that most nonnegative polynomials are not sums of squares. Barak, Hopkins, Kelner, Kothari, Moitra and Potechin (2016) proved sum-of-squares lower bounds for planted clique. Hopkins and Li (2018) and Kothari, Steinhardt and Steurer (2018) used sums of squares to learn mixtures of Gaussians. Raghavendra (2008) proved that, under the unique games conjecture, the basic semidefinite program is optimal for every constraint satisfaction problem. Scheiderer (2018) found convex semialgebraic sets that are not spectrahedral shadows. Nie (2014) proved finite convergence of the Lasserre hierarchy under generic conditions. O'Donnell (2017) showed that sum-of-squares proofs can need large bit complexity, and Raghavendra and Weitz (2017) gave conditions that bound it. Boumal, Voroninski and Bandeira (2016) proved that low-rank Burer-Monteiro methods find global optima, and Waldspurger and Waters (2020) proved that the rank bound is tight. Bachoc and Vallentin (2008) bounded kissing numbers by semidefinite programming. Viazovska (2016) solved sphere packing in dimension 8, and Cohn, Kumar, Miller, Radchenko and Viazovska (2017) in dimension 24, with linear programming bounds.
 

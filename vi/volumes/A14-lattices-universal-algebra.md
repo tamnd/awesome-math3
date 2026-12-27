@@ -43,7 +43,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Davey and Priestley, Introduction to Lattices and Order (2002); Burris and Sankappanavar, A Course in Universal Algebra (1981); Bergman, Universal Algebra: Fundamentals and Selected Topics (2012).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The algebraic approach to constraint satisfaction, in which the polymorphism clone of a structure decides the complexity of its problem, ended in the dichotomy theorem of Bulatov and of Zhuk (2017) (A22); the theory of the shape of congruence lattices by Kearnes and Kiss (2013); Stone and Priestley dualities as a tool for regular languages and for logic in computer science; the formalization of lattice theory in Mathlib, where universal algebra itself has little support.
 

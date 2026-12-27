@@ -47,7 +47,7 @@ Wall, Surgery on Compact Manifolds (1970; second edition 1999); Ranicki, Algebra
 
 - [465 Manifolds](https://sites.math.northwestern.edu/jnf960/classes/mflds/) - Northwestern University, John Francis, Spring 2010, bài giảng (miễn phí). Student notes of the lectures on cobordism, Thom's theorem, handles, the h-cobordism theorem and the exotic spheres of Kervaire and Milnor.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The Farrell-Jones conjecture, and with it the Borel conjecture in dimensions at least 5, for hyperbolic groups and CAT(0) groups (Bartels and Lück, 2012). The groups of homotopy spheres in many dimensions, from the boundaries of highly connected manifolds (Burklund, Hahn and Senger, 2023) and the Kervaire invariant in dimension 126 (Lin, Wang and Xu, 2024). Open: the Novikov conjecture for all groups.
 

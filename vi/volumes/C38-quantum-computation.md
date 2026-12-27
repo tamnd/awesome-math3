@@ -43,7 +43,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 
 - [Quantum Low-Density Parity-Check Codes](https://doi.org/10.1103/PRXQuantum.2.040101) - Nikolas P. Breuckmann và Jens Niklas Eberhardt, 2021, bài báo (miễn phí), PRX Quantum. A survey of quantum LDPC codes, from hypergraph and fiber bundle products to the constructions that led to good codes with constant rate and linear distance.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Panteleev and Kalachev (2022) and Leverrier and Zémor (2022) built good quantum LDPC codes. Anshu, Breuckmann and Nirkhe (2023) proved the NLTS conjecture. Google reported quantum advantage on random circuit sampling (2019) and surface code memory below threshold (2024). Ji, Natarajan, Vidick, Wright and Yuen (2020) proved MIP* = RE, which refutes Connes' embedding conjecture. Regev (2023) gave a factoring circuit with fewer gates than Shor's. Raz and Tal (2019) gave an oracle separation of BQP and PH. Mahadev (2018) gave classical verification of quantum computation. Gilyén, Su, Low and Wiebe (2019) introduced the quantum singular value transform, and Tang (2019) dequantized recommendation systems. Bravyi, Gosset and König (2018) proved an unconditional advantage for shallow circuits. The quantum PCP conjecture is open.
 

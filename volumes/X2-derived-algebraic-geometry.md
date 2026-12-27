@@ -47,7 +47,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Bertrand Toën** - Volumes: [X2](../volumes/X2-derived-algebraic-geometry.md). Cited works: 2.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Shifted symplectic structures (Pantev, Toën, Vaquié and Vezzosi, 2013) and the Darboux theorem for derived schemes with shifted symplectic structure of Brav, Bussi and Joyce (2019); shifted Poisson structures and their quantization (Calaque, Pantev, Toën, Vaquié and Vezzosi, 2017); the two volumes of Gaitsgory and Rozenblyum, A Study in Derived Algebraic Geometry (2017), which set up ind-coherent sheaves for the geometric Langlands program; Lurie's Spectral Algebraic Geometry; virtual classes for Calabi-Yau fourfolds by Oh and Thomas, and the theory of Donaldson-Thomas invariants of Calabi-Yau fourfolds; formal moduli problems and Koszul duality (Lurie; Pridham).
 

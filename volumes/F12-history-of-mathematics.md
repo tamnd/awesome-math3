@@ -44,7 +44,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Katz, A History of Mathematics (2009); Stillwell, Mathematics and Its History (2010); Robson and Stedall (eds.), The Oxford Handbook of the History of Mathematics (2009).
 
-### Recent research in the plan
+## Recent research in the plan
 
 The reading of Plimpton 322 as a table made by scribal methods (Robson, 2001), against the trigonometric reading of Mansfield and Wildberger (2017); the edition of the Archimedes Palimpsest (Netz, Noel, Tchernetska and Wilson, 2011), which showed Archimedes counting infinite sets in the Method; Netz's A New History of Greek Mathematics (2022); the radiocarbon dating of the Bakhshali manuscript announced by the Bodleian Libraries (2017) and the debate over it; the complete edition of Ramanujan's lost notebook by Andrews and Berndt (five parts, 2005 to 2018); the critical edition of the Nine Chapters by Chemla and Guo Shuchun (2004) and later work on the Chinese commentaries.
 

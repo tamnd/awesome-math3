@@ -51,7 +51,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **John Harer** - Volumes: [C30](../volumes/C30-topological-data-analysis.md). Cited works: 2.
 - **Steve Oudot** - Volumes: [C30](../volumes/C30-topological-data-analysis.md). Cited works: 2.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Cohen-Steiner, Edelsbrunner and Harer (2007) proved the stability theorem, and Chazal, Cohen-Steiner, Glisse, Guibas and Oudot (2009) proved it for interleavings. Lesnick (2015) proved the isometry theorem for multiparameter modules, and Bauer and Lesnick (2015) gave a proof by induced matchings. Bauer (2021) built Ripser. Bubenik (2015) gave a vectorization of barcodes for statistics, and Fasy, Lecci, Rinaldo, Wasserman, Balakrishnan and Singh (2014) gave confidence sets. Singh, Mémoli and Carlsson (2007) introduced Mapper. Kahle and others found the homology of random complexes, and Hiraoka, Shirai and Trinh found limit theorems for persistence diagrams. Carlsson, Ishkhanov, de Silva and Zomorodian (2008) found a Klein bottle in natural images, and Gardner et al. (2022) found a torus in grid cell activity. Mischaikow and Nanda (2013) used discrete Morse theory to speed up computation. Signed barcodes are a new invariant for multiparameter persistence.
 

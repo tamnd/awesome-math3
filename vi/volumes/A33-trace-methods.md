@@ -52,7 +52,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 
 - [K-theory and topological cyclic homology of henselian pairs](https://doi.org/10.1090/jams/961) - Dustin Clausen, Akhil Mathew và cs., 2021, bài báo (miễn phí), Journal of the American Mathematical Society. Proves that the fibre of the cyclotomic trace is rigid for henselian pairs, which gives many new computations of algebraic K-theory.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The reformulation of topological cyclic homology by Nikolaus and Scholze (2018); integral p-adic Hodge theory through topological Hochschild homology (Bhatt, Morrow and Scholze, 2019); the rigidity theorem for henselian pairs (Clausen, Mathew and Morrow, 2021); excision and pullback squares for localizing invariants (Land and Tamme, 2019); Weibel's conjecture (Kerz, Strunk and Tamme, 2018); the computation of the K-theory of $\mathbb{Z}/p^n$ by Antieau, Krause and Nikolaus; the counterexamples to the telescope conjecture from algebraic K-theory (Burklund, Hahn, Levy and Schlank, 2023).
 

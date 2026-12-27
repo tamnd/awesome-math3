@@ -42,7 +42,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [Mathematics and the formal turn](https://doi.org/10.1090/bull/1832) - Jeremy Avigad, 2024, bài báo (miễn phí), Bulletin of the American Mathematical Society. A survey of the ways that formal proof, proof assistants and related tools can help mathematicians, from checking proofs to search and the communication of mathematics.
 - [What is the point of computers? A question for pure mathematicians](https://doi.org/10.4171/ICM2022/166) - Kevin Buzzard, 2023, bài báo hội nghị (miễn phí), International Congress of Mathematicians, 2022 July 6-14. An ICM 2022 address that argues computer proof assistants will help prove theorems in pure mathematics and help teach it, with examples from Lean and Mathlib.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The odd order theorem in Coq (Gonthier and others, 2012); the formal proof of the Kepler conjecture (Flyspeck, completed 2014, published 2017); the liquid tensor experiment, which checked a theorem of Clausen and Scholze in Lean (completed 2022); the end of the port of Mathlib to Lean 4 (2023); the proof of the polynomial Freiman-Ruzsa conjecture by Gowers, Green, Manners and Tao (November 2023) and its formalization in Lean in about three weeks; the project led by Kevin Buzzard, begun in 2024, to formalize a proof of Fermat's Last Theorem and reduce it to results known in the 1980s; the equational theories project (2024) that settled all implications between thousands of laws of magmas; the value BB(5) = 47,176,870 with a proof checked in Coq (2024).
 

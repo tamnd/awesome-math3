@@ -53,7 +53,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Geordie Williamson** - Volumes: [A12](../volumes/A12-geometric-representation-theory.md), [X11](../volumes/X11-combinatorial-hodge-theory.md), [X13](../volumes/X13-mathematics-and-machine-learning.md). Cited works: 5.
 - **Ben Elias** - Volumes: [A12](../volumes/A12-geometric-representation-theory.md), [X11](../volumes/X11-combinatorial-hodge-theory.md). Cited works: 2.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The algebraic proof of Kazhdan-Lusztig positivity through the Hodge theory of Soergel bimodules (Elias and Williamson, 2014); Williamson's torsion explosion (2017), which showed that Lusztig's character formula fails for many primes far beyond the Coxeter number; tilting characters and the p-canonical basis (Riche and Williamson); Koszul duality for Kac-Moody groups (Achar, Makisumi, Riche and Williamson, 2019); the localization theorems in positive characteristic of Bezrukavnikov, Mirković and Rumynin; Coulomb branches of three-dimensional gauge theories (Braverman, Finkelberg and Nakajima); the proof of the geometric Langlands conjecture by Gaitsgory, Raskin and others (2024), treated on X4; relative Langlands duality (Ben-Zvi, Sakellaridis and Venkatesh).
 

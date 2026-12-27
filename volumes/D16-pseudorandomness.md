@@ -41,7 +41,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [Locally testable codes with constant rate, distance, and locality](https://doi.org/10.1145/3519935.3520024) - Irit Dinur, Shai Evra and others, 2022, paper (free), Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing (STOC 2022). Builds the first locally testable codes with constant rate, distance and locality, from a two-dimensional left-right Cayley complex.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Chattopadhyay and Zuckerman (2016) built explicit two-source extractors for polylogarithmic min-entropy and, from them, explicit Ramsey graphs far better than earlier ones; later work brought the entropy close to optimal. Ta-Shma (2017) built explicit small-bias codes of near-optimal rate. Locally testable codes with constant rate, distance and locality (2022) came from high-dimensional expanders and square Cayley complexes. Whether BPP = P without hardness assumptions is open. As of December 2026 no refereed proof is known of BPL = L; a preprint of OpenAI of September 2026 claims one.
 

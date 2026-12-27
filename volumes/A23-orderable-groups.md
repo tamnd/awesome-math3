@@ -46,7 +46,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Dale Rolfsen** - Volumes: [A23](../volumes/A23-orderable-groups.md), [G18](../volumes/G18-low-dimensional-topology.md). Cited works: 3.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Linnell's theorem on the space of orders (2011); the L-space conjecture of Boyer, Gordon and Watson (2013), which ties left-orderability, taut foliations and Heegaard Floer homology, and its proof for graph manifolds by Hanselman, Rasmussen, Rasmussen and Watson; Gardam's counterexample to the unit conjecture (2021) in a torsion-free group that is not left-orderable; the proof by Deroin and Hurtado that lattices in higher-rank simple Lie groups are not left-orderable; the dynamical approach to orders of Navas and Rivas.
 

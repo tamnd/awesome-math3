@@ -57,7 +57,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [On the Brumer-Stark conjecture](https://doi.org/10.4007/annals.2023.197.1.5) - Samit Dasgupta and Mahesh Kakde, 2023, article, Annals of Mathematics. The proof of the Brumer-Stark conjecture away from 2, the base of the explicit class field theory for totally real fields in the research chapter.
 - [Class Field Theory](https://www.jmilne.org/math/CourseNotes/cft.html) - James S. Milne, 2020, lecture notes (free), Course notes, version 4.03. Free notes that prove local and global class field theory with group cohomology, from Lubin-Tate theory to the reciprocity law and the Chebotarev density theorem.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The Brumer-Stark conjecture (Dasgupta and Kakde, 2023) and their explicit class field theory for totally real fields, a form of Hilbert's twelfth problem; the Gross-Stark conjecture (Dasgupta, Kakde and Ventullo, 2018); rigid meromorphic cocycles of Darmon and Vonk, a conjectural explicit class field theory for real quadratic fields; the Fargues-Scholze geometrization (2021), in which local class field theory is the case of tori.
 

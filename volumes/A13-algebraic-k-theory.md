@@ -42,7 +42,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Weibel, The K-book (2013); Rosenberg, Algebraic K-Theory and Its Applications (1994); Milnor, Introduction to Algebraic K-Theory (1971).
 
-### Recent research in the plan
+## Recent research in the plan
 
 The norm residue theorem of Rost and Voevodsky, completed around 2011, which settles the Bloch-Kato and Quillen-Lichtenbaum conjectures (proof on X9); the universal characterization of K-theory among localizing invariants by Blumberg, Gepner and Tabuada (2013); the vanishing of negative K-theory below minus the dimension, Weibel's conjecture (Kerz, Strunk and Tamme, 2018); the comparison of K-theory with topological cyclic homology (A33); the open question of $K_{4n}(\mathbb{Z})$ for large $n$, tied to the Vandiver conjecture.
 

@@ -44,7 +44,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Engelking, Theory of Dimensions, Finite and Infinite (1995); Hurewicz and Wallman, Dimension Theory (1941); Nadler, Continuum Theory (1992); van Mill, The Infinite-Dimensional Topology of Function Spaces (2001).
 
-### Recent research in the plan
+## Recent research in the plan
 
 The classification of homogeneous plane continua: the point, the circle, the pseudo-arc and the circle of pseudo-arcs (Hoehn and Oversteegen, 2016). The Hilbert-Smith conjecture for 3-manifolds (Pardon, 2013). As of December 2026 no refereed proof is known of the Hilbert-Smith conjecture in dimension 4 and above; a preprint of OpenAI of September 2026 claims one (`openai2026ab`). A compact space whose cohomological dimension differs from its covering dimension (Dranishnikov, 1988) and the later theory of extension dimension.
 

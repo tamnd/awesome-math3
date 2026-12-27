@@ -53,7 +53,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [An introduction to II_1 factors](https://www.math.ucla.edu/~popa/Books/IIun2026.pdf) - Claire Anantharaman and Sorin Popa, 2026, lecture notes (free). A book draft on II_1 factors, from von Neumann algebras and group measure space factors to amenability, property (T), Cartan subalgebras and the deformation and rigidity method.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Ozawa and Popa (Annals of Mathematics, 2010): strong solidity of free group factors. Ioana (Journal of the AMS, 2011): W*-superrigidity for Bernoulli actions of property (T) groups. Ioana, Popa and Vaes (Annals of Mathematics, 2013): W*-superrigid groups. Popa and Vaes (Acta Mathematica, 2014): unique Cartan decomposition for II_1 factors from actions of free groups. Ji, Natarajan, Vidick, Wright and Yuen (2020): MIP* = RE, which refutes the Connes embedding conjecture. Chifan, Ioana, Osin and Sun: property (T) groups whose group factors remember them. As of December 2026 no refereed proof settles whether L(F_2) and L(F_3) are isomorphic; a preprint of OpenAI of September 2026 claims that they are.
 

@@ -40,7 +40,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Simpson, Subsystems of Second Order Arithmetic (2009); Hirschfeldt, Slicing the Truth (2014); Dzhafarov and Mummert, Reverse Mathematics: Problems, Reductions, and Proofs (2022).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Liu's theorem (2012); Chong, Slaman and Yang's proof that stable Ramsey's theorem for pairs does not imply Ramsey's theorem for pairs over $\mathrm{RCA}_0$ (2014), and the separation of the two over ω-models (Monin and Patey); the conservation results for Ramsey's theorem for pairs of Patey and Yokoyama (2018); Weihrauch complexity as the finer measure of the strength of theorems (survey of Brattka, Gherardi and Pauly, 2021); the higher-order reverse mathematics of Normann and Sanders, which finds that the uncountability of the reals is hard to prove in higher-order systems; Dzhafarov and Mummert's book (2022), which unifies the reductions; the exact first-order strength of Ramsey's theorem for pairs, open.
 

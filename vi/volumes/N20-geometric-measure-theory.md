@@ -382,7 +382,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [Furstenberg sets estimate in the plane](https://arxiv.org/abs/2308.08819) - Kevin Ren và Hong Wang, 2023, bản thảo (miễn phí). A preprint, version 3 of January 19, 2025. The sharp bound for all Furstenberg sets in the plane.
 - [The singular structure and regularity of stationary varifolds](https://doi.org/10.4171/jems/987) - Aaron Naber và Daniele Valtorta, 2020, bài báo, Journal of the European Mathematical Society. Shows that the strata of the singular set of an integral varifold with bounded mean curvature are rectifiable, and that the singular set of a minimizing hypersurface in dimension n has finite measure of dimension n - 8. Zbl 1460.35143.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 De Lellis and Spadaro (2014 to 2016) gave a new proof of Almgren's regularity theorem for area-minimizing currents. Naber and Valtorta (Annals of Mathematics, 2017) proved that singular sets of harmonic maps are rectifiable. De Philippis and Rindler (Annals of Mathematics, 2016) described the singular parts of measures that satisfy a linear PDE constraint.
 

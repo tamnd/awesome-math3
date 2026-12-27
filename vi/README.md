@@ -103,7 +103,7 @@ Mỗi lộ trình là danh sách các tập mà một người đọc cần cho 
 
 ### Sau đại học (F)
 
-- [F8 Lý thuyết mô hình](volumes/F8-model-theory.md) - Sau đại học, đang viết; cần F2, F3, A5. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/f8/). 3 tài liệu.
+- [F8 Lý thuyết mô hình](volumes/F8-model-theory.md) - Sau đại học, đang viết; cần F2, F3, A5. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/f8/). 3 tài liệu, 1 khóa học.
 - [F9 Phương pháp forcing](volumes/F9-forcing.md) - Sau đại học, đã phát hành; cần F2, G1. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/f9/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing-vi.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing-vi.epub). 114 tài liệu, 3 khóa học.
 - [F10 Topos Theory](volumes/F10-topos-theory.md) - Sau đại học, đã lên kế hoạch; cần F2, F6. 4 tài liệu.
 - [F11 Homotopy Type Theory](volumes/F11-homotopy-type-theory.md) - Sau đại học, đã lên kế hoạch; cần F7, G5. 5 tài liệu.

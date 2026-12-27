@@ -45,7 +45,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **D. Osin** - Các tập: [A25](../volumes/A25-hyperbolic-cubulated-groups.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Agol's virtual Haken theorem (2013) with Groves and Manning; the surface subgroup theorem (Kahn and Markovic, 2012); Wise's structure theory of groups with a quasiconvex hierarchy (2021); acylindrically hyperbolic groups (Osin, 2016) and hyperbolically embedded subgroups (Dahmani, Guirardel and Osin, 2017); hierarchically hyperbolic spaces (Behrstock, Hagen and Sisto, 2017). As of December 2026 no refereed answer is known to the question of whether every hyperbolic group is residually finite; a preprint of OpenAI of September 2026 claims a counterexample.
 

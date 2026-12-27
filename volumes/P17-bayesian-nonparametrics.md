@@ -47,7 +47,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Richard Nickl** - Volumes: [P17](../volumes/P17-bayesian-nonparametrics.md). Cited works: 2.
 
-### Recent research in the plan
+## Recent research in the plan
 
 van der Vaart and van Zanten (2008) found contraction rates of Gaussian process priors through their reproducing kernel Hilbert spaces. Castillo and Nickl (2013, 2014) proved nonparametric Bernstein-von Mises theorems in weak topologies. Szabó, van der Vaart and van Zanten (2015) proved coverage of adaptive credible sets under self-similarity. Stuart (2010) set Bayesian inverse problems on function space, and Nickl (2023) proved frequentist guarantees for nonlinear inverse problems with PDE constraints. Guarantees for variational approximations of the posterior are an active field.
 

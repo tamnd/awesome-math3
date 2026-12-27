@@ -41,7 +41,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Huybrechts, Fourier-Mukai Transforms in Algebraic Geometry (2006); Bartocci, Bruzzo and Hernández Ruipérez, Fourier-Mukai and Nahm Transforms in Geometry and Mathematical Physics (2009); Macrì and Schmidt, Lectures on Bridgeland stability (2017).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Bridgeland's space of stability conditions (2007) and its study on surfaces; the uniqueness of dg enhancements (Lunts and Orlov, 2010); stability conditions on the quintic threefold (Chunyi Li, 2019); stability conditions in families (Bayer, Lahoz, Macrì, Nuer, Perry and Stellari, 2021) and the hyper-Kähler moduli spaces of Kuznetsov components; the Kuznetsov component and rationality of cubic fourfolds (Addington and Thomas, 2014); bounded t-structures and negative K-theory (Antieau, Gepner and Heller, 2019).
 

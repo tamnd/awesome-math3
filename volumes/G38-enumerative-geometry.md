@@ -48,7 +48,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Rahul Pandharipande** - Volumes: [G38](../volumes/G38-enumerative-geometry.md), [X5](../volumes/X5-mirror-symmetry.md). Cited works: 2.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Pixton's relations hold in the Chow ring of the moduli of curves (Pandharipande, Pixton and Zvonkine, 2015). Pixton's formula for the double ramification cycle (Janda, Pandharipande, Pixton and Zvonkine, 2017). The Gromov-Witten/pairs correspondence for the quintic threefold (Pandharipande and Pixton, 2017). The Katz-Klemm-Vafa conjecture for K3 surfaces (Pandharipande and Thomas, 2016). The integrality of Gopakumar-Vafa invariants (Ionel and Parker, 2018). The Gromov-Witten/Donaldson-Thomas correspondence for toric threefolds (Maulik, Oblomkov, Okounkov and Pandharipande, 2011).
 

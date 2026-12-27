@@ -47,7 +47,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **Laure Saint-Raymond** - Các tập: [N31](../volumes/N31-kinetic-theory.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Villani (2009): hypocoercivity. Mouhot and Villani (Acta Mathematica, 2011): nonlinear Landau damping. Gallagher, Saint-Raymond and Texier (2013): Lanford's theorem with full proofs. Dolbeault, Mouhot and Schmeiser (2015): hypocoercivity for linear kinetic equations with conservation laws. Imbert and Silvestre: conditional regularity for the non-cutoff Boltzmann equation. Deng and Hani (Inventiones, 2023): rigorous derivation of the wave kinetic equation. Guillen and Silvestre (2023): the Landau equation with Coulomb potential does not blow up. Deng, Hani and Ma (preprints, 2024 and 2025): long-time derivation of the Boltzmann equation and of the fluid equations from particles, towards Hilbert's sixth problem.
 

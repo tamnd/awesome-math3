@@ -42,7 +42,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 McConnell and Robson, Noncommutative Noetherian Rings (2001); Goodearl and Warfield, An Introduction to Noncommutative Noetherian Rings (2004); Lam, A First Course in Noncommutative Rings (2001).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Gardam's counterexample to Kaplansky's unit conjecture for group rings of torsion-free groups (2021), found with a computer search; the stable equivalence of the Dixmier conjecture on the Weyl algebra and the Jacobian conjecture (Belov-Kanel and Kontsevich; Tsuchimoto); the classification of algebras of small Gelfand-Kirillov dimension. As of December 2026 no refereed answer is known to the zero divisor conjecture for torsion-free groups; a preprint of OpenAI of September 2026 claims a counterexample over the field with two elements.
 

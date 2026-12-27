@@ -332,7 +332,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [Liquid tensor experiment](https://doi.org/10.1080/10586458.2021.1926016) - Peter Scholze, 2022, bài báo, Experimental Mathematics. The challenge to formalize the main theorem on liquid real vector spaces of Clausen and Scholze, first posted on the Xena blog on 5 December 2020, in a slightly edited form.
 - [Half a year of the Liquid Tensor Experiment: amazing developments](https://xenaproject.wordpress.com/2021/06/05/half-a-year-of-the-liquid-tensor-experiment-amazing-developments/) - Peter Scholze, 2021, trang web (miễn phí), Xena Project blog. A guest post of 5 June 2021. Scholze reports that the formalization has checked the hardest part of the proof, and says what he learned from it, among others a more explicit argument that replaces the Breen-Deligne resolution.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Derived categories now rest on dg and infinity-categorical enhancements; Lunts and Orlov proved the uniqueness of the enhancement for the derived category of a projective variety (2010). Condensed mathematics (Clausen and Scholze) gives an abelian category in which topological groups and rings have a homological algebra; its first test, the Liquid Tensor Experiment, was formalized in Lean in 2022. Derived categories, spectral sequences and group cohomology are being built in Mathlib, so the main theorems of this volume can be checked.
 

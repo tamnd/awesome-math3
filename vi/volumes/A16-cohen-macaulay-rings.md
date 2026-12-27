@@ -42,7 +42,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Bruns and Herzog, Cohen-Macaulay Rings (1998); Matsumura, Commutative Ring Theory (1986); Iyengar and others, Twenty-Four Hours of Local Cohomology (2007).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The direct summand theorem (André, 2018) and the Cohen-Macaulay property of the absolute integral closure in mixed characteristic (Bhatt, 2020), both by perfectoid methods (A27); the total rank conjecture on Betti numbers, proved outside characteristic 2 by Walker (2017); Stillman's conjecture on the projective dimension of ideals with a given number and degree of generators (Ananyan and Hochster, 2020); the Boij-Söderberg theory of Betti tables (Eisenbud and Schreyer, 2009); the g-conjecture for simplicial spheres by Adiprasito, and by Papadakis and Petrotou, through Lefschetz properties of face rings.
 

@@ -44,7 +44,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Donaldson and Kronheimer, The Geometry of Four-Manifolds (1990); Freed and Uhlenbeck, Instantons and Four-Manifolds (1984); Morgan, The Seiberg-Witten Equations and Applications to the Topology of Smooth Four-Manifolds (1996); Kronheimer and Mrowka, Monopoles and Three-Manifolds (2007).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Manifolds of every dimension at least 5 that admit no triangulation, by Pin(2)-equivariant Seiberg-Witten Floer homology (Manolescu, 2016). The equivalence of Heegaard Floer homology, monopole Floer homology and embedded contact homology (Kutluhan, Lee and Taubes; Colin, Ghiggini and Honda; Taubes). The Dehn twist on K3#K3 is not smoothly isotopic to the identity (Kronheimer and Mrowka, 2020), and it stays so after one stabilization (J. Lin, 2023). An improvement of the 10/8 inequality (Hopkins, Lin, Shi and Xu). Open: the 11/8 conjecture. As of December 2026 no refereed proof settles whether S^4 has an exotic smooth structure; a preprint of OpenAI of December 2026 claims that it has infinitely many (`openai2026k`).
 

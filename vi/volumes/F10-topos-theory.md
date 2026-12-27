@@ -43,7 +43,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Mac Lane and Moerdijk, Sheaves in Geometry and Logic (1992); Johnstone, Sketches of an Elephant (2002); Caramello, Theories, Sites, Toposes (2017).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Lurie's higher topos theory (2009) and its use across algebraic geometry and topology; Shulman's theorem that every (∞,1)-topos models homotopy type theory with univalent universes (2019); condensed sets (Clausen and Scholze, 2019) and pyknotic sets (Barwick and Haine, 2019), which use sheaves on a site of profinite sets in place of topological spaces; Caramello's program of toposes as bridges between theories (2017); the definition of the subobject classifier of a category of sheaves in Mathlib (2026).
 

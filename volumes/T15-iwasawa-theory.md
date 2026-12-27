@@ -41,7 +41,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Washington, Introduction to Cyclotomic Fields (1997); Coates and Sujatha, Cyclotomic Fields and Zeta Values (2006); Rubin, Euler Systems (2000).
 
-### Recent research in the plan
+## Recent research in the plan
 
 The Iwasawa main conjecture for $\mathrm{GL}_2$ (Skinner and Urban, 2014); Euler systems for Rankin-Selberg convolutions (Kings, Loeffler and Zerbes, 2017) and for $\mathrm{GSp}_4$ (Loeffler and Zerbes), with new cases of the Birch and Swinnerton-Dyer conjecture for abelian surfaces; the Gross-Stark conjecture (Dasgupta, Kakde and Ventullo, 2018); Bhargava, Skinner and Zhang's use of the main conjecture to prove BSD for a positive proportion of curves (2014); the vanishing of the $\mu$-invariant for elliptic curves, open.
 

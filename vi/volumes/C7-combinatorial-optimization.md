@@ -126,7 +126,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, phần mềm (miễn phí). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 - [Strongly polynomial linear programming](https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf) - OpenAI, 2026, báo cáo (miễn phí), OpenAI. Claims a deterministic strongly polynomial algorithm for linear programming. Not refereed.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Karlin, Klein and Oveis Gharan (2021) gave the first algorithm for metric TSP with a ratio below 3/2. Fiorini, Massar, Pokutta, Tiwary and de Wolf (2012) proved that the TSP polytope has no small extended formulation, and Rothvoss (2014) proved the same for the matching polytope. Chen, Kyng, Liu, Peng, Probst Gutenberg and Sachdeva (2022) computed maximum flows in almost linear time. Svensson, Tarnawski and Végh (2018) gave the first constant-factor algorithm for asymmetric TSP. Fenner, Gurjar and Thierauf (2016) put bipartite perfect matching in quasi-NC. The 4/3 conjecture for the subtour relaxation is open.
 

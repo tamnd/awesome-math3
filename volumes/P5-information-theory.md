@@ -220,7 +220,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [On a conjecture of Marton](https://arxiv.org/abs/2311.05762) - W. T. Gowers, Ben Green and others, 2025, article (free), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2025.201.2.5). Proves the polynomial Freiman-Ruzsa conjecture in characteristic 2. The preprint appeared on 9 November 2023, and its second version thanks the Lean project that checked the proof in three weeks.
 - [A constant lower bound for the union-closed sets conjecture](https://arxiv.org/abs/2211.09055) - Justin Gilmer, 2022, preprint (free). Preprint of 16 November 2022. The first constant lower bound, 0.01, by entropy.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Arıkan (2009) built polar codes, the first explicit codes with efficient decoding proved to reach capacity on binary symmetric memoryless channels, and they were chosen for 5G control channels in 2016. Polyanskiy, Poor and Verdú (2010) found the exact second-order rate at finite blocklength. Reed-Muller codes were shown to reach capacity on the erasure channel (Kudekar and others, 2017) and on all binary symmetric memoryless channels (Abbe and Sandon, 2023). Entropy gave short proofs in combinatorics: Gilmer's union-closed bound (2022) and the polynomial Freiman-Ruzsa theorem (2023, D8). As of December 2026 no refereed proof is known of the Courtade-Kumar conjecture on the most informative Boolean function; a preprint of OpenAI of September 2026 claims one.
 

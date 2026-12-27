@@ -45,7 +45,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Vladimir Voevodsky** - Volumes: [X9](../volumes/X9-motives.md). Cited works: 2.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Voevodsky's proof of the Bloch-Kato conjecture (2011); Brown's theorem that the motivic multiple zeta values span the periods of mixed Tate motives over $\mathbb{Z}$ (2012); the book of Cisinski and Déglise on triangulated categories of mixed motives (2019); the computation of stable homotopy groups of spheres through motivic homotopy theory (Isaksen, Wang and Xu); norms in motivic homotopy theory (Bachmann and Hoyois, 2021); motivic infinite loop spaces (Elmanto, Hoyois, Khan, Sosnilo and Yakerson, 2021); the standard conjectures, open.
 

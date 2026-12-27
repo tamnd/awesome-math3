@@ -56,7 +56,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [Pointwise ergodic theorems for non-conventional bilinear polynomial averages](https://arxiv.org/abs/2008.00857) - Ben Krause, Mariusz Mirek và cs., 2022, bài báo (miễn phí), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2022.195.3.4). Proves pointwise convergence of the bilinear averages along x and a polynomial of degree at least 2, with time-frequency methods and inverse theorems.
 - [The Polynomial Carleson operator](https://arxiv.org/abs/1105.4504) - Victor Lie, 2020, bài báo (miễn phí), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2020.192.1.2). Proves that the Carleson operator with polynomial phases of any degree is bounded on L^p for 1 < p < infinity, which answers a question of Stein.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Lie (2009 for the quadratic case, 2020 in general): the polynomial Carleson operator is bounded. Hytönen (Annals of Mathematics, 2012): the A_2 theorem. Lerner (2013): a short proof of the A_2 theorem by sparse domination. Oberlin, Seeger, Tao, Thiele and Wright: variation-norm Carleson theorems. Krause, Mirek and Tao (Annals of Mathematics, 2022): pointwise ergodic theorems for non-conventional bilinear polynomial averages. A Lean project led by Floris van Doorn completed a formal proof of Carleson's theorem in 2025. Kosz, Mirek, Peluse, Wan and Wright (preprint, 2024): pointwise convergence of multilinear polynomial ergodic averages for polynomials of distinct degrees. Open: the same for general polynomials. As of December 2026 no refereed proof is known of a bound for the triangular Hilbert transform; a preprint of OpenAI of September 2026 claims one from L^3 × L^3 to L^(3/2).
 

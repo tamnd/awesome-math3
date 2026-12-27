@@ -49,7 +49,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Uniformity in Mordell-Lang for curves](https://doi.org/10.4007/annals.2021.194.1.4) - Vesselin Dimitrov, Ziyang Gao and others, 2021, article, Annals of Mathematics. Bounds the number of rational points of a curve of genus at least 2 by a constant that depends on the genus and the Mordell-Weil rank.
 - [Diophantine problems and p-adic period mappings](https://doi.org/10.1007/s00222-020-00966-7) - Brian Lawrence and Akshay Venkatesh, 2020, article, Inventiones Mathematicae. A second proof of the Mordell conjecture through the variation of p-adic Galois representations in families.
 
-### Recent research in the plan
+## Recent research in the plan
 
 A new proof of Mordell's conjecture by p-adic period maps (Lawrence and Venkatesh, 2020); quadratic Chabauty and the rational points of the cursed curve $X_s(13)$ (Balakrishnan, Dogra, Müller, Tuitman and Vonk, 2019); uniform bounds on the number of rational points (Dimitrov, Gao and Habegger, 2021; Kühne, 2021) (T21); the insufficiency of the Brauer-Manin obstruction for étale covers (Poonen, 2010); the fibration method for rational points (Harpaz and Wittenberg, 2016); Smith's proof of Goldfeld's conjecture for the congruent number family.
 

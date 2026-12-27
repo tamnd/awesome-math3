@@ -53,7 +53,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [Prisms and prismatic cohomology](https://doi.org/10.4007/annals.2022.196.3.5) - Bhargav Bhatt and Peter Scholze, 2022, article, Annals of Mathematics. Defines prisms and prismatic cohomology, a p-adic cohomology that specializes to the crystalline, de Rham and étale theories.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Perfectoid spaces (Scholze, 2012); the Fargues-Fontaine curve (2018); integral p-adic Hodge theory (Bhatt, Morrow and Scholze, 2018 and 2019); prisms and prismatic cohomology (Bhatt and Scholze, 2022) and the prismatization of Drinfeld and of Bhatt and Lurie; the geometrization of the local Langlands correspondence (Fargues and Scholze, 2021); the p-adic Langlands correspondence for $\mathrm{GL}_2(\mathbb{Q}_p)$ (Colmez, 2010) and the categorical form of Emerton, Gee and Hellmann.
 

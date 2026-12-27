@@ -49,7 +49,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **James S. Milne** - Các tập: [F14](../volumes/F14-monoidal-categories.md), [G19](../volumes/G19-etale-cohomology.md), [T6](../volumes/T6-class-field-theory.md), [T10](../volumes/T10-abelian-varieties.md). Số công trình được trích dẫn: 5.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The pro-étale site (Bhatt and Scholze, 2015). Diamonds and the étale cohomology of perfectoid spaces (Scholze). The geometrization of the local Langlands correspondence (Fargues and Scholze, 2021). Étale sites, the pro-étale site and l-adic cohomology in Mathlib.
 

@@ -52,7 +52,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [A sharp square function estimate for the cone in R^3](https://arxiv.org/abs/1909.10693) - Larry Guth, Hong Wang and others, 2020, article (free), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2020.192.2.6). Proves the sharp square function estimate for the cone in three dimensions and gets from it the local smoothing conjecture for the wave equation in 2+1 dimensions.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Dvir (2009): the Kakeya conjecture over finite fields. Guth and Katz (Annals of Mathematics, 2015): the Erdős distinct distances problem in the plane. Bourgain and Demeter (2015): l^2 decoupling. Bourgain, Demeter and Guth (2016): Vinogradov's mean value theorem. Guth (2016, 2018): restriction estimates by polynomial partitioning. Du and Zhang (Annals of Mathematics, 2019): sharp L^2 estimates for the Schrödinger maximal function. Guth, Wang and Zhang (Annals of Mathematics, 2020): the sharp local smoothing conjecture in 2+1 dimensions. Guth, Iosevich, Ou and Wang (2020): Falconer's problem in the plane. Ren and Wang (2023): the Furstenberg set conjecture in the plane. Wang and Zahl (2025): the Kakeya set conjecture in ℝ^3. As of December 2026 no refereed proof is known of the restriction and Bochner-Riesz conjectures in dimensions 3 and higher, or of the Kakeya set conjecture in dimensions 4 and higher. A preprint of OpenAI, dated October 25, 2026, claims proofs from local smoothing for the wave equation (`openai2026aj`). For restriction it leaves out the end line. It is not refereed, and no plan here uses it.
 

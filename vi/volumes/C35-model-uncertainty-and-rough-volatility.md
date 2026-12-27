@@ -46,7 +46,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **Peter K. Friz** - Các tập: [P11](../volumes/P11-stochastic-pde.md), [C35](../volumes/C35-model-uncertainty-and-rough-volatility.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Gatheral, Jaisson and Rosenbaum (2018) proposed rough volatility. El Euch and Rosenbaum (2019) found the characteristic function of the rough Heston model. Bayer, Friz and Gatheral (2016) priced options under rough volatility. Beiglböck, Henry-Labordère and Penkner (2013) proved the martingale transport duality, and Beiglböck and Juillet (2016) found the left-curtain coupling. Dolinsky and Soner (2014) proved the duality in continuous time. Bouchard and Nutz (2015) proved the fundamental theorem under model uncertainty, and Burzoni, Frittelli, Hou, Maggis and Obłój extended it pathwise. Buehler, Gonon, Teichmann and Wood (2019) introduced deep hedging. Whether volatility is rough is still debated in the statistical literature.
 

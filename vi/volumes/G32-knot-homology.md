@@ -47,7 +47,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 
 - [The Conway knot is not slice](https://arxiv.org/abs/1808.02923) - Lisa Piccirillo, 2020, bài báo (miễn phí), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2020.191.2.5). Builds a knot with the same knot trace as the Conway knot and uses the Rasmussen invariant of that knot to prove that the Conway knot is not slice, which is chapter 10.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Khovanov homology detects the unknot (Kronheimer and Mrowka, 2011) and the trefoils (Baldwin and Sivek, 2022). A combinatorial description of knot Floer homology (Manolescu, Ozsváth and Sarkar, 2009), and knot Floer homology detects fibred knots (Ni, 2007). A Khovanov stable homotopy type (Lipshitz and Sarkar, 2014). The Conway knot is not slice (Piccirillo, 2020). Skein lasagna modules (Morrison, Walker and Wedrich, 2022) and their use to detect an exotic pair of 4-manifolds (Ren and Willis, 2024). Open: does the Jones polynomial detect the unknot, and is every slice knot ribbon?
 

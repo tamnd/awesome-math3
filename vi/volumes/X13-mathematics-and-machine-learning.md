@@ -57,7 +57,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [Is deep learning a useful tool for the pure mathematician?](https://arxiv.org/abs/2304.12602) - Geordie Williamson, 2024, bài báo (miễn phí), Bulletin of the American Mathematical Society. [doi](https://doi.org/10.1090/bull/1829). A pure mathematician's account of neural networks and of the knot and Kazhdan-Lusztig experiments he took part in, with their limits, for chapters 1 and 2.
 - [Advancing mathematics by guiding human intuition with AI](https://doi.org/10.1038/s41586-021-04086-x) - Alex Davies, Petar Veličković và cs., 2021, bài báo (miễn phí), Nature. The paper in which learned models led to a new relation between knot invariants and to a conjecture on Kazhdan-Lusztig polynomials, with the method of attribution that guided the mathematicians, for chapter 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The use of learned models to find conjectures in knot theory and representation theory (Davies and others, Nature, 2021); counterexamples to conjectures in graph theory by reinforcement learning (Wagner, 2021); matrix multiplication schemes found by AlphaTensor (Fawzi and others, 2022); larger cap sets found by FunSearch (Romera-Paredes and others, Nature, 2023); AlphaGeometry (Trinh and others, Nature, 2024); AlphaProof's formal solutions to four of the six problems of the 2024 International Mathematical Olympiad, a silver-medal score; natural-language solutions to five of the six problems of the 2025 Olympiad by systems from Google DeepMind and OpenAI; AlphaEvolve's scheme for $4 \times 4$ complex matrices with 48 multiplications (2025); the LeanDojo toolkit and the benchmarks miniF2F and PutnamBench.
 

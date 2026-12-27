@@ -46,7 +46,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 
 - [The Subspace Flatness Conjecture and Faster Integer Programming](https://doi.org/10.1109/focs57990.2023.00060) - Victor Reis và Thomas Rothvoss, 2023, bài báo hội nghị (miễn phí), 2023 IEEE 64th Annual Symposium on Foundations of Computer Science (FOCS). Proves the subspace flatness conjecture up to a constant in the exponent, by the reverse Minkowski theorem, and gives the (log n)^{O(n)} algorithm for integer programming named in the milestone.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Reis and Rothvoss (2023) proved the subspace flatness conjecture and the (log n)^{O(n)} algorithm. Eisenbrand and Weismantel (2018) used the Steinitz lemma to give pseudo-polynomial algorithms and proximity bounds. Fiorini, Massar, Pokutta, Tiwary and de Wolf (2012) and Rothvoss (2014) proved lower bounds on extended formulations. Hemmecke, Onn and Romanchuk (2013) gave a cubic algorithm for n-fold programs, and later work made it near-linear. Artmann, Weismantel and Zenklusen (2017) solved bimodular integer programs in strongly polynomial time. Whether Δ-modular programs are polynomial for every fixed Δ is open.
 

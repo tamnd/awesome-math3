@@ -58,7 +58,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 
 - [Reflection positivity and invertible topological phases](https://arxiv.org/abs/1604.06527) - Daniel S. Freed và Michael J. Hopkins, 2021, bài báo (miễn phí), Geometry & Topology. [doi](https://doi.org/10.2140/gt.2021.25.1165). Gives a formula for the group of symmetry protected topological phases in terms of Thom's bordism spectra, by reflection positivity and stable homotopy theory, with computations for fermionic systems.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Lurie's outline of the proof of the cobordism hypothesis (2009) and the later proofs in progress, including the geometric cobordism hypothesis of Grady and Pavlov (preprint); dualizable tensor categories (Douglas, Schommer-Pries and Snyder, 2020); the classification of reflection positive invertible field theories and its use for topological phases of matter (Freed and Hopkins, 2021); factorization algebras in quantum field theory (Costello and Gwilliam, two volumes, 2017 and 2021); the factorization homology of Ayala and Francis; fusion 2-categories and the classification of topological orders in dimension 3+1 (Douglas and Reutter; Johnson-Freyd).
 

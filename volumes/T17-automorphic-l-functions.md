@@ -49,7 +49,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [Symmetric power functoriality for holomorphic modular forms](https://doi.org/10.1007/s10240-021-00127-3) - James Newton and Jack A. Thorne, 2021, article, Publications Mathématiques de l'IHÉS. Proves that each symmetric power of a level one holomorphic newform is automorphic.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Subconvexity for $\mathrm{GL}_2$ over number fields (Michel and Venkatesh, 2010); quantum unique ergodicity for holomorphic Hecke eigenforms (Holowinsky and Soundararajan, 2010); subconvexity for $\mathrm{GL}_3$ by the delta method (Munshi) and for standard L-functions of $\mathrm{GL}_n$ in the spectral aspect (Nelson); symmetric power functoriality for holomorphic modular forms (Newton and Thorne, 2021); the bound 7/64 toward Ramanujan (Kim and Sarnak), still the best for $\mathrm{GL}_2$ over $\mathbb{Q}$; functoriality beyond endoscopy, open.
 
