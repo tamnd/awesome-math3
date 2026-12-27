@@ -4,6 +4,10 @@ All important changes to this list and its tools are in this file. The format fo
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-27
+
+This release closes milestone M1, the generator and the first pages.
+
 ### Added
 
 - The generator `tools/awesome.py` reads the data of the handbook at a locked commit and writes the README, 10 shelf pages, 302 volume pages and 8 topic pages.
@@ -18,4 +22,5 @@ All important changes to this list and its tools are in this file. The format fo
 
 - The build gives the same pages on Linux and on macOS.
 
-[Unreleased]: https://github.com/tamnd/awesome-math3/commits/main
+[Unreleased]: https://github.com/tamnd/awesome-math3/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/tamnd/awesome-math3/releases/tag/v0.1.0
