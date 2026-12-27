@@ -105,6 +105,10 @@ If a link is dead or an entry is wrong, open an issue with the template "Dead li
 - Give the pull request the labels that fit: `kind/data` for data, `kind/feature` or `kind/fix` for the generator, `kind/ci` for the workflows, and a `shelf/<letter>` label for data of one shelf.
 - The CI workflow must pass.
 
+## Automatic checks
+
+Two workflows run on a schedule. The link check runs each Monday. It opens the issue "Dead links" with the label `links/dead` when a link in the data files does not open, and it closes the issue when all links open again. To fix a dead link, find the new address of the page or use the copy in the Internet Archive, and change the record and its `checked` date. The sync runs each day. When the handbook has a new release, it opens a pull request from the branch `sync/handbook` with the label `kind/sync`. Read the diff of the generated pages, and then merge the pull request.
+
 ## Releases
 
 The maintainer makes the releases. A patch version, for example v0.1.1, releases the work that is done during a milestone. A minor version, for example v0.2.0, closes a milestone.

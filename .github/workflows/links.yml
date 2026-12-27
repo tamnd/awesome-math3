@@ -1,0 +1,60 @@
+name: Link check
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: links
+  cancel-in-progress: false
+
+jobs:
+  links:
+    name: Check the links
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Check the links
+        id: check
+        run: |
+          set +e
+          uv run tools/awesome.py links --report report.md
+          echo "rc=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Open, update or close the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RC: ${{ steps.check.outputs.rc }}
+        run: |
+          title="Dead links"
+          number=$(gh issue list --state open --label links/dead --search "in:title \"$title\"" --json number --jq '.[0].number // empty')
+          if [ "$RC" = "1" ]; then
+            if [ -n "$number" ]; then
+              gh issue edit "$number" --body-file report.md
+              gh issue comment "$number" --body "The link check of $(date -u +%F) found dead links again. The list in the issue is up to date."
+            else
+              gh issue create --title "$title" --label links/dead --body-file report.md
+            fi
+          elif [ "$RC" = "0" ]; then
+            if [ -n "$number" ]; then
+              gh issue close "$number" --comment "The link check of $(date -u +%F) found no dead links."
+            fi
+          else
+            echo "The link check failed with code $RC."
+            exit 1
+          fi

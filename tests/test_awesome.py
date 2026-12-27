@@ -79,3 +79,16 @@ def test_aliases_join_the_names_of_one_person():
     assert m.pid("Klaus Wagner") != m.pid("Klaus W. Wagner")
     assert m.is_org(m.pid("OpenAI"))
     assert not m.is_org(m.pid("Paul Erdős"))
+
+
+def test_link_report_lists_dead_and_blocked_links(tmp_path):
+    path = tmp_path / "report.md"
+    now = aw.dt.datetime(2026, 12, 27, tzinfo=aw.dt.UTC)
+    dead = ["data/resources.yaml:x: https://example.org/a (404)"]
+    soft = ["data/resources.yaml:y: https://example.org/b (403)"]
+    aw.write_link_report(str(path), now, 10, dead, soft)
+    text = path.read_text()
+    assert "opened 10 links. 1 link did not open, and 1 site refused" in text
+    assert "- [ ] `data/resources.yaml:x`: https://example.org/a (404) [archive](https://web.archive.org/web/https://example.org/a)" in text
+    assert "- `data/resources.yaml:y`: https://example.org/b (403)" in text
+    assert "\u2014" not in text
