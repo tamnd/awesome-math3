@@ -4,6 +4,10 @@ All important changes to this list and its tools are in this file. The format fo
 
 ## [Unreleased]
 
+## [0.5.1] - 2026-12-27
+
+This release adds the course for F8, syncs the list with math3-handbook v0.1.62 and fixes one heading of the volume pages (#28, #29).
+
 ### Added
 
 - A course for F8 Model Theory: C1.1 Model Theory of the University of Oxford, with lecture notes and problem sheets. Now each volume that is released or being written has at least one course.
@@ -97,7 +101,8 @@ This release closes milestone M1, the generator and the first pages.
 
 - The build gives the same pages on Linux and on macOS.
 
-[Unreleased]: https://github.com/tamnd/awesome-math3/compare/v0.5.0...HEAD
+[Unreleased]: https://github.com/tamnd/awesome-math3/compare/v0.5.1...HEAD
+[0.5.1]: https://github.com/tamnd/awesome-math3/compare/v0.5.0...v0.5.1
 [0.5.0]: https://github.com/tamnd/awesome-math3/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/tamnd/awesome-math3/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/tamnd/awesome-math3/compare/v0.2.2...v0.3.0
