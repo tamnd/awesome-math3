@@ -14,9 +14,27 @@ Let a shape move by its own curvature and it tends to its most symmetric form, u
 
 **Milestone.** Hamilton's theorem (1982): a closed 3-manifold with positive Ricci curvature is diffeomorphic to a spherical space form; with it, the structure of Perelman's proof of geometrization by Ricci flow with surgery.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Ricci Flow and the Poincaré Conjecture](https://www.claymath.org/resource/ricci-flow-and-the-poincare-conjecture/) - John W. Morgan and Gang Tian, 2007, book (free), American Mathematical Society and Clay Mathematics Institute. A complete proof of the Poincaré conjecture after Perelman, with noncollapsing, the classification of ancient solutions, Ricci flow with surgery and finite-time extinction; the Clay Mathematics Institute gives the PDF free.
+- [Lecture Notes on Mean Curvature Flow](https://doi.org/10.1007/978-3-0348-0145-4) - Carlo Mantegazza, 2011, book, Springer Basel. Lecture notes on mean curvature flow of hypersurfaces, with Huisken's monotonicity formula and the blow-up analysis of singularities of the flow.
+- [Ricci Flow and the Sphere Theorem](https://doi.org/10.1090/gsm/111) - Simon Brendle, 2010, book, American Mathematical Society. Gives the proof by Ricci flow of the differentiable sphere theorem for pointwise 1/4-pinched manifolds, with the curvature pinching estimates that chapter 8 uses.
+- [The Ricci Flow: An Introduction](https://doi.org/10.1090/surv/110) - Bennett Chow and Dan Knopf, 2004, book, American Mathematical Society. A graduate introduction to Ricci flow that proves short-time existence by DeTurck's method and gives Hamilton's theorem on 3-manifolds with positive Ricci curvature.
+
 ## Chapters in the plan
 
 1 The harmonic map heat flow (Eells and Sampson); 2 Curve shortening and Grayson's theorem; 3 Mean curvature flow and Huisken's monotonicity formula; 4 Convex hypersurfaces shrink to round points; 5 Self-shrinkers, entropy and generic singularities; 6 The Ricci flow: short-time existence and DeTurck's method; 7 Hamilton's theorem for positive Ricci curvature in dimension 3; 8 Pinching and the differentiable sphere theorem; 9 Perelman's entropy and noncollapsing; 10 κ-solutions and the canonical neighbourhood theorem; 11 Ricci flow with surgery and geometrization; 12 Flows through singularities.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Ricci Flow and the Poincaré Conjecture](https://www.claymath.org/resource/ricci-flow-and-the-poincare-conjecture/) - John W. Morgan and Gang Tian, 2007, book (free), American Mathematical Society and Clay Mathematics Institute. A complete proof of the Poincaré conjecture after Perelman, with noncollapsing, the classification of ancient solutions, Ricci flow with surgery and finite-time extinction; the Clay Mathematics Institute gives the PDF free.
+- [The Ricci Flow: An Introduction](https://doi.org/10.1090/surv/110) - Bennett Chow and Dan Knopf, 2004, book, American Mathematical Society. A graduate introduction to Ricci flow that proves short-time existence by DeTurck's method and gives Hamilton's theorem on 3-manifolds with positive Ricci curvature.
+- [Ricci Flow and the Sphere Theorem](https://doi.org/10.1090/gsm/111) - Simon Brendle, 2010, book, American Mathematical Society. Gives the proof by Ricci flow of the differentiable sphere theorem for pointwise 1/4-pinched manifolds, with the curvature pinching estimates that chapter 8 uses.
+- [Lecture Notes on Mean Curvature Flow](https://doi.org/10.1007/978-3-0348-0145-4) - Carlo Mantegazza, 2011, book, Springer Basel. Lecture notes on mean curvature flow of hypersurfaces, with Huisken's monotonicity formula and the blow-up analysis of singularities of the flow.
 
 ## Sources in the plan
 

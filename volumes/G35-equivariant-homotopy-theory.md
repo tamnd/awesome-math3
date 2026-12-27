@@ -14,9 +14,27 @@ When a group acts on a space, the fixed points of each subgroup carry their own 
 
 **Milestone.** The theorem of Hill, Hopkins and Ravenel: the Kervaire invariant elements θ_j do not exist for j ≥ 7, so a framed manifold of Kervaire invariant one exists only in dimensions 2, 6, 14, 30, 62 and possibly 126.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Global Homotopy Theory](https://arxiv.org/abs/1802.09382) - Stefan Schwede, 2018, book (free), Cambridge University Press. [doi](https://doi.org/10.1017/9781108349161). Develops homotopy theory with uniform actions of all compact Lie groups through orthogonal spaces and orthogonal spectra, with global classifying spaces and global Thom spectra, for chapter 12.
+- [Equivariant Homotopy and Cohomology Theory](https://www.math.uchicago.edu/~may/BOOKS/alaska.pdf) - J. P. May, 1996, book (free), American Mathematical Society. [doi](https://doi.org/10.1090/cbms/091). Short survey chapters, with contributions by Cole, Comezana, Costenoble, Elmendorf, Greenlees, Lewis, Piacenza, Triantafillou and Waner, on G-CW complexes, Bredon cohomology, Mackey functors, G-spectra and the Segal conjecture.
+- [Equivariant Stable Homotopy Theory](https://www.math.uchicago.edu/~may/BOOKS/equi.pdf) - L. Gaunce Lewis, Jr., J. Peter May and others, 1986, book (free), Springer. [doi](https://doi.org/10.1007/BFb0075778). The foundational construction of the equivariant stable category for compact Lie groups, with the Wirthmüller isomorphism, geometric fixed points and the tom Dieck splitting of chapters 3 and 4, with contributions by J. E. McClure.
+- [Equivariant Stable Homotopy Theory and the Kervaire Invariant Problem](https://doi.org/10.1017/9781108917278) - Michael A. Hill, Michael J. Hopkins and others, 2021, book, Cambridge University Press. The full account of the proof that Kervaire invariant one elements do not exist above dimension 126, with G-spectra, the norm, the slice filtration and the detection, periodicity and gap theorems of chapters 3 to 10.
+
 ## Chapters in the plan
 
 1 G-spaces and Elmendorf's theorem; 2 Bredon cohomology and Mackey functors; 3 G-spectra and the Wirthmüller isomorphism; 4 Geometric fixed points and tom Dieck splitting; 5 The Segal conjecture; 6 Real bordism MU_R; 7 The Hill-Hopkins-Ravenel norm; 8 The slice filtration and the slice spectral sequence; 9 Detection, periodicity and the gap theorem; 10 The Kervaire invariant theorem; 11 N∞ operads and incomplete transfer systems; 12 Global homotopy theory.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Equivariant Stable Homotopy Theory](https://www.math.uchicago.edu/~may/BOOKS/equi.pdf) - L. Gaunce Lewis, Jr., J. Peter May and others, 1986, book (free), Springer. [doi](https://doi.org/10.1007/BFb0075778). The foundational construction of the equivariant stable category for compact Lie groups, with the Wirthmüller isomorphism, geometric fixed points and the tom Dieck splitting of chapters 3 and 4, with contributions by J. E. McClure.
+- [Equivariant Homotopy and Cohomology Theory](https://www.math.uchicago.edu/~may/BOOKS/alaska.pdf) - J. P. May, 1996, book (free), American Mathematical Society. [doi](https://doi.org/10.1090/cbms/091). Short survey chapters, with contributions by Cole, Comezana, Costenoble, Elmendorf, Greenlees, Lewis, Piacenza, Triantafillou and Waner, on G-CW complexes, Bredon cohomology, Mackey functors, G-spectra and the Segal conjecture.
+- [Global Homotopy Theory](https://arxiv.org/abs/1802.09382) - Stefan Schwede, 2018, book (free), Cambridge University Press. [doi](https://doi.org/10.1017/9781108349161). Develops homotopy theory with uniform actions of all compact Lie groups through orthogonal spaces and orthogonal spectra, with global classifying spaces and global Thom spectra, for chapter 12.
+- [Equivariant Stable Homotopy Theory and the Kervaire Invariant Problem](https://doi.org/10.1017/9781108917278) - Michael A. Hill, Michael J. Hopkins and others, 2021, book, Cambridge University Press. The full account of the proof that Kervaire invariant one elements do not exist above dimension 126, with G-spectra, the norm, the slice filtration and the detection, periodicity and gap theorems of chapters 3 to 10.
 
 ## Sources in the plan
 

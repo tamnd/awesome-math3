@@ -14,13 +14,34 @@ Grothendieck asked for a universal cohomology theory through which all others fa
 
 **Milestone.** Voevodsky's proof of the Milnor conjecture: for a field $k$ of characteristic not 2, the norm residue map $K^M_n(k)/2 \to H^n_{\text{et}}(k, \mathbb{Z}/2)$ is an isomorphism for all $n$.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Lecture Notes on Motivic Cohomology](https://www.claymath.org/library/monographs/cmim02.pdf) - Carlo Mazza, Vladimir Voevodsky and others, 2006, book (free), American Mathematical Society and Clay Mathematics Institute. Builds motivic cohomology from presheaves with transfers, the triangulated category of motives and the comparison with higher Chow groups, the material of chapters 5 and 7.
+- [Une introduction aux motifs (motifs purs, motifs mixtes, périodes)](https://smf.emath.fr/publications/une-introduction-aux-motifs-motifs-purs-motifs-mixtes-periodes) - Yves André, 2004, book, Société Mathématique de France. A survey in French of pure and mixed motives, the standard conjectures and periods with polyzeta numbers, for chapters 1 to 4 and 10.
+
 ## Chapters in the plan
 
 1 Weil cohomology theories; 2 Pure motives; 3 Grothendieck's standard conjectures; 4 Mixed motives as a conjectural theory; 5 Bloch's higher Chow groups and motivic cohomology; 6 $\mathbb{A}^1$-homotopy theory (Morel-Voevodsky); 7 Voevodsky's triangulated category of motives; 8 Voevodsky's proof of the Milnor conjecture, in outline; 9 The Bloch-Kato conjecture: the structure of the proof by Rost and Voevodsky; 10 Periods (Kontsevich-Zagier) and mixed Tate motives.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Lecture Notes on Motivic Cohomology](https://www.claymath.org/library/monographs/cmim02.pdf) - Carlo Mazza, Vladimir Voevodsky and others, 2006, book (free), American Mathematical Society and Clay Mathematics Institute. Builds motivic cohomology from presheaves with transfers, the triangulated category of motives and the comparison with higher Chow groups, the material of chapters 5 and 7.
+- [Une introduction aux motifs (motifs purs, motifs mixtes, périodes)](https://smf.emath.fr/publications/une-introduction-aux-motifs-motifs-purs-motifs-mixtes-periodes) - Yves André, 2004, book, Société Mathématique de France. A survey in French of pure and mixed motives, the standard conjectures and periods with polyzeta numbers, for chapters 1 to 4 and 10.
+- [A^1-homotopy theory of schemes](https://www.numdam.org/item/PMIHES_1999__90__45_0/) - Fabien Morel and Vladimir Voevodsky, 1999, article (free), Publications Mathématiques de l'IHÉS. [doi](https://doi.org/10.1007/BF02698831). The founding paper of the A^1-homotopy theory of schemes, with the Nisnevich topology, the homotopy category of schemes and classifying spaces, the subject of chapter 6.
+
 ## Sources in the plan
 
 Mazza, Voevodsky and Weibel, Lecture Notes on Motivic Cohomology (2006); André, Une introduction aux motifs (2004); Morel and Voevodsky, $\mathbb{A}^1$-homotopy theory of schemes, Publ. IHES (1999).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Vladimir Voevodsky** - Volumes: [X9](../volumes/X9-motives.md). Cited works: 2.
 
 ### Recent research in the plan
 

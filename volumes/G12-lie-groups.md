@@ -294,6 +294,11 @@ Key ideas: lattice in a Lie group, covolume of a discrete subgroup, Siegel set, 
 - [Invariant measures and the set of exceptions to Littlewood's conjecture](https://doi.org/10.4007/annals.2006.164.513) - Manfred Einsiedler, Anatole Katok and others, 2006, article, Annals of Mathematics. Proves that the set of the pairs of real numbers for which Littlewood's conjecture fails has Hausdorff dimension 0.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
+## Courses
+
+- [18.755 Introduction to Lie Groups](https://ocw.mit.edu/courses/18-755-introduction-to-lie-groups-fall-2004/) - MIT OpenCourseWare, Sigurdur Helgason, Fall 2004, notes, problems, solutions (free). Lecture notes, problem sets and solutions on Lie groups and their links with differential geometry, based on the text of the instructor on symmetric spaces.
+- [18.755 Lie Groups and Lie Algebras II](https://ocw.mit.edu/courses/18-755-lie-groups-and-lie-algebras-ii-spring-2024/) - MIT OpenCourseWare, Pavel Etingof, Spring 2024, notes, problems (free). Lecture notes and problem sets on compact Lie groups, with Haar measure, the Peter-Weyl theorem, maximal tori and the Cartan and Iwasawa decompositions.
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.

@@ -42,7 +42,7 @@ Clay and Rolfsen, Ordered Groups and Topology (2016); Deroin, Navas and Rivas, G
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Dale Rolfsen** - Volumes: [A23](../volumes/A23-orderable-groups.md). Cited works: 2.
+- **Dale Rolfsen** - Volumes: [A23](../volumes/A23-orderable-groups.md), [G18](../volumes/G18-low-dimensional-topology.md). Cited works: 3.
 
 ### Recent research in the plan
 

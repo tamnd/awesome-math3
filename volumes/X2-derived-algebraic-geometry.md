@@ -16,13 +16,34 @@ Moduli spaces in algebraic geometry are often singular for no good reason, becau
 
 **Milestone.** The theorem of Pantev, Toën, Vaquié and Vezzosi (2013): the derived moduli stack of perfect complexes on a Calabi-Yau variety of dimension $d$ carries a canonical $(2-d)$-shifted symplectic structure, and derived mapping stacks into a shifted symplectic target are shifted symplectic.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [A Study in Derived Algebraic Geometry](https://doi.org/10.1090/surv/221.1) - Dennis Gaitsgory and Nick Rozenblyum, 2017, book, American Mathematical Society. Two volumes that set up ind-coherent sheaves, correspondences, formal moduli problems and Lie theory in derived geometry, which X2 uses in chapters 8 to 10 and X4 uses as the foundation for the categorical conjecture.
+
 ## Chapters in the plan
 
 1 Simplicial commutative rings; 2 Derived schemes; 3 The cotangent complex; 4 Derived stacks and Lurie's representability theorem; 5 Deformation theory; 6 Virtual fundamental classes; 7 Shifted symplectic structures (Pantev, Toën, Vaquié, Vezzosi); 8 Quasi-coherent sheaves on stacks; 9 Ind-coherent sheaves; 10 Formal moduli problems and the Lurie-Pridham theorem; 11 Open directions: derived Donaldson-Thomas theory.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [A Study in Derived Algebraic Geometry](https://doi.org/10.1090/surv/221.1) - Dennis Gaitsgory and Nick Rozenblyum, 2017, book, American Mathematical Society. Two volumes that set up ind-coherent sheaves, correspondences, formal moduli problems and Lie theory in derived geometry, which X2 uses in chapters 8 to 10 and X4 uses as the foundation for the categorical conjecture.
+- [Shifted symplectic structures](https://arxiv.org/abs/1111.3209) - Tony Pantev, Bertrand Toën and others, 2013, article (free), Publications mathématiques de l'IHÉS. [doi](https://doi.org/10.1007/s10240-013-0054-1). Defines shifted symplectic structures on derived stacks and proves that the moduli of perfect complexes on a Calabi-Yau variety carries one, which is the milestone of the volume and the subject of chapter 7.
+- [Derived algebraic geometry](https://arxiv.org/abs/1401.1044) - Bertrand Toën, 2014, article (free), EMS Surveys in Mathematical Sciences. [doi](https://doi.org/10.4171/EMSS/4). A survey of the general notions and results of derived algebraic geometry, with a view to deformation quantization and shifted symplectic structures, which gives an overview of chapters 1 to 7.
+- [Spectral Algebraic Geometry](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf) - Jacob Lurie, 2018, lecture notes (free). An online book, dated February 2018, that builds spectral schemes and Deligne-Mumford stacks, quasi-coherent sheaves, proper morphisms, formal geometry and formal moduli problems over E-infinity rings.
+
 ## Sources in the plan
 
 Toën, Derived algebraic geometry, EMS Surveys in Mathematical Sciences (2014); Gaitsgory and Rozenblyum, A Study in Derived Algebraic Geometry (2017); Lurie, Spectral Algebraic Geometry (online).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Bertrand Toën** - Volumes: [X2](../volumes/X2-derived-algebraic-geometry.md). Cited works: 2.
 
 ### Recent research in the plan
 

@@ -75,7 +75,7 @@
   year: 2009
   doi: 10.1515/9781400830558
   open: false
-  volumes: [F10]
+  volumes: [F10, X1]
   note: Builds the theory of infinity-categories with quasicategories and defines infinity-toposes, which F10 meets as the higher form of a Grothendieck topos.
   checked: 2026-12-27
 - key: rijke2025
@@ -592,7 +592,7 @@
   doi: 10.1090/bull/1832
   arxiv: "2311.00007"
   open: true
-  volumes: [F24]
+  volumes: [F24, X13]
   note: A survey of the ways that formal proof, proof assistants and related tools can help mathematicians, from checking proofs to search and the communication of mathematics.
   checked: 2026-12-27
 - key: buzzard2023b
@@ -643,7 +643,7 @@
   isbn: 978-3-11-043522-1
   doi: 10.1515/9783110435221
   open: false
-  volumes: [F25]
+  volumes: [F25, X7, X12]
   note: Builds invariants of knots and 3-manifolds and topological quantum field theories from modular categories, after the work of Reshetikhin and Turaev.
   checked: 2026-12-27
 - key: ngschauenburg2010

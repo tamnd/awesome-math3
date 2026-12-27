@@ -16,13 +16,43 @@ A question about the values of a quadratic form at integer points, or about how 
 
 **Milestone.** Ratner's measure classification theorem (1991): every ergodic invariant probability measure for a unipotent flow on $G/\Gamma$ is algebraic; with Margulis's proof of the Oppenheim conjecture as the first use.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Homogeneous Flows, Moduli Spaces and Arithmetic](https://www.claymath.org/library/proceedings/cmip010c.pdf) - 2010, book (free), American Mathematical Society and Clay Mathematics Institute. Lecture notes by Eskin on unipotent flows, Einsiedler and Lindenstrauss on diagonal actions, Kleinbock on nondivergence, Oh on orbital counting, and Yoccoz and Avila on translation surfaces, for chapters 3 to 9 and 11.
+- [Ratner's Theorems on Unipotent Flows](https://arxiv.org/abs/math/0310402) - Dave Witte Morris, 2005, book (free), University of Chicago Press. Gives examples and applications of Ratner's theorems, the Oppenheim conjecture among them, then entropy and a near complete proof of measure classification, for chapters 3 to 6.
+
 ## Chapters in the plan
 
 1 Lattices and homogeneous spaces; 2 The Mautner phenomenon and the Howe-Moore theorem; 3 The horocycle flow; 4 Ratner's theorems; 5 Margulis's proof of the Oppenheim conjecture; 6 Equidistribution of unipotent orbits; 7 The Littlewood conjecture and the theorem of Einsiedler, Katok and Lindenstrauss; 8 Measure rigidity for diagonal actions; 9 Counting lattice points; 10 Stationary measures and the work of Benoist and Quint; 11 Teichmüller dynamics: the theorems of Eskin, Mirzakhani and Mohammadi; 12 Effective equidistribution.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Ratner's Theorems on Unipotent Flows](https://arxiv.org/abs/math/0310402) - Dave Witte Morris, 2005, book (free), University of Chicago Press. Gives examples and applications of Ratner's theorems, the Oppenheim conjecture among them, then entropy and a near complete proof of measure classification, for chapters 3 to 6.
+- [Homogeneous Flows, Moduli Spaces and Arithmetic](https://www.claymath.org/library/proceedings/cmip010c.pdf) - 2010, book (free), American Mathematical Society and Clay Mathematics Institute. Lecture notes by Eskin on unipotent flows, Einsiedler and Lindenstrauss on diagonal actions, Kleinbock on nondivergence, Oh on orbital counting, and Yoccoz and Avila on translation surfaces, for chapters 3 to 9 and 11.
+- [Entropy in Ergodic Theory and Topological Dynamics](https://tbward0.wixsite.com/books/entropy) - Manfred Einsiedler, Elon Lindenstrauss and others, 2021, lecture notes (free). Draft chapters on measure theoretic entropy, conditional entropy, entropy of continuous maps and commuting automorphisms, the entropy tools that the measure rigidity of chapters 7 and 8 uses.
+- [Homogeneous Dynamics and Applications](https://tbward0.wixsite.com/books/homogeneous) - Manfred Einsiedler and Thomas Ward, 2026, lecture notes (free). Draft chapters on the space of lattices, mixing on homogeneous spaces, quantitative non-divergence, horospherical counting and unipotent dynamics with Ratner's theorem, for chapters 1, 2, 6 and 9.
+
 ## Sources in the plan
 
 Einsiedler and Ward, Ergodic Theory with a View towards Number Theory (2011); Morris, Ratner's Theorems on Unipotent Flows (2005); Einsiedler, Lindenstrauss and Ward, Entropy in Ergodic Theory and Homogeneous Dynamics (online).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Manfred Einsiedler** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md), [G12](../volumes/G12-lie-groups.md), [T8](../volumes/T8-diophantine-approximation.md), [X8](../volumes/X8-homogeneous-dynamics.md). Cited works: 5.
+- **Thomas Ward** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md), [G12](../volumes/G12-lie-groups.md), [X8](../volumes/X8-homogeneous-dynamics.md). Cited works: 4.
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [Homogeneous Dynamics and Applications](https://tbward0.wixsite.com/books/homogeneous) - Manfred Einsiedler and Thomas Ward, 2026, lecture notes (free). Draft chapters on the space of lattices, mixing on homogeneous spaces, quantitative non-divergence, horospherical counting and unipotent dynamics with Ratner's theorem, for chapters 1, 2, 6 and 9.
+- [Entropy in Ergodic Theory and Topological Dynamics](https://tbward0.wixsite.com/books/entropy) - Manfred Einsiedler, Elon Lindenstrauss and others, 2021, lecture notes (free). Draft chapters on measure theoretic entropy, conditional entropy, entropy of continuous maps and commuting automorphisms, the entropy tools that the measure rigidity of chapters 7 and 8 uses.
 
 ### Recent research in the plan
 

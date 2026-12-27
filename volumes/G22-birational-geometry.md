@@ -16,13 +16,37 @@ Any variety can be changed by blowing up and blowing down; the minimal model pro
 
 **Milestone.** The existence of minimal models for klt pairs of log general type (Birkar, Cascini, Hacon and McKernan, 2010), with full proofs of the cone and contraction theorems that it rests on.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Positivity in Algebraic Geometry I](https://doi.org/10.1007/978-3-642-18808-4) - Robert Lazarsfeld, 2004, book, Springer Berlin Heidelberg. Covers ample, nef and big line bundles, the Kodaira dimension and the Iitaka fibration and vanishing theorems for line bundles, the positivity tools that the minimal model program uses.
+- [Positivity in Algebraic Geometry II](https://doi.org/10.1007/978-3-642-18810-7) - Robert Lazarsfeld, 2004, book, Springer Berlin Heidelberg. Treats positivity for vector bundles and multiplier ideals, with Nadel vanishing and its applications, which give the reader the analytic form of the vanishing theorems of chapter 5.
+- [Introduction to the Mori Program](https://doi.org/10.1007/978-1-4757-5602-9) - Kenji Matsuki, 2002, book, Springer New York. A detailed course through the minimal model program, from surfaces to the cone theorem and the program for threefolds, with many worked examples.
+- [Birational Geometry of Algebraic Varieties](https://doi.org/10.1017/CBO9780511662560) - János Kollár and Shigefumi Mori, 1998, book, Cambridge University Press. Proves the cone and contraction theorems, Kawamata-Viehweg vanishing and the theory of terminal, canonical and klt singularities, and treats flips for threefolds, the core of chapters 5 to 8.
+
 ## Chapters in the plan
 
 1 Rational maps and birational equivalence; 2 Surfaces: blow-ups and Castelnuovo's contraction theorem; 3 The Enriques-Kodaira classification of surfaces; 4 Kodaira dimension and the Iitaka fibration; 5 The Kawamata-Viehweg vanishing theorem; 6 The singularities of the program: terminal, canonical, klt and log canonical; 7 The cone and contraction theorems; 8 Flips and the program for threefolds; 9 Minimal models for varieties of log general type; 10 Abundance: what is proved and what is claimed; 11 Fano varieties and Birkar's boundedness theorem; 12 The program in positive characteristic and for Kähler threefolds.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Birational Geometry of Algebraic Varieties](https://doi.org/10.1017/CBO9780511662560) - János Kollár and Shigefumi Mori, 1998, book, Cambridge University Press. Proves the cone and contraction theorems, Kawamata-Viehweg vanishing and the theory of terminal, canonical and klt singularities, and treats flips for threefolds, the core of chapters 5 to 8.
+- [Introduction to the Mori Program](https://doi.org/10.1007/978-1-4757-5602-9) - Kenji Matsuki, 2002, book, Springer New York. A detailed course through the minimal model program, from surfaces to the cone theorem and the program for threefolds, with many worked examples.
+- [Positivity in Algebraic Geometry I](https://doi.org/10.1007/978-3-642-18808-4) - Robert Lazarsfeld, 2004, book, Springer Berlin Heidelberg. Covers ample, nef and big line bundles, the Kodaira dimension and the Iitaka fibration and vanishing theorems for line bundles, the positivity tools that the minimal model program uses.
+- [Positivity in Algebraic Geometry II](https://doi.org/10.1007/978-3-642-18810-7) - Robert Lazarsfeld, 2004, book, Springer Berlin Heidelberg. Treats positivity for vector bundles and multiplier ideals, with Nadel vanishing and its applications, which give the reader the analytic form of the vanishing theorems of chapter 5.
+
 ## Sources in the plan
 
 Kollár and Mori, Birational Geometry of Algebraic Varieties (1998); Lazarsfeld, Positivity in Algebraic Geometry (2004); Matsuki, Introduction to the Mori Program (2002); Beauville, Complex Algebraic Surfaces (1996).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Robert Lazarsfeld** - Volumes: [G22](../volumes/G22-birational-geometry.md). Cited works: 2.
 
 ### Recent research in the plan
 

@@ -14,13 +14,35 @@ Quantum ergodicity (N48) says that most high-frequency eigenfunctions on a chaot
 
 **Milestone.** Lindenstrauss's arithmetic quantum unique ergodicity (2006): on a compact arithmetic hyperbolic surface, Hecke-Maass eigenforms equidistribute as the eigenvalue grows; with Soundararajan's proof that no mass escapes on the modular surface (2010), which completes the case of $\mathrm{SL}_2(\mathbb{Z}) \backslash \mathbb{H}$.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Eigenfunctions of the Laplacian on a Riemannian Manifold](https://doi.org/10.1090/cbms/125) - Steve Zelditch, 2017, book, American Mathematical Society. Surveys local and global properties of Laplace eigenfunctions, with sup norm bounds, nodal sets, quantum ergodicity and the link between the geodesic flow and the spectrum.
+- [Semiclassical Analysis](https://doi.org/10.1090/gsm/138) - Maciej Zworski, 2012, book, American Mathematical Society. A graduate text on semiclassical quantization, with the stationary phase method, the symbol calculus, Egorov's theorem, quantum ergodicity and the Weyl law for the number of eigenvalues.
+
 ## Chapters in the plan
 
 1 From quantum ergodicity to the arithmetic question; 2 Arithmetic hyperbolic surfaces and quaternion algebras; 3 Hecke operators and Hecke-Maass forms; 4 Microlocal lifts and invariant quantum limits; 5 Positive entropy from the Hecke correspondence (Bourgain and Lindenstrauss); 6 Measure rigidity for diagonal flows; 7 Arithmetic quantum unique ergodicity (Lindenstrauss); 8 No escape of mass on the modular surface (Soundararajan); 9 Holomorphic quantum unique ergodicity (Holowinsky and Soundararajan); 10 Quantum variance and L-functions; 11 Graphs, random waves and random matrices; 12 Open problems: rates, sup norms and non-arithmetic surfaces.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Semiclassical Analysis](https://doi.org/10.1090/gsm/138) - Maciej Zworski, 2012, book, American Mathematical Society. A graduate text on semiclassical quantization, with the stationary phase method, the symbol calculus, Egorov's theorem, quantum ergodicity and the Weyl law for the number of eigenvalues.
+- [Eigenfunctions of the Laplacian on a Riemannian Manifold](https://doi.org/10.1090/cbms/125) - Steve Zelditch, 2017, book, American Mathematical Society. Surveys local and global properties of Laplace eigenfunctions, with sup norm bounds, nodal sets, quantum ergodicity and the link between the geodesic flow and the spectrum.
+- [Recent developments in mathematical quantum chaos](https://arxiv.org/abs/0911.4312) - Steve Zelditch, 2009, article (free), Current Developments in Mathematics. [doi](https://doi.org/10.4310/CDM.2009.v2009.n1.a4). A survey of quantum ergodicity, quantum limits, entropy bounds and arithmetic quantum unique ergodicity, for chapters 1, 4 and 7.
+- [Recent progress on the quantum unique ergodicity conjecture](https://doi.org/10.1090/S0273-0979-2011-01323-4) - Peter Sarnak, 2011, article, Bulletin of the American Mathematical Society. Sarnak's survey of the proofs of arithmetic quantum unique ergodicity by Lindenstrauss and Soundararajan and of holomorphic quantum unique ergodicity by Holowinsky and Soundararajan, for chapters 7 to 9.
+
 ## Sources in the plan
 
 Zworski, Semiclassical Analysis (2012); Zelditch, Eigenfunctions of the Laplacian on a Riemannian Manifold (CBMS, 2017); Sarnak, Recent progress on the quantum unique ergodicity conjecture, Bull. AMS (2011).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Steve Zelditch** - Volumes: [N48](../volumes/N48-quantum-chaos-scattering-resonances.md), [X14](../volumes/X14-arithmetic-quantum-chaos.md). Cited works: 2.
 
 ### Recent research in the plan
 

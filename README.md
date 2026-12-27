@@ -2,7 +2,7 @@
 
 > Courses, books, papers, notes and people for learning mathematics alone, from counting to research, in the order of the [Math 3.0 handbook](https://math3.tamnd.com).
 
-The list follows the map of Math 3.0: ten shelves, six levels and 302 volumes, each with the volumes it needs. For the 94 released volumes and the volumes being written, it lists the sources of each of their 1184 chapters: 6,312 books, papers and notes, 2,114 of them free, each with one sentence that says what it gives you. Courses, people and general resources are added by hand, and every link is checked.
+The list follows the map of Math 3.0: ten shelves, six levels and 302 volumes, each with the volumes it needs. For the 94 released volumes and the volumes being written, it lists the sources of each of their 1184 chapters: 6,464 books, papers and notes, 2,181 of them free, each with one sentence that says what it gives you. Courses, people and general resources are added by hand, and every link is checked.
 
 ## Contents
 
@@ -240,59 +240,59 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 
 ### High school (G)
 
-- [G24 Olympiad Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G24-olympiad-geometry.md) - High school, grades 10 to 12, planned; needs S24.
+- [G24 Olympiad Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G24-olympiad-geometry.md) - High school, grades 10 to 12, planned; needs S24. 3 works.
 
 ### Undergraduate (G)
 
-- [G1 Topology](https://github.com/tamnd/awesome-math3/blob/main/volumes/G1-topology.md) - Undergraduate, year 2, released; needs N3, F3. Read: [online](https://math3.tamnd.com/read/g1/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G1-topology.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G1-topology.epub). 52 works.
-- [G2 Classical Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G2-classical-geometry.md) - Undergraduate, year 2, released; needs A2, A3, G24. Read: [online](https://math3.tamnd.com/read/g2/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G2-classical-geometry.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G2-classical-geometry.epub). 84 works.
-- [G3 Curves and Surfaces](https://github.com/tamnd/awesome-math3/blob/main/volumes/G3-curves-and-surfaces.md) - Undergraduate, year 2, released; needs N2, A2. Read: [online](https://math3.tamnd.com/read/g3/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G3-curves-and-surfaces.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G3-curves-and-surfaces.epub). 77 works.
-- [G4 Manifolds](https://github.com/tamnd/awesome-math3/blob/main/volumes/G4-manifolds.md) - Undergraduate, year 3, released; needs G1, A2, N2. Read: [online](https://math3.tamnd.com/read/g4/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G4-manifolds.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G4-manifolds.epub). 72 works.
-- [G5 Algebraic Topology](https://github.com/tamnd/awesome-math3/blob/main/volumes/G5-algebraic-topology.md) - Undergraduate, year 3, released; needs G1, A4. Read: [online](https://math3.tamnd.com/read/g5/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G5-algebraic-topology.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G5-algebraic-topology.epub). 80 works.
-- [G6 Riemann Surfaces](https://github.com/tamnd/awesome-math3/blob/main/volumes/G6-riemann-surfaces.md) - Undergraduate, year 4, released; needs N5, G4, G5. Read: [online](https://math3.tamnd.com/read/g6/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G6-riemann-surfaces.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G6-riemann-surfaces.epub). 70 works.
-- [G7 Algebraic Varieties](https://github.com/tamnd/awesome-math3/blob/main/volumes/G7-algebraic-varieties.md) - Undergraduate, year 4, released; needs A7, G1. Read: [online](https://math3.tamnd.com/read/g7/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G7-algebraic-varieties.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G7-algebraic-varieties.epub). 71 works.
+- [G1 Topology](https://github.com/tamnd/awesome-math3/blob/main/volumes/G1-topology.md) - Undergraduate, year 2, released; needs N3, F3. Read: [online](https://math3.tamnd.com/read/g1/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G1-topology.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G1-topology.epub). 52 works, 1 course.
+- [G2 Classical Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G2-classical-geometry.md) - Undergraduate, year 2, released; needs A2, A3, G24. Read: [online](https://math3.tamnd.com/read/g2/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G2-classical-geometry.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G2-classical-geometry.epub). 84 works, 2 courses.
+- [G3 Curves and Surfaces](https://github.com/tamnd/awesome-math3/blob/main/volumes/G3-curves-and-surfaces.md) - Undergraduate, year 2, released; needs N2, A2. Read: [online](https://math3.tamnd.com/read/g3/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G3-curves-and-surfaces.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G3-curves-and-surfaces.epub). 77 works, 2 courses.
+- [G4 Manifolds](https://github.com/tamnd/awesome-math3/blob/main/volumes/G4-manifolds.md) - Undergraduate, year 3, released; needs G1, A2, N2. Read: [online](https://math3.tamnd.com/read/g4/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G4-manifolds.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G4-manifolds.epub). 72 works, 2 courses.
+- [G5 Algebraic Topology](https://github.com/tamnd/awesome-math3/blob/main/volumes/G5-algebraic-topology.md) - Undergraduate, year 3, released; needs G1, A4. Read: [online](https://math3.tamnd.com/read/g5/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G5-algebraic-topology.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G5-algebraic-topology.epub). 80 works, 2 courses.
+- [G6 Riemann Surfaces](https://github.com/tamnd/awesome-math3/blob/main/volumes/G6-riemann-surfaces.md) - Undergraduate, year 4, released; needs N5, G4, G5. Read: [online](https://math3.tamnd.com/read/g6/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G6-riemann-surfaces.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G6-riemann-surfaces.epub). 70 works, 1 course.
+- [G7 Algebraic Varieties](https://github.com/tamnd/awesome-math3/blob/main/volumes/G7-algebraic-varieties.md) - Undergraduate, year 4, released; needs A7, G1. Read: [online](https://math3.tamnd.com/read/g7/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G7-algebraic-varieties.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G7-algebraic-varieties.epub). 71 works, 2 courses.
 
 ### Graduate (G)
 
-- [G8 Riemannian Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G8-riemannian-geometry.md) - Graduate, released; needs G3, G4, G5. Read: [online](https://math3.tamnd.com/read/g8/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G8-riemannian-geometry.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G8-riemannian-geometry.epub). 103 works.
-- [G9 Differential Topology](https://github.com/tamnd/awesome-math3/blob/main/volumes/G9-differential-topology.md) - Graduate, released; needs G4, G5. Read: [online](https://math3.tamnd.com/read/g9/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G9-differential-topology.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G9-differential-topology.epub). 125 works.
-- [G10 Homotopy Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/G10-homotopy-theory.md) - Graduate, planned; needs G5, A10.
-- [G11 Characteristic Classes](https://github.com/tamnd/awesome-math3/blob/main/volumes/G11-characteristic-classes.md) - Graduate, planned; needs G8.
-- [G12 Lie Groups](https://github.com/tamnd/awesome-math3/blob/main/volumes/G12-lie-groups.md) - Graduate, released; needs G4, G5, A9, N7. Read: [online](https://math3.tamnd.com/read/g12/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G12-lie-groups.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G12-lie-groups.epub). 114 works.
-- [G13 Schemes](https://github.com/tamnd/awesome-math3/blob/main/volumes/G13-schemes.md) - Graduate, released; needs G7, F6. Read: [online](https://math3.tamnd.com/read/g13/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G13-schemes.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G13-schemes.epub). 55 works.
-- [G14 Cohomology of Schemes](https://github.com/tamnd/awesome-math3/blob/main/volumes/G14-cohomology-of-schemes.md) - Graduate, planned; needs G13, A10.
-- [G15 Complex Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G15-complex-geometry.md) - Graduate, planned; needs G6, G11, N11.
-- [G16 Symplectic Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G16-symplectic-geometry.md) - Graduate, being written; needs G5, C8. Read: [online](https://math3.tamnd.com/read/g16/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G16-symplectic-geometry.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G16-symplectic-geometry.epub). 18 works.
-- [G17 Geometric Group Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/G17-geometric-group-theory.md) - Graduate, released; needs G3, G5, N7. Read: [online](https://math3.tamnd.com/read/g17/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G17-geometric-group-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G17-geometric-group-theory.epub). 156 works.
-- [G18 Low-Dimensional Topology](https://github.com/tamnd/awesome-math3/blob/main/volumes/G18-low-dimensional-topology.md) - Graduate, planned; needs G9, G17.
-- [G19 Étale Cohomology](https://github.com/tamnd/awesome-math3/blob/main/volumes/G19-etale-cohomology.md) - Graduate, planned; needs G14.
-- [G25 Incidence Geometry and Buildings](https://github.com/tamnd/awesome-math3/blob/main/volumes/G25-incidence-geometry-and-buildings.md) - Graduate, planned; needs G2, A7.
-- [G26 Convex Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G26-convex-geometry.md) - Graduate, planned; needs N6.
-- [G27 Dimension and Continua](https://github.com/tamnd/awesome-math3/blob/main/volumes/G27-dimension-and-continua.md) - Graduate, planned; needs G5.
-- [G28 Surgery Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/G28-surgery-theory.md) - Graduate, planned; needs G9, G10, G11.
-- [G29 Singularities](https://github.com/tamnd/awesome-math3/blob/main/volumes/G29-singularities.md) - Graduate, planned; needs G7, G9, N15.
+- [G8 Riemannian Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G8-riemannian-geometry.md) - Graduate, released; needs G3, G4, G5. Read: [online](https://math3.tamnd.com/read/g8/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G8-riemannian-geometry.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G8-riemannian-geometry.epub). 103 works, 1 course.
+- [G9 Differential Topology](https://github.com/tamnd/awesome-math3/blob/main/volumes/G9-differential-topology.md) - Graduate, released; needs G4, G5. Read: [online](https://math3.tamnd.com/read/g9/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G9-differential-topology.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G9-differential-topology.epub). 125 works, 2 courses.
+- [G10 Homotopy Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/G10-homotopy-theory.md) - Graduate, planned; needs G5, A10. 3 works, 2 courses.
+- [G11 Characteristic Classes](https://github.com/tamnd/awesome-math3/blob/main/volumes/G11-characteristic-classes.md) - Graduate, planned; needs G8. 4 works, 2 courses.
+- [G12 Lie Groups](https://github.com/tamnd/awesome-math3/blob/main/volumes/G12-lie-groups.md) - Graduate, released; needs G4, G5, A9, N7. Read: [online](https://math3.tamnd.com/read/g12/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G12-lie-groups.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G12-lie-groups.epub). 114 works, 2 courses.
+- [G13 Schemes](https://github.com/tamnd/awesome-math3/blob/main/volumes/G13-schemes.md) - Graduate, released; needs G7, F6. Read: [online](https://math3.tamnd.com/read/g13/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G13-schemes.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G13-schemes.epub). 55 works, 2 courses.
+- [G14 Cohomology of Schemes](https://github.com/tamnd/awesome-math3/blob/main/volumes/G14-cohomology-of-schemes.md) - Graduate, planned; needs G13, A10. 3 works, 1 course.
+- [G15 Complex Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G15-complex-geometry.md) - Graduate, planned; needs G6, G11, N11. 3 works.
+- [G16 Symplectic Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G16-symplectic-geometry.md) - Graduate, being written; needs G5, C8. Read: [online](https://math3.tamnd.com/read/g16/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G16-symplectic-geometry.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G16-symplectic-geometry.epub). 18 works, 1 course.
+- [G17 Geometric Group Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/G17-geometric-group-theory.md) - Graduate, released; needs G3, G5, N7. Read: [online](https://math3.tamnd.com/read/g17/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G17-geometric-group-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G17-geometric-group-theory.epub). 156 works, 1 course.
+- [G18 Low-Dimensional Topology](https://github.com/tamnd/awesome-math3/blob/main/volumes/G18-low-dimensional-topology.md) - Graduate, planned; needs G9, G17. 4 works.
+- [G19 Étale Cohomology](https://github.com/tamnd/awesome-math3/blob/main/volumes/G19-etale-cohomology.md) - Graduate, planned; needs G14. 4 works.
+- [G25 Incidence Geometry and Buildings](https://github.com/tamnd/awesome-math3/blob/main/volumes/G25-incidence-geometry-and-buildings.md) - Graduate, planned; needs G2, A7. 4 works.
+- [G26 Convex Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G26-convex-geometry.md) - Graduate, planned; needs N6. 4 works.
+- [G27 Dimension and Continua](https://github.com/tamnd/awesome-math3/blob/main/volumes/G27-dimension-and-continua.md) - Graduate, planned; needs G5. 4 works.
+- [G28 Surgery Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/G28-surgery-theory.md) - Graduate, planned; needs G9, G10, G11. 4 works, 1 course.
+- [G29 Singularities](https://github.com/tamnd/awesome-math3/blob/main/volumes/G29-singularities.md) - Graduate, planned; needs G7, G9, N15. 3 works.
 
 ### Research (G)
 
-- [G20 Geometric Flows](https://github.com/tamnd/awesome-math3/blob/main/volumes/G20-geometric-flows.md) - Research, planned; needs G8, N11.
-- [G21 Gauge Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/G21-gauge-theory.md) - Research, planned; needs G11, G18, N11.
-- [G22 Birational Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G22-birational-geometry.md) - Research, planned; needs G14, G15.
-- [G23 Stacks and Moduli](https://github.com/tamnd/awesome-math3/blob/main/volumes/G23-stacks-and-moduli.md) - Research, planned; needs G14, A11.
-- [G30 Lattices and Rigidity](https://github.com/tamnd/awesome-math3/blob/main/volumes/G30-lattices-and-rigidity.md) - Research, planned; needs G8, G17, A11, X8.
-- [G31 Hyperbolic 3-Manifolds](https://github.com/tamnd/awesome-math3/blob/main/volumes/G31-hyperbolic-3-manifolds.md) - Research, planned; needs G6, G18.
-- [G32 Knot Homology](https://github.com/tamnd/awesome-math3/blob/main/volumes/G32-knot-homology.md) - Research, planned; needs G21, A10.
-- [G33 Diffeomorphism Groups](https://github.com/tamnd/awesome-math3/blob/main/volumes/G33-diffeomorphism-groups.md) - Research, planned; needs G17, G28.
-- [G34 Homotopy Groups of Spheres](https://github.com/tamnd/awesome-math3/blob/main/volumes/G34-homotopy-groups-of-spheres.md) - Research, planned; needs G10, G11.
-- [G35 Equivariant Homotopy Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/G35-equivariant-homotopy-theory.md) - Research, planned; needs G34.
-- [G36 Floer Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/G36-floer-theory.md) - Research, planned; needs G9, G16, N11.
-- [G37 Hodge Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/G37-hodge-theory.md) - Research, planned; needs G14, G15.
-- [G38 Enumerative Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G38-enumerative-geometry.md) - Research, planned; needs G23.
-- [G39 Tropical Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G39-tropical-geometry.md) - Research, planned; needs G14, G26.
-- [G40 K-Stability](https://github.com/tamnd/awesome-math3/blob/main/volumes/G40-k-stability.md) - Research, planned; needs G22.
-- [G41 Comparison Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G41-comparison-geometry.md) - Research, planned; needs N21.
-- [G42 Asymptotic Convex Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G42-asymptotic-convex-geometry.md) - Research, planned; needs G26, P8.
-- [G43 Set-Theoretic Topology](https://github.com/tamnd/awesome-math3/blob/main/volumes/G43-set-theoretic-topology.md) - Research, planned; needs F9, G27.
-- [G44 Minimal Surfaces and Scalar Curvature](https://github.com/tamnd/awesome-math3/blob/main/volumes/G44-minimal-surfaces-and-scalar-curvature.md) - Research, planned; needs G8, N20.
+- [G20 Geometric Flows](https://github.com/tamnd/awesome-math3/blob/main/volumes/G20-geometric-flows.md) - Research, planned; needs G8, N11. 4 works.
+- [G21 Gauge Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/G21-gauge-theory.md) - Research, planned; needs G11, G18, N11. 4 works.
+- [G22 Birational Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G22-birational-geometry.md) - Research, planned; needs G14, G15. 4 works.
+- [G23 Stacks and Moduli](https://github.com/tamnd/awesome-math3/blob/main/volumes/G23-stacks-and-moduli.md) - Research, planned; needs G14, A11. 4 works.
+- [G30 Lattices and Rigidity](https://github.com/tamnd/awesome-math3/blob/main/volumes/G30-lattices-and-rigidity.md) - Research, planned; needs G8, G17, A11, X8. 4 works.
+- [G31 Hyperbolic 3-Manifolds](https://github.com/tamnd/awesome-math3/blob/main/volumes/G31-hyperbolic-3-manifolds.md) - Research, planned; needs G6, G18. 3 works.
+- [G32 Knot Homology](https://github.com/tamnd/awesome-math3/blob/main/volumes/G32-knot-homology.md) - Research, planned; needs G21, A10. 5 works.
+- [G33 Diffeomorphism Groups](https://github.com/tamnd/awesome-math3/blob/main/volumes/G33-diffeomorphism-groups.md) - Research, planned; needs G17, G28. 4 works.
+- [G34 Homotopy Groups of Spheres](https://github.com/tamnd/awesome-math3/blob/main/volumes/G34-homotopy-groups-of-spheres.md) - Research, planned; needs G10, G11. 3 works.
+- [G35 Equivariant Homotopy Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/G35-equivariant-homotopy-theory.md) - Research, planned; needs G34. 4 works.
+- [G36 Floer Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/G36-floer-theory.md) - Research, planned; needs G9, G16, N11. 5 works.
+- [G37 Hodge Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/G37-hodge-theory.md) - Research, planned; needs G14, G15. 4 works.
+- [G38 Enumerative Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G38-enumerative-geometry.md) - Research, planned; needs G23. 5 works.
+- [G39 Tropical Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G39-tropical-geometry.md) - Research, planned; needs G14, G26. 3 works.
+- [G40 K-Stability](https://github.com/tamnd/awesome-math3/blob/main/volumes/G40-k-stability.md) - Research, planned; needs G22. 3 works.
+- [G41 Comparison Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G41-comparison-geometry.md) - Research, planned; needs N21. 4 works.
+- [G42 Asymptotic Convex Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/G42-asymptotic-convex-geometry.md) - Research, planned; needs G26, P8. 4 works.
+- [G43 Set-Theoretic Topology](https://github.com/tamnd/awesome-math3/blob/main/volumes/G43-set-theoretic-topology.md) - Research, planned; needs F9, G27. 3 works.
+- [G44 Minimal Surfaces and Scalar Curvature](https://github.com/tamnd/awesome-math3/blob/main/volumes/G44-minimal-surfaces-and-scalar-curvature.md) - Research, planned; needs G8, N20. 3 works.
 
 ## Number theory
 
@@ -461,21 +461,21 @@ Shelf X holds research programs that no single shelf owns. The [shelf page](http
 
 ### Research (X)
 
-- [X1 Higher Categories](https://github.com/tamnd/awesome-math3/blob/main/volumes/X1-higher-categories.md) - Research, planned; needs G10.
-- [X2 Derived Algebraic Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/X2-derived-algebraic-geometry.md) - Research, planned; needs X1, G23.
-- [X3 The Langlands Program](https://github.com/tamnd/awesome-math3/blob/main/volumes/X3-langlands-program.md) - Research, planned; needs T11, T12.
-- [X4 Geometric Langlands](https://github.com/tamnd/awesome-math3/blob/main/volumes/X4-geometric-langlands.md) - Research, planned; needs X2, X3, A12.
-- [X5 Mirror Symmetry](https://github.com/tamnd/awesome-math3/blob/main/volumes/X5-mirror-symmetry.md) - Research, planned; needs G15, G16, G23.
-- [X6 Condensed Mathematics](https://github.com/tamnd/awesome-math3/blob/main/volumes/X6-condensed-mathematics.md) - Research, planned; needs A10, N7, G13.
-- [X7 Topological Field Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/X7-topological-field-theory.md) - Research, planned; needs X1, G18, C16, F25.
-- [X8 Homogeneous Dynamics](https://github.com/tamnd/awesome-math3/blob/main/volumes/X8-homogeneous-dynamics.md) - Research, planned; needs N16, G12, T8.
-- [X9 Motives](https://github.com/tamnd/awesome-math3/blob/main/volumes/X9-motives.md) - Research, planned; needs G19, A13.
-- [X10 Chromatic Homotopy Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/X10-chromatic-homotopy-theory.md) - Research, planned; needs X1, G11.
-- [X11 Combinatorial Hodge Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/X11-combinatorial-hodge-theory.md) - Research, planned; needs D13, G15, A12.
-- [X12 Quantum Topology](https://github.com/tamnd/awesome-math3/blob/main/volumes/X12-quantum-topology.md) - Research, planned; needs X7, A12, G21.
-- [X13 Mathematics and Machine Learning](https://github.com/tamnd/awesome-math3/blob/main/volumes/X13-mathematics-and-machine-learning.md) - Research, planned; needs F24, C12, D7.
-- [X14 Arithmetic Quantum Chaos](https://github.com/tamnd/awesome-math3/blob/main/volumes/X14-arithmetic-quantum-chaos.md) - Research, planned; needs N48, T11, X8.
-- [X15 Vertex Algebras and Moonshine](https://github.com/tamnd/awesome-math3/blob/main/volumes/X15-vertex-algebras-and-moonshine.md) - Research, planned; needs T7, A8, C16.
+- [X1 Higher Categories](https://github.com/tamnd/awesome-math3/blob/main/volumes/X1-higher-categories.md) - Research, planned; needs G10. 4 works, 1 course.
+- [X2 Derived Algebraic Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/X2-derived-algebraic-geometry.md) - Research, planned; needs X1, G23. 4 works.
+- [X3 The Langlands Program](https://github.com/tamnd/awesome-math3/blob/main/volumes/X3-langlands-program.md) - Research, planned; needs T11, T12. 4 works, 1 course.
+- [X4 Geometric Langlands](https://github.com/tamnd/awesome-math3/blob/main/volumes/X4-geometric-langlands.md) - Research, planned; needs X2, X3, A12. 4 works, 2 courses.
+- [X5 Mirror Symmetry](https://github.com/tamnd/awesome-math3/blob/main/volumes/X5-mirror-symmetry.md) - Research, planned; needs G15, G16, G23. 4 works, 1 course.
+- [X6 Condensed Mathematics](https://github.com/tamnd/awesome-math3/blob/main/volumes/X6-condensed-mathematics.md) - Research, planned; needs A10, N7, G13. 3 works, 2 courses.
+- [X7 Topological Field Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/X7-topological-field-theory.md) - Research, planned; needs X1, G18, C16, F25. 4 works, 1 course.
+- [X8 Homogeneous Dynamics](https://github.com/tamnd/awesome-math3/blob/main/volumes/X8-homogeneous-dynamics.md) - Research, planned; needs N16, G12, T8. 4 works.
+- [X9 Motives](https://github.com/tamnd/awesome-math3/blob/main/volumes/X9-motives.md) - Research, planned; needs G19, A13. 3 works.
+- [X10 Chromatic Homotopy Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/X10-chromatic-homotopy-theory.md) - Research, planned; needs X1, G11. 4 works, 1 course.
+- [X11 Combinatorial Hodge Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/X11-combinatorial-hodge-theory.md) - Research, planned; needs D13, G15, A12. 3 works.
+- [X12 Quantum Topology](https://github.com/tamnd/awesome-math3/blob/main/volumes/X12-quantum-topology.md) - Research, planned; needs X7, A12, G21. 5 works, 1 course.
+- [X13 Mathematics and Machine Learning](https://github.com/tamnd/awesome-math3/blob/main/volumes/X13-mathematics-and-machine-learning.md) - Research, planned; needs F24, C12, D7. 4 works, 1 course.
+- [X14 Arithmetic Quantum Chaos](https://github.com/tamnd/awesome-math3/blob/main/volumes/X14-arithmetic-quantum-chaos.md) - Research, planned; needs N48, T11, X8. 4 works.
+- [X15 Vertex Algebras and Moonshine](https://github.com/tamnd/awesome-math3/blob/main/volumes/X15-vertex-algebras-and-moonshine.md) - Research, planned; needs T7, A8, C16. 5 works.
 
 ## Across the shelves
 

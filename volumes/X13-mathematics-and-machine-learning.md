@@ -14,13 +14,46 @@ Since 2021 machine learning has found counterexamples in graph theory, new const
 
 **Milestone.** The search-and-verify method: a learning system proposes candidates (constructions, programs, proofs) and an exact checker (a program or the Lean kernel) accepts or rejects them; with two worked cases, the cap set constructions of FunSearch and the formal solutions of AlphaProof at the 2024 International Mathematical Olympiad.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Understanding Machine Learning](https://doi.org/10.1017/CBO9781107298019) - Shai Shalev-Shwartz and Shai Ben-David, 2014, book, Cambridge University Press. A textbook on PAC learning, VC dimension, stochastic gradient descent, neural networks and online learning, the learning theory that the reader needs before the systems of chapters 3 to 9.
+
 ## Chapters in the plan
 
 1 What a machine can contribute to mathematics; 2 Learning as a source of conjectures: knots and Kazhdan-Lusztig polynomials; 3 Reinforcement learning for counterexamples in graph theory; 4 Program search with language models: FunSearch and cap sets; 5 Evolutionary search for algorithms: AlphaTensor and AlphaEvolve; 6 Language models for formal proof: premise selection and tactic prediction; 7 Benchmarks: miniF2F, PutnamBench and their limits; 8 AlphaGeometry and synthetic data; 9 Formal olympiad proofs: AlphaProof and later systems; 10 Autoformalization; 11 How to judge a machine result: verification, reproducibility and credit; 12 Open problems.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Understanding Machine Learning](https://doi.org/10.1017/CBO9781107298019) - Shai Shalev-Shwartz and Shai Ben-David, 2014, book, Cambridge University Press. A textbook on PAC learning, VC dimension, stochastic gradient descent, neural networks and online learning, the learning theory that the reader needs before the systems of chapters 3 to 9.
+- [Advancing mathematics by guiding human intuition with AI](https://doi.org/10.1038/s41586-021-04086-x) - Alex Davies, Petar Veličković and others, 2021, article (free), Nature. The paper in which learned models led to a new relation between knot invariants and to a conjecture on Kazhdan-Lusztig polynomials, with the method of attribution that guided the mathematicians, for chapter 2.
+- [Mathematics and the formal turn](https://doi.org/10.1090/bull/1832) - Jeremy Avigad, 2024, article (free), Bulletin of the American Mathematical Society. A survey of the ways that formal proof, proof assistants and related tools can help mathematicians, from checking proofs to search and the communication of mathematics.
+- [Is deep learning a useful tool for the pure mathematician?](https://arxiv.org/abs/2304.12602) - Geordie Williamson, 2024, article (free), Bulletin of the American Mathematical Society. [doi](https://doi.org/10.1090/bull/1829). A pure mathematician's account of neural networks and of the knot and Kazhdan-Lusztig experiments he took part in, with their limits, for chapters 1 and 2.
+
 ## Sources in the plan
 
 Williamson, Is deep learning a useful tool for the pure mathematician?, Bull. AMS (2024); Shalev-Shwartz and Ben-David, Understanding Machine Learning (2014); Avigad, Mathematics and the formal turn, Bull. AMS (2024).
+
+## Courses
+
+- [Formalising Mathematics](https://www.ma.imperial.ac.uk/~buzzard/xena/formalising-mathematics-2024/) - Imperial College London, Kevin Buzzard, code, notes, problems (free). Course handbook in Lean 4 with installation notes, Lean tips and a tactic reference, plus a repository of Lean exercise sheets that use mathlib, for final year undergraduates.
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Geordie Williamson** - Volumes: [A12](../volumes/A12-geometric-representation-theory.md), [X11](../volumes/X11-combinatorial-hodge-theory.md), [X13](../volumes/X13-mathematics-and-machine-learning.md). Cited works: 5.
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [Mathematics and the formal turn](https://doi.org/10.1090/bull/1832) - Jeremy Avigad, 2024, article (free), Bulletin of the American Mathematical Society. A survey of the ways that formal proof, proof assistants and related tools can help mathematicians, from checking proofs to search and the communication of mathematics.
+- [Is deep learning a useful tool for the pure mathematician?](https://arxiv.org/abs/2304.12602) - Geordie Williamson, 2024, article (free), Bulletin of the American Mathematical Society. [doi](https://doi.org/10.1090/bull/1829). A pure mathematician's account of neural networks and of the knot and Kazhdan-Lusztig experiments he took part in, with their limits, for chapters 1 and 2.
+- [Advancing mathematics by guiding human intuition with AI](https://doi.org/10.1038/s41586-021-04086-x) - Alex Davies, Petar Veličković and others, 2021, article (free), Nature. The paper in which learned models led to a new relation between knot invariants and to a conjecture on Kazhdan-Lusztig polynomials, with the method of attribution that guided the mathematicians, for chapter 2.
 
 ### Recent research in the plan
 

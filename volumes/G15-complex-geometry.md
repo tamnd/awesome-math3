@@ -16,9 +16,25 @@ On a compact Kähler manifold, analysis, topology and algebra meet: harmonic for
 
 **Milestone.** The Kodaira embedding theorem: a compact complex manifold with a positive line bundle embeds in projective space.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Complex Geometry: An Introduction](https://doi.org/10.1007/b137952) - Daniel Huybrechts, 2005, book, Springer-Verlag. A graduate text that goes from complex manifolds and holomorphic bundles through Kähler identities, Hodge decomposition, Lefschetz theorems and Kodaira vanishing and embedding, the order of G15.
+- [Hodge Theory and Complex Algebraic Geometry I](https://doi.org/10.1017/CBO9780511615344) - Claire Voisin, 2002, book, Cambridge University Press. Proves the Hodge decomposition and the Lefschetz theorems on compact Kähler manifolds and introduces variations of Hodge structure, the base for chapters 4 to 6 and 11 of G15 and for G37.
+- [Differential Analysis on Complex Manifolds](https://doi.org/10.1007/978-1-4757-3946-6) - R. O. Wells, 1980, book, Springer New York. Develops elliptic operators, harmonic theory and the Hodge theorem on compact complex manifolds and ends with the Kodaira embedding theorem, the analytic side of G15.
+
 ## Chapters in the plan
 
 1 Complex manifolds; 2 Holomorphic vector bundles; 3 Hermitian and Kähler metrics; 4 The Hodge theorem; 5 The Hodge decomposition; 6 The Lefschetz theorems; 7 Kodaira vanishing; 8 Kodaira embedding; 9 Hermitian bundles, curvature and Chern classes; 10 Yau's solution of the Calabi conjecture (1978), statement and structure; 11 Variations of Hodge structure.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Differential Analysis on Complex Manifolds](https://doi.org/10.1007/978-1-4757-3946-6) - R. O. Wells, 1980, book, Springer New York. Develops elliptic operators, harmonic theory and the Hodge theorem on compact complex manifolds and ends with the Kodaira embedding theorem, the analytic side of G15.
+- [Hodge Theory and Complex Algebraic Geometry I](https://doi.org/10.1017/CBO9780511615344) - Claire Voisin, 2002, book, Cambridge University Press. Proves the Hodge decomposition and the Lefschetz theorems on compact Kähler manifolds and introduces variations of Hodge structure, the base for chapters 4 to 6 and 11 of G15 and for G37.
+- [Complex Geometry: An Introduction](https://doi.org/10.1007/b137952) - Daniel Huybrechts, 2005, book, Springer-Verlag. A graduate text that goes from complex manifolds and holomorphic bundles through Kähler identities, Hodge decomposition, Lefschetz theorems and Kodaira vanishing and embedding, the order of G15.
 
 ## Sources in the plan
 

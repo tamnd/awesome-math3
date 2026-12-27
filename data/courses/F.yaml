@@ -33,7 +33,7 @@
   materials: [notes, code, problems]
   free: true
   level: undergraduate
-  volumes: [F4]
+  volumes: [F4, X13]
   chapters: [F4/01-lean-and-the-editor, F4/03-tactic-and-term-proofs, F4/04-structures-and-classes, F4/07-automation, F4/08-sets-functions-quotients]
   note: Course handbook in Lean 4 with installation notes, Lean tips and a tactic reference, plus a repository of Lean exercise sheets that use mathlib, for final year undergraduates.
   checked: 2026-12-27

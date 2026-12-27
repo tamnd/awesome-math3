@@ -1,0 +1,1349 @@
+- key: chen2016
+  type: book
+  authors: [Evan Chen]
+  title: Euclidean Geometry in Mathematical Olympiads
+  publisher: American Mathematical Society
+  series: Problem Books
+  year: 2016
+  doi: 10.5948/9781614444114
+  isbn: 978-0-88385-839-4
+  open: false
+  volumes: [G24]
+  note: An olympiad text with chapters on angle chasing, circles, lengths and ratios, complex numbers, barycentric coordinates, inversion, projective geometry and complete quadrilaterals, with hints and selected solutions.
+  checked: 2026-12-27
+- key: johnson1929
+  type: book
+  authors: [Roger A. Johnson]
+  title: "Modern Geometry: An Elementary Treatise on the Geometry of the Triangle and the Circle"
+  publisher: Houghton Mifflin
+  year: 1929
+  isbn: 978-0-486-46237-0
+  open: false
+  volumes: [G24]
+  note: A classical treatise on the geometry of the triangle and the circle, reprinted by Dover as Advanced Euclidean Geometry; the ISBN is the 2007 Dover printing.
+  checked: 2026-12-27
+- key: prasolov2006
+  type: book
+  authors: [Viktor V. Prasolov]
+  title: Задачи по планиметрии
+  publisher: MCCME
+  edition: 5
+  year: 2006
+  isbn: 5-94057-214-6
+  url: https://old.mccme.ru/free-books/prasolov/planim5.pdf
+  open: true
+  volumes: [G24]
+  note: Prasolov's Problems in Plane Geometry, fifth Russian edition, about 1900 problems above the school level with full solutions; the plan names its English translation, Problems in Plane and Solid Geometry.
+  checked: 2026-12-27
+- key: may1999b
+  type: book
+  authors: [J. Peter May]
+  title: A Concise Course in Algebraic Topology
+  publisher: University of Chicago Press
+  series: Chicago Lectures in Mathematics
+  year: 1999
+  isbn: 0-226-51183-9
+  url: https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf
+  open: true
+  volumes: [G10]
+  note: A first-year graduate course from the fundamental group through cofibrations, fibrations, higher homotopy groups, the Hurewicz theorem, K(π, n) spaces, characteristic classes, K-theory and cobordism.
+  checked: 2026-12-27
+- key: mayponto2012
+  type: book
+  authors: [J. P. May, K. Ponto]
+  title: "More Concise Algebraic Topology: Localization, Completion, and Model Categories"
+  publisher: University of Chicago Press
+  series: Chicago Lectures in Mathematics
+  year: 2012
+  doi: 10.7208/chicago/9780226511795.001.0001
+  isbn: 978-0-226-51178-8
+  url: https://www.math.uchicago.edu/~may/MoreConcise/KateBookFinal.pdf
+  open: true
+  volumes: [G10]
+  note: The sequel to May's concise course, with nilpotent spaces, localization and completion of spaces at sets of primes, an introduction to model categories, and Hopf algebras.
+  checked: 2026-12-27
+- key: moshertangora1968
+  type: book
+  authors: [Robert E. Mosher, Martin C. Tangora]
+  title: Cohomology Operations and Applications in Homotopy Theory
+  publisher: Harper & Row
+  year: 1968
+  isbn: 978-0-486-46664-4
+  open: false
+  volumes: [G10]
+  note: A graduate text on cohomology operations, the Steenrod squares and the Steenrod algebra, and their use in homotopy theory; the ISBN is the 2008 Dover reprint.
+  checked: 2026-12-27
+- key: atiyah2018
+  type: book
+  authors: [Michael F. Atiyah]
+  title: K-Theory
+  publisher: CRC Press
+  year: 2018
+  doi: 10.1201/9780429493546
+  open: false
+  volumes: [G11]
+  note: Atiyah's 1967 lectures, with notes by D. W. Anderson, on vector bundles, the K-theory functor and operations in K-theory, in the CRC Press reissue.
+  checked: 2026-12-27
+- key: hatcher2017
+  type: book
+  authors: [Allen Hatcher]
+  title: Vector Bundles and K-Theory
+  year: 2017
+  url: https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html
+  open: true
+  volumes: [G11]
+  note: A free online book (version 2.2) on vector bundles, classifying spaces, complex Bott periodicity, Adams' theorem on the Hopf invariant, and Stiefel-Whitney, Chern, Euler and Pontryagin classes.
+  checked: 2026-12-27
+- key: freedhopkins2021
+  type: article
+  authors: [Daniel S. Freed, Michael J. Hopkins]
+  title: Reflection positivity and invertible topological phases
+  journal: Geometry & Topology
+  volume: 25
+  pages: 1165-1330
+  year: 2021
+  doi: 10.2140/gt.2021.25.1165
+  arxiv: "1604.06527"
+  url: https://arxiv.org/abs/1604.06527
+  open: true
+  volumes: [G11, X7]
+  note: Gives a formula for the group of symmetry protected topological phases in terms of Thom's bordism spectra, by reflection positivity and stable homotopy theory, with computations for fermionic systems.
+  checked: 2026-12-27
+- key: hopkins2022
+  type: article
+  authors: [Michael J. Hopkins, Jianfeng Lin, XiaoLin Danny Shi, Zhouli Xu]
+  title: Intersection forms of spin 4-manifolds and the Pin(2)-equivariant Mahowald invariant
+  journal: Communications of the American Mathematical Society
+  volume: 2
+  pages: 22-132
+  year: 2022
+  doi: 10.1090/cams/4
+  arxiv: "1812.04052"
+  url: https://arxiv.org/abs/1812.04052
+  open: true
+  volumes: [G11]
+  note: Proves a 10/8+4 theorem for the intersection forms of closed spin 4-manifolds by Pin(2)-equivariant Mahowald invariants, cell diagrams and the Atiyah-Hirzebruch spectral sequence.
+  checked: 2026-12-27
+- key: rolfsen1976
+  type: book
+  authors: [Dale Rolfsen]
+  title: Knots and Links
+  publisher: Publish or Perish
+  year: 1976
+  isbn: 0-914098-16-0
+  open: false
+  volumes: [G18]
+  note: A knot theory text on Seifert surfaces, cyclic coverings, the Alexander invariant, matrix invariants, surgery on links, Dehn's lemma and the loop theorem, with a knot table.
+  checked: 2026-12-27
+- key: lickorish1997
+  type: book
+  authors: [W. B. Raymond Lickorish]
+  title: An Introduction to Knot Theory
+  publisher: Springer
+  series: Graduate Texts in Mathematics
+  year: 1997
+  doi: 10.1007/978-1-4612-0691-0
+  open: false
+  volumes: [G18, G32]
+  note: A graduate text on knots and links with Seifert surfaces, the Jones, Alexander, Conway, HOMFLY and Kauffman polynomials, signatures and slice knots, surgery on S^3 and quantum invariants of 3-manifolds.
+  checked: 2026-12-27
+- key: hempel1976
+  type: book
+  authors: [John Hempel]
+  title: 3-Manifolds
+  publisher: Princeton University Press
+  year: 1976
+  isbn: 0-691-08178-6
+  open: false
+  volumes: [G18]
+  note: A text on the topology of 3-manifolds with Heegaard splittings, connected sums, the loop and sphere theorems, incompressible surfaces and Seifert fibered spaces.
+  checked: 2026-12-27
+- key: thurston1997
+  type: book
+  authors: [William P. Thurston]
+  title: Three-Dimensional Geometry and Topology, Volume 1
+  publisher: Princeton University Press
+  year: 1997
+  doi: 10.1515/9781400865321
+  open: false
+  volumes: [G18]
+  note: Thurston's book on manifolds, hyperbolic geometry, geometric structures on 3-manifolds and discrete groups, the background for chapters 7 and 8 of the volume.
+  checked: 2026-12-27
+- key: engelking1995
+  type: book
+  authors: [Ryszard Engelking]
+  title: Theory of Dimensions, Finite and Infinite
+  publisher: Heldermann
+  series: Sigma Series in Pure Mathematics 10
+  year: 1995
+  isbn: 3-88538-010-2
+  open: false
+  volumes: [G27]
+  note: A reference on dimension theory, with the covering and inductive dimensions of separable metric spaces and of general spaces, and the theory of infinite-dimensional spaces.
+  checked: 2026-12-27
+- key: hurewiczwallman1941
+  type: book
+  authors: [Witold Hurewicz, Henry Wallman]
+  title: Dimension Theory
+  publisher: Princeton University Press
+  series: Princeton Mathematical Series 4
+  year: 1941
+  doi: 10.1515/9781400875665
+  open: false
+  volumes: [G27]
+  note: The classical text on the dimension of separable metric spaces, with the dimension of Euclidean spaces, the covering and imbedding theorems, mappings into spheres and homology and dimension.
+  checked: 2026-12-27
+- key: nadler1992
+  type: book
+  authors: ["Sam B. Nadler, Jr."]
+  title: "Continuum Theory: An Introduction"
+  publisher: Marcel Dekker
+  series: Monographs and Textbooks in Pure and Applied Mathematics 158
+  year: 1992
+  isbn: 0-8247-8659-9
+  open: false
+  volumes: [G27]
+  note: An introduction to continuum theory, the study of compact connected metric spaces, for the chapters on continua of the volume.
+  checked: 2026-12-27
+- key: vanmill2001
+  type: book
+  authors: [Jan van Mill]
+  title: The Infinite-Dimensional Topology of Function Spaces
+  publisher: North-Holland
+  series: North-Holland Mathematical Library
+  year: 2001
+  isbn: 0-444-50557-1
+  open: false
+  volumes: [G27]
+  note: A graduate text with chapters on combinatorial topology, dimension theory, ANR theory, infinite-dimensional topology and function spaces, the material of chapters 9 and 12 of the volume.
+  checked: 2026-12-27
+- key: kunenvaughan1984
+  type: book
+  authors: [Kenneth Kunen, Jerry E. Vaughan]
+  title: Handbook of Set-Theoretic Topology
+  publisher: North-Holland
+  year: 1984
+  isbn: 0-444-86580-2
+  open: false
+  volumes: [G43]
+  note: Survey chapters, edited by Kunen and Vaughan, on cardinal functions, S and L spaces, Dowker spaces, the normal Moore space conjecture, βω, Martin's axiom and the proper forcing axiom.
+  checked: 2026-12-27
+- key: hartnagatavaughan2004
+  type: book
+  authors: [Klaas Pieter Hart, Jun-iti Nagata, Jerry E. Vaughan]
+  title: Encyclopedia of General Topology
+  publisher: Elsevier
+  year: 2004
+  isbn: 0-444-50355-2
+  open: false
+  volumes: [G43]
+  note: A reference work, edited by Hart, Nagata and Vaughan, with short articles on all parts of general topology, among them the consistency results, cardinal invariants and special spaces that the volume treats.
+  checked: 2026-12-27
+- key: todorcevic1989
+  type: book
+  authors: [Stevo Todorčević]
+  title: Partition Problems in Topology
+  publisher: American Mathematical Society
+  series: Contemporary Mathematics 84
+  year: 1989
+  doi: 10.1090/conm/084
+  open: false
+  volumes: [G43]
+  note: Applies partition calculus and forcing axioms to the S and L problems, the Souslin hypothesis and compact spaces, and shows that S and L are different, the methods of chapters 3, 6 and 10.
+  checked: 2026-12-27
+- key: wall1999
+  type: book
+  authors: [C. T. C. Wall]
+  title: Surgery on Compact Manifolds
+  publisher: American Mathematical Society
+  series: Mathematical Surveys and Monographs 69
+  edition: 2
+  year: 1999
+  doi: 10.1090/surv/069
+  url: https://webhomes.maths.ed.ac.uk/~v1ranick/books/scm.pdf
+  open: true
+  volumes: [G28]
+  note: The founding text of surgery on compact manifolds, second edition edited by Andrew Ranicki, with surgery below the middle dimension, the obstruction groups, fake projective spaces and fake tori.
+  checked: 2026-12-27
+- key: ranicki2002
+  type: book
+  authors: [Andrew Ranicki]
+  title: Algebraic and Geometric Surgery
+  publisher: Oxford University Press
+  series: Oxford Mathematical Monographs
+  year: 2002
+  doi: 10.1093/acprof:oso/9780198509240.001.0001
+  url: https://webhomes.maths.ed.ac.uk/~v1ranick/books/surgery.pdf
+  open: true
+  volumes: [G28]
+  note: An introduction to surgery with manifolds, bundles, cobordism, the Whitney trick, Whitehead torsion, Poincaré complexes, surgery on maps and the algebraic side of the theory; the free version adds the errata.
+  checked: 2026-12-27
+- key: kirbysiebenmann1977
+  type: book
+  authors: [Robion C. Kirby, Laurence C. Siebenmann]
+  title: Foundational Essays on Topological Manifolds, Smoothings, and Triangulations
+  publisher: Princeton University Press
+  series: Annals of Mathematics Studies 88
+  year: 1977
+  doi: 10.1515/9781400881505
+  open: false
+  volumes: [G28]
+  note: Essays on the deformation and classification of smooth and PL structures on topological manifolds, the annulus conjecture and the triangulation of manifolds, the material of chapter 7 of the volume.
+  checked: 2026-12-27
+- key: luck2002
+  type: notes
+  authors: [Wolfgang Lück]
+  title: A Basic Introduction to Surgery Theory
+  publisher: Abdus Salam International Centre for Theoretical Physics
+  series: ICTP Lecture Notes Series 9
+  year: 2002
+  url: https://www.math.uni-bonn.de/people/lueck/data/ictp.pdf
+  open: true
+  volumes: [G28]
+  note: Lecture notes from the 2001 Trieste school with the s-cobordism theorem, Whitehead torsion, the Spivak normal fibration, normal maps, the surgery obstruction, the surgery exact sequence and homotopy spheres.
+  checked: 2026-12-27
+
+- key: morris2015
+  type: book
+  authors: [Dave Witte Morris]
+  title: Introduction to Arithmetic Groups
+  publisher: Deductive Press
+  year: 2015
+  isbn: 978-0-9865716-0-2
+  arxiv: math/0106063
+  url: https://arxiv.org/abs/math/0106063
+  open: true
+  volumes: [G30]
+  note: A free textbook on lattices in semisimple Lie groups, with SL_n(Z), Borel density, reduction theory, Moore ergodicity, property (T), superrigidity and the Margulis arithmeticity theorem, written for readers who meet these results for the first time.
+  checked: 2026-12-27
+- key: zimmer1984
+  type: book
+  authors: [Robert J. Zimmer]
+  title: Ergodic Theory and Semisimple Groups
+  publisher: Birkhäuser
+  series: Monographs in Mathematics 81
+  year: 1984
+  doi: 10.1007/978-1-4684-9488-4
+  open: false
+  volumes: [G30]
+  note: Gives the ergodic theory that the volume uses for lattices, with Moore's ergodicity theorem, amenable actions, boundary maps and a complete proof of Margulis superrigidity and arithmeticity, and it starts the program of Zimmer on lattice actions.
+  checked: 2026-12-27
+- key: brownfisherhurtado2022
+  type: article
+  authors: [Aaron Brown, David Fisher, Sebastian Hurtado]
+  title: "Zimmer's conjecture: Subexponential growth, measure rigidity, and strong property (T)"
+  journal: Annals of Mathematics
+  volume: 196
+  pages: 891-940
+  year: 2022
+  doi: 10.4007/annals.2022.196.3.1
+  arxiv: "1608.04995"
+  url: https://arxiv.org/abs/1608.04995
+  open: true
+  volumes: [G30]
+  note: Proves Zimmer's conjecture for actions of cocompact lattices in SL_n(R) on low-dimensional manifolds, the result that chapter 12 states, and shows how measure rigidity and strong property (T) work together.
+  checked: 2026-12-27
+- key: bader2021
+  type: article
+  authors: [Uri Bader, David Fisher, Nicholas Miller, Matthew Stover]
+  title: Arithmeticity, superrigidity, and totally geodesic submanifolds
+  journal: Annals of Mathematics
+  volume: 193
+  pages: 837-861
+  year: 2021
+  doi: 10.4007/annals.2021.193.3.4
+  arxiv: "1903.08467"
+  url: https://arxiv.org/abs/1903.08467
+  open: true
+  volumes: [G30]
+  note: Proves that a finite-volume real hyperbolic manifold with infinitely many maximal totally geodesic submanifolds is arithmetic, with a new superrigidity theorem in rank one that links chapters 9 to 11.
+  checked: 2026-12-27
+- key: benedettipetronio1992
+  type: book
+  authors: [Riccardo Benedetti, Carlo Petronio]
+  title: Lectures on Hyperbolic Geometry
+  publisher: Springer
+  series: Universitext
+  year: 1992
+  doi: 10.1007/978-3-642-58158-8
+  open: false
+  volumes: [G31]
+  note: A graduate text on hyperbolic space, the Margulis lemma, Mostow rigidity, the thick and thin parts, and Thurston's hyperbolic Dehn filling theorem, with complete proofs for chapters 1 and 6.
+  checked: 2026-12-27
+- key: marden2016
+  type: book
+  authors: [Albert Marden]
+  title: "Hyperbolic Manifolds: An Introduction in 2 and 3 Dimensions"
+  publisher: Cambridge University Press
+  year: 2016
+  doi: 10.1017/CBO9781316337776
+  open: false
+  volumes: [G31]
+  note: Introduces hyperbolic 2- and 3-manifolds and Kleinian groups, then explains the main theorems of chapters 1 to 8 without long formal proofs, with colour pictures and exercises at the end of each chapter.
+  checked: 2026-12-27
+- key: ozsvathstipsiczszabo2015
+  type: book
+  authors: [Peter Ozsváth, András Stipsicz, Zoltán Szabó]
+  title: Grid Homology for Knots and Links
+  publisher: American Mathematical Society
+  series: Mathematical Surveys and Monographs 208
+  year: 2015
+  doi: 10.1090/surv/208
+  open: false
+  volumes: [G32]
+  note: Builds knot Floer homology from grid diagrams by counting rectangles, proves its invariance by combinatorics, and uses the tau invariant to bound the slice genus, which gives chapters 5 and 6.
+  checked: 2026-12-27
+- key: barnatan2002
+  type: article
+  authors: [Dror Bar-Natan]
+  title: On Khovanov's categorification of the Jones polynomial
+  journal: Algebraic & Geometric Topology
+  volume: 2
+  pages: 337-370
+  year: 2002
+  doi: 10.2140/agt.2002.2.337
+  arxiv: math/0201043
+  url: https://arxiv.org/abs/math/0201043
+  open: true
+  volumes: [G32, X12]
+  note: Explains Khovanov homology through the cube of resolutions, computes it by program for all prime knots up to 11 crossings, and shows that it separates knots that the Jones polynomial does not separate.
+  checked: 2026-12-27
+- key: rasmussen2010
+  type: article
+  authors: [Jacob Rasmussen]
+  title: Khovanov homology and the slice genus
+  journal: Inventiones Mathematicae
+  volume: 182
+  pages: 419-447
+  year: 2010
+  doi: 10.1007/s00222-010-0275-6
+  arxiv: math/0402131
+  url: https://arxiv.org/abs/math/0402131
+  open: true
+  volumes: [G32]
+  note: Defines the s-invariant from Lee's deformation of Khovanov homology and proves the Milnor conjecture on the slice genus of torus knots by combinatorics, which is the milestone of the volume.
+  checked: 2026-12-27
+- key: piccirillo2020
+  type: article
+  authors: [Lisa Piccirillo]
+  title: The Conway knot is not slice
+  journal: Annals of Mathematics
+  volume: 191
+  pages: 581-591
+  year: 2020
+  doi: 10.4007/annals.2020.191.2.5
+  arxiv: "1808.02923"
+  url: https://arxiv.org/abs/1808.02923
+  open: true
+  volumes: [G32]
+  note: Builds a knot with the same knot trace as the Conway knot and uses the Rasmussen invariant of that knot to prove that the Conway knot is not slice, which is chapter 10.
+  checked: 2026-12-27
+- key: galatiusrandalwilliams2020
+  type: incollection
+  authors: [Søren Galatius, Oscar Randal-Williams]
+  title: "Moduli spaces of manifolds: a user's guide"
+  booktitle: Handbook of Homotopy Theory
+  editors: [Haynes Miller]
+  publisher: Chapman and Hall/CRC
+  pages: 443-485
+  year: 2020
+  doi: 10.1201/9781351251624-12
+  arxiv: "1811.08151"
+  url: https://arxiv.org/abs/1811.08151
+  open: true
+  volumes: [G33]
+  note: A survey of the stable homology of moduli spaces of manifolds, from Madsen-Tillmann spectra and cobordism categories to homological stability in high dimension, which follows chapters 5 to 9 (arXiv 2018, published 2020).
+  checked: 2026-12-27
+- key: hatcher2012
+  type: notes
+  authors: [Allen Hatcher]
+  title: A 50-Year View of Diffeomorphism Groups
+  year: 2012
+  url: https://pi.math.cornell.edu/~hatcher/Papers/Diff%28M%292012.pdf
+  open: true
+  volumes: [G33]
+  note: Slides of a talk at the 50th Cornell Topology Festival that sketch what is known about the homotopy type of Diff(M), in low dimensions, in the stable range and after stabilization, as a map of the volume.
+  checked: 2026-12-27
+- key: madsenweiss2007
+  type: article
+  authors: [Ib Madsen, Michael Weiss]
+  title: "The stable moduli space of Riemann surfaces: Mumford's conjecture"
+  journal: Annals of Mathematics
+  volume: 165
+  pages: 843-941
+  year: 2007
+  doi: 10.4007/annals.2007.165.843
+  arxiv: math/0212321
+  url: https://arxiv.org/abs/math/0212321
+  open: true
+  volumes: [G33]
+  note: Proves that the stable cohomology of the mapping class groups of surfaces is that of the infinite loop space of MTSO(2), and so proves the Mumford conjecture, the milestone of the volume.
+  checked: 2026-12-27
+- key: galatius2009
+  type: article
+  authors: [Søren Galatius, Ib Madsen, Ulrike Tillmann, Michael Weiss]
+  title: The homotopy type of the cobordism category
+  journal: Acta Mathematica
+  volume: 202
+  pages: 195-239
+  year: 2009
+  doi: 10.1007/s11511-009-0036-9
+  arxiv: math/0605249
+  url: https://arxiv.org/abs/math/0605249
+  open: true
+  volumes: [G33]
+  note: Identifies the classifying space of the cobordism category of d-manifolds with the infinite loop space of a Madsen-Tillmann spectrum, which gives chapter 7 and a shorter route to the Madsen-Weiss theorem.
+  checked: 2026-12-27
+- key: ravenel2003
+  type: book
+  authors: [Douglas C. Ravenel]
+  title: Complex Cobordism and Stable Homotopy Groups of Spheres
+  edition: 2nd
+  publisher: AMS Chelsea Publishing
+  series: AMS Chelsea Publishing 347
+  year: 2003
+  doi: 10.1090/chel/347
+  isbn: 978-0-8218-2967-7
+  url: https://www.sas.rochester.edu/mth/sites/doug-ravenel/mybooks/ravenel.pdf
+  open: true
+  volumes: [G34, X10]
+  note: The second edition of the green book on BP, formal group laws, the Adams-Novikov spectral sequence, the alpha and beta families and the chromatic spectral sequence, with tables of stems, free on the author's home page.
+  checked: 2026-12-27
+- key: adams1974
+  type: book
+  authors: [J. F. Adams]
+  title: Stable Homotopy and Generalised Homology
+  publisher: University of Chicago Press
+  series: Chicago Lectures in Mathematics
+  year: 1974
+  isbn: 0-226-00523-2
+  open: false
+  volumes: [G34]
+  note: Lecture notes in three parts on Novikov's work, Quillen's theorem on complex cobordism and formal groups, and the stable homotopy category with the Adams spectral sequence, which give chapters 2 and 6.
+  checked: 2026-12-27
+- key: isaksen2019
+  type: book
+  authors: [Daniel C. Isaksen]
+  title: Stable Stems
+  publisher: American Mathematical Society
+  series: Memoirs of the American Mathematical Society 1269
+  volume: 262
+  year: 2019
+  doi: 10.1090/memo/1269
+  arxiv: "1407.8418"
+  url: https://arxiv.org/abs/1407.8418
+  open: true
+  volumes: [G34]
+  note: Computes the 2-primary stable stems through the 59-stem with the C-motivic May and Adams spectral sequences, with the Adams differentials and hidden extensions in that range, which gives chapters 3 and 11.
+  checked: 2026-12-27
+- key: hillhopkinsravenel2021
+  type: book
+  authors: [Michael A. Hill, Michael J. Hopkins, Douglas C. Ravenel]
+  title: Equivariant Stable Homotopy Theory and the Kervaire Invariant Problem
+  publisher: Cambridge University Press
+  series: New Mathematical Monographs 40
+  year: 2021
+  doi: 10.1017/9781108917278
+  open: false
+  volumes: [G35]
+  note: The full account of the proof that Kervaire invariant one elements do not exist above dimension 126, with G-spectra, the norm, the slice filtration and the detection, periodicity and gap theorems of chapters 3 to 10.
+  checked: 2026-12-27
+- key: may1996
+  type: book
+  authors: [J. P. May]
+  title: Equivariant Homotopy and Cohomology Theory
+  publisher: American Mathematical Society
+  series: CBMS Regional Conference Series in Mathematics 91
+  year: 1996
+  doi: 10.1090/cbms/091
+  url: https://www.math.uchicago.edu/~may/BOOKS/alaska.pdf
+  open: true
+  volumes: [G35]
+  note: Short survey chapters, with contributions by Cole, Comezana, Costenoble, Elmendorf, Greenlees, Lewis, Piacenza, Triantafillou and Waner, on G-CW complexes, Bredon cohomology, Mackey functors, G-spectra and the Segal conjecture.
+  checked: 2026-12-27
+- key: lewismaysteinberger1986
+  type: book
+  authors: ["L. Gaunce Lewis, Jr.", J. Peter May, Mark Steinberger]
+  title: Equivariant Stable Homotopy Theory
+  publisher: Springer
+  series: Lecture Notes in Mathematics 1213
+  year: 1986
+  doi: 10.1007/BFb0075778
+  url: https://www.math.uchicago.edu/~may/BOOKS/equi.pdf
+  open: true
+  volumes: [G35]
+  note: The foundational construction of the equivariant stable category for compact Lie groups, with the Wirthmüller isomorphism, geometric fixed points and the tom Dieck splitting of chapters 3 and 4, with contributions by J. E. McClure.
+  checked: 2026-12-27
+- key: schwede2018
+  type: book
+  authors: [Stefan Schwede]
+  title: Global Homotopy Theory
+  publisher: Cambridge University Press
+  series: New Mathematical Monographs 34
+  year: 2018
+  doi: 10.1017/9781108349161
+  arxiv: "1802.09382"
+  url: https://arxiv.org/abs/1802.09382
+  open: true
+  volumes: [G35]
+  note: Develops homotopy theory with uniform actions of all compact Lie groups through orthogonal spaces and orthogonal spectra, with global classifying spaces and global Thom spectra, for chapter 12.
+  checked: 2026-12-27
+
+- key: fulton1984
+  type: book
+  authors: [William Fulton]
+  title: Intersection Theory
+  publisher: Springer Berlin Heidelberg
+  year: 1984
+  doi: 10.1007/978-3-662-02421-8
+  open: false
+  volumes: [G14, G38]
+  note: The standard text on Chow groups, Chern classes and intersection products, which gives the reader the cycle theory of chapter 11 of G14 and the intersection numbers that G38 counts with.
+  checked: 2026-12-27
+
+- key: antieaubhattmathew2021
+  type: article
+  authors: [Benjamin Antieau, Bhargav Bhatt, Akhil Mathew]
+  title: Counterexamples to Hochschild-Kostant-Rosenberg in characteristic p
+  journal: Forum of Mathematics, Sigma
+  volume: 9
+  pages: e49
+  year: 2021
+  doi: 10.1017/fms.2021.20
+  arxiv: "1909.11437"
+  url: https://arxiv.org/abs/1909.11437
+  open: true
+  volumes: [G14]
+  note: Gives smooth varieties in characteristic p whose Hochschild homology and de Rham complex do not split as the HKR theorem predicts, a test case for the algebraic de Rham cohomology of chapter 10.
+  checked: 2026-12-27
+
+- key: huybrechts2005
+  type: book
+  authors: [Daniel Huybrechts]
+  title: "Complex Geometry: An Introduction"
+  publisher: Springer-Verlag
+  series: Universitext
+  year: 2005
+  doi: 10.1007/b137952
+  open: false
+  volumes: [G15]
+  note: A graduate text that goes from complex manifolds and holomorphic bundles through Kähler identities, Hodge decomposition, Lefschetz theorems and Kodaira vanishing and embedding, the order of G15.
+  checked: 2026-12-27
+
+- key: voisin2002
+  type: book
+  authors: [Claire Voisin]
+  title: Hodge Theory and Complex Algebraic Geometry I
+  publisher: Cambridge University Press
+  year: 2002
+  doi: 10.1017/CBO9780511615344
+  open: false
+  volumes: [G15, G37]
+  note: Proves the Hodge decomposition and the Lefschetz theorems on compact Kähler manifolds and introduces variations of Hodge structure, the base for chapters 4 to 6 and 11 of G15 and for G37.
+  checked: 2026-12-27
+
+- key: wells1980
+  type: book
+  authors: [R. O. Wells]
+  title: Differential Analysis on Complex Manifolds
+  publisher: Springer New York
+  series: Graduate Texts in Mathematics
+  year: 1980
+  doi: 10.1007/978-1-4757-3946-6
+  open: false
+  volumes: [G15]
+  note: Develops elliptic operators, harmonic theory and the Hodge theorem on compact complex manifolds and ends with the Kodaira embedding theorem, the analytic side of G15.
+  checked: 2026-12-27
+
+- key: milne1980
+  type: book
+  authors: [James S. Milne]
+  title: Etale Cohomology
+  publisher: Princeton University Press
+  series: Princeton Mathematical Series 33
+  year: 1980
+  doi: 10.1515/9781400883981
+  isbn: 0-691-08238-3
+  open: false
+  volumes: [G19]
+  note: The standard reference for étale morphisms, sites, étale sheaves, base change theorems, Poincaré duality and the Lefschetz trace formula, with full proofs for schemes.
+  checked: 2026-12-27
+
+- key: milne2013
+  type: notes
+  authors: [James S. Milne]
+  title: Lectures on Etale Cohomology
+  url: https://www.jmilne.org/math/CourseNotes/LEC.pdf
+  year: 2013
+  open: true
+  volumes: [G19]
+  note: Free course notes (version 2.21) that teach étale cohomology on varieties with heuristic arguments and end with the proof of the Weil conjectures by Grothendieck and Deligne, a first reading for G19.
+  checked: 2026-12-27
+
+- key: freitagkiehl1988
+  type: book
+  authors: [Eberhard Freitag, Reinhardt Kiehl]
+  title: Etale Cohomology and the Weil Conjecture
+  publisher: Springer Berlin Heidelberg
+  year: 1988
+  doi: 10.1007/978-3-662-02541-3
+  open: false
+  volumes: [G19]
+  note: Builds l-adic cohomology and the trace formula and gives Deligne's proof of the Riemann hypothesis over finite fields in full, the material of chapters 9 to 11.
+  checked: 2026-12-27
+
+- key: deligne1977
+  type: book
+  authors: [Pierre Deligne]
+  title: "Cohomologie Etale: Séminaire de Géométrie Algébrique du Bois-Marie SGA 4 1/2"
+  publisher: Springer Berlin Heidelberg
+  series: Lecture Notes in Mathematics 569
+  year: 1977
+  doi: 10.1007/BFb0091516
+  url: https://publications.ias.edu/sites/default/files/Number32.pdf
+  open: true
+  volumes: [G19]
+  note: Deligne's seminar volume, in French, that collects the inputs of étale cohomology, the trace formula and the proof of the rationality of zeta functions in a shorter form than SGA 4 and SGA 5.
+  checked: 2026-12-27
+
+- key: kollarmori1998
+  type: book
+  authors: [János Kollár, Shigefumi Mori]
+  title: Birational Geometry of Algebraic Varieties
+  publisher: Cambridge University Press
+  year: 1998
+  doi: 10.1017/CBO9780511662560
+  open: false
+  volumes: [G22]
+  note: Proves the cone and contraction theorems, Kawamata-Viehweg vanishing and the theory of terminal, canonical and klt singularities, and treats flips for threefolds, the core of chapters 5 to 8.
+  checked: 2026-12-27
+
+- key: lazarsfeld2004a
+  type: book
+  authors: [Robert Lazarsfeld]
+  title: Positivity in Algebraic Geometry I
+  publisher: Springer Berlin Heidelberg
+  year: 2004
+  doi: 10.1007/978-3-642-18808-4
+  open: false
+  volumes: [G22]
+  note: Covers ample, nef and big line bundles, the Kodaira dimension and the Iitaka fibration and vanishing theorems for line bundles, the positivity tools that the minimal model program uses.
+  checked: 2026-12-27
+
+- key: lazarsfeld2004b
+  type: book
+  authors: [Robert Lazarsfeld]
+  title: Positivity in Algebraic Geometry II
+  publisher: Springer Berlin Heidelberg
+  year: 2004
+  doi: 10.1007/978-3-642-18810-7
+  open: false
+  volumes: [G22]
+  note: Treats positivity for vector bundles and multiplier ideals, with Nadel vanishing and its applications, which give the reader the analytic form of the vanishing theorems of chapter 5.
+  checked: 2026-12-27
+
+- key: matsuki2002
+  type: book
+  authors: [Kenji Matsuki]
+  title: Introduction to the Mori Program
+  publisher: Springer New York
+  series: Universitext
+  year: 2002
+  doi: 10.1007/978-1-4757-5602-9
+  open: false
+  volumes: [G22]
+  note: A detailed course through the minimal model program, from surfaces to the cone theorem and the program for threefolds, with many worked examples.
+  checked: 2026-12-27
+
+- key: olsson2016
+  type: book
+  authors: [Martin Olsson]
+  title: Algebraic Spaces and Stacks
+  publisher: American Mathematical Society
+  series: Colloquium Publications 62
+  year: 2016
+  doi: 10.1090/coll/062
+  open: false
+  volumes: [G23]
+  note: A graduate text that builds Grothendieck topologies, descent, algebraic spaces and algebraic stacks and applies them to moduli of curves, the material of chapters 4 to 6.
+  checked: 2026-12-27
+
+- key: harrismorrison1998
+  type: book
+  authors: [Joe Harris, Ian Morrison]
+  title: Moduli of Curves
+  publisher: Springer-Verlag
+  series: Graduate Texts in Mathematics
+  year: 1998
+  doi: 10.1007/b98867
+  open: false
+  volumes: [G23]
+  note: Introduces the moduli of stable curves with Hilbert schemes, GIT and the stable reduction theorem and computes with its divisor classes, through many examples.
+  checked: 2026-12-27
+
+- key: mumfordfogartykirwan1994
+  type: book
+  authors: [David Mumford, John Fogarty, Frances Kirwan]
+  title: Geometric Invariant Theory
+  publisher: Springer Berlin Heidelberg
+  year: 1994
+  doi: 10.1007/978-3-642-57916-5
+  open: false
+  volumes: [G23]
+  note: The reference for quotients by reductive groups, stability and the Hilbert-Mumford criterion, with the GIT construction of moduli of curves and of abelian varieties, the subject of chapter 3.
+  checked: 2026-12-27
+
+- key: arbarellocornalbagriffiths2011
+  type: book
+  authors: [Enrico Arbarello, Maurizio Cornalba, Phillip A. Griffiths]
+  title: Geometry of Algebraic Curves, Volume II
+  publisher: Springer Berlin Heidelberg
+  series: Grundlehren der mathematischen Wissenschaften
+  year: 2011
+  doi: 10.1007/978-3-540-69392-5
+  open: false
+  volumes: [G23]
+  note: Builds the moduli of stable curves with nodal curves, deformation theory and the Deligne-Mumford compactification, and develops tautological classes on it, the matter of chapters 6 and 9.
+  checked: 2026-12-27
+
+- key: arnoldguseinzadevarchenko1985
+  type: book
+  authors: [V. I. Arnold, S. M. Gusein-Zade, A. N. Varchenko]
+  title: Singularities of Differentiable Maps, Volume I
+  publisher: Birkhäuser Boston
+  year: 1985
+  doi: 10.1007/978-1-4612-5154-5
+  open: false
+  volumes: [G29]
+  note: Classifies critical points of functions with normal forms and finite determinacy and proves the A, D, E list of simple singularities, the milestone of G29, with caustics and wave fronts.
+  checked: 2026-12-27
+
+- key: milnor1968a
+  type: book
+  authors: [John Milnor]
+  title: Singular Points of Complex Hypersurfaces
+  publisher: Princeton University Press
+  series: Annals of Mathematics Studies 61
+  year: 1968
+  doi: 10.1515/9781400881819
+  open: false
+  volumes: [G29]
+  note: Proves the fibration theorem for an isolated hypersurface singularity, defines the Milnor number and shows that the link is a homotopy sphere in the Brieskorn examples, the matter of chapters 7, 8 and 11.
+  checked: 2026-12-27
+
+- key: wall2004
+  type: book
+  authors: [C. T. C. Wall]
+  title: Singular Points of Plane Curves
+  publisher: Cambridge University Press
+  year: 2004
+  doi: 10.1017/CBO9780511617560
+  open: false
+  volumes: [G29]
+  note: Treats plane curve singularities with Puiseux series, resolution by blow-ups, the topology of the link as an iterated torus knot and invariants such as the Milnor number, the matter of chapter 10.
+  checked: 2026-12-27
+
+- key: voisin2003
+  type: book
+  authors: [Claire Voisin]
+  title: Hodge Theory and Complex Algebraic Geometry II
+  publisher: Cambridge University Press
+  year: 2003
+  doi: 10.1017/CBO9780511615177
+  open: false
+  volumes: [G37]
+  note: Covers Lefschetz pencils, monodromy, the Leray spectral sequence, variations of Hodge structure, Hodge loci and algebraic cycles with Mumford's theorem and the Bloch conjecture, chapters 2, 7 and 8 of G37.
+  checked: 2026-12-27
+
+- key: carlsonmullerstachpeters2017
+  type: book
+  authors: [James Carlson, Stefan Müller-Stach, Chris Peters]
+  title: Period Mappings and Period Domains
+  publisher: Cambridge University Press
+  year: 2017
+  doi: 10.1017/9781316995846
+  open: false
+  volumes: [G37]
+  note: The second edition of a text on period domains, period maps and Griffiths transversality, with curvature properties and examples from curves and surfaces, chapters 3 and 4 of G37.
+  checked: 2026-12-27
+
+- key: peterssteenbrink2008
+  type: book
+  authors: [Chris A. M. Peters, Joseph H. M. Steenbrink]
+  title: Mixed Hodge Structures
+  publisher: Springer Berlin Heidelberg
+  series: Ergebnisse der Mathematik und ihrer Grenzgebiete. 3. Folge
+  year: 2008
+  doi: 10.1007/978-3-540-77017-6
+  open: false
+  volumes: [G37]
+  note: The reference on Deligne's mixed Hodge structures, limit mixed Hodge structures for degenerations and variations of mixed Hodge structure, the matter of chapters 5 and 6.
+  checked: 2026-12-27
+
+- key: kockvainsencher2007
+  type: book
+  authors: [Joachim Kock, Israel Vainsencher]
+  title: "An Invitation to Quantum Cohomology: Kontsevich's Formula for Rational Plane Curves"
+  publisher: Birkhäuser Boston
+  series: Progress in Mathematics
+  year: 2007
+  doi: 10.1007/978-0-8176-4495-6
+  open: false
+  volumes: [G38]
+  note: Derives Kontsevich's formula for rational plane curves from stable maps, Gromov-Witten invariants and the associativity of quantum cohomology, the milestone of G38, at a level for graduate students.
+  checked: 2026-12-27
+
+- key: pandharipandepixtonzvonkine2015
+  type: article
+  authors: [Rahul Pandharipande, Aaron Pixton, Dimitri Zvonkine]
+  title: "Relations on \\overline{M}_{g,n} via 3-spin structures"
+  journal: Journal of the American Mathematical Society
+  volume: 28
+  pages: 279-309
+  year: 2015
+  doi: 10.1090/S0894-0347-2014-00808-0
+  arxiv: "1303.1043"
+  url: https://arxiv.org/abs/1303.1043
+  open: true
+  volumes: [G38]
+  note: Proves that Pixton's relations hold in the Chow ring of the moduli of stable curves, with Witten's 3-spin class and the Givental-Teleman classification, the result behind chapter 12.
+  checked: 2026-12-27
+
+- key: janda2017
+  type: article
+  authors: [F. Janda, R. Pandharipande, A. Pixton, D. Zvonkine]
+  title: Double ramification cycles on the moduli spaces of curves
+  journal: Publications Mathématiques de l'IHÉS
+  volume: 125
+  pages: 221-266
+  year: 2017
+  doi: 10.1007/s10240-017-0088-x
+  arxiv: "1602.04705"
+  url: https://arxiv.org/abs/1602.04705
+  open: true
+  volumes: [G38]
+  note: Proves Pixton's formula for the double ramification cycle in terms of tautological classes, which the reader meets in chapter 12 of G38.
+  checked: 2026-12-27
+
+- key: maclagansturmfels2015
+  type: book
+  authors: [Diane Maclagan, Bernd Sturmfels]
+  title: Introduction to Tropical Geometry
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 161
+  year: 2015
+  doi: 10.1090/gsm/161
+  open: false
+  volumes: [G39]
+  note: The standard graduate text on tropical hypersurfaces, tropicalization and the fundamental theorem, tropical linear spaces and Grassmannians and tropical curves, chapters 1 to 6 of G39.
+  checked: 2026-12-27
+
+- key: mikhalkin2005
+  type: article
+  authors: [Grigory Mikhalkin]
+  title: Enumerative tropical algebraic geometry in R^2
+  journal: Journal of the American Mathematical Society
+  volume: 18
+  pages: 313-377
+  year: 2005
+  doi: 10.1090/S0894-0347-05-00477-7
+  arxiv: math/0312530
+  url: https://arxiv.org/abs/math/0312530
+  open: true
+  volumes: [G39]
+  note: Proves the correspondence theorem, which counts complex plane curves of given degree and genus through general points by tropical curves with multiplicities, the milestone of G39.
+  checked: 2026-12-27
+
+- key: coxlittleschenck2011
+  type: book
+  authors: [David Cox, John Little, Henry Schenck]
+  title: Toric Varieties
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 124
+  year: 2011
+  doi: 10.1090/gsm/124
+  open: false
+  volumes: [G39]
+  note: Builds toric varieties from cones, fans and polytopes and computes their divisors, line bundles, cohomology and topology, the matter of chapter 3 of G39.
+  checked: 2026-12-27
+
+- key: tian2000
+  type: book
+  authors: [Gang Tian]
+  title: Canonical Metrics in Kähler Geometry
+  publisher: Birkhäuser Basel
+  year: 2000
+  doi: 10.1007/978-3-0348-8389-4
+  open: false
+  volumes: [G40]
+  note: Lecture notes on Kähler-Einstein metrics on Fano manifolds, the Futaki invariant, the alpha invariant and Tian's early form of K-stability, the analytic start of G40.
+  checked: 2026-12-27
+
+- key: xu2021
+  type: article
+  authors: [Chenyang Xu]
+  title: "K-stability of Fano varieties: an algebro-geometric approach"
+  journal: EMS Surveys in Mathematical Sciences
+  volume: 8
+  pages: 265-354
+  year: 2021
+  doi: 10.4171/emss/51
+  arxiv: "2011.10477"
+  url: https://arxiv.org/abs/2011.10477
+  open: true
+  volumes: [G40]
+  note: A survey of the algebraic theory of K-stability, with valuations, the beta and delta invariants, boundedness and the construction of the K-moduli space, chapters 6 to 10 of G40.
+  checked: 2026-12-27
+
+- key: chowknopf2004
+  type: book
+  authors: [Bennett Chow, Dan Knopf]
+  title: "The Ricci Flow: An Introduction"
+  publisher: American Mathematical Society
+  series: Mathematical Surveys and Monographs 110
+  year: 2004
+  doi: 10.1090/surv/110
+  isbn: "9780821835159"
+  open: false
+  volumes: [G20]
+  note: A graduate introduction to Ricci flow that proves short-time existence by DeTurck's method and gives Hamilton's theorem on 3-manifolds with positive Ricci curvature.
+  checked: 2026-12-27
+- key: morgantian2007
+  type: book
+  authors: [John W. Morgan, Gang Tian]
+  title: Ricci Flow and the Poincaré Conjecture
+  publisher: American Mathematical Society and Clay Mathematics Institute
+  series: Clay Mathematics Monographs 3
+  year: 2007
+  isbn: "9780821843284"
+  arxiv: math/0607607
+  url: https://www.claymath.org/resource/ricci-flow-and-the-poincare-conjecture/
+  open: true
+  volumes: [G20]
+  note: A complete proof of the Poincaré conjecture after Perelman, with noncollapsing, the classification of ancient solutions, Ricci flow with surgery and finite-time extinction; the Clay Mathematics Institute gives the PDF free.
+  checked: 2026-12-27
+- key: brendle2010
+  type: book
+  authors: [Simon Brendle]
+  title: Ricci Flow and the Sphere Theorem
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 111
+  year: 2010
+  doi: 10.1090/gsm/111
+  open: false
+  volumes: [G20]
+  note: Gives the proof by Ricci flow of the differentiable sphere theorem for pointwise 1/4-pinched manifolds, with the curvature pinching estimates that chapter 8 uses.
+  checked: 2026-12-27
+- key: mantegazza2011
+  type: book
+  authors: [Carlo Mantegazza]
+  title: Lecture Notes on Mean Curvature Flow
+  publisher: Springer Basel
+  year: 2011
+  doi: 10.1007/978-3-0348-0145-4
+  open: false
+  volumes: [G20]
+  note: Lecture notes on mean curvature flow of hypersurfaces, with Huisken's monotonicity formula and the blow-up analysis of singularities of the flow.
+  checked: 2026-12-27
+- key: donaldsonkronheimer1990
+  type: book
+  authors: [S. K. Donaldson, P. B. Kronheimer]
+  title: The Geometry of Four-Manifolds
+  publisher: Oxford University Press
+  year: 1990
+  doi: 10.1093/oso/9780198535539.001.0001
+  open: false
+  volumes: [G21]
+  note: The standard text on instantons on 4-manifolds, with Uhlenbeck compactness, the moduli spaces of anti-self-dual connections, the diagonalization theorem and Donaldson invariants.
+  checked: 2026-12-27
+- key: freeduhlenbeck1984
+  type: book
+  authors: [Daniel S. Freed, Karen K. Uhlenbeck]
+  title: Instantons and Four-Manifolds
+  publisher: Springer
+  series: Mathematical Sciences Research Institute Publications
+  year: 1984
+  doi: 10.1007/978-1-4684-0258-2
+  open: false
+  volumes: [G21]
+  note: Gives the analysis behind Donaldson's theorem on definite intersection forms, with manifolds of connections, slices, orientability and Uhlenbeck compactness.
+  checked: 2026-12-27
+- key: morgan1996
+  type: book
+  authors: [John W. Morgan]
+  title: The Seiberg-Witten Equations and Applications to the Topology of Smooth Four-Manifolds
+  publisher: Princeton University Press
+  series: Mathematical Notes 44
+  year: 1996
+  doi: 10.1515/9781400865161
+  isbn: "0691025975"
+  open: false
+  volumes: [G21]
+  note: A short account of the Seiberg-Witten equations, their moduli spaces and invariants, with the applications to the topology of smooth 4-manifolds.
+  checked: 2026-12-27
+- key: kronheimermrowka2007
+  type: book
+  authors: [Peter Kronheimer, Tomasz Mrowka]
+  title: Monopoles and Three-Manifolds
+  publisher: Cambridge University Press
+  series: New Mathematical Monographs 10
+  year: 2007
+  doi: 10.1017/CBO9780511543111
+  open: false
+  volumes: [G21]
+  note: Builds the three flavours of monopole Floer homology of 3-manifolds from the Seiberg-Witten equations, with the Hilbert manifold analysis and perturbations that the construction needs.
+  checked: 2026-12-27
+- key: hughespiper1973
+  type: book
+  authors: [D. R. Hughes, F. C. Piper]
+  title: Projective Planes
+  publisher: Springer-Verlag
+  series: Graduate Texts in Mathematics 6
+  year: 1973
+  isbn: "9780387900445"
+  open: false
+  volumes: [G25]
+  note: A graduate text on projective planes, with coordinatization by ternary rings, collineations, the theorems of Desargues and Pappus, and non-Desarguesian and finite planes.
+  checked: 2026-12-27
+- key: beutelspacherrosenbaum1998
+  type: book
+  authors: [Albrecht Beutelspacher, Ute Rosenbaum]
+  title: "Projective Geometry: From Foundations to Applications"
+  publisher: Cambridge University Press
+  year: 1998
+  isbn: "9780521483643"
+  open: false
+  volumes: [G25]
+  note: An undergraduate text on the axioms of projective planes and spaces, coordinates, quadrics and polar spaces, with applications of finite geometry to codes and cryptography.
+  checked: 2026-12-27
+- key: vanmaldeghem1998
+  type: book
+  authors: [Hendrik Van Maldeghem]
+  title: Generalized Polygons
+  publisher: Birkhäuser
+  year: 1998
+  doi: 10.1007/978-3-0348-0271-0
+  open: false
+  volumes: [G25]
+  note: The reference on generalized polygons, with the classical polygons, the Moufang condition, ovoids and spreads, characterizations and topological polygons.
+  checked: 2026-12-27
+- key: abramenkobrown2008
+  type: book
+  authors: [Peter Abramenko, Kenneth S. Brown]
+  title: Buildings
+  publisher: Springer
+  series: Graduate Texts in Mathematics
+  year: 2008
+  doi: 10.1007/978-0-387-78835-7
+  open: false
+  volumes: [G25]
+  note: A graduate text on Coxeter groups, chamber systems, buildings and BN-pairs, with the Bruhat-Tits building of SL_n over a field with a discrete valuation.
+  checked: 2026-12-27
+- key: schneider2013
+  type: book
+  authors: [Rolf Schneider]
+  title: "Convex Bodies: The Brunn-Minkowski Theory"
+  publisher: Cambridge University Press
+  edition: 2
+  year: 2013
+  doi: 10.1017/CBO9781139003858
+  open: false
+  volumes: [G26]
+  note: The second expanded edition of the reference on convex bodies, with support functions, mixed volumes, the Alexandrov-Fenchel inequality, the Minkowski problem and valuations.
+  checked: 2026-12-27
+- key: ziegler1995
+  type: book
+  authors: [Günter M. Ziegler]
+  title: Lectures on Polytopes
+  publisher: Springer
+  series: Graduate Texts in Mathematics
+  year: 1995
+  doi: 10.1007/978-1-4613-8431-1
+  open: false
+  volumes: [G26]
+  note: A graduate text on polytopes, with the Minkowski-Weyl theorem, face lattices, shellings, the Dehn-Sommerville relations, Gale diagrams and fans.
+  checked: 2026-12-27
+- key: gruber2007
+  type: book
+  authors: [Peter M. Gruber]
+  title: Convex and Discrete Geometry
+  publisher: Springer
+  series: Grundlehren der mathematischen Wissenschaften
+  year: 2007
+  doi: 10.1007/978-3-540-71133-9
+  open: false
+  volumes: [G26]
+  note: A survey text on convex functions and bodies, the Brunn-Minkowski theory, symmetrization, polytopes, the geometry of numbers and packings.
+  checked: 2026-12-27
+- key: barvinok2002
+  type: book
+  authors: [Alexander Barvinok]
+  title: A Course in Convexity
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 54
+  year: 2002
+  doi: 10.1090/gsm/054
+  open: false
+  volumes: [G26]
+  note: A graduate course on convex sets, polarity, the theorems of Helly and Carathéodory, ellipsoids and John's theorem, with applications to optimization and lattices.
+  checked: 2026-12-27
+- key: mcduffsalamon2012
+  type: book
+  authors: [Dusa McDuff, Dietmar Salamon]
+  title: J-holomorphic Curves and Symplectic Topology
+  publisher: American Mathematical Society
+  series: Colloquium Publications 52
+  edition: 2
+  year: 2012
+  isbn: "9780821887462"
+  open: false
+  volumes: [G36]
+  note: The second edition of the reference on pseudoholomorphic curves, with Fredholm theory, transversality, Gromov compactness, gluing and quantum cohomology that Floer theory needs.
+  checked: 2026-12-27
+- key: audindamian2014
+  type: book
+  authors: [Michèle Audin, Mihai Damian]
+  title: Morse Theory and Floer Homology
+  publisher: Springer
+  series: Universitext
+  year: 2014
+  doi: 10.1007/978-1-4471-5496-9
+  open: false
+  volumes: [G36]
+  note: A graduate text that builds Morse homology and then Hamiltonian Floer homology in full detail, with the proof of the Arnold conjecture for symplectically aspherical manifolds.
+  checked: 2026-12-27
+- key: seidel2008
+  type: book
+  authors: [Paul Seidel]
+  title: Fukaya Categories and Picard-Lefschetz Theory
+  publisher: European Mathematical Society
+  series: Zurich Lectures in Advanced Mathematics
+  year: 2008
+  doi: 10.4171/063
+  open: false
+  volumes: [G36]
+  note: Builds Fukaya A-infinity categories of exact Lagrangian submanifolds and computes them for Lefschetz fibrations from vanishing cycles, with the homological algebra that this needs.
+  checked: 2026-12-27
+- key: oh2015a
+  type: book
+  authors: [Yong-Geun Oh]
+  title: "Symplectic Topology and Floer Homology. Volume 1: Symplectic Geometry and Pseudoholomorphic Curves"
+  publisher: Cambridge University Press
+  series: New Mathematical Monographs 28
+  year: 2015
+  doi: 10.1017/CBO9781139680462
+  open: false
+  volumes: [G36]
+  note: The first volume of Oh's text, with symplectic geometry, Hamiltonian dynamics and the analysis of pseudoholomorphic curves, including compactness, that Floer homology rests on.
+  checked: 2026-12-27
+- key: oh2015b
+  type: book
+  authors: [Yong-Geun Oh]
+  title: "Symplectic Topology and Floer Homology. Volume 2: Floer Homology and Its Applications"
+  publisher: Cambridge University Press
+  year: 2015
+  doi: 10.1017/CBO9781316271889
+  open: false
+  volumes: [G36]
+  note: The second volume of Oh's text, with Hamiltonian Floer homology, Floer homology on cotangent bundles and of monotone Lagrangian submanifolds, and spectral invariants.
+  checked: 2026-12-27
+- key: buragoburagoivanov2001
+  type: book
+  authors: [Dmitri Burago, Yuri Burago, Sergei Ivanov]
+  title: A Course in Metric Geometry
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 33
+  year: 2001
+  doi: 10.1090/gsm/033
+  open: false
+  volumes: [G41]
+  note: A graduate text on length spaces, Gromov-Hausdorff convergence and Alexandrov spaces with curvature bounded below and above, the metric side of comparison geometry.
+  checked: 2026-12-27
+- key: gromov1999
+  type: book
+  authors: [Mikhail Gromov]
+  title: Metric Structures for Riemannian and Non-Riemannian Spaces
+  publisher: Birkhäuser Boston
+  series: Progress in Mathematics
+  year: 1999
+  isbn: "9780817638986"
+  open: false
+  volumes: [G41]
+  note: The English edition of Gromov's book on length structures, Gromov-Hausdorff convergence, the precompactness theorem, pinching and collapse, and concentration of measure, with appendices by M. Katz and S. Semmes.
+  checked: 2026-12-27
+- key: cheegernaber2015
+  type: article
+  authors: [Jeff Cheeger, Aaron Naber]
+  title: Regularity of Einstein manifolds and the codimension 4 conjecture
+  journal: Annals of Mathematics
+  volume: 182
+  pages: 1093-1165
+  year: 2015
+  doi: 10.4007/annals.2015.182.3.5
+  arxiv: "1406.6534"
+  url: https://arxiv.org/abs/1406.6534
+  open: true
+  volumes: [G41]
+  note: Proves that noncollapsed limits of manifolds with bounded Ricci curvature are smooth off a closed set of codimension 4, the theorem of chapter 9.
+  checked: 2026-12-27
+- key: ambrosiogiglisavare2014
+  type: article
+  authors: [Luigi Ambrosio, Nicola Gigli, Giuseppe Savaré]
+  title: Metric measure spaces with Riemannian Ricci curvature bounded from below
+  journal: Duke Mathematical Journal
+  volume: 163
+  pages: 1405-1490
+  year: 2014
+  doi: 10.1215/00127094-2681605
+  arxiv: "1109.0222"
+  url: https://arxiv.org/abs/1109.0222
+  open: true
+  volumes: [G41]
+  note: Defines the RCD condition, a lower Ricci bound for metric measure spaces with a linear heat flow, and shows that it is stable under measured Gromov-Hausdorff convergence.
+  checked: 2026-12-27
+- key: milmanschechtman1986
+  type: book
+  authors: [Vitali D. Milman, Gideon Schechtman]
+  title: Asymptotic Theory of Finite Dimensional Normed Spaces
+  publisher: Springer
+  series: Lecture Notes in Mathematics 1200
+  year: 1986
+  doi: 10.1007/978-3-540-38822-7
+  open: false
+  volumes: [G42]
+  note: The classical lecture notes on concentration of measure and Dvoretzky's theorem for finite dimensional normed spaces, with an appendix by Gromov on the isoperimetric inequality.
+  checked: 2026-12-27
+- key: pisier1989
+  type: book
+  authors: [Gilles Pisier]
+  title: The Volume of Convex Bodies and Banach Space Geometry
+  publisher: Cambridge University Press
+  year: 1989
+  doi: 10.1017/CBO9780511662454
+  open: false
+  volumes: [G42]
+  note: A monograph on volume inequalities for convex bodies, with the Blaschke-Santaló and reverse Santaló inequalities, the quotient of subspace theorem and the inverse Brunn-Minkowski inequality.
+  checked: 2026-12-27
+- key: osserman1986
+  type: book
+  authors: [Robert Osserman]
+  title: A Survey of Minimal Surfaces
+  publisher: Dover Publications
+  year: 1986
+  isbn: "0486649989"
+  open: false
+  volumes: [G44]
+  note: A short classical account of minimal surfaces in R^3 and R^n, with the Weierstrass representation, the Gauss map, Bernstein's theorem and complete surfaces of finite total curvature.
+  checked: 2026-12-27
+- key: lee2019
+  type: book
+  authors: [Dan A. Lee]
+  title: Geometric Relativity
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 201
+  year: 2019
+  doi: 10.1090/gsm/201
+  open: false
+  volumes: [G44]
+  note: A graduate text on scalar curvature and general relativity, with the proofs of the positive mass theorem by stable minimal hypersurfaces and by spinors, and the Penrose inequality.
+  checked: 2026-12-27

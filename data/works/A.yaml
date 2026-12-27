@@ -447,7 +447,7 @@
   doi: 10.1186/s40687-015-0044-7
   arxiv: "1503.01472"
   open: true
-  volumes: [A20]
+  volumes: [A20, X15]
   note: Proves that the umbral moonshine modules exist for all twenty-three Niemeier lattices, with the theory of mock modular forms.
   checked: 2026-12-27
 
@@ -559,7 +559,7 @@
   year: 2020
   doi: 10.1007/978-3-030-48826-0
   open: false
-  volumes: [A12]
+  volumes: [A12, X11]
   note: Teaches Soergel bimodules and their diagrammatic calculus from the start, and goes to the Hodge theoretic proof of Kazhdan-Lusztig positivity.
   checked: 2026-12-27
 - key: eliaswilliamson2014
@@ -760,7 +760,7 @@
   doi: 10.4171/154
   arxiv: "1205.0202"
   open: true
-  volumes: [A25]
+  volumes: [A25, G31]
   note: Collects the properties of fundamental groups of 3-manifolds after geometrization and the work of Agol and Wise, with diagrams that show how the results depend on each other.
   checked: 2026-12-27
 - key: osin2015

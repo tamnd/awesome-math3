@@ -1,0 +1,388 @@
+- id: heath-thomas
+  name: Thomas L. Heath
+  born: 1861
+  died: 1940
+  shelves: [G, N, F, A, S]
+  field: History of Greek mathematics
+  note: Heath translated and edited Euclid's Elements and the works of Archimedes and wrote a history of Greek mathematics in two volumes, which the reader of G2 and G3 meets as sources for classical geometry.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Heath/
+    wikipedia: https://en.wikipedia.org/wiki/Thomas_Heath_(classicist)
+  checked: 2026-12-27
+
+- id: poincare-henri
+  name: Henri Poincaré
+  born: 1854
+  died: 1912
+  shelves: [G, N, C, A, T]
+  field: Topology, analysis and celestial mechanics
+  note: Poincaré founded algebraic topology in Analysis situs and its complements, with homology and the fundamental group, and wrote on Fuchsian groups, uniformization and curves defined by differential equations, which the reader meets in G1 to G9.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Poincare/
+    wikipedia: https://en.wikipedia.org/wiki/Henri_Poincar%C3%A9
+    genealogy: https://www.mathgenealogy.org/id.php?id=34227
+  checked: 2026-12-27
+
+- id: whitney-hassler
+  name: Hassler Whitney
+  born: 1907
+  died: 1989
+  shelves: [G, N, A, D, P]
+  field: Differential topology
+  note: Whitney defined differentiable manifolds, proved the embedding and immersion theorems, studied singularities of smooth maps and regular closed curves, and defined products in cohomology, which the reader meets in G3, G4, G5 and G9.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Whitney/
+    wikipedia: https://en.wikipedia.org/wiki/Hassler_Whitney
+    genealogy: https://www.mathgenealogy.org/id.php?id=4956
+  checked: 2026-12-27
+
+- id: weil-andre
+  name: André Weil
+  born: 1906
+  died: 1998
+  shelves: [G, T, N]
+  field: Algebraic geometry and number theory
+  note: Weil wrote Foundations of Algebraic Geometry, introduced uniform spaces, built integration on topological groups, gave a new proof of de Rham's theorems, and with Lang counted points of varieties over finite fields, met in G1 to G13.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Weil/
+    wikipedia: https://en.wikipedia.org/wiki/Andr%C3%A9_Weil
+    genealogy: https://www.mathgenealogy.org/id.php?id=6385
+  checked: 2026-12-27
+
+- id: stillwell-john
+  name: John Stillwell
+  born: 1942
+  shelves: [G, F, A, N, T, S]
+  field: Geometry, topology and history of mathematics
+  note: Stillwell wrote textbooks on classical topology and combinatorial group theory, on the four pillars of geometry and on naive Lie theory, which the reader uses as second views in G2, G4 and G5.
+  links:
+    institution: https://www.usfca.edu/faculty/john-stillwell
+    wikipedia: https://en.wikipedia.org/wiki/John_Stillwell
+    genealogy: https://www.mathgenealogy.org/id.php?id=44223
+  checked: 2026-12-27
+
+- id: hopf-heinz
+  name: Heinz Hopf
+  born: 1894
+  died: 1971
+  shelves: [G, A, F, N]
+  field: Algebraic topology
+  note: Hopf found the Hopf map from the 3-sphere to the 2-sphere and its invariant, proved the index theorem for vector fields, the Hopf-Rinow theorem and the rotation index of plane curves, and studied the topology of Lie groups.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Hopf/
+    wikipedia: https://en.wikipedia.org/wiki/Heinz_Hopf
+    genealogy: https://www.mathgenealogy.org/id.php?id=17409
+  checked: 2026-12-27
+
+- id: milnor-john
+  name: John Milnor
+  aliases: [John W. Milnor]
+  born: 1931
+  shelves: [G, N, F, A]
+  field: Differential topology
+  note: Milnor found exotic 7-spheres, counted homotopy spheres with Kervaire, and wrote Morse Theory, Topology from the Differentiable Viewpoint, the h-cobordism lectures and Characteristic Classes with Stasheff, texts that the reader meets in G4, G8 and G9.
+  links:
+    homepage: https://www.math.stonybrook.edu/~jack/
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Milnor/
+    wikipedia: https://en.wikipedia.org/wiki/John_Milnor
+    genealogy: https://www.mathgenealogy.org/id.php?id=15157
+  checked: 2026-12-27
+
+- id: chevalley-claude
+  name: Claude Chevalley
+  born: 1909
+  died: 1984
+  shelves: [G, A, T, D]
+  field: Lie groups and algebraic groups
+  note: Chevalley wrote Theory of Lie Groups I, which treats Lie groups as global manifolds, constructed the Chevalley groups, and gave an early form of schemes, which the reader meets in G4, G7, G12 and G13.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Chevalley/
+    wikipedia: https://en.wikipedia.org/wiki/Claude_Chevalley
+    genealogy: https://www.mathgenealogy.org/id.php?id=31348
+  checked: 2026-12-27
+
+- id: green-ben
+  name: Ben Green
+  born: 1977
+  shelves: [G, D, F, N, T, P, S]
+  field: Additive combinatorics and number theory
+  note: Green proved with Tao that the primes contain arbitrarily long arithmetic progressions, and with Breuillard and Tao gave the structure of approximate groups, which the reader meets in G12 and G17.
+  links:
+    homepage: https://people.maths.ox.ac.uk/greenbj/
+    institution: https://www.maths.ox.ac.uk/people/ben.green
+    wikipedia: https://en.wikipedia.org/wiki/Ben_Green_(mathematician)
+    genealogy: https://www.mathgenealogy.org/id.php?id=76979
+  checked: 2026-12-27
+
+- id: mobius-august
+  name: August Ferdinand Möbius
+  born: 1790
+  died: 1868
+  shelves: [G, N, T, D]
+  field: Geometry and topology
+  note: Möbius introduced homogeneous coordinates in his barycentric calculus, studied the circle transformations now named after him, and described the one-sided Möbius strip, which the reader meets in G1, G2, G3 and G5.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Mobius/
+    wikipedia: https://en.wikipedia.org/wiki/August_Ferdinand_M%C3%B6bius
+    genealogy: https://www.mathgenealogy.org/id.php?id=35953
+  checked: 2026-12-27
+
+- id: cartan-elie
+  name: Élie Cartan
+  born: 1869
+  died: 1951
+  shelves: [G, N, A]
+  field: Lie groups and differential geometry
+  note: Élie Cartan classified the real simple Lie groups and the symmetric spaces, built the calculus of exterior differential forms and systems, and wrote on Riemannian geometry and spinors, which the reader meets in G2, G4, G8 and G12.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Cartan/
+    wikipedia: https://en.wikipedia.org/wiki/%C3%89lie_Cartan
+    genealogy: https://www.mathgenealogy.org/id.php?id=81192
+  checked: 2026-12-27
+
+- id: coxeter-harold
+  name: H. S. M. Coxeter
+  born: 1907
+  died: 2003
+  shelves: [G, A, D, S]
+  field: Classical geometry
+  note: Coxeter wrote Regular Polytopes and, with Greitzer, Geometry Revisited, studied groups generated by reflections, and analysed the hyperbolic geometry of Escher's Circle Limit III, which the reader meets in G2.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Coxeter/
+    wikipedia: https://en.wikipedia.org/wiki/H._S._M._Coxeter
+    genealogy: https://www.mathgenealogy.org/id.php?id=12555
+  checked: 2026-12-27
+
+- id: weber-heinrich
+  name: Heinrich Weber
+  born: 1842
+  died: 1913
+  shelves: [G, T, A]
+  field: Algebra and number theory
+  note: Weber wrote with Dedekind the algebraic theory of algebraic functions of one variable, which builds Riemann surfaces from function fields, and the reader meets it in G6, G7 and G13.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Weber_Heinrich/
+    wikipedia: https://en.wikipedia.org/wiki/Heinrich_Martin_Weber
+    genealogy: https://www.mathgenealogy.org/id.php?id=16915
+  checked: 2026-12-27
+
+- id: smale-stephen
+  name: Stephen Smale
+  aliases: [S. Smale, Steve Smale]
+  born: 1930
+  shelves: [G, N, A]
+  field: Differential topology and dynamical systems
+  note: Smale proved the generalized Poincaré conjecture in dimensions five and up and the h-cobordism theorem, classified immersions of spheres, and joined Morse theory to dynamical systems, which the reader meets in G5 and G9.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Smale/
+    institution: https://math.berkeley.edu/people/faculty/stephen-smale
+    wikipedia: https://en.wikipedia.org/wiki/Stephen_Smale
+    genealogy: https://www.mathgenealogy.org/id.php?id=5086
+  checked: 2026-12-27
+
+- id: diaconis-persi
+  name: Persi Diaconis
+  born: 1945
+  shelves: [G, D, P]
+  field: Probability, statistics and group theory
+  note: Diaconis used group representations in probability and statistics, and with Shahshahani studied random transpositions, uniform sampling from groups and the eigenvalues of random matrices, which the reader meets in G12.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Diaconis/
+    institution: https://statistics.stanford.edu/people/persi-diaconis
+    wikipedia: https://en.wikipedia.org/wiki/Persi_Diaconis
+    genealogy: https://www.mathgenealogy.org/id.php?id=18747
+  checked: 2026-12-27
+
+- id: cartan-henri
+  name: Henri Cartan
+  born: 1904
+  died: 2008
+  shelves: [G, A]
+  field: Topology, sheaves and homological algebra
+  note: Henri Cartan introduced filters in topology, developed sheaves and coherent analytic sheaves, and wrote Homological Algebra with Eilenberg, which the reader meets in G1, G5, G7 and G13.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Cartan_Henri/
+    wikipedia: https://en.wikipedia.org/wiki/Henri_Cartan
+    genealogy: https://www.mathgenealogy.org/id.php?id=49555
+  checked: 2026-12-27
+
+- id: hartshorne-robin
+  name: Robin Hartshorne
+  born: 1938
+  shelves: [G, A, S]
+  field: Algebraic geometry
+  note: 'Hartshorne wrote the graduate text Algebraic Geometry on schemes and their cohomology, Foundations of Projective Geometry, and Geometry: Euclid and Beyond, which the reader meets in G2, G7 and G13.'
+  links:
+    institution: https://math.berkeley.edu/people/faculty/robin-c-hartshorne
+    wikipedia: https://en.wikipedia.org/wiki/Robin_Hartshorne
+    genealogy: https://www.mathgenealogy.org/id.php?id=29466
+  checked: 2026-12-27
+
+- id: rado-tibor
+  name: Tibor Radó
+  born: 1895
+  died: 1965
+  shelves: [G, F, N]
+  field: Analysis and surfaces
+  note: Radó solved the Plateau problem for minimal surfaces and proved that every Riemann surface can be triangulated, which the reader meets in G3, G5 and G6.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Rado/
+    wikipedia: https://en.wikipedia.org/wiki/Tibor_Rad%C3%B3
+    genealogy: https://www.mathgenealogy.org/id.php?id=10323
+  checked: 2026-12-27
+
+- id: samelson-hans
+  name: Hans Samelson
+  born: 1916
+  died: 2005
+  shelves: [G, N]
+  field: Lie groups and topology
+  note: Samelson studied the topology of compact Lie groups and their actions, with Hopf and with Montgomery, and proved that closed hypersurfaces of Euclidean space are orientable, which the reader meets in G3, G4, G5, G9 and G12.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Samelson/
+    wikipedia: https://en.wikipedia.org/wiki/Hans_Samelson
+    genealogy: https://www.mathgenealogy.org/id.php?id=7787
+  checked: 2026-12-27
+
+- id: fulton-william
+  name: William Fulton
+  born: 1939
+  shelves: [G, A, N]
+  field: Algebraic geometry
+  note: 'Fulton wrote Algebraic Curves, a first course in algebraic geometry, and Algebraic Topology: A First Course, which the reader meets in G5, G6 and G7.'
+  links:
+    institution: https://lsa.umich.edu/content/dam/math-assets/math-document/W--Fulton-memoir.pdf
+    wikipedia: https://en.wikipedia.org/wiki/William_Fulton_(mathematician)
+    genealogy: https://www.mathgenealogy.org/id.php?id=10281
+  checked: 2026-12-27
+
+- id: steenrod-norman
+  name: Norman Steenrod
+  aliases: [N. E. Steenrod]
+  born: 1910
+  died: 1971
+  shelves: [G, F, A]
+  field: Algebraic topology
+  note: Steenrod wrote The Topology of Fibre Bundles, gave the axioms of homology with Eilenberg in Foundations of Algebraic Topology, and proved with Myers that the isometry group of a Riemannian manifold is a Lie group.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Steenrod/
+    wikipedia: https://en.wikipedia.org/wiki/Norman_Steenrod
+    genealogy: https://www.mathgenealogy.org/id.php?id=7811
+  checked: 2026-12-27
+
+- id: grothendieck-alexander
+  name: Alexander Grothendieck
+  born: 1928
+  died: 2014
+  shelves: [G, A, F, P]
+  field: Algebraic geometry
+  note: Grothendieck rebuilt algebraic geometry on schemes in the Éléments de géométrie algébrique, defined the étale fundamental group in SGA 1, and introduced abelian categories in his Tohoku paper, which the reader meets in G13.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Grothendieck/
+    wikipedia: https://en.wikipedia.org/wiki/Alexander_Grothendieck
+    genealogy: https://www.mathgenealogy.org/id.php?id=31245
+  checked: 2026-12-27
+
+- id: dehn-max
+  name: Max Dehn
+  born: 1878
+  died: 1952
+  shelves: [G, A, S]
+  field: Topology and group theory
+  note: Dehn wrote with Heegaard an early survey of topology, posed the word and isomorphism problems for groups, studied knots and three-manifolds, and generated mapping class groups by twists, which the reader meets in G5, G9 and G17.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Dehn/
+    wikipedia: https://en.wikipedia.org/wiki/Max_Dehn
+    genealogy: https://www.mathgenealogy.org/id.php?id=7339
+  checked: 2026-12-27
+
+- id: eisenbud-david
+  name: David Eisenbud
+  born: 1947
+  shelves: [G, A]
+  field: Commutative algebra and algebraic geometry
+  note: Eisenbud wrote Commutative Algebra with a View Toward Algebraic Geometry, and with Harris The Geometry of Schemes and 3264 and All That, texts that the reader meets in G7 and G13.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Eisenbud/
+    institution: https://math.berkeley.edu/people/faculty/david-eisenbud
+    wikipedia: https://en.wikipedia.org/wiki/David_Eisenbud
+    genealogy: https://www.mathgenealogy.org/id.php?id=6620
+  checked: 2026-12-27
+
+- id: harris-joe
+  name: Joe Harris
+  aliases: [Joseph Harris]
+  born: 1951
+  shelves: [G, A]
+  field: Algebraic geometry
+  note: 'Harris wrote Algebraic Geometry: A First Course, and with Eisenbud The Geometry of Schemes and 3264 and All That, which the reader meets in G7 and G13.'
+  links:
+    institution: https://pll.harvard.edu/instructor/joseph-harris
+    wikipedia: https://en.wikipedia.org/wiki/Joe_Harris_(mathematician)
+    genealogy: https://www.mathgenealogy.org/id.php?id=18748
+  checked: 2026-12-27
+
+- id: killing-wilhelm
+  name: Wilhelm Killing
+  born: 1847
+  died: 1923
+  shelves: [G, A]
+  field: Lie algebras and non-Euclidean geometry
+  note: Killing introduced Lie algebras on his own in his study of non-Euclidean space forms, classified the simple complex Lie algebras, and studied Clifford-Klein space forms, which the reader meets in G2, G4, G8 and G12.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Killing/
+    wikipedia: https://en.wikipedia.org/wiki/Wilhelm_Killing
+    genealogy: https://www.mathgenealogy.org/id.php?id=9715
+  checked: 2026-12-27
+
+- id: steiner-jakob
+  name: Jakob Steiner
+  born: 1796
+  died: 1863
+  shelves: [G, N, D, S]
+  field: Projective geometry
+  note: Steiner built projective geometry synthetically from ranges and pencils of lines, and studied parallel surfaces, which the reader meets in G2 and G3.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Steiner/
+    wikipedia: https://en.wikipedia.org/wiki/Jakob_Steiner
+    genealogy: https://www.mathgenealogy.org/id.php?id=166476
+  checked: 2026-12-27
+
+- id: whitehead-henry
+  name: J. H. C. Whitehead
+  born: 1904
+  died: 1960
+  shelves: [G, A]
+  field: Algebraic topology and differential geometry
+  note: Whitehead proved that convex normal neighbourhoods exist in the geometry of paths, triangulated smooth manifolds by C^1 complexes, and introduced CW complexes in Combinatorial homotopy I, which the reader meets in G4, G5, G8 and G9.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Whitehead_Henry/
+    wikipedia: https://en.wikipedia.org/wiki/J._H._C._Whitehead
+    genealogy: https://www.mathgenealogy.org/id.php?id=1423
+  checked: 2026-12-27
+
+- id: docarmo-manfredo
+  name: Manfredo P. do Carmo
+  aliases: [Manfredo do Carmo]
+  born: 1928
+  died: 2018
+  shelves: [G, N]
+  field: Differential geometry
+  note: Do Carmo wrote Differential Geometry of Curves and Surfaces and Riemannian Geometry, textbooks that the reader meets in G3, G4 and G8.
+  links:
+    wikipedia: https://en.wikipedia.org/wiki/Manfredo_do_Carmo
+    genealogy: https://www.mathgenealogy.org/id.php?id=31508
+  checked: 2026-12-27
+
+- id: hironaka-heisuke
+  name: Heisuke Hironaka
+  born: 1931
+  died: 2026
+  shelves: [G, A, S]
+  field: Algebraic geometry
+  note: Hironaka proved resolution of singularities for varieties over fields of characteristic zero and gave a non-Kähler deformation of Kähler manifolds, which the reader meets in G7 and G13.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Hironaka/
+    wikipedia: https://en.wikipedia.org/wiki/Heisuke_Hironaka
+    genealogy: https://www.mathgenealogy.org/id.php?id=18752
+  checked: 2026-12-27

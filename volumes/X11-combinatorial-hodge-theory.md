@@ -14,13 +14,33 @@ Many sequences in combinatorics are log-concave, and for decades nobody knew why
 
 **Milestone.** The theorem of Adiprasito, Huh and Katz (2018): the Chow ring of every matroid satisfies Poincaré duality, the hard Lefschetz theorem and the Hodge-Riemann relations; as a corollary, the coefficients of the characteristic polynomial of a matroid form a log-concave sequence (the Heron-Rota-Welsh conjecture).
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Introduction to Soergel Bimodules](https://doi.org/10.1007/978-3-030-48826-0) - Ben Elias, Shotaro Makisumi and others, 2020, book, Springer. Teaches Soergel bimodules and their diagrammatic calculus from the start, and goes to the Hodge theoretic proof of Kazhdan-Lusztig positivity.
+
 ## Chapters in the plan
 
 1 Log-concave sequences in combinatorics; 2 Matroids and their characteristic polynomials; 3 The Kähler package of a smooth projective variety; 4 Huh's proof of Read's conjecture for matroids realizable over a field; 5 Chow rings of matroids and Bergman fans; 6 The Kähler package for matroids (Adiprasito, Huh, Katz); 7 Lorentzian polynomials and Mason's conjecture; 8 Intersection cohomology of matroids and the top-heavy conjecture; 9 Kazhdan-Lusztig polynomials of matroids; 10 Soergel bimodules and the Hodge theory of Elias and Williamson; 11 Open problems.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Introduction to Soergel Bimodules](https://doi.org/10.1007/978-3-030-48826-0) - Ben Elias, Shotaro Makisumi and others, 2020, book, Springer. Teaches Soergel bimodules and their diagrammatic calculus from the start, and goes to the Hodge theoretic proof of Kazhdan-Lusztig positivity.
+- [Hodge theory in combinatorics](https://arxiv.org/abs/1705.07960) - Matthew Baker, 2017, article (free), Bulletin of the American Mathematical Society. [doi](https://doi.org/10.1090/bull/1599). An expository account of log-concavity for matroids, Huh's proof of Read's conjecture and the Kähler package of Adiprasito, Huh and Katz, for chapters 1 to 6.
+- [Combinatorics and Hodge theory](https://ems.press/books/standalone/273/5393) - June Huh, 2023, paper (free), International Congress of Mathematicians 2022. [doi](https://doi.org/10.4171/ICM2022/205). Huh's ICM lecture on Lorentzian polynomials and on the Hodge theory of matroids, with the top-heavy conjecture, for chapters 6 to 8.
+
 ## Sources in the plan
 
 Baker, Hodge theory in combinatorics, Bull. AMS (2018); Huh, Combinatorics and Hodge theory (ICM 2022 proceedings); Elias, Makisumi, Thiel and Williamson, Introduction to Soergel Bimodules (2020).
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [Combinatorics and Hodge theory](https://ems.press/books/standalone/273/5393) - June Huh, 2023, paper (free), International Congress of Mathematicians 2022. [doi](https://doi.org/10.4171/ICM2022/205). Huh's ICM lecture on Lorentzian polynomials and on the Hodge theory of matroids, with the top-heavy conjecture, for chapters 6 to 8.
 
 ### Recent research in the plan
 

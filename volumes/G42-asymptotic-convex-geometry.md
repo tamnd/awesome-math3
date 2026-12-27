@@ -14,13 +14,37 @@ In high dimension, convex bodies behave like Gaussian clouds: most of their mass
 
 **Milestone.** The solution of Bourgain's slicing problem: every convex body of volume 1 in R^n has a hyperplane section through its barycentre of volume at least an absolute constant (Klartag and Lehec, 2024, after Guan), with the structure of the proof by stochastic localization.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Asymptotic Geometric Analysis, Part I](https://doi.org/10.1090/surv/202) - Shiri Artstein-Avidan, Apostolos Giannopoulos and others, 2015, book, American Mathematical Society. Builds the core of the subject from convex bodies, the Brunn-Minkowski inequality and concentration of measure to the Dvoretzky theorem and the reverse Santalo and Brunn-Minkowski inequalities.
+- [Geometry of Isotropic Convex Bodies](https://doi.org/10.1090/surv/196) - Silouanos Brazitikos, Apostolos Giannopoulos and others, 2014, book, American Mathematical Society. Gives the isotropic position, the slicing problem, the thin shell estimate and the central limit theorem for convex bodies, with complete proofs of the bounds known up to 2014.
+- [The Volume of Convex Bodies and Banach Space Geometry](https://doi.org/10.1017/CBO9780511662454) - Gilles Pisier, 1989, book, Cambridge University Press. A monograph on volume inequalities for convex bodies, with the Blaschke-Santaló and reverse Santaló inequalities, the quotient of subspace theorem and the inverse Brunn-Minkowski inequality.
+- [Asymptotic Theory of Finite Dimensional Normed Spaces](https://doi.org/10.1007/978-3-540-38822-7) - Vitali D. Milman and Gideon Schechtman, 1986, book, Springer. The classical lecture notes on concentration of measure and Dvoretzky's theorem for finite dimensional normed spaces, with an appendix by Gromov on the isoperimetric inequality.
+
 ## Chapters in the plan
 
 1 Concentration on the sphere and Dvoretzky's theorem; 2 The Banach-Mazur distance and positions of convex bodies; 3 Isotropic position and the slicing problem; 4 Log-concave measures and the Prékopa-Leindler inequality; 5 Paouris's inequality and the thin shell; 6 The central limit theorem for convex sets; 7 The KLS conjecture and the Cheeger constant; 8 Stochastic localization; 9 From polylogarithmic bounds to the solution of the slicing problem; 10 Mahler's conjecture and the volume product; 11 Gaussian inequalities: Ehrhard and the Gaussian correlation inequality; 12 Open problems.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Asymptotic Theory of Finite Dimensional Normed Spaces](https://doi.org/10.1007/978-3-540-38822-7) - Vitali D. Milman and Gideon Schechtman, 1986, book, Springer. The classical lecture notes on concentration of measure and Dvoretzky's theorem for finite dimensional normed spaces, with an appendix by Gromov on the isoperimetric inequality.
+- [The Volume of Convex Bodies and Banach Space Geometry](https://doi.org/10.1017/CBO9780511662454) - Gilles Pisier, 1989, book, Cambridge University Press. A monograph on volume inequalities for convex bodies, with the Blaschke-Santaló and reverse Santaló inequalities, the quotient of subspace theorem and the inverse Brunn-Minkowski inequality.
+- [Geometry of Isotropic Convex Bodies](https://doi.org/10.1090/surv/196) - Silouanos Brazitikos, Apostolos Giannopoulos and others, 2014, book, American Mathematical Society. Gives the isotropic position, the slicing problem, the thin shell estimate and the central limit theorem for convex bodies, with complete proofs of the bounds known up to 2014.
+- [Asymptotic Geometric Analysis, Part I](https://doi.org/10.1090/surv/202) - Shiri Artstein-Avidan, Apostolos Giannopoulos and others, 2015, book, American Mathematical Society. Builds the core of the subject from convex bodies, the Brunn-Minkowski inequality and concentration of measure to the Dvoretzky theorem and the reverse Santalo and Brunn-Minkowski inequalities.
+
 ## Sources in the plan
 
 Artstein-Avidan, Giannopoulos and Milman, Asymptotic Geometric Analysis, Part I (2015); Brazitikos, Giannopoulos, Valettas and Vritsiou, Geometry of Isotropic Convex Bodies (2014); Milman and Schechtman, Asymptotic Theory of Finite Dimensional Normed Spaces (1986); Pisier, The Volume of Convex Bodies and Banach Space Geometry (1989).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Apostolos Giannopoulos** - Volumes: [N46](../volumes/N46-asymptotic-geometric-analysis.md), [G42](../volumes/G42-asymptotic-convex-geometry.md). Cited works: 3.
 
 ### Recent research in the plan
 

@@ -1,0 +1,122 @@
+- id: illinois-math-595-2022
+  title: Higher Category Theory and Quasicategories
+  number: "595"
+  institution: University of Illinois Urbana-Champaign
+  instructors: [Charles Rezk]
+  term: Spring 2022
+  url: https://rezk.web.illinois.edu/595-sp22/math-595-sp22.html
+  materials: [notes]
+  free: true
+  level: graduate
+  volumes: [X1]
+  note: Course page with the full notes on quasicategories, from simplicial sets and the nerve of a category to inner horns, functor categories and lifting arguments.
+  checked: 2026-12-27
+
+- id: harvard-gl-seminar-2009
+  title: "Graduate Seminar: Geometric Representation Theory"
+  institution: Harvard University
+  instructors: [Dennis Gaitsgory]
+  term: Fall 2009 to Spring 2010
+  url: https://people.mpim-bonn.mpg.de/gaitsgde/grad_2009/
+  materials: [notes]
+  free: true
+  level: research
+  volumes: [X4]
+  note: Talk notes from a year-long seminar on the Beilinson and Drinfeld construction of Hecke eigensheaves, with the affine Grassmannian, geometric Satake, opers, D-modules on stacks and chiral algebras.
+  checked: 2026-12-27
+
+- id: bonn-geometrization-2020
+  title: Geometrization of the local Langlands correspondence
+  institution: Universität Bonn
+  instructors: [Peter Scholze]
+  term: Winter 2020/21
+  url: https://people.mpim-bonn.mpg.de/scholze/Geometrization/
+  materials: [notes]
+  free: true
+  level: research
+  volumes: [X3, X4]
+  note: Notes of 27 lectures on the approach of Fargues and Scholze, which treats the local Langlands correspondence as geometric Langlands on the Fargues-Fontaine curve.
+  checked: 2026-12-27
+
+- id: mit-18-969-2009
+  title: "Topics in Geometry: Mirror Symmetry"
+  number: "18.969"
+  institution: MIT OpenCourseWare
+  instructors: [Denis Auroux]
+  term: Spring 2009
+  url: https://ocw.mit.edu/courses/18-969-topics-in-geometry-mirror-symmetry-spring-2009/
+  materials: [notes]
+  free: true
+  level: graduate
+  volumes: [X5]
+  note: Lecture notes on the mathematical forms of mirror symmetry, for readers who know some symplectic and complex geometry.
+  checked: 2026-12-27
+
+- id: bonn-condensed-2019
+  title: Condensed Mathematics
+  number: V5A2
+  institution: Universität Bonn
+  instructors: [Peter Scholze]
+  term: Summer 2019
+  url: https://people.mpim-bonn.mpg.de/scholze/teaching.html
+  materials: [notes]
+  free: true
+  level: research
+  volumes: [X6]
+  note: The teaching page links the lecture notes of the first course on condensed mathematics, which start from condensed sets and condensed abelian groups.
+  checked: 2026-12-27
+
+- id: bonn-condensed-complex-2022
+  title: Condensed Mathematics and Complex Geometry
+  number: V5A3
+  institution: Universität Bonn
+  instructors: [Dustin Clausen, Peter Scholze]
+  term: Summer 2022
+  url: https://people.mpim-bonn.mpg.de/scholze/Course%20Summer%2022.html
+  materials: [notes]
+  free: true
+  level: research
+  volumes: [X6]
+  note: Lecture notes on liquid vector spaces and their use for proofs of finiteness of coherent cohomology, Serre duality and Hirzebruch-Riemann-Roch on compact complex manifolds.
+  checked: 2026-12-27
+
+- id: utaustin-m392c-bordism
+  title: "Bordism: Old and New"
+  number: M392C
+  institution: University of Texas at Austin
+  instructors: [Dan Freed]
+  url: https://people.math.harvard.edu/~dafr/M392C-2012/index.html
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [X7, G11]
+  note: Notes of 24 lectures and four homework sets, from the Pontrjagin-Thom theorem and characteristic classes to bordism categories, invertible field theories and the cobordism hypothesis.
+  checked: 2026-12-27
+
+- id: harvard-math-252x-2010
+  title: Chromatic Homotopy Theory
+  number: 252x
+  institution: Harvard University
+  instructors: [Jacob Lurie]
+  term: Spring 2010
+  url: https://people.math.harvard.edu/~lurie/252x.html
+  materials: [notes]
+  free: true
+  level: research
+  volumes: [X10]
+  note: Notes of 35 lectures that build the chromatic picture of stable homotopy theory from complex orientations and formal groups.
+  checked: 2026-12-27
+
+- id: toronto-mat1350-2021
+  title: Algebraic Knot Theory and Computation
+  number: MAT1350F
+  institution: University of Toronto
+  instructors: [Dror Bar-Natan]
+  term: Fall 2021
+  url: https://www.math.toronto.edu/~drorbn/classes/21-1350-KnotTheory/
+  materials: [video, notes]
+  free: true
+  level: graduate
+  volumes: [X12]
+  note: Videos and handouts of a graduate course on knot invariants with good algebraic properties, with the Yang-Baxter equation, Hopf algebras and code that computes the invariants.
+  checked: 2026-12-27

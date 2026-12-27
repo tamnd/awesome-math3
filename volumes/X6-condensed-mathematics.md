@@ -18,9 +18,35 @@ Topological abelian groups do not form an abelian category, so homological algeb
 
 1 What goes wrong with topological abelian groups; 2 Profinite sets and extremally disconnected sets; 3 Condensed sets; 4 Condensed abelian groups and their homological algebra; 5 Solid modules; 6 Liquid vector spaces; 7 The liquid tensor experiment (Lean, completed in 2022); 8 Analytic rings; 9 Light condensed sets; 10 A first look at analytic stacks.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Lectures on Condensed Mathematics](https://people.mpim-bonn.mpg.de/scholze/Condensed.pdf) - Peter Scholze, 2019, lecture notes (free), University of Bonn. Notes of the Bonn course of summer 2019, with results joint with Dustin Clausen, that define condensed sets and condensed abelian groups and develop solid modules, for chapters 1 to 5.
+- [Lectures on Analytic Geometry](https://people.mpim-bonn.mpg.de/scholze/Analytic.pdf) - Peter Scholze, 2020, lecture notes (free), University of Bonn. Notes of the Bonn course of winter 2019/20, with results joint with Dustin Clausen, that develop liquid vector spaces, analytic rings and the main theorem that the liquid tensor experiment checked, for chapters 6 to 8.
+- [Condensed Mathematics and Complex Geometry](https://people.mpim-bonn.mpg.de/scholze/Complex.pdf) - Dustin Clausen and Peter Scholze, 2022, lecture notes (free), University of Bonn. Notes of the course of summer 2022 that apply liquid vector spaces to complex analytic geometry and holomorphic functions, and continue the analytic rings of chapter 8 toward the analytic stacks of chapter 10.
+
 ## Sources in the plan
 
 Scholze, Lectures on Condensed Mathematics (2019); Scholze, Lectures on Analytic Geometry (2020); Clausen and Scholze, Condensed Mathematics and Complex Geometry (lecture notes, 2022).
+
+## Courses
+
+- [V5A2 Condensed Mathematics](https://people.mpim-bonn.mpg.de/scholze/teaching.html) - Universität Bonn, Peter Scholze, Summer 2019, notes (free). The teaching page links the lecture notes of the first course on condensed mathematics, which start from condensed sets and condensed abelian groups.
+- [V5A3 Condensed Mathematics and Complex Geometry](https://people.mpim-bonn.mpg.de/scholze/Course%20Summer%2022.html) - Universität Bonn, Dustin Clausen and Peter Scholze, Summer 2022, notes (free). Lecture notes on liquid vector spaces and their use for proofs of finiteness of coherent cohomology, Serre duality and Hirzebruch-Riemann-Roch on compact complex manifolds.
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- [Peter Scholze](https://people.mpim-bonn.mpg.de/scholze/) - Born 1987, Arithmetic geometry. Defined perfectoid fields and spaces and their tilts, and set the challenge of the liquid tensor experiment in Lean. Volumes: [A10](../volumes/A10-homological-algebra.md), [A21](../volumes/A21-representations-of-p-adic-groups.md), [A33](../volumes/A33-trace-methods.md), [G13](../volumes/G13-schemes.md), [G14](../volumes/G14-cohomology-of-schemes.md), [T5](../volumes/T5-local-fields.md), [T8](../volumes/T8-diophantine-approximation.md), [T14](../volumes/T14-p-adic-hodge-theory.md) and 2 more. Cited works: 13.
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [Condensed Mathematics and Complex Geometry](https://people.mpim-bonn.mpg.de/scholze/Complex.pdf) - Dustin Clausen and Peter Scholze, 2022, lecture notes (free), University of Bonn. Notes of the course of summer 2022 that apply liquid vector spaces to complex analytic geometry and holomorphic functions, and continue the analytic rings of chapter 8 toward the analytic stacks of chapter 10.
+- [Lectures on Analytic Geometry](https://people.mpim-bonn.mpg.de/scholze/Analytic.pdf) - Peter Scholze, 2020, lecture notes (free), University of Bonn. Notes of the Bonn course of winter 2019/20, with results joint with Dustin Clausen, that develop liquid vector spaces, analytic rings and the main theorem that the liquid tensor experiment checked, for chapters 6 to 8.
 
 ### Recent research in the plan
 

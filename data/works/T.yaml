@@ -200,7 +200,7 @@
   year: 1997
   doi: 10.1017/CBO9780511609572
   open: false
-  volumes: [A21, T11]
+  volumes: [A21, T11, X3]
   note: The first text on automorphic forms on GL(2) that goes from classical modular forms to the representations of the adele group, with the local theory at each place.
   checked: 2026-12-27
 - key: gelbart1975
@@ -525,7 +525,7 @@
   pages: 1135-1275
   doi: 10.4007/annals.2022.196.3.5
   open: false
-  volumes: [T14]
+  volumes: [T14, G14]
   note: Defines prisms and prismatic cohomology, a p-adic cohomology that specializes to the crystalline, de Rham and étale theories.
   checked: 2026-12-27
 

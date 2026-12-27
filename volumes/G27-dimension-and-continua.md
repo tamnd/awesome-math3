@@ -16,9 +16,27 @@ Peano's curve fills a square, so what does dimension mean? This volume gives thr
 
 **Milestone.** The Menger-Nöbeling theorem: every compact metric space of dimension n embeds in R^{2n+1}.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- **The Infinite-Dimensional Topology of Function Spaces** - Jan van Mill, 2001, book, North-Holland. A graduate text with chapters on combinatorial topology, dimension theory, ANR theory, infinite-dimensional topology and function spaces, the material of chapters 9 and 12 of the volume.
+- **Theory of Dimensions, Finite and Infinite** - Ryszard Engelking, 1995, book, Heldermann. A reference on dimension theory, with the covering and inductive dimensions of separable metric spaces and of general spaces, and the theory of infinite-dimensional spaces.
+- **Continuum Theory: An Introduction** - Sam B. Nadler, Jr., 1992, book, Marcel Dekker. An introduction to continuum theory, the study of compact connected metric spaces, for the chapters on continua of the volume.
+- [Dimension Theory](https://doi.org/10.1515/9781400875665) - Witold Hurewicz and Henry Wallman, 1941, book, Princeton University Press. The classical text on the dimension of separable metric spaces, with the dimension of Euclidean spaces, the covering and imbedding theorems, mappings into spheres and homology and dimension.
+
 ## Chapters in the plan
 
 1 Peano curves and the invariance of domain; 2 Paracompact spaces and Stone's theorem; 3 The Stone-Čech compactification; 4 Covering dimension; 5 The inductive dimensions and where they agree; 6 R^n has dimension n; 7 The Menger-Nöbeling theorem; 8 Cohomological dimension; 9 Absolute retracts and absolute neighbourhood retracts; 10 Continua, indecomposable continua and the pseudo-arc; 11 Homogeneous continua; 12 The Hilbert cube and the theorems of Anderson and Toruńczyk.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Dimension Theory](https://doi.org/10.1515/9781400875665) - Witold Hurewicz and Henry Wallman, 1941, book, Princeton University Press. The classical text on the dimension of separable metric spaces, with the dimension of Euclidean spaces, the covering and imbedding theorems, mappings into spheres and homology and dimension.
+- **Continuum Theory: An Introduction** - Sam B. Nadler, Jr., 1992, book, Marcel Dekker. An introduction to continuum theory, the study of compact connected metric spaces, for the chapters on continua of the volume.
+- **Theory of Dimensions, Finite and Infinite** - Ryszard Engelking, 1995, book, Heldermann. A reference on dimension theory, with the covering and inductive dimensions of separable metric spaces and of general spaces, and the theory of infinite-dimensional spaces.
+- **The Infinite-Dimensional Topology of Function Spaces** - Jan van Mill, 2001, book, North-Holland. A graduate text with chapters on combinatorial topology, dimension theory, ANR theory, infinite-dimensional topology and function spaces, the material of chapters 9 and 12 of the volume.
 
 ## Sources in the plan
 
