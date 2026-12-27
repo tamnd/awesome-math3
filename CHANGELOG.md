@@ -4,6 +4,10 @@ All important changes to this list and its tools are in this file. The format fo
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-27
+
+This release closes milestone M4, the link check and the sync. The two workflows came out in v0.2.1, and both ran on main with success. The weekly link check found no dead links, and the daily sync opened and merged its first pull request (#15).
+
 ## [0.3.0] - 2026-12-27
 
 This release closes milestone M3, the curation by shelf. The list now has 193 courses, 286 people and 764 works that are not in the handbook references. Each released volume has at least one course, and each planned volume has some works.
@@ -73,7 +77,8 @@ This release closes milestone M1, the generator and the first pages.
 
 - The build gives the same pages on Linux and on macOS.
 
-[Unreleased]: https://github.com/tamnd/awesome-math3/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/tamnd/awesome-math3/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/tamnd/awesome-math3/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/tamnd/awesome-math3/compare/v0.2.2...v0.3.0
 [0.2.2]: https://github.com/tamnd/awesome-math3/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/tamnd/awesome-math3/compare/v0.2.0...v0.2.1
