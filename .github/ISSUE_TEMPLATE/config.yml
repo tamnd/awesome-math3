@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: An error in the handbook
+    url: https://github.com/tamnd/math3-handbook/issues
+    about: Report errors in a handbook volume or in its sources in the handbook repository. The book and paper entries of this list come from there.

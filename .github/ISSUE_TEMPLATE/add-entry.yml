@@ -1,0 +1,48 @@
+name: Suggest an entry
+description: Suggest a course, a person, a work or a resource for the list.
+title: "Add: "
+labels: [kind/data, area/data]
+body:
+  - type: markdown
+    attributes:
+      value: Use this form for an entry that you cannot add with a pull request. Read CONTRIBUTING.md first. Books and papers that the handbook cites come from the handbook, so suggest those in the handbook repository.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of entry
+      options:
+        - Course
+        - Person
+        - Work that the handbook does not cite
+        - General resource
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: The page of the entry. Give the free version if there is one.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: volumes
+    attributes:
+      label: Volumes
+      description: The codes of the handbook volumes that the entry helps with, for example A1, P2.
+  - type: textarea
+    id: note
+    attributes:
+      label: What it gives a learner
+      description: One sentence of at most 40 words. Say what the reader gets from it. Do not praise it.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I opened the link and it works.
+          required: true
+        - label: The entry is not in the list yet.
+          required: true
