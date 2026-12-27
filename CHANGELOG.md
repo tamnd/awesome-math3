@@ -4,6 +4,10 @@ All important changes to this list and its tools are in this file. The format fo
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-27
+
+This patch release adds the curated data of eight shelves in milestone M3.
+
 ### Added
 
 - Curated data for shelves S and F: 64 courses (47 for S, 17 for F), 64 people (32 for each shelf) and 52 more works for the planned volumes of F.
@@ -57,7 +61,8 @@ This release closes milestone M1, the generator and the first pages.
 
 - The build gives the same pages on Linux and on macOS.
 
-[Unreleased]: https://github.com/tamnd/awesome-math3/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/tamnd/awesome-math3/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/tamnd/awesome-math3/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/tamnd/awesome-math3/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/tamnd/awesome-math3/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/tamnd/awesome-math3/releases/tag/v0.1.0
