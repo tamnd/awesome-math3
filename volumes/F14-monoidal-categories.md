@@ -1,0 +1,176 @@
+# F14 Monoidal Categories
+
+[Awesome Math 3.0](../README.md) / [Foundations](../shelves/F-foundations.md) / F14
+
+Graduate. Status: being written. Size: 451 pages. 7 of 12 chapters written.
+
+## Read it
+
+- [Read online](https://math3.tamnd.com/read/f14/) - The handbook volume on the website, chapter by chapter.
+- [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/F14-monoidal-categories.pdf) - The handbook volume as one PDF, from the latest release.
+- [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/F14-monoidal-categories.epub) - The handbook volume as an e-book, from the latest release.
+
+## Before and after
+
+Read first: [F6 Category Theory](../volumes/F6-category-theory.md), [A8 Representations of Finite Groups](../volumes/A8-representations-of-finite-groups.md).
+
+Read next: [F25 Tensor Categories](../volumes/F25-tensor-categories.md), [A11 Algebraic Groups](../volumes/A11-algebraic-groups.md).
+
+## Why read it
+
+Tensor products of vector spaces, products of sets and composition of functors all follow the same rules, and string diagrams let you compute with them by drawing. You learn to recover a group or a Hopf algebra from its category of representations, an idea that runs through representation theory, quantum topology and physics.
+
+**Milestone.** Tannaka reconstruction: a finite group, and more generally an affine group scheme over a field, is recovered from its tensor category of finite-dimensional representations with the forgetful functor (Deligne and Milne).
+
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Tensor Categories](https://math.mit.edu/~etingof/egnobookfinal.pdf) - Pavel Etingof, Shlomo Gelaki and others, 2015, book (free), American Mathematical Society. [doi](https://doi.org/10.1090/surv/205). The standard book on monoidal, rigid, braided and fusion categories over a field, with fibre functors and reconstruction. A PDF is on the page of the first author.
+- [Categories for the Working Mathematician](https://doi.org/10.1007/978-1-4757-4721-8) - Saunders Mac Lane, 1998, book, Springer. The classic text on category theory, by one of its two founders. The second edition adds chapters on symmetric monoidal categories, abelian categories and higher categories.
+- [Category Theory in Context](https://emilyriehl.github.io/files/context.pdf) - Emily Riehl, 2016, book (free), Dover Publications. A first course in category theory with many examples from algebra and topology. The author gives the full text as a free PDF.
+- [Categories for Quantum Theory](https://doi.org/10.1093/oso/9780198739623.001.0001) - Chris Heunen and Jamie Vicary, 2019, book, Oxford University Press. A course on monoidal categories in which string diagrams are the main tool, with dual objects, monoids and Frobenius algebras, and examples from quantum information.
+
+## Chapters
+
+### 1. Monoidal categories from vector spaces, sets and functors
+
+[Read the chapter online](https://math3.tamnd.com/read/f14/monoidal-categories/).
+
+Key ideas: linear monoidal category, Eckmann-Hilton argument, scalar of a monoidal category, oplax monoidal functor, monoidal natural transformation, monoidal equivalence, 3-cocycle of a group.
+
+- [Tensor Categories](https://math.mit.edu/~etingof/egnobookfinal.pdf) - Pavel Etingof, Shlomo Gelaki and others, 2015, book (free), American Mathematical Society. [doi](https://doi.org/10.1090/surv/205). The standard book on monoidal, rigid, braided and fusion categories over a field, with fibre functors and reconstruction. A PDF is on the page of the first author.
+- [Categories for the Working Mathematician](https://doi.org/10.1007/978-1-4757-4721-8) - Saunders Mac Lane, 1998, book, Springer. The classic text on category theory, by one of its two founders. The second edition adds chapters on symmetric monoidal categories, abelian categories and higher categories.
+- [Natural associativity and commutativity](https://hdl.handle.net/1911/62865) - Saunders Mac Lane, 1963, article (free), Rice University Studies. Defines categories with a natural associative and commutative product, gives the pentagon and the hexagon, and proves that these conditions make every diagram of the structure maps commute. Reprinted in Saunders Mac Lane, Selected Papers, Springer 1979, pages 415-433, DOI 10.1007/978-1-4615-7831-4_19.
+- [Cohomology theory in abstract groups. I](https://doi.org/10.2307/1969215) - Samuel Eilenberg and Saunders Mac Lane, 1947, article, Annals of Mathematics. Develops the cohomology groups of a group by cochains, with cup products and the relation to group extensions. The second part, on extensions with a kernel that is not abelian, is on pages 326-341 of the same volume.
+- [Group-like structures in general categories I. Multiplications and comultiplications](https://doi.org/10.1007/BF01451367) - B. Eckmann and P. J. Hilton, 1962, article, Mathematische Annalen. Studies objects of a category with a multiplication or a comultiplication. The argument that two compatible products with units on one set are equal and commutative has its name from the authors.
+- [On MacLane's conditions for coherence of natural associativities, commutativities, etc.](https://doi.org/10.1016/0021-8693(64)90018-3) - G. M. Kelly, 1964, article, Journal of Algebra. Shows that some of the coherence conditions in Mac Lane's list for a category with a product follow from the others, so that the pentagon and one condition on the unit are enough for the associator and the unit maps.
+- [Closed categories](https://doi.org/10.1007/978-3-642-99902-4_22) - Samuel Eilenberg and G. M. Kelly, 1966, chapter, Proceedings of the Conference on Categorical Algebra, La Jolla 1965. Defines closed and monoidal closed categories, in which the morphisms between two objects form an object of the category, and begins the theory of categories enriched over such a category.
+- [Doctrinal adjunction](https://doi.org/10.1007/BFb0063105) - G. M. Kelly, 1974, chapter, Category Seminar, Proceedings Sydney 1972/1973. Proves that for an adjunction between categories with a structure, the lax structures on the right adjoint correspond to the oplax structures on the left adjoint, with monoidal categories as one case.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### 2. Mac Lane's coherence theorem
+
+[Read the chapter online](https://math3.tamnd.com/read/f14/coherence/).
+
+Key ideas: free monoidal category, formal diagram, strict monoidal category, strictification, associahedron.
+
+- [Tensor Categories](https://math.mit.edu/~etingof/egnobookfinal.pdf) - Pavel Etingof, Shlomo Gelaki and others, 2015, book (free), American Mathematical Society. [doi](https://doi.org/10.1090/surv/205). The standard book on monoidal, rigid, braided and fusion categories over a field, with fibre functors and reconstruction. A PDF is on the page of the first author.
+- [Categories for the Working Mathematician](https://doi.org/10.1007/978-1-4757-4721-8) - Saunders Mac Lane, 1998, book, Springer. The classic text on category theory, by one of its two founders. The second edition adds chapters on symmetric monoidal categories, abelian categories and higher categories.
+- [Natural associativity and commutativity](https://hdl.handle.net/1911/62865) - Saunders Mac Lane, 1963, article (free), Rice University Studies. Defines categories with a natural associative and commutative product, gives the pentagon and the hexagon, and proves that these conditions make every diagram of the structure maps commute. Reprinted in Saunders Mac Lane, Selected Papers, Springer 1979, pages 415-433, DOI 10.1007/978-1-4615-7831-4_19.
+- [Homotopy associativity of H-spaces, I and II](https://doi.org/10.2307/1993608) - James Dillon Stasheff, 1963, article (free), Transactions of the American Mathematical Society. Two parts, pages 275 to 292 and 293 to 312 (the second has the DOI 10.2307/1993609). Describes the polyhedra of the bracketings of n factors and uses them to say when a space is equivalent to a loop space.
+- [Braided tensor categories](https://doi.org/10.1006/aima.1993.1055) - André Joyal and Ross Street, 1993, article (free), Advances in Mathematics. Introduces braided monoidal categories, proves coherence for them with the braid groups, and treats strictification of monoidal categories and functors.
+- [Functors between tensored categories](https://doi.org/10.1007/BF01452242) - D. B. A. Epstein, 1966, article, Inventiones Mathematicae. Proves a coherence theorem for functors between categories with a tensor product.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### 3. String diagrams and why they are correct
+
+[Read the chapter online](https://math3.tamnd.com/read/f14/string-diagrams/).
+
+Key ideas: monoidal signature, string diagram, interchange move, progressive plane graph.
+
+- [Picturing Quantum Processes](https://doi.org/10.1017/9781316219317) - Bob Coecke and Aleks Kissinger, 2017, book, Cambridge University Press. A first course on quantum theory in which string diagrams are the main language.
+- [Categories for Quantum Theory](https://doi.org/10.1093/oso/9780198739623.001.0001) - Chris Heunen and Jamie Vicary, 2019, book, Oxford University Press. A course on monoidal categories in which string diagrams are the main tool, with dual objects, monoids and Frobenius algebras, and examples from quantum information.
+- [Normalization for planar string diagrams and a quadratic equivalence algorithm](https://doi.org/10.46298/lmcs-18(1:10)2022) - Antonin Delpeuch and Jamie Vicary, 2022, article (free), Logical Methods in Computer Science. Shows that exchanges in one direction terminate for connected string diagrams, and gives a linear algorithm for equality of connected diagrams and a quadratic one in general.
+- [Coherence for compact closed categories](https://doi.org/10.1016/0022-4049(80)90101-2) - G. M. Kelly and M. L. Laplaza, 1980, article, Journal of Pure and Applied Algebra. Describes the free compact closed category on a category. A morphism is given by labelled arcs and loops.
+- [The geometry of tensor calculus, I](https://doi.org/10.1016/0001-8708(91)90003-P) - André Joyal and Ross Street, 1991, article, Advances in Mathematics. Proves that progressive plane diagrams have a value in a monoidal category that does not change under deformation, and treats diagrams in space for braided and symmetric categories.
+- [A survey of graphical languages for monoidal categories](https://doi.org/10.1007/978-3-642-12821-9_4) - Peter Selinger, 2010, chapter, New Structures for Physics. Lists the kinds of string diagrams for many kinds of monoidal categories, with the coherence theorem for each and its status.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### 4. Monoids, modules and Hopf algebras in a monoidal category
+
+[Read the chapter online](https://math3.tamnd.com/read/f14/hopf-algebras/).
+
+Key ideas: module over a monoid object, comonoid object, coalgebra, Sweedler notation, convolution of linear maps, group-like element, primitive element of a coalgebra, bialgebra and 5 more.
+
+- [Hopf Algebras and Their Actions on Rings](https://doi.org/10.1090/cbms/082) - Susan Montgomery, 1993, book, American Mathematical Society. A standard book on Hopf algebras over a field. Chapter 1 has the definitions and Sweedler's algebra of dimension 4 (Example 1.5.6).
+- [Quantum Groups](https://doi.org/10.1007/978-1-4612-0783-2) - Christian Kassel, 1995, book, Springer. Treats Hopf algebras, the quantum group of SL_2, braided and ribbon categories with their pictures, and invariants of links.
+- [Categories for Quantum Theory](https://doi.org/10.1093/oso/9780198739623.001.0001) - Chris Heunen and Jamie Vicary, 2019, book, Oxford University Press. A course on monoidal categories in which string diagrams are the main tool, with dual objects, monoids and Frobenius algebras, and examples from quantum information.
+- [The order of the antipode of finite-dimensional Hopf algebra](https://doi.org/10.1073/pnas.68.11.2631) - Earl J. Taft, 1971, article (free), Proceedings of the National Academy of Sciences. Constructs finite-dimensional Hopf algebras, neither commutative nor cocommutative, whose antipodes have any given even order from 4 on.
+- [Über die Topologie der Gruppen-Mannigfaltigkeiten und ihre Verallgemeinerungen](https://doi.org/10.2307/1968985) - Heinz Hopf, 1941, article, Annals of Mathematics. In German. Studies the homology and cohomology of compact manifolds with a continuous product, which is the origin of Hopf algebras.
+- [On the structure of Hopf algebras](https://doi.org/10.2307/1970615) - John W. Milnor and John C. Moore, 1965, article, Annals of Mathematics. The general theory of graded Hopf algebras, with the relation between primitive elements and Lie algebras in characteristic 0.
+- [An associative orthogonal bilinear form for Hopf algebras](https://doi.org/10.2307/2373270) - Richard Gustavus Larson and Moss Eisenberg Sweedler, 1969, article, American Journal of Mathematics. Proves that a finite-dimensional Hopf algebra has a nondegenerate associative bilinear form, so it is a Frobenius algebra.
+- [An introduction to Tannaka duality and quantum groups](https://doi.org/10.1007/BFb0084235) - André Joyal and Ross Street, 1991, chapter, Category Theory (Como, 1990). Rebuilds a coalgebra or a Hopf algebra from its category of comodules, and treats braided categories.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### 5. Braided and symmetric monoidal categories and the braid group
+
+[Read the chapter online](https://math3.tamnd.com/read/f14/braided-categories/).
+
+Key ideas: Yang-Baxter equation, braided monoidal functor, bicharacter, braid group, braid category, super vector space, commutative monoid object, Markov category and 1 more.
+
+- [Tensor Categories](https://math.mit.edu/~etingof/egnobookfinal.pdf) - Pavel Etingof, Shlomo Gelaki and others, 2015, book (free), American Mathematical Society. [doi](https://doi.org/10.1090/surv/205). The standard book on monoidal, rigid, braided and fusion categories over a field, with fibre functors and reconstruction. A PDF is on the page of the first author.
+- [Braid Groups](https://doi.org/10.1007/978-0-387-68548-9) - Christian Kassel and Vladimir Turaev, 2008, book, Springer. A textbook on the braid groups. Chapter 1 has the presentation, the geometric braids and the action on free groups.
+- [Natural associativity and commutativity](https://hdl.handle.net/1911/62865) - Saunders Mac Lane, 1963, article (free), Rice University Studies. Defines categories with a natural associative and commutative product, gives the pentagon and the hexagon, and proves that these conditions make every diagram of the structure maps commute. Reprinted in Saunders Mac Lane, Selected Papers, Springer 1979, pages 415-433, DOI 10.1007/978-1-4615-7831-4_19.
+- [Braided tensor categories](https://doi.org/10.1006/aima.1993.1055) - André Joyal and Ross Street, 1993, article (free), Advances in Mathematics. Introduces braided monoidal categories, proves coherence for them with the braid groups, and treats strictification of monoidal categories and functors.
+- [A synthetic approach to Markov kernels, conditional independence and theorems on sufficient statistics](https://doi.org/10.1016/j.aim.2020.107239) - Tobias Fritz, 2020, article (free), Advances in Mathematics. Defines Markov categories (Definition 2.1) and proves theorems of statistics in them. Free on arXiv as 1908.07021.
+- [Concerning the abstract groups of order k! and ½k! holohedrically isomorphic with the symmetric and the alternating substitution-groups on k letters](https://doi.org/10.1112/plms/s1-28.1.357) - Eliakim Hastings Moore, 1897, article, Proceedings of the London Mathematical Society. Its first theorem is the presentation of the symmetric group on k letters by k - 1 generators. Crossref dates the issue November 1896 and gives the last page as 367; zbMATH has 1897 and 366.
+- [Theorie der Zöpfe](https://doi.org/10.1007/BF02950718) - Emil Artin, 1925, article, Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg. In German. Introduces the braid groups.
+- [Theory of Braids](https://doi.org/10.2307/1969218) - Emil Artin, 1947, article, Annals of Mathematics. A new and rigorous treatment of the braids of the paper of 1925, with the action on the free group.
+- [Some Exact Results for the Many-Body Problem in one Dimension with Repulsive Delta-Function Interaction](https://doi.org/10.1103/PhysRevLett.19.1312) - Chen Ning Yang, 1967, article, Physical Review Letters. One of the two sources of the name of the Yang-Baxter equation.
+- [Partition function of the Eight-Vertex lattice model](https://doi.org/10.1016/0003-4916(72)90335-1) - Rodney J. Baxter, 1972, article, Annals of Physics. One of the two sources of the name of the Yang-Baxter equation.
+- [Coalgebras and cartesian categories](https://doi.org/10.1080/00927877608822127) - Thomas Fox, 1976, article, Communications in Algebra. On commutative comonoids in a symmetric monoidal category and categories with finite products.
+- [Tortile Yang-Baxter operators in tensor categories](https://doi.org/10.1016/0022-4049(91)90039-5) - André Joyal and Ross Street, 1991, article, Journal of Pure and Applied Algebra. One of the first papers with the center of a monoidal category.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### 7. Enriched categories
+
+[Read the chapter online](https://math3.tamnd.com/read/f14/enriched-categories/).
+
+Key ideas: enriched category, enriched functor, enriched natural transformation, change of enrichment, Lawvere metric space, tensored category, cotensored category, weighted limit and 1 more.
+
+- [Basic Concepts of Enriched Category Theory](http://www.tac.mta.ca/tac/reprints/articles/10/tr10.pdf) - G. M. Kelly, 1982, book (free), Cambridge University Press. The standard account of categories whose hom-sets are objects of a monoidal category. It was reprinted in 2005 as Reprints in Theory and Applications of Categories 10, free online.
+- [Category Theory in Context](https://emilyriehl.github.io/files/context.pdf) - Emily Riehl, 2016, book (free), Dover Publications. A first course in category theory with many examples from algebra and topology. The author gives the full text as a free PDF.
+- [Quelques problèmes concernant les espaces métriques non-séparables](https://doi.org/10.4064/fm-25-1-534-545) - Casimir Kuratowski, 1935, article (free), Fundamenta Mathematicae. In French. Shows that each bounded metric space sits isometrically inside the space of its bounded real functions with the uniform distance, by the map that sends a point to its distance function.
+- [Metric spaces, generalized logic, and closed categories](http://www.tac.mta.ca/tac/reprints/articles/1/tr1.pdf) - F. William Lawvere, 1973, article (free), Rendiconti del Seminario Matematico e Fisico di Milano. [doi](https://doi.org/10.1007/BF02924844). The paper that reads metric spaces as enriched categories and completeness as a statement on adjoint pairs. Reprinted in 2002 as number 1 of the Reprints in Theory and Applications of Categories, free online, with a commentary of the author.
+- [Closed categories](https://doi.org/10.1007/978-3-642-99902-4_22) - Samuel Eilenberg and G. M. Kelly, 1966, chapter, Proceedings of the Conference on Categorical Algebra, La Jolla 1965. Defines closed and monoidal closed categories, in which the morphisms between two objects form an object of the category, and begins the theory of categories enriched over such a category.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### 8. Ends, coends, profunctors and Day convolution
+
+[Read the chapter online](https://math3.tamnd.com/read/f14/coends-day-convolution/).
+
+Key ideas: co-Yoneda lemma, tensor product of functors, profunctor, Karoubi envelope, Day convolution.
+
+- [Category Theory in Context](https://emilyriehl.github.io/files/context.pdf) - Emily Riehl, 2016, book (free), Dover Publications. A first course in category theory with many examples from algebra and topology. The author gives the full text as a free PDF.
+- [(Co)end Calculus](https://arxiv.org/abs/1501.02503) - Fosco Loregian, 2021, book (free), Cambridge University Press. [doi](https://doi.org/10.1017/9781108778657). A book on ends and coends and their rules, with chapters on Kan extensions, weighted limits, profunctors and operads. A version is free online.
+- [Categories for the Working Mathematician](https://doi.org/10.1007/978-1-4757-4721-8) - Saunders Mac Lane, 1998, book, Springer. The classic text on category theory, by one of its two founders. The second edition adds chapters on symmetric monoidal categories, abelian categories and higher categories.
+- [Une théorie combinatoire des séries formelles](https://doi.org/10.1016/0001-8708(81)90052-9) - A. Joyal, 1981, article (free), Advances in Mathematics. In French. Introduces the species of structures, a functorial foundation for labelled counting with exponential generating functions.
+- [On closed categories of functors](https://doi.org/10.1007/bfb0060438) - Brian Day, 1970, article, Reports of the Midwest Category Seminar IV, Lecture Notes in Mathematics. Defines the convolution of functors on a small monoidal category by a coend, for categories enriched in a symmetric monoidal closed category, and shows that the functors form a closed category.
+- [A universal property of the convolution monoidal structure](https://doi.org/10.1016/0022-4049(86)90005-8) - Geun Bin Im and G. M. Kelly, 1986, article, Journal of Pure and Applied Algebra. Shows that the presheaves with the convolution product are the free cocomplete monoidal category on a small monoidal category, with a product that keeps colimits in each variable.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **G. M. Kelly** - Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md). Cited works: 6.
+- **André Joyal** - Volumes: [F14](../volumes/F14-monoidal-categories.md). Cited works: 4.
+- **Ross Street** - Volumes: [F14](../volumes/F14-monoidal-categories.md). Cited works: 4.
+- **Saunders Mac Lane** - Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md), [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 8.
+- **Christian Kassel** - Volumes: [F14](../volumes/F14-monoidal-categories.md). Cited works: 2.
+- **Emil Artin** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [A3](../volumes/A3-groups.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [N5](../volumes/N5-complex-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [N23](../volumes/N23-special-functions-asymptotics-approximation.md) and 5 more. Cited works: 11.
+- **Jamie Vicary** - Volumes: [F14](../volumes/F14-monoidal-categories.md). Cited works: 2.
+- **Samuel Eilenberg** - Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md), [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [N20](../volumes/N20-geometric-measure-theory.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 10.
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+- [Normalization for planar string diagrams and a quadratic equivalence algorithm](https://doi.org/10.46298/lmcs-18(1:10)2022) - Antonin Delpeuch and Jamie Vicary, 2022, article (free), Logical Methods in Computer Science. Shows that exchanges in one direction terminate for connected string diagrams, and gives a linear algorithm for equality of connected diagrams and a quadratic one in general.
+- [A synthetic approach to Markov kernels, conditional independence and theorems on sufficient statistics](https://doi.org/10.1016/j.aim.2020.107239) - Tobias Fritz, 2020, article (free), Advances in Mathematics. Defines Markov categories (Definition 2.1) and proves theorems of statistics in them. Free on arXiv as 1908.07021.
+
+### Recent research in the plan
+
+The theory of symmetric tensor categories in positive characteristic, where Verlinde categories take the place of super vector spaces (Coulembier, Etingof and Ostrik); Markov categories as a synthetic probability theory (Fritz, 2020); string diagrams in quantum information (Coecke and Kissinger, 2017); the monoidal coherence tactics and Tannaka duality for finite groups in Mathlib (2025).
+
+## Formal mathematics
+
+Where the subject stands in [Mathlib](https://leanprover-community.github.io/mathlib4_docs/), the library of formal mathematics in Lean, as the plan of the volume says:
+
+`Mathlib/CategoryTheory/Monoidal` (`Braided`, `Rigid`, `Closed`, `Free` for coherence, `Mon.lean`, `Hopf_.lean`, `DayConvolution`), `Mathlib/CategoryTheory/Enriched`, `Mathlib/CategoryTheory/MarkovCategory`, `Mathlib/RingTheory/HopfAlgebra`, `Mathlib/RingTheory/Bialgebra`, `Mathlib/RepresentationTheory/Tannaka.lean` (Tannaka duality for finite groups).
+
+---
+
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

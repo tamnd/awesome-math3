@@ -1,0 +1,340 @@
+# N1 Calculus
+
+[Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N1
+
+Undergraduate, year 1. Status: released. Size: 550 pages.
+
+## Read it
+
+- [Read online](https://math3.tamnd.com/read/n1/) - The handbook volume on the website, chapter by chapter.
+- [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/N1-calculus.pdf) - The handbook volume as one PDF, from the latest release.
+- [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/N1-calculus.epub) - The handbook volume as an e-book, from the latest release.
+- [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/N1-calculus-vi.pdf) - The Vietnamese edition as one PDF.
+- [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/N1-calculus-vi.epub) - The Vietnamese edition as an e-book.
+
+## Before and after
+
+Read first: [F1 Proofs](../volumes/F1-proofs.md).
+
+Read next: [A2 Advanced Linear Algebra](../volumes/A2-advanced-linear-algebra.md), [N2 Multivariable Calculus](../volumes/N2-multivariable-calculus.md), [N3 Real Analysis](../volumes/N3-real-analysis.md), [P1 Probability](../volumes/P1-probability.md).
+
+## Why read it
+
+At school you used derivatives and integrals as rules. Here you learn why the rules hold: from the real numbers as a complete ordered field you prove every theorem of the calculus of one variable, and you learn to read and write the ε and δ arguments that all of analysis uses.
+
+**Milestone.** The fundamental theorem of calculus, proved from the completeness axiom, with exp, log, sin and cos built from their power series (05_year_one.md, chapters 11 and 16).
+
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Understanding Analysis](https://doi.org/10.1007/978-1-4939-2712-8) - Stephen Abbott, 2015, book, Springer. A first course in analysis that opens each chapter with a question. Chapter 1 starts from the irrationality of the square root of 2; Chapter 2 starts with the rearrangement of the alternating harmonic series; Chapter 4 treats continuity, with Thomae's function.
+- **Principles of Mathematical Analysis** - Walter Rudin, 1976, book, McGraw-Hill. The standard short text of analysis. The appendix to Chapter 1 builds the real numbers from Dedekind cuts and checks each axiom. Chapter 3 treats sequences and series, with the root and ratio tests in terms of the upper limit; Chapter 4 treats continuity.
+- **Calculus** - Michael Spivak, 2008, book, Publish or Perish. States the ordered field axioms in Chapter 1, least upper bounds in Chapter 8, and builds and characterizes the real numbers in the last part of the book.
+- [Analysis by Its History](https://doi.org/10.1007/978-0-387-77036-9) - Ernst Hairer and Gerhard Wanner, 2008, book, Springer. Teaches analysis in the order of its history, with the original computations of Euler and Cauchy. Chapter III treats series and the foundations of analysis.
+- **Cours d'analyse de l'École royale polytechnique. Première partie: Analyse algébrique** - Augustin-Louis Cauchy, 1821, book (free), Debure. In French. Defines a limit in words, as a value that the successive values of a variable approach as close as one wants, and uses inequalities in its proofs. An English translation by Robert E. Bradley and C. Edward Sandifer appeared with Springer in 2009.
+
+## Chapters
+
+### 1. The real numbers
+
+[Read the chapter online](https://math3.tamnd.com/read/n1/real-numbers/).
+
+Key ideas: ordered field, absolute value, bounded above, bounded below, bounded set, supremum, infimum, complete ordered field and 6 more.
+
+- [Stetigkeit und irrationale Zahlen](https://www.gutenberg.org/ebooks/21016) - Richard Dedekind, 1872, book (free), Vieweg. In German. The English translation by Wooster W. Beman, Continuity and Irrational Numbers, is the first essay of Essays on the Theory of Numbers (1901), free at Project Gutenberg.
+- **Principles of Mathematical Analysis** - Walter Rudin, 1976, book, McGraw-Hill. The standard short text of analysis. The appendix to Chapter 1 builds the real numbers from Dedekind cuts and checks each axiom. Chapter 3 treats sequences and series, with the root and ratio tests in terms of the upper limit; Chapter 4 treats continuity.
+- **Calculus** - Michael Spivak, 2008, book, Publish or Perish. States the ordered field axioms in Chapter 1, least upper bounds in Chapter 8, and builds and characterizes the real numbers in the last part of the book.
+- [Understanding Analysis](https://doi.org/10.1007/978-1-4939-2712-8) - Stephen Abbott, 2015, book, Springer. A first course in analysis that opens each chapter with a question. Chapter 1 starts from the irrationality of the square root of 2; Chapter 2 starts with the rearrangement of the alternating harmonic series; Chapter 4 treats continuity, with Thomae's function.
+- [Ueber eine Eigenschaft des Inbegriffes aller reellen algebraischen Zahlen](https://doi.org/10.1515/crll.1874.77.258) - Georg Cantor, 1874, article, Journal für die reine und angewandte Mathematik. In German. Proves that the algebraic numbers are countable and, by nested intervals, that the real numbers are not.
+- [The real numbers: Stevin to Hilbert](https://mathshistory.st-andrews.ac.uk/HistTopics/Real_numbers_2/) - John J. O'Connor and Edmund F. Robertson, 2005, web page (free). The history of the definitions of the real numbers from Stevin's decimals to Hilbert's axioms.
+
+### 2. Sequences and limits
+
+[Read the chapter online](https://math3.tamnd.com/read/n1/sequences/).
+
+Key ideas: tail, limit, convergent, divergent, bounded sequence, tends to infinity.
+
+- **Cours d'analyse de l'École royale polytechnique. Première partie: Analyse algébrique** - Augustin-Louis Cauchy, 1821, book (free), Debure. In French. Defines a limit in words, as a value that the successive values of a variable approach as close as one wants, and uses inequalities in its proofs. An English translation by Robert E. Bradley and C. Edward Sandifer appeared with Springer in 2009.
+- [Problems and Theorems in Analysis I: Series, Integral Calculus, Theory of Functions](https://doi.org/10.1007/978-1-4757-1640-5) - George Pólya and Gábor Szegő, 1972, book, Springer. Translated from the German edition of 1925 by Dorothee Aeppli. Part One is about infinite series and sequences, and has many problems on the speed of iterations.
+- **Principles of Mathematical Analysis** - Walter Rudin, 1976, book, McGraw-Hill. The standard short text of analysis. The appendix to Chapter 1 builds the real numbers from Dedekind cuts and checks each axiom. Chapter 3 treats sequences and series, with the root and ratio tests in terms of the upper limit; Chapter 4 treats continuity.
+- **Calculus** - Michael Spivak, 2008, book, Publish or Perish. States the ordered field axioms in Chapter 1, least upper bounds in Chapter 8, and builds and characterizes the real numbers in the last part of the book.
+- [Understanding Analysis](https://doi.org/10.1007/978-1-4939-2712-8) - Stephen Abbott, 2015, book, Springer. A first course in analysis that opens each chapter with a question. Chapter 1 starts from the irrationality of the square root of 2; Chapter 2 starts with the rearrangement of the alternating harmonic series; Chapter 4 treats continuity, with Thomae's function.
+- [Who gave you the epsilon? Cauchy and the origins of rigorous calculus](https://doi.org/10.1080/00029890.1983.11971185) - Judith V. Grabiner, 1983, article, The American Mathematical Monthly. Shows how Cauchy turned the inequalities of eighteenth-century approximation methods into proofs about limits, and how the epsilon language grew out of them.
+
+### 3. Completeness at work
+
+[Read the chapter online](https://math3.tamnd.com/read/n1/completeness/).
+
+Key ideas: monotone, Euler's number, subsequence, peak, Cauchy sequence, limit superior, limit inferior.
+
+- **Cours d'analyse de l'École royale polytechnique. Première partie: Analyse algébrique** - Augustin-Louis Cauchy, 1821, book (free), Debure. In French. Defines a limit in words, as a value that the successive values of a variable approach as close as one wants, and uses inequalities in its proofs. An English translation by Robert E. Bradley and C. Edward Sandifer appeared with Springer in 2009.
+- [A History of Greek Mathematics, Volume II: From Aristarchus to Diophantus](https://archive.org/details/historyofgreekma02heat) - Thomas L. Heath, 1921, book (free), Clarendon Press. Scan of the first edition at the Internet Archive. Heron's formula for the area of a triangle is in the chapter on Heron.
+- **Principles of Mathematical Analysis** - Walter Rudin, 1976, book, McGraw-Hill. The standard short text of analysis. The appendix to Chapter 1 builds the real numbers from Dedekind cuts and checks each axiom. Chapter 3 treats sequences and series, with the root and ratio tests in terms of the upper limit; Chapter 4 treats continuity.
+- **Theory and Application of Infinite Series** - Konrad Knopp, 1990, book, Dover. A reprint of the classical treatise on series, first published in German in 1922, with many tests, examples and historical remarks.
+- **An Introduction to the Theory of Numbers** - G. H. Hardy and E. M. Wright, 2008, book, Oxford University Press. Revised by D. R. Heath-Brown and J. H. Silverman. Chapter 23 proves Kronecker's theorem in one dimension, that for an irrational number t the fractional parts of t, 2t, 3t and so on come arbitrarily close to every number between 0 and 1.
+- **Calculus** - Michael Spivak, 2008, book, Publish or Perish. States the ordered field axioms in Chapter 1, least upper bounds in Chapter 8, and builds and characterizes the real numbers in the last part of the book.
+- [Understanding Analysis](https://doi.org/10.1007/978-1-4939-2712-8) - Stephen Abbott, 2015, book, Springer. A first course in analysis that opens each chapter with a question. Chapter 1 starts from the irrationality of the square root of 2; Chapter 2 starts with the rearrangement of the alternating harmonic series; Chapter 4 treats continuity, with Thomae's function.
+- [A translation of Bolzano's paper on the intermediate value theorem](https://doi.org/10.1016/0315-0860(80)90036-1) - Steve B. Russ, 1980, article, Historia Mathematica. The English translation of Bolzano's paper of 1817, with its definition of continuity and its proof of the intermediate value theorem.
+- [Karl Theodor Wilhelm Weierstrass](https://mathshistory.st-andrews.ac.uk/Biographies/Weierstrass/) - John J. O'Connor and Edmund F. Robertson, 1998, web page (free). A biography of Weierstrass, with his lectures at Berlin from 1856, the course on the foundations of analysis of 1859 to 1860, and his standards of rigour.
+- [The real numbers: Stevin to Hilbert](https://mathshistory.st-andrews.ac.uk/HistTopics/Real_numbers_2/) - John J. O'Connor and Edmund F. Robertson, 2005, web page (free). The history of the definitions of the real numbers from Stevin's decimals to Hilbert's axioms.
+- [Bernard Placidus Johann Nepomuk Bolzano](https://mathshistory.st-andrews.ac.uk/Biographies/Bolzano/) - John J. O'Connor and Edmund F. Robertson, 2005, web page (free). A biography of Bolzano, with his paper of 1817 that proves the intermediate value theorem without geometry and defines what is now called a Cauchy sequence.
+
+### 4. Series of numbers
+
+[Read the chapter online](https://math3.tamnd.com/read/n1/series/).
+
+Key ideas: series, partial sum, convergent series, geometric series, harmonic series, alternating series, absolutely convergent, conditionally convergent and 2 more.
+
+- **Principles of Mathematical Analysis** - Walter Rudin, 1976, book, McGraw-Hill. The standard short text of analysis. The appendix to Chapter 1 builds the real numbers from Dedekind cuts and checks each axiom. Chapter 3 treats sequences and series, with the root and ratio tests in terms of the upper limit; Chapter 4 treats continuity.
+- **Theory and Application of Infinite Series** - Konrad Knopp, 1990, book, Dover. A reprint of the classical treatise on series, first published in German in 1922, with many tests, examples and historical remarks.
+- [Analysis by Its History](https://doi.org/10.1007/978-0-387-77036-9) - Ernst Hairer and Gerhard Wanner, 2008, book, Springer. Teaches analysis in the order of its history, with the original computations of Euler and Cauchy. Chapter III treats series and the foundations of analysis.
+- [Cauchy's Cours d'analyse: An Annotated Translation](https://doi.org/10.1007/978-1-4419-0549-9) - Robert E. Bradley and C. Edward Sandifer, 2009, book, Springer. The English translation of Cauchy's Cours d'analyse of 1821, with its definitions of limit, continuity and the sum of a series, and the tests for convergence.
+- [Understanding Analysis](https://doi.org/10.1007/978-1-4939-2712-8) - Stephen Abbott, 2015, book, Springer. A first course in analysis that opens each chapter with a question. Chapter 1 starts from the irrationality of the square root of 2; Chapter 2 starts with the rearrangement of the alternating harmonic series; Chapter 4 treats continuity, with Thomae's function.
+- [Proofs from THE BOOK](https://doi.org/10.1007/978-3-662-57265-8) - Martin Aigner and Günter M. Ziegler, 2018, book, Springer. A collection of short proofs. Chapter 1 gives six proofs of the infinity of the primes, among them Erdős's counting proof that the sum of the reciprocals of the primes diverges. Chapter 11 proves the Sylvester-Gallai theorem by Kelly's argument, together with the theorem of de Bruijn and Erdős on the number of lines.
+- [Ueber die Multiplicationsregel für zwei unendliche Reihen](https://doi.org/10.1515/crll.1875.79.182) - Franz Mertens, 1875, article, Journal für die reine und angewandte Mathematik. Proves that the Cauchy product of a convergent series and an absolutely convergent series converges to the product of the sums.
+- [Augustin-Louis Cauchy](https://mathshistory.st-andrews.ac.uk/Biographies/Cauchy/) - John J. O'Connor and Edmund F. Robertson, 1997, web page (free). A biography of Cauchy, with his Cours d'analyse of 1821 and its rigorous treatment of limits, continuity and series.
+- [Bernhard Riemann](https://mathshistory.st-andrews.ac.uk/Biographies/Riemann/) - John J. O'Connor and Edmund F. Robertson, 1998, web page (free). A biography of Riemann, with his Habilitation thesis of 1854 on the representation of functions by trigonometric series.
+- [Nicole Oresme](https://mathshistory.st-andrews.ac.uk/Biographies/Oresme/) - John J. O'Connor and Edmund F. Robertson, 2003, web page (free). Oresme (1323 to 1382) proposed the use of a graph for plotting a variable magnitude whose value depends on another variable, and in De configurationibus qualitatum et motuum found the equivalence between tabulating values and graphing them. He was the first to prove Merton's theorem: the distance travelled in a fixed time by a body moving under uniform acceleration is the same as if the body moved at a uniform speed equal to its speed at the midpoint of the time period.
+
+### 5. Limits of functions and continuity
+
+[Read the chapter online](https://math3.tamnd.com/read/n1/continuity/).
+
+Key ideas: limit of a function, one-sided limit, limit at infinity, continuous, continuous function, jump discontinuity, removable discontinuity, Thomae's function.
+
+- **Principles of Mathematical Analysis** - Walter Rudin, 1976, book, McGraw-Hill. The standard short text of analysis. The appendix to Chapter 1 builds the real numbers from Dedekind cuts and checks each axiom. Chapter 3 treats sequences and series, with the root and ratio tests in terms of the upper limit; Chapter 4 treats continuity.
+- [Cauchy's Cours d'analyse: An Annotated Translation](https://doi.org/10.1007/978-1-4419-0549-9) - Robert E. Bradley and C. Edward Sandifer, 2009, book, Springer. The English translation of Cauchy's Cours d'analyse of 1821, with its definitions of limit, continuity and the sum of a series, and the tests for convergence.
+- [Understanding Analysis](https://doi.org/10.1007/978-1-4939-2712-8) - Stephen Abbott, 2015, book, Springer. A first course in analysis that opens each chapter with a question. Chapter 1 starts from the irrationality of the square root of 2; Chapter 2 starts with the rearrangement of the alternating harmonic series; Chapter 4 treats continuity, with Thomae's function.
+- [A translation of Bolzano's paper on the intermediate value theorem](https://doi.org/10.1016/0315-0860(80)90036-1) - Steve B. Russ, 1980, article, Historia Mathematica. The English translation of Bolzano's paper of 1817, with its definition of continuity and its proof of the intermediate value theorem.
+- [Karl Theodor Wilhelm Weierstrass](https://mathshistory.st-andrews.ac.uk/Biographies/Weierstrass/) - John J. O'Connor and Edmund F. Robertson, 1998, web page (free). A biography of Weierstrass, with his lectures at Berlin from 1856, the course on the foundations of analysis of 1859 to 1860, and his standards of rigour.
+- [Johann Peter Gustav Lejeune Dirichlet](https://mathshistory.st-andrews.ac.uk/Biographies/Dirichlet/) - John J. O'Connor and Edmund F. Robertson, 2000, web page (free). A biography of Dirichlet, with his work on Fourier series and the modern definition of a function that he proposed in 1837.
+- [Bernard Placidus Johann Nepomuk Bolzano](https://mathshistory.st-andrews.ac.uk/Biographies/Bolzano/) - John J. O'Connor and Edmund F. Robertson, 2005, web page (free). A biography of Bolzano, with his paper of 1817 that proves the intermediate value theorem without geometry and defines what is now called a Cauchy sequence.
+- [Carl Johannes Thomae](https://mathshistory.st-andrews.ac.uk/Biographies/Thomae/) - John J. O'Connor and Edmund F. Robertson, 2006, web page (free). A biography of Thomae (1840 to 1921), with his early examples of functions of two variables that are continuous in each variable but not jointly continuous.
+- [Vito Volterra](https://mathshistory.st-andrews.ac.uk/Biographies/Volterra/) - John J. O'Connor and Edmund F. Robertson, 2013, web page (free). A biography of Volterra, with the papers of 1881, written as a student at Pisa, on pointwise discontinuous functions and on the principles of the integral calculus.
+
+### 6. Continuous functions on intervals
+
+[Read the chapter online](https://math3.tamnd.com/read/n1/intervals/).
+
+Key ideas: bisection method, fixed point, maximum, uniformly continuous, strictly increasing.
+
+- **Principles of Mathematical Analysis** - Walter Rudin, 1976, book, McGraw-Hill. The standard short text of analysis. The appendix to Chapter 1 builds the real numbers from Dedekind cuts and checks each axiom. Chapter 3 treats sequences and series, with the root and ratio tests in terms of the upper limit; Chapter 4 treats continuity.
+- **A Primer of Real Functions** - Ralph P. Boas, 1996, book, Mathematical Association of America. A short book on the real line and real functions, revised by Harold P. Boas. It treats the intermediate value property, uniform continuity and the universal chord theorem.
+- **Calculus** - Michael Spivak, 2008, book, Publish or Perish. States the ordered field axioms in Chapter 1, least upper bounds in Chapter 8, and builds and characterizes the real numbers in the last part of the book.
+- [Understanding Analysis](https://doi.org/10.1007/978-1-4939-2712-8) - Stephen Abbott, 2015, book, Springer. A first course in analysis that opens each chapter with a question. Chapter 1 starts from the irrationality of the square root of 2; Chapter 2 starts with the rearrangement of the alternating harmonic series; Chapter 4 treats continuity, with Thomae's function.
+- **Sur une généralisation du théorème de Rolle** - Paul Lévy, 1934, article, Comptes rendus de l'Académie des sciences. Proves that a continuous function on [0, 1] with equal end values has a horizontal chord of length 1/n for each n, and that for each other length in (0, 1) some such function has no chord of that length.
+- [A translation of Bolzano's paper on the intermediate value theorem](https://doi.org/10.1016/0315-0860(80)90036-1) - Steve B. Russ, 1980, article, Historia Mathematica. The English translation of Bolzano's paper of 1817, with its definition of continuity and its proof of the intermediate value theorem.
+- [Karl Theodor Wilhelm Weierstrass](https://mathshistory.st-andrews.ac.uk/Biographies/Weierstrass/) - John J. O'Connor and Edmund F. Robertson, 1998, web page (free). A biography of Weierstrass, with his lectures at Berlin from 1856, the course on the foundations of analysis of 1859 to 1860, and his standards of rigour.
+- [Bernard Placidus Johann Nepomuk Bolzano](https://mathshistory.st-andrews.ac.uk/Biographies/Bolzano/) - John J. O'Connor and Edmund F. Robertson, 2005, web page (free). A biography of Bolzano, with his paper of 1817 that proves the intermediate value theorem without geometry and defines what is now called a Cauchy sequence.
+- [Heinrich Eduard Heine](https://mathshistory.st-andrews.ac.uk/Biographies/Heine/) - John J. O'Connor and Edmund F. Robertson, 2006, web page (free). A biography of Heine. Dirichlet proved in lectures of 1862 that a continuous function on a closed bounded interval is uniformly continuous; Heine published a proof in 1872.
+
+### 7. The derivative
+
+[Read the chapter online](https://math3.tamnd.com/read/n1/derivative/).
+
+Key ideas: difference quotient, derivative, differentiable, tangent line, linear approximation, chain rule, second derivative, continuously differentiable and 1 more.
+
+- **Principles of Mathematical Analysis** - Walter Rudin, 1976, book, McGraw-Hill. The standard short text of analysis. The appendix to Chapter 1 builds the real numbers from Dedekind cuts and checks each axiom. Chapter 3 treats sequences and series, with the root and ratio tests in terms of the upper limit; Chapter 4 treats continuity.
+- [Analysis by Its History](https://doi.org/10.1007/978-0-387-77036-9) - Ernst Hairer and Gerhard Wanner, 2008, book, Springer. Teaches analysis in the order of its history, with the original computations of Euler and Cauchy. Chapter III treats series and the foundations of analysis.
+- **Calculus** - Michael Spivak, 2008, book, Publish or Perish. States the ordered field axioms in Chapter 1, least upper bounds in Chapter 8, and builds and characterizes the real numbers in the last part of the book.
+- [Understanding Analysis](https://doi.org/10.1007/978-1-4939-2712-8) - Stephen Abbott, 2015, book, Springer. A first course in analysis that opens each chapter with a question. Chapter 1 starts from the irrationality of the square root of 2; Chapter 2 starts with the rearrangement of the alternating harmonic series; Chapter 4 treats continuity, with Thomae's function.
+- [Sur les fonctions de variables réelles](https://doi.org/10.1007/BF02419243) - René Baire, 1899, article, Annali di Matematica Pura ed Applicata. The thesis of Baire. It classifies the functions that are limits of continuous functions and proves that such a limit is continuous at the points of a dense set, which applies to each derivative.
+- [Gottfried Wilhelm von Leibniz](https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/) - John J. O'Connor and Edmund F. Robertson, 1998, web page (free). A biography of Leibniz. He developed his calculus in Paris from 1672 to 1676 and published it in 1684 in Acta Eruditorum, with the notation d and rules for powers, products and quotients; it also covers the dispute with Newton on priority.
+- [Karl Theodor Wilhelm Weierstrass](https://mathshistory.st-andrews.ac.uk/Biographies/Weierstrass/) - John J. O'Connor and Edmund F. Robertson, 1998, web page (free). A biography of Weierstrass, with his lectures at Berlin from 1856, the course on the foundations of analysis of 1859 to 1860, and his standards of rigour.
+- [Isaac Newton](https://mathshistory.st-andrews.ac.uk/Biographies/Newton/) - John J. O'Connor and Edmund F. Robertson, 2000, web page (free). A biography of Newton. He laid the foundations of the calculus while Cambridge was closed by the plague; his treatise on the method of fluxions, written in 1671, was published only in 1736.
+
+### 8. The mean value theorem
+
+[Read the chapter online](https://math3.tamnd.com/read/n1/mean-value/).
+
+Key ideas: local maximum, local minimum, critical point, mean value theorem, convex, concave, inflection point.
+
+- **Principles of Mathematical Analysis** - Walter Rudin, 1976, book, McGraw-Hill. The standard short text of analysis. The appendix to Chapter 1 builds the real numbers from Dedekind cuts and checks each axiom. Chapter 3 treats sequences and series, with the root and ratio tests in terms of the upper limit; Chapter 4 treats continuity.
+- [Analysis by Its History](https://doi.org/10.1007/978-0-387-77036-9) - Ernst Hairer and Gerhard Wanner, 2008, book, Springer. Teaches analysis in the order of its history, with the original computations of Euler and Cauchy. Chapter III treats series and the foundations of analysis.
+- **Calculus** - Michael Spivak, 2008, book, Publish or Perish. States the ordered field axioms in Chapter 1, least upper bounds in Chapter 8, and builds and characterizes the real numbers in the last part of the book.
+- [Understanding Analysis](https://doi.org/10.1007/978-1-4939-2712-8) - Stephen Abbott, 2015, book, Springer. A first course in analysis that opens each chapter with a question. Chapter 1 starts from the irrationality of the square root of 2; Chapter 2 starts with the rearrangement of the alternating harmonic series; Chapter 4 treats continuity, with Thomae's function.
+- [Mémoire sur les fonctions discontinues](https://doi.org/10.24033/asens.122) - Gaston Darboux, 1875, article (free), Annales scientifiques de l'École Normale Supérieure. In French. Defines the lower and the upper sums and the lower and the upper integral, and proves that the sums converge as the mesh tends to 0. It also gives a derivative that is not continuous, and proves that a derivative takes all values between two of its values.
+- [Sur les fonctions convexes et les inégalités entre les valeurs moyennes](https://doi.org/10.1007/BF02418571) - Johan Ludwig William Valdemar Jensen, 1906, article, Acta Mathematica. In French. Defines convex functions by the inequality at the midpoint, proves the inequality for finite means that now carries the name of Jensen, and derives many classical inequalities between means from it.
+- [Einige Ungleichungen für zweimal differentiierbare Funktionen](https://doi.org/10.1112/plms/s2-13.1.43) - Edmund Landau, 1913, article, Proceedings of the London Mathematical Society (2). In German. Proves that a twice differentiable function on a half line with |f| at most M0 and |f''| at most M2 has |f'| at most 2 times the square root of M0 M2, and that the constant is the best one.
+- [Pierre de Fermat](https://mathshistory.st-andrews.ac.uk/Biographies/Fermat/) - John J. O'Connor and Edmund F. Robertson, 2002, web page (free). A biography of Fermat. In Bordeaux in the late 1620s he did important work on maxima and minima, and Descartes later attacked his method of maxima, minima and tangents, until Fermat was shown to be right.
+- [Guillaume François Antoine Marquis de L'Hôpital](https://mathshistory.st-andrews.ac.uk/Biographies/De_LHopital/) - John J. O'Connor and Edmund F. Robertson, 2008, web page (free). A biography of L'Hôpital. His book Analyse des infiniment petits of 1696, the first textbook of the differential calculus, was based on the lectures of Johann Bernoulli and contains the rule for the limit of a quotient of two functions that tend to zero.
+- [Michel Rolle](https://mathshistory.st-andrews.ac.uk/Biographies/Rolle/) - John J. O'Connor and Edmund F. Robertson, 2008, web page (free). A biography of Rolle. His theorem appeared in 1691 in a work on the method of cascades for the roots of polynomial equations; Rolle was a critic of the calculus, and Bellavitis gave the theorem its name in 1846.
+
+### 9. Taylor's theorem
+
+[Read the chapter online](https://math3.tamnd.com/read/n1/taylor/).
+
+Key ideas: Taylor polynomial, Taylor remainder, order of contact, little o.
+
+- **Principles of Mathematical Analysis** - Walter Rudin, 1976, book, McGraw-Hill. The standard short text of analysis. The appendix to Chapter 1 builds the real numbers from Dedekind cuts and checks each axiom. Chapter 3 treats sequences and series, with the root and ratio tests in terms of the upper limit; Chapter 4 treats continuity.
+- [Analysis by Its History](https://doi.org/10.1007/978-0-387-77036-9) - Ernst Hairer and Gerhard Wanner, 2008, book, Springer. Teaches analysis in the order of its history, with the original computations of Euler and Cauchy. Chapter III treats series and the foundations of analysis.
+- **Calculus** - Michael Spivak, 2008, book, Publish or Perish. States the ordered field axioms in Chapter 1, least upper bounds in Chapter 8, and builds and characterizes the real numbers in the last part of the book.
+- [Understanding Analysis](https://doi.org/10.1007/978-1-4939-2712-8) - Stephen Abbott, 2015, book, Springer. A first course in analysis that opens each chapter with a question. Chapter 1 starts from the irrationality of the square root of 2; Chapter 2 starts with the rearrangement of the alternating harmonic series; Chapter 4 treats continuity, with Thomae's function.
+- [Sur quelques points de la théorie des fonctions](https://doi.org/10.24033/asens.406) - Émile Borel, 1895, article (free), Annales scientifiques de l'École Normale Supérieure (3). In French. The thesis of Borel. Among other results it proves that each sequence of real numbers is the sequence of the derivatives at a point of an infinitely differentiable function, and contains the covering theorem of Heine and Borel.
+- [Joseph-Louis Lagrange](https://mathshistory.st-andrews.ac.uk/Biographies/Lagrange/) - John J. O'Connor and Edmund F. Robertson, 1999, web page (free). A biography of Lagrange. His Théorie des fonctions analytiques of 1797 tried to found the differential calculus on power series, free of infinitely small quantities, with too little attention to convergence.
+- [Brook Taylor](https://mathshistory.st-andrews.ac.uk/Biographies/Taylor/) - John J. O'Connor and Edmund F. Robertson, 2000, web page (free). A biography of Taylor. His book Methodus incrementorum directa et inversa of 1715 contains the series that now carries his name; Gregory, Newton, Leibniz, Johann Bernoulli and de Moivre had found forms of it before, and Lagrange called it the basic principle of the differential calculus in 1772.
+- [Émile Borel](https://mathshistory.st-andrews.ac.uk/Biographies/Borel/) - John J. O'Connor and Edmund F. Robertson, 2008, web page (free). A biography of Borel. His thesis Sur quelques points de la théorie des fonctions, with Darboux as advisor, contains the covering theorem now named after Heine and Borel and the first ideas of his theory of measure and of divergent series.
+
+### 10. The Riemann integral
+
+[Read the chapter online](https://math3.tamnd.com/read/n1/riemann-integral/).
+
+Key ideas: partition of an interval, lower sum, upper sum, refinement, lower integral, upper integral, Riemann integrable, Riemann integral and 3 more.
+
+- **Cours d'analyse de l'École royale polytechnique. Première partie: Analyse algébrique** - Augustin-Louis Cauchy, 1821, book (free), Debure. In French. Defines a limit in words, as a value that the successive values of a variable approach as close as one wants, and uses inequalities in its proofs. An English translation by Robert E. Bradley and C. Edward Sandifer appeared with Springer in 2009.
+- [A History of Greek Mathematics, Volume II: From Aristarchus to Diophantus](https://archive.org/details/historyofgreekma02heat) - Thomas L. Heath, 1921, book (free), Clarendon Press. Scan of the first edition at the Internet Archive. Heron's formula for the area of a triangle is in the chapter on Heron.
+- **Principles of Mathematical Analysis** - Walter Rudin, 1976, book, McGraw-Hill. The standard short text of analysis. The appendix to Chapter 1 builds the real numbers from Dedekind cuts and checks each axiom. Chapter 3 treats sequences and series, with the root and ratio tests in terms of the upper limit; Chapter 4 treats continuity.
+- **A Radical Approach to Lebesgue's Theory of Integration** - David M. Bressoud, 2008, book, Cambridge University Press. Follows the history of the integral from Cauchy and Riemann to Lebesgue, with the problems that forced each step. Chapter 2 treats the Riemann integral and its limits.
+- **Calculus** - Michael Spivak, 2008, book, Publish or Perish. States the ordered field axioms in Chapter 1, least upper bounds in Chapter 8, and builds and characterizes the real numbers in the last part of the book.
+- [Understanding Analysis](https://doi.org/10.1007/978-1-4939-2712-8) - Stephen Abbott, 2015, book, Springer. A first course in analysis that opens each chapter with a question. Chapter 1 starts from the irrationality of the square root of 2; Chapter 2 starts with the rearrangement of the alternating harmonic series; Chapter 4 treats continuity, with Thomae's function.
+- [Mémoire sur les fonctions discontinues](https://doi.org/10.24033/asens.122) - Gaston Darboux, 1875, article (free), Annales scientifiques de l'École Normale Supérieure. In French. Defines the lower and the upper sums and the lower and the upper integral, and proves that the sums converge as the mesh tends to 0. It also gives a derivative that is not continuous, and proves that a derivative takes all values between two of its values.
+- [Intégrale, longueur, aire](https://doi.org/10.1007/BF02420592) - Henri Lebesgue, 1902, article, Annali di Matematica Pura ed Applicata. In French. Lebesgue's thesis, which defines the measure of a set and the Lebesgue integral, and proves that a bounded function is Riemann integrable exactly when its set of discontinuities has measure zero.
+- [Bernhard Riemann](https://mathshistory.st-andrews.ac.uk/Biographies/Riemann/) - John J. O'Connor and Edmund F. Robertson, 1998, web page (free). A biography of Riemann, with his Habilitation thesis of 1854 on the representation of functions by trigonometric series.
+
+### 11. The fundamental theorem of calculus
+
+[Read the chapter online](https://math3.tamnd.com/read/n1/fundamental-theorem-calculus/).
+
+Key ideas: integral function, antiderivative.
+
+- **Principles of Mathematical Analysis** - Walter Rudin, 1976, book, McGraw-Hill. The standard short text of analysis. The appendix to Chapter 1 builds the real numbers from Dedekind cuts and checks each axiom. Chapter 3 treats sequences and series, with the root and ratio tests in terms of the upper limit; Chapter 4 treats continuity.
+- **A Radical Approach to Lebesgue's Theory of Integration** - David M. Bressoud, 2008, book, Cambridge University Press. Follows the history of the integral from Cauchy and Riemann to Lebesgue, with the problems that forced each step. Chapter 2 treats the Riemann integral and its limits.
+- [Analysis by Its History](https://doi.org/10.1007/978-0-387-77036-9) - Ernst Hairer and Gerhard Wanner, 2008, book, Springer. Teaches analysis in the order of its history, with the original computations of Euler and Cauchy. Chapter III treats series and the foundations of analysis.
+- **Calculus** - Michael Spivak, 2008, book, Publish or Perish. States the ordered field axioms in Chapter 1, least upper bounds in Chapter 8, and builds and characterizes the real numbers in the last part of the book.
+- [Mathematics and Its History](https://doi.org/10.1007/978-1-4419-6053-5) - John Stillwell, 2010, book, Springer.
+- [Understanding Analysis](https://doi.org/10.1007/978-1-4939-2712-8) - Stephen Abbott, 2015, book, Springer. A first course in analysis that opens each chapter with a question. Chapter 1 starts from the irrationality of the square root of 2; Chapter 2 starts with the rearrangement of the alternating harmonic series; Chapter 4 treats continuity, with Thomae's function.
+- [Intégrale, longueur, aire](https://doi.org/10.1007/BF02420592) - Henri Lebesgue, 1902, article, Annali di Matematica Pura ed Applicata. In French. Lebesgue's thesis, which defines the measure of a set and the Lebesgue integral, and proves that a bounded function is Riemann integrable exactly when its set of discontinuities has measure zero.
+- [Who gave you the epsilon? Cauchy and the origins of rigorous calculus](https://doi.org/10.1080/00029890.1983.11971185) - Judith V. Grabiner, 1983, article, The American Mathematical Monthly. Shows how Cauchy turned the inequalities of eighteenth-century approximation methods into proofs about limits, and how the epsilon language grew out of them.
+- [Gottfried Wilhelm von Leibniz](https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/) - John J. O'Connor and Edmund F. Robertson, 1998, web page (free). A biography of Leibniz. He developed his calculus in Paris from 1672 to 1676 and published it in 1684 in Acta Eruditorum, with the notation d and rules for powers, products and quotients; it also covers the dispute with Newton on priority.
+- [Isaac Newton](https://mathshistory.st-andrews.ac.uk/Biographies/Newton/) - John J. O'Connor and Edmund F. Robertson, 2000, web page (free). A biography of Newton. He laid the foundations of the calculus while Cambridge was closed by the plague; his treatise on the method of fluxions, written in 1671, was published only in 1736.
+- [Vito Volterra](https://mathshistory.st-andrews.ac.uk/Biographies/Volterra/) - John J. O'Connor and Edmund F. Robertson, 2013, web page (free). A biography of Volterra, with the papers of 1881, written as a student at Pisa, on pointwise discontinuous functions and on the principles of the integral calculus.
+
+### 12. Techniques and improper integrals
+
+[Read the chapter online](https://math3.tamnd.com/read/n1/techniques/).
+
+Key ideas: improper integral, Euler's constant, gamma function.
+
+- **Arithmetica Infinitorum** - John Wallis, 1656, book (free), Oxford. In Latin. Wallis interpolates between the areas under the curves of the form (1 - x^2)^n and finds the infinite product for 4/pi. An English translation by Jacqueline A. Stedall, The Arithmetic of Infinitesimals, appeared with Springer in 2004 (ISBN 978-0-387-20709-4).
+- **Methodus Differentialis: sive Tractatus de Summatione et Interpolatione Serierum Infinitarum** - James Stirling, 1730, book (free), London. In Latin. Example 2 of Proposition 28 computes the logarithm of a factorial with a series and finds the constant as the square root of twice pi, which completes the formula that de Moivre found with an unknown constant. An annotated English translation by Ian Tweddle, James Stirling's Methodus Differentialis, appeared with Springer in 2003.
+- **Principles of Mathematical Analysis** - Walter Rudin, 1976, book, McGraw-Hill. The standard short text of analysis. The appendix to Chapter 1 builds the real numbers from Dedekind cuts and checks each axiom. Chapter 3 treats sequences and series, with the root and ratio tests in terms of the upper limit; Chapter 4 treats continuity.
+- **Concrete Mathematics: A Foundation for Computer Science** - Ronald L. Graham, Donald E. Knuth and others, 1994, book, Addison-Wesley. Chapter 1 solves recurrences such as the tower puzzle by guessing a closed form and proving it by induction. Chapter 2 treats sum notation, Chapter 5 the binomial coefficients and Chapter 6 the Fibonacci numbers.
+- **Gamma: Exploring Euler's Constant** - Julian Havil, 2003, book, Princeton University Press. A book on Euler's constant, the harmonic series and the logarithm, with their history. It is written for a reader who knows calculus.
+- [Analysis by Its History](https://doi.org/10.1007/978-0-387-77036-9) - Ernst Hairer and Gerhard Wanner, 2008, book, Springer. Teaches analysis in the order of its history, with the original computations of Euler and Cauchy. Chapter III treats series and the foundations of analysis.
+- **Calculus** - Michael Spivak, 2008, book, Publish or Perish. States the ordered field axioms in Chapter 1, least upper bounds in Chapter 8, and builds and characterizes the real numbers in the last part of the book.
+- [Mathematics and Its History](https://doi.org/10.1007/978-1-4419-6053-5) - John Stillwell, 2010, book, Springer.
+- [Understanding Analysis](https://doi.org/10.1007/978-1-4939-2712-8) - Stephen Abbott, 2015, book, Springer. A first course in analysis that opens each chapter with a question. Chapter 1 starts from the irrationality of the square root of 2; Chapter 2 starts with the rearrangement of the alternating harmonic series; Chapter 4 treats continuity, with Thomae's function.
+- [De progressionibus harmonicis observationes](https://scholarlycommons.pacific.edu/euler-works/43/) - Leonhard Euler, 1740, article (free), Commentarii academiae scientiarum Petropolitanae. Enestroem number E43, written in 1734 and printed in the volume for 1734 and 1735. Euler shows that the difference between the harmonic sum and the logarithm tends to a constant and computes it to five decimals.
+- [Memoir on the probability of the causes of events](https://doi.org/10.1214/ss/1177013621) - Pierre-Simon Laplace, 1986, article (free), Statistical Science. The English translation by Stephen M. Stigler of Laplace's memoir of 1774, Mémoire sur la probabilité des causes par les événements, where Laplace states the rule of Bayes in the form used today.
+- [Leonhard Euler's Integral: A Historical Profile of the Gamma Function](https://doi.org/10.2307/2309786) - Philip J. Davis, 1959, article, The American Mathematical Monthly. Tells how Euler found the gamma function in letters to Christian Goldbach of 1729 and 1730, and how the function grew into a part of analysis. The article won the Chauvenet Prize of 1963.
+- [Abraham de Moivre](https://mathshistory.st-andrews.ac.uk/Biographies/De_Moivre/) - John J. O'Connor and Edmund F. Robertson, 2004, web page (free).
+
+### 13. Numerical methods
+
+[Read the chapter online](https://math3.tamnd.com/read/n1/numerical/).
+
+Key ideas: floating point number, order of convergence, contraction, Newton's method, trapezoidal rule, midpoint rule, Simpson's rule, Richardson extrapolation and 1 more.
+
+- [Iterative Solution of Nonlinear Equations in Several Variables](https://doi.org/10.1137/1.9780898719468) - J. M. Ortega and W. C. Rheinboldt, 2000, book, SIAM. Newton's method in several variables, with the Kantorovich theorem.
+- [Accuracy and Stability of Numerical Algorithms](https://doi.org/10.1137/1.9780898718027) - Nicholas J. Higham, 2002, book, SIAM. Chapter 9 analyses Gaussian elimination with partial pivoting; Chapter 28 collects test matrices, the Hilbert matrix among them.
+- [An Introduction to Numerical Analysis](https://doi.org/10.1017/CBO9780511801181) - Endre Süli and David F. Mayers, 2003, book, Cambridge University Press. A first course in numerical analysis with full proofs.
+- [Approximation Theory and Approximation Practice](https://doi.org/10.1137/1.9781611975949) - Lloyd N. Trefethen, 2019, book, SIAM. Polynomial approximation and fast quadrature rules.
+- [The approximate arithmetical solution by finite differences of physical problems involving differential equations, with an application to the stresses in a masonry dam](https://doi.org/10.1098/rsta.1911.0009) - Lewis Fry Richardson, 1911, article (free), Philosophical Transactions of the Royal Society of London. Series A. The first use of Richardson extrapolation.
+- [Sur les opérations dans les ensembles abstraits et leur application aux équations intégrales](https://doi.org/10.4064/fm-3-1-133-181) - Stefan Banach, 1922, article (free), Fundamenta Mathematicae. Defines complete normed spaces and proves the contraction mapping theorem.
+- [The deferred approach to the limit](https://doi.org/10.1098/rsta.1927.0008) - Lewis Fry Richardson and J. Arthur Gaunt, 1927, article (free), Philosophical Transactions of the Royal Society of London. Series A. Extrapolation to the step size zero in general.
+- [What every computer scientist should know about floating-point arithmetic](https://doi.org/10.1145/103162.103163) - David Goldberg, 1991, article, ACM Computing Surveys. Floating point arithmetic, the IEEE 754 standard and rounding errors.
+- [Historical development of the Newton-Raphson method](https://doi.org/10.1137/1037125) - Tjalling J. Ypma, 1995, article, SIAM Review. The history of the method from Newton through Raphson to Simpson.
+- [The exponentially convergent trapezoidal rule](https://doi.org/10.1137/130932132) - Lloyd N. Trefethen and J. A. C. Weideman, 2014, article, SIAM Review. The fast convergence of the trapezoidal rule for smooth periodic functions.
+- [Thomas Simpson](https://mathshistory.st-andrews.ac.uk/Biographies/Simpson/) - John J. O'Connor and Edmund F. Robertson, 2005, web page (free). A biography of Simpson, who learned his rule from Newton and gave the present form of Newton's method.
+- [Werner Romberg](https://mathshistory.st-andrews.ac.uk/Biographies/Romberg/) - John J. O'Connor and Edmund F. Robertson, 2013, web page (free). A biography of Romberg, with the older roots of his method.
+
+### 14. Sequences and series of functions
+
+[Read the chapter online](https://math3.tamnd.com/read/n1/function-series/).
+
+Key ideas: pointwise convergence, uniform convergence, uniform norm, series of functions, Takagi's function, Bernstein polynomial.
+
+- **Principles of Mathematical Analysis** - Walter Rudin, 1976, book, McGraw-Hill. The standard short text of analysis. The appendix to Chapter 1 builds the real numbers from Dedekind cuts and checks each axiom. Chapter 3 treats sequences and series, with the root and ratio tests in terms of the upper limit; Chapter 4 treats continuity.
+- **Calculus** - Michael Spivak, 2008, book, Publish or Perish. States the ordered field axioms in Chapter 1, least upper bounds in Chapter 8, and builds and characterizes the real numbers in the last part of the book.
+- [Cauchy's Cours d'analyse: An Annotated Translation](https://doi.org/10.1007/978-1-4419-0549-9) - Robert E. Bradley and C. Edward Sandifer, 2009, book, Springer. The English translation of Cauchy's Cours d'analyse of 1821, with its definitions of limit, continuity and the sum of a series, and the tests for convergence.
+- [Understanding Analysis](https://doi.org/10.1007/978-1-4939-2712-8) - Stephen Abbott, 2015, book, Springer. A first course in analysis that opens each chapter with a question. Chapter 1 starts from the irrationality of the square root of 2; Chapter 2 starts with the rearrangement of the alternating harmonic series; Chapter 4 treats continuity, with Thomae's function.
+- [Versuch einer Classification der willkürlichen Functionen reeller Argumente nach ihren Aenderungen in den kleinsten Intervallen](https://doi.org/10.1515/crll.1875.79.21) - Paul du Bois-Reymond, 1875, article (free), Journal für die reine und angewandte Mathematik. In German. Publishes the continuous nowhere differentiable function that Weierstrass presented to the Berlin Academy in 1872.
+- [Weierstrass's non-differentiable function](https://doi.org/10.1090/S0002-9947-1916-1501044-1) - G. H. Hardy, 1916, article (free), Transactions of the American Mathematical Society. Proves that the function of Weierstrass has no finite derivative at any point under a weaker condition on its two constants than the one of Weierstrass.
+- [Weierstrass and approximation theory](https://doi.org/10.1006/jath.2000.3508) - Allan Pinkus, 2000, article (free), Journal of Approximation Theory. A history of the approximation theorem of Weierstrass of 1885 and of the proofs that followed it, among them the proof of Bernstein of 1912 with the polynomials that carry his name.
+- [The Takagi function: a survey](https://arxiv.org/abs/1110.1691) - Pieter C. Allaart and Kiko Kawamura, 2012, article (free), Real Analysis Exchange. [doi](https://doi.org/10.14321/realanalexch.37.1.0001). A survey of Takagi's function of 1903, with its continuity, its lack of derivatives, its largest value 2/3 and its self-similarity.
+- [The Bernstein polynomial basis: a centennial retrospective](https://doi.org/10.1016/j.cagd.2012.03.001) - Rida T. Farouki, 2012, article, Computer Aided Geometric Design. A survey of the Bernstein basis from Bernstein's proof of 1912 to its use in the design of curves and surfaces, with de Casteljau's algorithm of 1959 and its numerical stability.
+- [Karl Theodor Wilhelm Weierstrass](https://mathshistory.st-andrews.ac.uk/Biographies/Weierstrass/) - John J. O'Connor and Edmund F. Robertson, 1998, web page (free). A biography of Weierstrass, with his lectures at Berlin from 1856, the course on the foundations of analysis of 1859 to 1860, and his standards of rigour.
+- [Ulisse Dini](https://mathshistory.st-andrews.ac.uk/Biographies/Dini/) - John J. O'Connor and Edmund F. Robertson, 2000, web page (free). A biography of Dini, with his book of 1878 on the foundations of the theory of functions of a real variable.
+
+### 15. Power series
+
+[Read the chapter online](https://math3.tamnd.com/read/n1/power-series/).
+
+Key ideas: power series, radius of convergence, interval of convergence, Taylor series, analytic, binomial series.
+
+- **Cours d'analyse de l'École royale polytechnique. Première partie: Analyse algébrique** - Augustin-Louis Cauchy, 1821, book (free), Debure. In French. Defines a limit in words, as a value that the successive values of a variable approach as close as one wants, and uses inequalities in its proofs. An English translation by Robert E. Bradley and C. Edward Sandifer appeared with Springer in 2009.
+- **Principles of Mathematical Analysis** - Walter Rudin, 1976, book, McGraw-Hill. The standard short text of analysis. The appendix to Chapter 1 builds the real numbers from Dedekind cuts and checks each axiom. Chapter 3 treats sequences and series, with the root and ratio tests in terms of the upper limit; Chapter 4 treats continuity.
+- **Theory and Application of Infinite Series** - Konrad Knopp, 1990, book, Dover. A reprint of the classical treatise on series, first published in German in 1922, with many tests, examples and historical remarks.
+- [Analysis by Its History](https://doi.org/10.1007/978-0-387-77036-9) - Ernst Hairer and Gerhard Wanner, 2008, book, Springer. Teaches analysis in the order of its history, with the original computations of Euler and Cauchy. Chapter III treats series and the foundations of analysis.
+- **Calculus** - Michael Spivak, 2008, book, Publish or Perish. States the ordered field axioms in Chapter 1, least upper bounds in Chapter 8, and builds and characterizes the real numbers in the last part of the book.
+- [Cauchy's Cours d'analyse: An Annotated Translation](https://doi.org/10.1007/978-1-4419-0549-9) - Robert E. Bradley and C. Edward Sandifer, 2009, book, Springer. The English translation of Cauchy's Cours d'analyse of 1821, with its definitions of limit, continuity and the sum of a series, and the tests for convergence.
+- [Understanding Analysis](https://doi.org/10.1007/978-1-4939-2712-8) - Stephen Abbott, 2015, book, Springer. A first course in analysis that opens each chapter with a question. Chapter 1 starts from the irrationality of the square root of 2; Chapter 2 starts with the rearrangement of the alternating harmonic series; Chapter 4 treats continuity, with Thomae's function.
+- [Essai sur l'étude des fonctions données par leur développement de Taylor](http://www.numdam.org/item/JMPA_1892_4_8__101_0/) - Jacques Hadamard, 1892, article (free), Journal de Mathématiques Pures et Appliquées (4e série). In French. Hadamard's thesis, with the formula for the radius of convergence.
+- [Untersuchungen über die Reihe: 1 + (m/1)x + (m(m-1)/(1.2))x^2 + (m(m-1)(m-2)/(1.2.3))x^3 + u.s.w.](https://doi.org/10.1515/crll.1826.1.311) - Niels Henrik Abel, 1826, article, Journal für die reine und angewandte Mathematik. In German. Proves the binomial series with full care for convergence, and Abel's theorem.
+- [Ein Satz aus der Theorie der unendlichen Reihen](https://doi.org/10.1007/BF01696278) - Alfred Tauber, 1897, article, Monatshefte für Mathematik und Physik. In German. The partial converse of Abel's theorem.
+- [James Gregory](https://mathshistory.st-andrews.ac.uk/Biographies/Gregory/) - John J. O'Connor and Edmund F. Robertson, 2000, web page (free). A biography of Gregory, with his letter of 15 February 1671 on Taylor series.
+- [Madhava of Sangamagrama](https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/) - John J. O'Connor and Edmund F. Robertson, 2000, web page (free). A biography of Madhava, who lived in Kerala from about 1350 to about 1425 and found the series of arctan, sin and cos, and the series 1 - 1/3 + 1/5 - ... for pi/4.
+- [John Machin](https://mathshistory.st-andrews.ac.uk/Biographies/Machin/) - John J. O'Connor and Edmund F. Robertson, 2003, web page (free). A biography of Machin, with his formula for pi of 1706.
+
+### 16. The elementary functions
+
+[Read the chapter online](https://math3.tamnd.com/read/n1/elementary-functions/).
+
+Key ideas: exponential function, natural logarithm, real power, sine, cosine, pi, tangent, arctangent and 2 more.
+
+- [A History of Greek Mathematics, Volume II: From Aristarchus to Diophantus](https://archive.org/details/historyofgreekma02heat) - Thomas L. Heath, 1921, book (free), Clarendon Press. Scan of the first edition at the Internet Archive. Heron's formula for the area of a triangle is in the chapter on Heron.
+- **Principles of Mathematical Analysis** - Walter Rudin, 1976, book, McGraw-Hill. The standard short text of analysis. The appendix to Chapter 1 builds the real numbers from Dedekind cuts and checks each axiom. Chapter 3 treats sequences and series, with the root and ratio tests in terms of the upper limit; Chapter 4 treats continuity.
+- [Analysis by Its History](https://doi.org/10.1007/978-0-387-77036-9) - Ernst Hairer and Gerhard Wanner, 2008, book, Springer. Teaches analysis in the order of its history, with the original computations of Euler and Cauchy. Chapter III treats series and the foundations of analysis.
+- **Calculus** - Michael Spivak, 2008, book, Publish or Perish. States the ordered field axioms in Chapter 1, least upper bounds in Chapter 8, and builds and characterizes the real numbers in the last part of the book.
+- [Understanding Analysis](https://doi.org/10.1007/978-1-4939-2712-8) - Stephen Abbott, 2015, book, Springer. A first course in analysis that opens each chapter with a question. Chapter 1 starts from the irrationality of the square root of 2; Chapter 2 starts with the rearrangement of the alternating harmonic series; Chapter 4 treats continuity, with Thomae's function.
+- [Proofs from THE BOOK](https://doi.org/10.1007/978-3-662-57265-8) - Martin Aigner and Günter M. Ziegler, 2018, book, Springer. A collection of short proofs. Chapter 1 gives six proofs of the infinity of the primes, among them Erdős's counting proof that the sum of the reciprocals of the primes diverges. Chapter 11 proves the Sylvester-Gallai theorem by Kelly's argument, together with the theorem of de Bruijn and Erdős on the number of lines.
+- [A simple proof that π is irrational](https://doi.org/10.1090/S0002-9904-1947-08821-2) - Ivan Niven, 1947, article (free), Bulletin of the American Mathematical Society. A proof on one page. A polynomial times the sine has an integral that is an integer and lies strictly between 0 and 1.
+- [Leonhard Euler](https://mathshistory.st-andrews.ac.uk/Biographies/Euler/) - John J. O'Connor and Edmund F. Robertson, 1998, web page (free). A biography of Euler. His Introductio in analysin infinitorum of 1748 bases analysis on the elementary functions, treats sine and cosine as functions rather than as lengths of chords, and gives e^(ix) = cos x + i sin x.
+- [Madhava of Sangamagrama](https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/) - John J. O'Connor and Edmund F. Robertson, 2000, web page (free). A biography of Madhava, who lived in Kerala from about 1350 to about 1425 and found the series of arctan, sin and cos, and the series 1 - 1/3 + 1/5 - ... for pi/4.
+- [Johann Heinrich Lambert](https://mathshistory.st-andrews.ac.uk/Biographies/Lambert/) - John J. O'Connor and Edmund F. Robertson, 2004, web page (free). A biography of Lambert. In a paper to the Berlin Academy of 1768 he proved that tan x is irrational for each nonzero rational x, with a continued fraction for the tangent, and so that pi is irrational.
+
+### 17. A first look at differential equations
+
+[Read the chapter online](https://math3.tamnd.com/read/n1/differential-equations/).
+
+Key ideas: differential equation, initial value problem, direction field, separable equation, logistic equation, linear differential equation, integrating factor, Lipschitz condition and 2 more.
+
+- [Ordinary Differential Equations and Dynamical Systems](https://www.mat.univie.ac.at/~gerald/ftp/book-ode/) - Gerald Teschl, 2012, book (free), American Mathematical Society. [doi](https://doi.org/10.1090/gsm/140). A graduate text. Chapter 2 proves the theorems of Picard and Lindelöf and of Peano and studies maximal solutions; later chapters treat linear systems, stability and chaos. The author gives a free version on his web page.
+- [Solving Ordinary Differential Equations I: Nonstiff Problems](https://doi.org/10.1007/978-3-540-78862-1) - Ernst Hairer, Syvert P. Nørsett and others, 1993, book, Springer. Chapter I gives the classical theory of differential equations with much of its history, including the Euler polygons and the existence theorems. Chapter II treats the methods of Runge and Kutta and their errors.
+- [Notice sur la loi que la population suit dans son accroissement](https://books.google.com/books?id=8GsEAAAAYAAJ) - Pierre-François Verhulst, 1838, article (free), Correspondance mathématique et physique. In French. Proposes a growth rate that falls as the population increases, which gives the logistic equation, and compares the solution with census figures.
+- [Mémoire sur la théorie des équations aux dérivées partielles et la méthode des approximations successives](http://www.numdam.org/item/JMPA_1890_4_6__145_0/) - Émile Picard, 1890, article (free), Journal de Mathématiques Pures et Appliquées. In French. Volume 6 of the fourth series. Introduces the method of successive approximations, in which each approximation is the integral of the right side along the one before, and uses it to prove that solutions exist.
+- [Sur l'application de la méthode des approximations successives aux équations différentielles ordinaires du premier ordre](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1894-02-26_118_9) - Ernst Lindelöf, 1894, article (free), Comptes rendus hebdomadaires des séances de l'Académie des sciences. In French. A short note that applies the successive approximations of Picard to an equation of first order. Picard proved convergence for |x| less than the least of a, b/M and 1/k, with k the Lipschitz constant; Lindelöf shows that the bound 1/k can be dropped, so that the iterates converge on a larger interval. A footnote adds that Ivar Bendixson had found the same result in 1893.
+- [Démonstration de l'intégrabilité des équations différentielles ordinaires](https://doi.org/10.1007/BF01200235) - Giuseppe Peano, 1890, article, Mathematische Annalen. In French. Proves that a system of differential equations with a continuous right side has a solution, without a Lipschitz condition, and shows that the solution need not be unique.
+- [Note on the derivatives with respect to a parameter of the solutions of a system of differential equations](https://doi.org/10.2307/1967124) - Thomas Hakon Grönwall, 1919, article, Annals of Mathematics. Proves the inequality that now carries the name of Grönwall, and uses it to show that the solutions of a system depend smoothly on a parameter.
+- [Leonhard Euler](https://mathshistory.st-andrews.ac.uk/Biographies/Euler/) - John J. O'Connor and Edmund F. Robertson, 1998, web page (free). A biography of Euler. His Introductio in analysin infinitorum of 1748 bases analysis on the elementary functions, treats sine and cosine as functions rather than as lengths of chords, and gives e^(ix) = cos x + i sin x.
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Ernst Hairer** - Volumes: [S24](../volumes/S24-precalculus.md), [N1](../volumes/N1-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [C1](../volumes/C1-numerical-analysis.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 5.
+- **G. H. Hardy** - Volumes: [S10](../volumes/S10-integers-and-rational-numbers.md), [S12](../volumes/S12-geometry-and-transformations.md), [F1](../volumes/F1-proofs.md), [N1](../volumes/N1-calculus.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [N12](../volumes/N12-spectral-theory.md) and 6 more. Cited works: 6.
+- **Gerhard Wanner** - Volumes: [S24](../volumes/S24-precalculus.md), [N1](../volumes/N1-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [C1](../volumes/C1-numerical-analysis.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 5.
+- **Lewis Fry Richardson** - Volumes: [N1](../volumes/N1-calculus.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 2.
+- **Lloyd N. Trefethen** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N1](../volumes/N1-calculus.md), [N3](../volumes/N3-real-analysis.md), [N5](../volumes/N5-complex-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N23](../volumes/N23-special-functions-asymptotics-approximation.md), [P2](../volumes/P2-statistics.md) and 2 more. Cited works: 12.
+
+## Formal mathematics
+
+Where the subject stands in [Mathlib](https://leanprover-community.github.io/mathlib4_docs/), the library of formal mathematics in Lean, as the plan of the volume says:
+
+`Mathlib/Analysis/Calculus/Deriv`, `Mathlib/Analysis/Calculus/MeanValue.lean`, `Mathlib/Analysis/Calculus/Taylor.lean`, `Mathlib/MeasureTheory/Integral/IntervalIntegral` (`FundThmCalculus.lean`), `Mathlib/Analysis/SpecialFunctions`, `Mathlib/Analysis/SpecificLimits`.
+
+---
+
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

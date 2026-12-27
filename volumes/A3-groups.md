@@ -1,0 +1,216 @@
+# A3 Groups
+
+[Awesome Math 3.0](../README.md) / [Algebra](../shelves/A-algebra.md) / A3
+
+Undergraduate, year 2. Status: released. Size: 400 pages.
+
+## Read it
+
+- [Read online](https://math3.tamnd.com/read/a3/) - The handbook volume on the website, chapter by chapter.
+- [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A3-groups.pdf) - The handbook volume as one PDF, from the latest release.
+- [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A3-groups.epub) - The handbook volume as an e-book, from the latest release.
+- [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/A3-groups-vi.pdf) - The Vietnamese edition as one PDF.
+- [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/A3-groups-vi.epub) - The Vietnamese edition as an e-book.
+
+## Before and after
+
+Read first: [F1 Proofs](../volumes/F1-proofs.md), [A1 Linear Algebra](../volumes/A1-linear-algebra.md).
+
+Read next: [A4 Rings](../volumes/A4-rings.md), [G2 Classical Geometry](../volumes/G2-classical-geometry.md), [D8 Additive Combinatorics](../volumes/D8-additive-combinatorics.md).
+
+## Why read it
+
+A group measures symmetry: of a square, of a crystal, of an equation, of a puzzle. This volume teaches you to take a finite group apart into pieces you can name, and to decide which groups of a given order exist. Every later algebra volume starts here.
+
+**Milestone.** The Sylow theorems, and their use to classify all groups of order at most 15.
+
+## Start here
+
+The books that most chapters of this volume cite.
+
+- **Abstract Algebra** - David S. Dummit and Richard M. Foote, 2004, book, Wiley. A long standard text on groups, rings, modules and fields. Chapter 2 treats subgroups, cyclic groups, generated subgroups and the lattice of subgroups; Section 3.2 treats cosets and Lagrange's theorem; Proposition 18 of Section 9.5 proves that a finite subgroup of the multiplicative group of a field is cyclic. Chapter 10 treats modules, and Section 10.5 exact sequences and projective, injective and flat modules. Chapter 12 proves the structure theorem for finitely generated modules over a principal ideal domain, and derives the rational canonical form and the Jordan form from it.
+- [An Introduction to the Theory of Groups](https://doi.org/10.1007/978-1-4612-4176-8) - Joseph J. Rotman, 1995, book, Springer. A text on groups for a graduate course. Chapter 1 starts from permutations and their cycles before the axioms, Chapter 2 proves the isomorphism theorems, and Chapter 3 treats symmetric groups and actions.
+- [Traité des substitutions et des équations algébriques](https://gallica.bnf.fr/ark:/12148/bpt6k26515m) - Camille Jordan, 1870, book (free), Gauthier-Villars, Paris. In French. Book II, sections 157 to 160, reduces a linear substitution over a finite field to its canonical form, the first statement of the Jordan form.
+- [Groups and Symmetry](https://doi.org/10.1007/978-1-4757-4034-9) - M. A. Armstrong, 1988, book, Springer. A first course on groups that starts from the symmetries of the tetrahedron. Its short Chapters 2 to 7 treat the axioms, groups of numbers, dihedral groups, subgroups and generators, permutations and isomorphisms.
+
+## Chapters
+
+### 1. Symmetries and the axioms of a group
+
+[Read the chapter online](https://math3.tamnd.com/read/a3/symmetries/).
+
+Key ideas: symmetry, binary operation, group, abelian group, order of a group, Cayley table, group of units, general linear group and 5 more.
+
+- [Vorlesungen über das Ikosaeder und die Auflösung der Gleichungen vom fünften Grade](https://eudml.org/doc/203220) - Felix Klein, 1884, book (free), Teubner. Lectures on the symmetry group of the icosahedron and the equation of degree five. Klein names the group of order 4 whose elements other than the identity have order 2 the Vierergruppe.
+- [Groups and Symmetry](https://doi.org/10.1007/978-1-4757-4034-9) - M. A. Armstrong, 1988, book, Springer. A first course on groups that starts from the symmetries of the tetrahedron. Its short Chapters 2 to 7 treat the axioms, groups of numbers, dihedral groups, subgroups and generators, permutations and isomorphisms.
+- [An Introduction to the Theory of Groups](https://doi.org/10.1007/978-1-4612-4176-8) - Joseph J. Rotman, 1995, book, Springer. A text on groups for a graduate course. Chapter 1 starts from permutations and their cycles before the axioms, Chapter 2 proves the isomorphism theorems, and Chapter 3 treats symmetric groups and actions.
+- [On the theory of groups, as depending on the symbolic equation θ^n = 1](https://doi.org/10.1080/14786445408647421) - Arthur Cayley, 1854, article, The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science. The first definition of an abstract finite group, as a set of symbols closed under an associative product. It gives the first multiplication tables of groups, finds the two groups of order 4, and shows that there are exactly two groups of order 6.
+- [The Evolution of Group Theory: A Brief Survey](https://doi.org/10.1080/0025570X.1986.11977247) - Israel Kleiner, 1986, article, Mathematics Magazine. A history of the group concept from its sources in the theory of equations, number theory, geometry and analysis to the abstract definition.
+
+### 2. Subgroups, cosets and Lagrange's theorem
+
+[Read the chapter online](https://math3.tamnd.com/read/a3/subgroups-cosets/).
+
+Key ideas: subgroup, subgroup generated by a set, cyclic group, Cayley graph, quaternion group, coset of a subgroup, index of a subgroup, lattice of subgroups.
+
+- [Groups and Symmetry](https://doi.org/10.1007/978-1-4757-4034-9) - M. A. Armstrong, 1988, book, Springer. A first course on groups that starts from the symmetries of the tetrahedron. Its short Chapters 2 to 7 treat the axioms, groups of numbers, dihedral groups, subgroups and generators, permutations and isomorphisms.
+- **Abstract Algebra** - David S. Dummit and Richard M. Foote, 2004, book, Wiley. A long standard text on groups, rings, modules and fields. Chapter 2 treats subgroups, cyclic groups, generated subgroups and the lattice of subgroups; Section 3.2 treats cosets and Lagrange's theorem; Proposition 18 of Section 9.5 proves that a finite subgroup of the multiplicative group of a field is cyclic. Chapter 10 treats modules, and Section 10.5 exact sequences and projective, injective and flat modules. Chapter 12 proves the structure theorem for finitely generated modules over a principal ideal domain, and derives the rational canonical form and the Jordan form from it.
+- [Desiderata and Suggestions: No. 2. The Theory of Groups: Graphical Representation](https://doi.org/10.2307/2369306) - Arthur Cayley, 1878, article (free), American Journal of Mathematics. A short note that represents a finite group by a graph on its elements, with a kind of line for each generator. These are the first Cayley graphs.
+- [On quaternions; or on a new system of imaginaries in algebra](https://doi.org/10.1080/14786444408644923) - William Rowan Hamilton, 1844, article, The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science. The first part of the series of papers in which Hamilton published the quaternions, with the rules for the products of the units i, j and k.
+- [A History of Lagrange's Theorem on Groups](https://doi.org/10.1080/0025570X.2001.11953045) - Richard L. Roth, 2001, article, Mathematics Magazine. Traces the theorem that the order of a subgroup divides the order of the group from Lagrange's work of 1770 and 1771 on the values that a function of the roots of an equation takes under the permutations of the roots, through the special cases of Fermat and Euler, to its statement for abstract groups.
+
+### 3. Homomorphisms, normal subgroups and quotients
+
+[Read the chapter online](https://math3.tamnd.com/read/a3/homomorphisms-quotients/).
+
+Key ideas: homomorphism, kernel of a homomorphism, automorphism, inner automorphism, conjugate, center, normal subgroup, quotient group and 3 more.
+
+- [An Introduction to the Theory of Groups](https://doi.org/10.1007/978-1-4612-4176-8) - Joseph J. Rotman, 1995, book, Springer. A text on groups for a graduate course. Chapter 1 starts from permutations and their cycles before the axioms, Chapter 2 proves the isomorphism theorems, and Chapter 3 treats symmetric groups and actions.
+- **Abstract Algebra** - David S. Dummit and Richard M. Foote, 2004, book, Wiley. A long standard text on groups, rings, modules and fields. Chapter 2 treats subgroups, cyclic groups, generated subgroups and the lattice of subgroups; Section 3.2 treats cosets and Lagrange's theorem; Proposition 18 of Section 9.5 proves that a finite subgroup of the multiplicative group of a field is cyclic. Chapter 10 treats modules, and Section 10.5 exact sequences and projective, injective and flat modules. Chapter 12 proves the structure theorem for finitely generated modules over a principal ideal domain, and derives the rational canonical form and the Jordan form from it.
+- [Zurückführung einer beliebigen algebraischen Gleichung auf eine Kette von Gleichungen](https://doi.org/10.1007/BF01446791) - Otto Hölder, 1889, article, Mathematische Annalen. In German. Studies the solution of equations through a chain of normal subgroups; the quotient group appears in it, and it proves that the quotients of a composition series are unique up to order, the theorem now called the Jordan-Hölder theorem.
+- [Abstrakter Aufbau der Idealtheorie in algebraischen Zahl- und Funktionenkörpern](https://doi.org/10.1007/BF01209152) - Emmy Noether, 1927, article, Mathematische Annalen. Builds the theory of ideals from axioms on modules; the isomorphism theorems for modules are stated and used in their general form.
+
+### 4. Group actions, orbits and the class equation
+
+[Read the chapter online](https://math3.tamnd.com/read/a3/group-actions/).
+
+Key ideas: group action, faithful action, orbit, stabilizer, fixed-point set, transitive action, conjugacy class, centralizer and 4 more.
+
+- [Theory of Groups of Finite Order](https://archive.org/details/cu31924086163726) - William Burnside, 1897, book (free), Cambridge University Press. The first book in English on finite groups. It proves the count of the orbits of a group action as the average number of fixed points, a lemma known before to Cauchy and to Frobenius.
+- [An Introduction to the Theory of Groups](https://doi.org/10.1007/978-1-4612-4176-8) - Joseph J. Rotman, 1995, book, Springer. A text on groups for a graduate course. Chapter 1 starts from permutations and their cycles before the axioms, Chapter 2 proves the isomorphism theorems, and Chapter 3 treats symmetric groups and actions.
+- **Abstract Algebra** - David S. Dummit and Richard M. Foote, 2004, book, Wiley. A long standard text on groups, rings, modules and fields. Chapter 2 treats subgroups, cyclic groups, generated subgroups and the lattice of subgroups; Section 3.2 treats cosets and Lagrange's theorem; Proposition 18 of Section 9.5 proves that a finite subgroup of the multiplicative group of a field is cyclic. Chapter 10 treats modules, and Section 10.5 exact sequences and projective, injective and flat modules. Chapter 12 proves the structure theorem for finitely generated modules over a principal ideal domain, and derives the rational canonical form and the Jordan form from it.
+- [On the theory of groups, as depending on the symbolic equation θ^n = 1](https://doi.org/10.1080/14786445408647421) - Arthur Cayley, 1854, article, The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science. The first definition of an abstract finite group, as a set of symbols closed under an associative product. It gives the first multiplication tables of groups, finds the two groups of order 4, and shows that there are exactly two groups of order 6.
+- [Ueber die Congruenz nach einem aus zwei endlichen Gruppen gebildeten Doppelmodul](https://doi.org/10.1515/crll.1887.101.273) - Ferdinand Georg Frobenius, 1887, article, Journal für die reine und angewandte Mathematik. In German. Burnside's book of 1897 attributes to this paper the count of the orbits of a finite group as the average number of fixed points, the formula now often called Burnside's lemma.
+- [Kombinatorische Anzahlbestimmungen für Gruppen, Graphen und chemische Verbindungen](https://doi.org/10.1007/BF02546665) - George Pólya, 1937, article, Acta Mathematica. In German. Counts the colourings of a set up to the action of a group by the cycle index, and applies the count to graphs and to chemical compounds.
+- [Another proof of Cauchy's group theorem](https://doi.org/10.2307/2310010) - James H. McKay, 1959, article, The American Mathematical Monthly. A one-page proof that a finite group whose order is divisible by a prime p has an element of order p, by turning the p-tuples of elements with product e.
+- [What is the probability that two group elements commute?](https://doi.org/10.1080/00029890.1973.11993437) - W. H. Gustafson, 1973, article, The American Mathematical Monthly. Proves that in a finite group that is not abelian, two elements chosen at random commute with probability at most 5/8.
+
+### 5. The Sylow theorems
+
+[Read the chapter online](https://math3.tamnd.com/read/a3/sylow/).
+
+Key ideas: Sylow p-subgroup, number of Sylow p-subgroups, unitriangular group.
+
+- [An Introduction to the Theory of Groups](https://doi.org/10.1007/978-1-4612-4176-8) - Joseph J. Rotman, 1995, book, Springer. A text on groups for a graduate course. Chapter 1 starts from permutations and their cycles before the axioms, Chapter 2 proves the isomorphism theorems, and Chapter 3 treats symmetric groups and actions.
+- **Abstract Algebra** - David S. Dummit and Richard M. Foote, 2004, book, Wiley. A long standard text on groups, rings, modules and fields. Chapter 2 treats subgroups, cyclic groups, generated subgroups and the lattice of subgroups; Section 3.2 treats cosets and Lagrange's theorem; Proposition 18 of Section 9.5 proves that a finite subgroup of the multiplicative group of a field is cyclic. Chapter 10 treats modules, and Section 10.5 exact sequences and projective, injective and flat modules. Chapter 12 proves the structure theorem for finitely generated modules over a principal ideal domain, and derives the rational canonical form and the Jordan form from it.
+- [Théorèmes sur les groupes de substitutions](https://doi.org/10.1007/BF01442913) - Ludwig Sylow, 1872, article, Mathematische Annalen. In French. Sylow's three theorems on the subgroups of prime power order, stated for groups of permutations.
+- [Neuer Beweis des Sylowschen Satzes](https://doi.org/10.1515/crll.1887.100.179) - Ferdinand Georg Frobenius, 1887, article, Journal für die reine und angewandte Mathematik. In German. A proof of the existence of Sylow subgroups for abstract finite groups, by double cosets, without embedding the group in a symmetric group.
+- [Ein Beweis für die Existenz der Sylowgruppen](https://doi.org/10.1007/BF01240818) - Helmut Wielandt, 1959, article, Archiv der Mathematik. In German. The proof of the existence of Sylow subgroups by the action of the group on its subsets of size p^k, used in Chapter 5 of A3.
+
+### 6. Symmetric and alternating groups, and the simplicity of A_n
+
+[Read the chapter online](https://math3.tamnd.com/read/a3/symmetric-alternating/).
+
+Key ideas: cycle, cycle type, transposition, even permutation, alternating group, simple group, stabilizer chain.
+
+- [Traité des substitutions et des équations algébriques](https://gallica.bnf.fr/ark:/12148/bpt6k26515m) - Camille Jordan, 1870, book (free), Gauthier-Villars, Paris. In French. Book II, sections 157 to 160, reduces a linear substitution over a finite field to its canonical form, the first statement of the Jordan form.
+- [An Introduction to the Theory of Groups](https://doi.org/10.1007/978-1-4612-4176-8) - Joseph J. Rotman, 1995, book, Springer. A text on groups for a graduate course. Chapter 1 starts from permutations and their cycles before the axioms, Chapter 2 proves the isomorphism theorems, and Chapter 3 treats symmetric groups and actions.
+- [Permutation Group Algorithms](https://doi.org/10.1017/CBO9780511546549) - Ákos Seress, 2003, book, Cambridge University Press. A monograph on algorithms for permutation groups given by generators. It treats bases, strong generating sets and the Schreier-Sims algorithm with its faster variants.
+- **Abstract Algebra** - David S. Dummit and Richard M. Foote, 2004, book, Wiley. A long standard text on groups, rings, modules and fields. Chapter 2 treats subgroups, cyclic groups, generated subgroups and the lattice of subgroups; Section 3.2 treats cosets and Lagrange's theorem; Proposition 18 of Section 9.5 proves that a finite subgroup of the multiplicative group of a field is cyclic. Chapter 10 treats modules, and Section 10.5 exact sequences and projective, injective and flat modules. Chapter 12 proves the structure theorem for finitely generated modules over a principal ideal domain, and derives the rational canonical form and the Jordan form from it.
+- [Notes on the "15" Puzzle](https://doi.org/10.2307/2369492) - W. W. Johnson and W. E. Story, 1879, article, American Journal of Mathematics. Two notes. Johnson shows that half of the positions of the fifteen puzzle cannot be solved; Story shows that all the others can.
+- [Die Untergruppen der freien Gruppen](https://doi.org/10.1007/BF02952517) - Otto Schreier, 1927, article, Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg. In German. Proves that a subgroup of a free group is free. The proof writes generators of a subgroup from generators of the group and a set of coset representatives, the lemma of Schreier used in Chapter 6 of A3.
+- [Computational methods in the study of permutation groups](https://doi.org/10.1016/B978-0-08-012975-4.50020-5) - Charles C. Sims, 1970, chapter, Computational Problems in Abstract Algebra. Describes the computation of a permutation group from its generators by a chain of stabilizers of points, the method now called the Schreier-Sims algorithm.
+- [The Diameter of the Rubik's Cube Group Is Twenty](https://doi.org/10.1137/120867366) - Tomas Rokicki, Herbert Kociemba and others, 2013, article, SIAM Journal on Discrete Mathematics. Proves by a large computation that every position of the Rubik cube can be solved in at most 20 face turns, and that some positions need 20. Reprinted in SIAM Review 56 (2014), 645-670.
+- [Analyzing Rubik's Cube with GAP](https://www.gap-system.org/Doc/Examples/rubik.html) - Martin Schönert, 1993, web page (free), The GAP Group. An example for the computer algebra system GAP. It numbers the 48 moving facelets of the cube, writes the six face turns as permutations, and computes the order of the group they generate.
+
+### 7. Direct and semidirect products
+
+[Read the chapter online](https://math3.tamnd.com/read/a3/products/).
+
+Key ideas: direct product, internal direct product, semidirect product, complement, extension, split extension, wreath product, hyperoctahedral group.
+
+- **Lehrbuch der Gruppentheorie** - Hans Zassenhaus, 1937, book, Teubner, Leipzig. In German. An early textbook of group theory. Chapter IV states the existence of a complement to a normal subgroup of coprime order and index, with credit to Schur, and proves that the complements are conjugate when the normal subgroup or the quotient is solvable.
+- [An Introduction to the Theory of Groups](https://doi.org/10.1007/978-1-4612-4176-8) - Joseph J. Rotman, 1995, book, Springer. A text on groups for a graduate course. Chapter 1 starts from permutations and their cycles before the axioms, Chapter 2 proves the isomorphism theorems, and Chapter 3 treats symmetric groups and actions.
+- **Abstract Algebra** - David S. Dummit and Richard M. Foote, 2004, book, Wiley. A long standard text on groups, rings, modules and fields. Chapter 2 treats subgroups, cyclic groups, generated subgroups and the lattice of subgroups; Section 3.2 treats cosets and Lagrange's theorem; Proposition 18 of Section 9.5 proves that a finite subgroup of the multiplicative group of a field is cyclic. Chapter 10 treats modules, and Section 10.5 exact sequences and projective, injective and flat modules. Chapter 12 proves the structure theorem for finitely generated modules over a principal ideal domain, and derives the rational canonical form and the Jordan form from it.
+- **Adventures in Group Theory: Rubik's Cube, Merlin's Machine, and Other Mathematical Toys** - David Joyner, 2008, book, Johns Hopkins University Press. An introduction to groups through permutation puzzles. It describes the group of Rubik's cube with wreath products and the conditions on the positions that can be reached.
+- [Die Gruppen der Ordnungen p^3, pq^2, pqr, p^4](https://doi.org/10.1007/BF01443651) - Otto Hölder, 1893, article, Mathematische Annalen. In German. Determines all groups whose orders have the forms p^3, pq^2, pqr and p^4 for primes p, q and r.
+- [Über die Darstellung der endlichen Gruppen durch gebrochene lineare Substitutionen](https://doi.org/10.1515/crll.1904.127.20) - Issai Schur, 1904, article, Journal für die reine und angewandte Mathematik. In German. Studies the projective representations of finite groups and the group now called the Schur multiplier. Its results give a complement to a central normal subgroup of coprime order and index.
+- [La structure des p-groupes de Sylow des groupes symétriques finis](https://doi.org/10.24033/asens.961) - Léo Kaloujnine, 1948, article, Annales scientifiques de l'École Normale Supérieure. In French. Describes the Sylow p-subgroups of the symmetric groups, which are built by repeated wreath products of cyclic groups of order p.
+- [Analyzing Rubik's Cube with GAP](https://www.gap-system.org/Doc/Examples/rubik.html) - Martin Schönert, 1993, web page (free), The GAP Group. An example for the computer algebra system GAP. It numbers the 48 moving facelets of the cube, writes the six face turns as permutations, and computes the order of the group they generate.
+
+### 8. Finitely generated abelian groups
+
+[Read the chapter online](https://math3.tamnd.com/read/a3/abelian-groups/).
+
+Key ideas: finitely generated, torsion subgroup, free abelian group, rank, Smith form, invariant factors, elementary divisors, exponent.
+
+- [Disquisitiones Arithmeticae](https://doi.org/10.1007/978-1-4939-7560-0) - Carl Friedrich Gauss, 1801, book, Springer. In Latin, Leipzig, 1801. The English translation by Arthur A. Clarke appeared at Yale University Press in 1966; the record is the Springer edition of 1986. Section 2 treats congruences of the first degree and the Chinese remainder theorem, Section 3 the residues of powers; article 42 proves that if two monic polynomials with rational coefficients, not all integers, are multiplied, then the coefficients of the product are not all integers (Gauss's lemma), article 43 proves that a congruence of degree m modulo a prime has at most m roots and credits the theorem to Lagrange, article 51 proves that (a + b + c + ...)^p is congruent to a^p + b^p + c^p + ... modulo a prime p and deduces Fermat's theorem, and articles 76 to 78 give Wilson's theorem, its history and the product of the units modulo any number. Section VII treats the division of the circle and the construction of regular polygons, including the 17-gon.
+- [An Introduction to the Theory of Groups](https://doi.org/10.1007/978-1-4612-4176-8) - Joseph J. Rotman, 1995, book, Springer. A text on groups for a graduate course. Chapter 1 starts from permutations and their cycles before the axioms, Chapter 2 proves the isomorphism theorems, and Chapter 3 treats symmetric groups and actions.
+- **Abstract Algebra** - David S. Dummit and Richard M. Foote, 2004, book, Wiley. A long standard text on groups, rings, modules and fields. Chapter 2 treats subgroups, cyclic groups, generated subgroups and the lattice of subgroups; Section 3.2 treats cosets and Lagrange's theorem; Proposition 18 of Section 9.5 proves that a finite subgroup of the multiplicative group of a field is cyclic. Chapter 10 treats modules, and Section 10.5 exact sequences and projective, injective and flat modules. Chapter 12 proves the structure theorem for finitely generated modules over a principal ideal domain, and derives the rational canonical form and the Jordan form from it.
+- [On systems of linear indeterminate equations and congruences](https://doi.org/10.1098/rstl.1861.0016) - Henry John Stephen Smith, 1861, article (free), Philosophical Transactions of the Royal Society of London. The diagonal form of a matrix of integers under unimodular operations, with the gcds of the minors as its invariants.
+- [Theorie der linearen Formen mit ganzen Coefficienten](https://doi.org/10.1515/crll.1879.86.146) - Ferdinand Georg Frobenius, 1879, article, Journal für die reine und angewandte Mathematik. In German. Reduces a matrix of integers or of polynomials to a diagonal form by elementary operations, and shows that two matrices are similar exactly when their characteristic matrices have the same invariant factors.
+- [Ueber Gruppen von vertauschbaren Elementen](https://doi.org/10.1515/crll.1879.86.217) - Ferdinand Georg Frobenius and Ludwig Stickelberger, 1879, article, Journal für die reine und angewandte Mathematik. A finite abelian group is a direct product of cyclic groups of prime power order, and the orders are unique.
+
+### 9. Composition series and the Jordan-Hölder theorem
+
+[Read the chapter online](https://math3.tamnd.com/read/a3/composition-series/).
+
+Key ideas: subnormal series, composition series, composition factor, equivalent series, refinement of a series.
+
+- [Traité des substitutions et des équations algébriques](https://gallica.bnf.fr/ark:/12148/bpt6k26515m) - Camille Jordan, 1870, book (free), Gauthier-Villars, Paris. In French. Book II, sections 157 to 160, reduces a linear substitution over a finite field to its canonical form, the first statement of the Jordan form.
+- [An Introduction to the Theory of Groups](https://doi.org/10.1007/978-1-4612-4176-8) - Joseph J. Rotman, 1995, book, Springer. A text on groups for a graduate course. Chapter 1 starts from permutations and their cycles before the axioms, Chapter 2 proves the isomorphism theorems, and Chapter 3 treats symmetric groups and actions.
+- **Abstract Algebra** - David S. Dummit and Richard M. Foote, 2004, book, Wiley. A long standard text on groups, rings, modules and fields. Chapter 2 treats subgroups, cyclic groups, generated subgroups and the lattice of subgroups; Section 3.2 treats cosets and Lagrange's theorem; Proposition 18 of Section 9.5 proves that a finite subgroup of the multiplicative group of a field is cyclic. Chapter 10 treats modules, and Section 10.5 exact sequences and projective, injective and flat modules. Chapter 12 proves the structure theorem for finitely generated modules over a principal ideal domain, and derives the rational canonical form and the Jordan form from it.
+- [The Finite Simple Groups](https://doi.org/10.1007/978-1-84800-988-2) - Robert A. Wilson, 2009, book, Springer. A graduate text on the finite simple groups. It describes the alternating groups, the classical and exceptional groups of Lie type and the sporadic groups, and states the classification.
+- [Zurückführung einer beliebigen algebraischen Gleichung auf eine Kette von Gleichungen](https://doi.org/10.1007/BF01446791) - Otto Hölder, 1889, article, Mathematische Annalen. In German. Studies the solution of equations through a chain of normal subgroups; the quotient group appears in it, and it proves that the quotients of a composition series are unique up to order, the theorem now called the Jordan-Hölder theorem.
+- [Über den Jordan-Hölderschen Satz](https://doi.org/10.1007/BF02940619) - Otto Schreier, 1928, article, Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg. In German. Proves that any two subnormal series of a group have equivalent refinements, which gives the Jordan-Hölder theorem for every group with a composition series.
+- [Zum Satz von Jordan-Hölder-Schreier](https://doi.org/10.1007/BF02940667) - Hans Zassenhaus, 1934, article, Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg. In German. Proves the lemma now called the Zassenhaus lemma or butterfly lemma, and with it gives a short proof of Schreier's refinement theorem.
+
+### 10. Solvable and nilpotent groups
+
+[Read the chapter online](https://math3.tamnd.com/read/a3/solvable-nilpotent/).
+
+Key ideas: solvable group, derived series, nilpotent group, lower central series, upper central series, nilpotency class.
+
+- [An Introduction to the Theory of Groups](https://doi.org/10.1007/978-1-4612-4176-8) - Joseph J. Rotman, 1995, book, Springer. A text on groups for a graduate course. Chapter 1 starts from permutations and their cycles before the axioms, Chapter 2 proves the isomorphism theorems, and Chapter 3 treats symmetric groups and actions.
+- **Abstract Algebra** - David S. Dummit and Richard M. Foote, 2004, book, Wiley. A long standard text on groups, rings, modules and fields. Chapter 2 treats subgroups, cyclic groups, generated subgroups and the lattice of subgroups; Section 3.2 treats cosets and Lagrange's theorem; Proposition 18 of Section 9.5 proves that a finite subgroup of the multiplicative group of a field is cyclic. Chapter 10 treats modules, and Section 10.5 exact sequences and projective, injective and flat modules. Chapter 12 proves the structure theorem for finitely generated modules over a principal ideal domain, and derives the rational canonical form and the Jordan form from it.
+- [Solvability of groups of odd order](https://doi.org/10.2140/pjm.1963.13.775) - Walter Feit and John G. Thompson, 1963, article (free), Pacific Journal of Mathematics. Proves that every finite group of odd order is solvable, in a paper of more than 250 pages.
+- [On groups of order p^α q^β](https://doi.org/10.1112/plms/s2-1.1.388) - William Burnside, 1904, article, Proceedings of the London Mathematical Society. Proves with group characters that every group whose order has at most two prime factors is solvable.
+- [A note on soluble groups](https://doi.org/10.1112/jlms/s1-3.2.98) - Philip Hall, 1928, article, Journal of the London Mathematical Society. Proves that a soluble group of order mn with m and n coprime has subgroups of order m, and that any two of them are conjugate.
+
+### 11. Free groups and presentations
+
+[Read the chapter online](https://math3.tamnd.com/read/a3/free-groups/).
+
+Key ideas: reduced word, free group, normal closure, presentation, relator, coset enumeration.
+
+- [An Introduction to the Theory of Groups](https://doi.org/10.1007/978-1-4612-4176-8) - Joseph J. Rotman, 1995, book, Springer. A text on groups for a graduate course. Chapter 1 starts from permutations and their cycles before the axioms, Chapter 2 proves the isomorphism theorems, and Chapter 3 treats symmetric groups and actions.
+- **Abstract Algebra** - David S. Dummit and Richard M. Foote, 2004, book, Wiley. A long standard text on groups, rings, modules and fields. Chapter 2 treats subgroups, cyclic groups, generated subgroups and the lattice of subgroups; Section 3.2 treats cosets and Lagrange's theorem; Proposition 18 of Section 9.5 proves that a finite subgroup of the multiplicative group of a field is cyclic. Chapter 10 treats modules, and Section 10.5 exact sequences and projective, injective and flat modules. Chapter 12 proves the structure theorem for finitely generated modules over a principal ideal domain, and derives the rational canonical form and the Jordan form from it.
+- [Gruppentheoretische Studien](https://doi.org/10.1007/BF01443322) - Walther Dyck, 1882, article, Mathematische Annalen. In German. Studies groups given by generators and the relations between them, the start of the theory of presentations in Chapter 11 of A3.
+- [Über unendliche diskontinuierliche Gruppen](https://doi.org/10.1007/BF01456932) - Max Dehn, 1911, article, Mathematische Annalen. In German. Poses the word problem, the conjugacy problem and the isomorphism problem for groups given by generators and relations.
+- [Theorie der Zöpfe](https://doi.org/10.1007/BF02950718) - Emil Artin, 1925, article, Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg. In German. Introduces the braid groups.
+- [Die Untergruppen der freien Gruppen](https://doi.org/10.1007/BF02952517) - Otto Schreier, 1927, article, Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg. In German. Proves that a subgroup of a free group is free. The proof writes generators of a subgroup from generators of the group and a set of coset representatives, the lemma of Schreier used in Chapter 6 of A3.
+- [A practical method for enumerating cosets of a finite abstract group](https://doi.org/10.1017/S0013091500008221) - J. A. Todd and H. S. M. Coxeter, 1936, article, Proceedings of the Edinburgh Mathematical Society. Introduces coset enumeration, the method that finds the index of a subgroup of a group given by generators and relations.
+- [The word problem](https://doi.org/10.2307/1970103) - William W. Boone, 1959, article, Annals of Mathematics. Gives a finitely presented group whose word problem has no algorithm. Novikov proved the same result independently in 1955.
+
+### 12. The groups of order at most 15
+
+[Read the chapter online](https://math3.tamnd.com/read/a3/small-groups/).
+
+Key ideas: order profile, dicyclic group.
+
+- [An Introduction to the Theory of Groups](https://doi.org/10.1007/978-1-4612-4176-8) - Joseph J. Rotman, 1995, book, Springer. A text on groups for a graduate course. Chapter 1 starts from permutations and their cycles before the axioms, Chapter 2 proves the isomorphism theorems, and Chapter 3 treats symmetric groups and actions.
+- **Abstract Algebra** - David S. Dummit and Richard M. Foote, 2004, book, Wiley. A long standard text on groups, rings, modules and fields. Chapter 2 treats subgroups, cyclic groups, generated subgroups and the lattice of subgroups; Section 3.2 treats cosets and Lagrange's theorem; Proposition 18 of Section 9.5 proves that a finite subgroup of the multiplicative group of a field is cyclic. Chapter 10 treats modules, and Section 10.5 exact sequences and projective, injective and flat modules. Chapter 12 proves the structure theorem for finitely generated modules over a principal ideal domain, and derives the rational canonical form and the Jordan form from it.
+- [On the theory of groups, as depending on the symbolic equation θ^n = 1](https://doi.org/10.1080/14786445408647421) - Arthur Cayley, 1854, article, The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science. The first definition of an abstract finite group, as a set of symbols closed under an associative product. It gives the first multiplication tables of groups, finds the two groups of order 4, and shows that there are exactly two groups of order 6.
+- [Die Gruppen der Ordnungen p^3, pq^2, pqr, p^4](https://doi.org/10.1007/BF01443651) - Otto Hölder, 1893, article, Mathematische Annalen. In German. Determines all groups whose orders have the forms p^3, pq^2, pqr and p^4 for primes p, q and r.
+- [A millennium project: constructing small groups](https://doi.org/10.1142/S0218196702001115) - Hans Ulrich Besche, Bettina Eick and others, 2002, article, International Journal of Algebra and Computation. Describes the construction of the groups of order at most 2000, up to isomorphism, by computer. The groups are available in the computer algebra systems GAP and Magma as the small groups library.
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Ferdinand Georg Frobenius** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [G4](../volumes/G4-manifolds.md), [D2](../volumes/D2-combinatorics.md). Cited works: 6.
+- **Arthur Cayley** - Volumes: [F6](../volumes/F6-category-theory.md), [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [N2](../volumes/N2-multivariable-calculus.md), [N10](../volumes/N10-dynamical-systems.md), [G2](../volumes/G2-classical-geometry.md), [G17](../volumes/G17-geometric-group-theory.md) and 2 more. Cited works: 8.
+- **Hans Zassenhaus** - Volumes: [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [G12](../volumes/G12-lie-groups.md), [T2](../volumes/T2-algebraic-number-theory.md), [T5](../volumes/T5-local-fields.md). Cited works: 5.
+- **Otto Hölder** - Volumes: [A3](../volumes/A3-groups.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N11](../volumes/N11-elliptic-equations.md), [N23](../volumes/N23-special-functions-asymptotics-approximation.md). Cited works: 5.
+- **Otto Schreier** - Volumes: [A3](../volumes/A3-groups.md), [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md), [G12](../volumes/G12-lie-groups.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 4.
+- **William Burnside** - Volumes: [A3](../volumes/A3-groups.md), [A8](../volumes/A8-representations-of-finite-groups.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md). Cited works: 3.
+
+## Formal mathematics
+
+Where the subject stands in [Mathlib](https://leanprover-community.github.io/mathlib4_docs/), the library of formal mathematics in Lean, as the plan of the volume says:
+
+`Mathlib/GroupTheory` (`Coset`, `QuotientGroup`, `GroupAction`, `Sylow.lean`, `Perm`, `SpecificGroups`, `Solvable.lean`, `Nilpotent`, `FreeGroup`, `PresentedGroup.lean`), `Mathlib/Algebra/Group`.
+
+---
+
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

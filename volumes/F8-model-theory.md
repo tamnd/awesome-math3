@@ -1,0 +1,39 @@
+# F8 Model Theory
+
+[Awesome Math 3.0](../README.md) / [Foundations](../shelves/F-foundations.md) / F8
+
+Graduate. Status: planned. Size: 450 pages.
+
+## Before and after
+
+Read first: [F2 Logic](../volumes/F2-logic.md), [F3 Set Theory](../volumes/F3-set-theory.md), [A5 Galois Theory](../volumes/A5-galois-theory.md).
+
+Read next: [F18 O-Minimality and Diophantine Geometry](../volumes/F18-o-minimality.md), [F19 Stability and Neostability](../volumes/F19-neostability.md).
+
+## Why read it
+
+Model theory studies the sets that a first-order formula can define, and from that it proves theorems in algebra and geometry: an injective polynomial map from $\mathbb{C}^n$ to itself is onto, and every first-order fact about $\mathbb{C}$ is true in algebraically closed fields of large characteristic. It opens the research fields F18 and F19.
+
+**Milestone.** Morley's categoricity theorem: a countable theory that has exactly one model of some uncountable size has exactly one model of every uncountable size.
+
+## Chapters in the plan
+
+1 Structures, theories and elementary maps; 2 Compactness and its first uses; 3 Ultraproducts and Łoś's theorem; 4 Quantifier elimination; 5 Algebraically closed fields, the Lefschetz principle and the Ax-Grothendieck theorem; 6 Real closed fields and Tarski's theorem; 7 Types, saturation and homogeneous models; 8 Omitting types and countable models; 9 Fraïssé limits and the random graph; 10 Morley rank and totally transcendental theories; 11 Morley's categoricity theorem; 12 Stability and forking; 13 O-minimal structures and cell decomposition.
+
+## Sources in the plan
+
+Marker, Model Theory: An Introduction (2002); Tent and Ziegler, A Course in Model Theory (2012); Hodges, Model Theory (1993).
+
+### Recent research in the plan
+
+Hrushovski's model-theoretic study of approximate subgroups (2012), which led to the structure theorem for approximate groups of Breuillard, Green and Tao (2012); Pila's proof of the André-Oort conjecture for products of modular curves through o-minimality (2011); the Ax-Schanuel theorem for Shimura varieties of Mok, Pila and Tsimerman (2019); the stable regularity lemma of Malliaris and Shelah (2014) and the distal regularity lemma of Chernikov and Starchenko; the non-archimedean tame topology of Hrushovski and Loeser (2016); the library of first-order logic in Mathlib, with compactness, ultraproducts, Fraïssé limits and the Lefschetz principle. F18 and F19 take these further.
+
+## Formal mathematics
+
+Where the subject stands in [Mathlib](https://leanprover-community.github.io/mathlib4_docs/), the library of formal mathematics in Lean, as the plan of the volume says:
+
+`Mathlib/ModelTheory` (`Ultraproducts.lean`, `Satisfiability.lean`, `ElementaryMaps.lean`, `ElementarySubstructures.lean`, `Types.lean`, `Fraisse.lean`, `Algebra/Field/IsAlgClosed.lean` with the Lefschetz principle), `Mathlib/FieldTheory/AxGrothendieck.lean`. Morley rank and stability are not in Mathlib; they are stated with proofs where the library allows.
+
+---
+
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

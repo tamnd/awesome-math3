@@ -1,0 +1,338 @@
+# F9 Forcing
+
+[Awesome Math 3.0](../README.md) / [Foundations](../shelves/F-foundations.md) / F9
+
+Graduate. Status: released. Size: 510 pages.
+
+## Read it
+
+- [Read online](https://math3.tamnd.com/read/f9/) - The handbook volume on the website, chapter by chapter.
+- [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing.pdf) - The handbook volume as one PDF, from the latest release.
+- [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing.epub) - The handbook volume as an e-book, from the latest release.
+- [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing-vi.pdf) - The Vietnamese edition as one PDF.
+- [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing-vi.epub) - The Vietnamese edition as an e-book.
+
+## Before and after
+
+Read first: [F2 Logic](../volumes/F2-logic.md), [G1 Topology](../volumes/G1-topology.md).
+
+Read next: [F16 Large Cardinals and Inner Models](../volumes/F16-large-cardinals.md), [F17 Descriptive Set Theory and Borel Combinatorics](../volumes/F17-borel-combinatorics.md), [G43 Set-Theoretic Topology](../volumes/G43-set-theoretic-topology.md).
+
+## Why read it
+
+Some questions that every mathematician can ask, such as the size of the real line, have no answer from the axioms of ZFC. This volume proves that with Cohen's method of forcing, the method that every independence result since 1963 uses, and opens the research fields F16 and F17.
+
+**Milestone.** Cohen's theorem: if ZFC is consistent, then so is ZFC with the negation of the continuum hypothesis; with Gödel's theorem that CH holds in L, CH is independent of ZFC.
+
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Set Theory: The Third Millennium Edition, Revised and Expanded](https://doi.org/10.1007/3-540-44761-X) - Thomas Jech, 2003, book, Springer. The standard reference book of set theory at the graduate level. Chapters 2 and 3 treat ordinals, cardinals and the arithmetic of both.
+- **Set Theory** - Kenneth Kunen, 2011, book, College Publications. A graduate text on the axioms, ordinals, cardinals, the cumulative hierarchy, and the methods of independence proofs.
+- [Forcing for Mathematicians](https://doi.org/10.1142/8962) - Nik Weaver, 2014, book, World Scientific. A short introduction to forcing for readers from other parts of mathematics, with applications in analysis and algebra.
+- [The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings](https://doi.org/10.1007/978-3-540-88867-3) - Akihiro Kanamori, 2003, book, Springer. The standard book on large cardinals. Sections 2, 5 and 7 to 9 are closest to Chapter 10 of F9.
+- [Proper and Improper Forcing](https://doi.org/10.1007/978-3-662-12831-2) - Saharon Shelah, 1998, book, Springer. The main source for proper forcing and for iterations with countable supports.
+
+## Chapters
+
+### 1. Models of ZFC and absoluteness
+
+[Read the chapter online](https://math3.tamnd.com/read/f9/models-absoluteness/).
+
+Key ideas: relativization, inner model, hereditary cardinality, absolute formula, Δ₀ formula of set theory, countable transitive model.
+
+- [Set Theory: The Third Millennium Edition, Revised and Expanded](https://doi.org/10.1007/3-540-44761-X) - Thomas Jech, 2003, book, Springer. The standard reference book of set theory at the graduate level. Chapters 2 and 3 treat ordinals, cardinals and the arithmetic of both.
+- **Set Theory** - Kenneth Kunen, 2011, book, College Publications. A graduate text on the axioms, ordinals, cardinals, the cumulative hierarchy, and the methods of independence proofs.
+- [Über Grenzzahlen und Mengenbereiche](https://doi.org/10.4064/fm-16-1-29-47) - Ernst Zermelo, 1930, article (free), Fundamenta Mathematicae. In German. Zermelo's last system of axioms, the first to take in both replacement and foundation, with a sequence of models of the axioms.
+- [The consistency of the axiom of choice and of the generalized continuum-hypothesis](https://doi.org/10.1073/pnas.24.12.556) - Kurt Gödel, 1938, article (free), Proceedings of the National Academy of Sciences of the United States of America. Announces that the axiom of choice and the continuum hypothesis cannot be refuted from the other axioms of set theory, if these are consistent.
+- [A contribution to Gödel's axiomatic set theory, I](https://doi.org/10.21136/CMJ.1957.100254) - Ladislav Rieger, 1957, article (free), Czechoslovak Mathematical Journal. Proves that a set which is an element of itself is consistent with the axioms of set theory without foundation, if these are consistent.
+- [Axiom schemata of strong infinity in axiomatic set theory](https://doi.org/10.2140/pjm.1960.10.223) - Azriel Lévy, 1960, article (free), Pacific Journal of Mathematics. Reflection principles for axiomatic set theory, and their use as axioms of strong infinity.
+- [The independence of the continuum hypothesis](https://doi.org/10.1073/pnas.50.6.1143) - Paul J. Cohen, 1963, article (free), Proceedings of the National Academy of Sciences of the United States of America. Introduces forcing and shows that the continuum hypothesis cannot be proved from the axioms of set theory with the axiom of choice. A second part followed in 1964.
+- **Einige Bemerkungen zur axiomatischen Begründung der Mengenlehre** - Thoralf Skolem, 1923, paper, 5. Kongress der Skandinavischen Mathematiker in Helsingfors vom 4. bis 7. Juli 1922. In German. Lecture of 1922. Shows that the axioms of Zermelo have a countable model if they are consistent, and explains why the uncountable sets in it are no contradiction.
+- [Über eine Widerspruchfreiheitsfrage in der axiomatischen Mengenlehre](https://doi.org/10.1515/crll.1929.160.227) - John von Neumann, 1929, article, Journal für die reine und angewandte Mathematik. In German. Gives a proof of relative consistency for his axiom system of set theory.
+- **Fraenkel's addition to the axioms of Zermelo** - Richard Montague, 1961, chapter, Essays on the Foundations of Mathematics. Edited by Y. Bar-Hillel, E. I. J. Poznanski, M. O. Rabin and A. Robinson (MR 0163840). With Lévy 1960, one of the two papers in which the reflection principle of ZF was first studied; Kanamori, The Higher Infinite, p. 58, names the two papers for it.
+- [A hierarchy of formulas in set theory](https://doi.org/10.1090/memo/0057) - Azriel Lévy, 1965, article, Memoirs of the American Mathematical Society. Classifies the formulas of set theory by their blocks of unbounded quantifiers. The Delta_0, Sigma_n and Pi_n formulas of set theory come from this work.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### 2. The constructible universe L
+
+[Read the chapter online](https://math3.tamnd.com/read/f9/constructible-universe/).
+
+Key ideas: definable power set, constructible universe, axiom of constructibility, relative constructibility, ordinal definable set, hereditarily ordinal definable set.
+
+- [The Consistency of the Axiom of Choice and of the Generalized Continuum-Hypothesis with the Axioms of Set Theory](https://doi.org/10.1515/9781400881635) - Kurt Gödel, 1940, book, Princeton University Press. The book with the full proofs, for a theory of sets and classes with finitely many axioms. The constructible sets are built with finitely many operations.
+- [Constructibility](https://doi.org/10.1007/978-3-662-21723-8) - Keith J. Devlin, 1984, book, Springer. A book on the constructible universe L. Chapter II treats the hierarchy of the stages and proves AC and GCH in L.
+- [Set Theory: The Third Millennium Edition, Revised and Expanded](https://doi.org/10.1007/3-540-44761-X) - Thomas Jech, 2003, book, Springer. The standard reference book of set theory at the graduate level. Chapters 2 and 3 treat ordinals, cardinals and the arithmetic of both.
+- **Set Theory** - Kenneth Kunen, 2011, book, College Publications. A graduate text on the axioms, ordinals, cardinals, the cumulative hierarchy, and the methods of independence proofs.
+- [The consistency of the axiom of choice and of the generalized continuum-hypothesis](https://doi.org/10.1073/pnas.24.12.556) - Kurt Gödel, 1938, article (free), Proceedings of the National Academy of Sciences of the United States of America. Announces that the axiom of choice and the continuum hypothesis cannot be refuted from the other axioms of set theory, if these are consistent.
+- [The independence of the continuum hypothesis](https://doi.org/10.1073/pnas.50.6.1143) - Paul J. Cohen, 1963, article (free), Proceedings of the National Academy of Sciences of the United States of America. Introduces forcing and shows that the continuum hypothesis cannot be proved from the axioms of set theory with the axiom of choice. A second part followed in 1964.
+- [Set-theoretic geology](https://doi.org/10.1016/j.apal.2014.11.004) - Gunter Fuchs, Joel David Hamkins and others, 2015, article (free), Annals of Pure and Applied Logic. Studies the models over which the universe is a forcing extension. Its last part has forcing extensions with HOD = L and with V = HOD. Free as arXiv 1107.4776.
+- [On a consistency theorem connected with the generalized continuum problem](https://doi.org/10.1002/malq.19560020804) - András Hajnal, 1956, article, Zeitschrift für mathematische Logik und Grundlagen der Mathematik. Uses constructibility relative to a given set to get consistency results on the generalized continuum problem.
+- [A generalization of Gödel's notion of constructibility](https://doi.org/10.2307/2964211) - Azriel Lévy, 1960, article, Journal of Symbolic Logic. Generalizes the constructible sets to constructibility relative to a given set.
+- [Consistency results about ordinal definability](https://doi.org/10.1016/0003-4843(71)90005-2) - Kenneth McAloon, 1971, article, Annals of Mathematical Logic. Consistency results about the ordinal definable sets by forcing. The method to force V = HOD goes back to this paper.
+- [Ordinal definability](https://doi.org/10.1090/pspum/013.1/0281603) - John Myhill and Dana Scott, 1971, chapter, Axiomatic Set Theory. A paper on the ordinal definable sets and the hereditarily ordinal definable sets.
+- [On the sequence of models HOD_n](https://doi.org/10.4064/fm-82-1-85-93) - Kenneth McAloon, 1974, article, Fundamenta Mathematicae. Studies the models that one gets when one forms HOD again and again inside HOD. The sequence need not stop.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### 3. Gödel: AC and GCH hold in L
+
+[Read the chapter online](https://math3.tamnd.com/read/f9/choice-gch-in-l/).
+
+Key ideas: canonical well-order of L, condensation lemma, diamond principle, Suslin line, Suslin's hypothesis, tree in set theory, Aronszajn tree, Suslin tree.
+
+- [The Consistency of the Axiom of Choice and of the Generalized Continuum-Hypothesis with the Axioms of Set Theory](https://doi.org/10.1515/9781400881635) - Kurt Gödel, 1940, book, Princeton University Press. The book with the full proofs, for a theory of sets and classes with finitely many axioms. The constructible sets are built with finitely many operations.
+- [The Souslin Problem](https://doi.org/10.1007/BFb0065979) - Keith J. Devlin and Håvard Johnsbråten, 1974, book, Springer. A book on Suslin's problem. It contains Jensen's proof that the continuum hypothesis does not imply that there is a Suslin tree.
+- [Constructibility](https://doi.org/10.1007/978-3-662-21723-8) - Keith J. Devlin, 1984, book, Springer. A book on the constructible universe L. Chapter II treats the hierarchy of the stages and proves AC and GCH in L.
+- [Set Theory: The Third Millennium Edition, Revised and Expanded](https://doi.org/10.1007/3-540-44761-X) - Thomas Jech, 2003, book, Springer. The standard reference book of set theory at the graduate level. Chapters 2 and 3 treat ordinals, cardinals and the arithmetic of both.
+- **Set Theory** - Kenneth Kunen, 2011, book, College Publications. A graduate text on the axioms, ordinals, cardinals, the cumulative hierarchy, and the methods of independence proofs.
+- [Problème 3](https://doi.org/10.4064/fm-1-1-223-224) - Michail Souslin, 1920, article (free), Fundamenta Mathematicae. In French. One entry of the list of problems at the end of the first volume. It asks if a complete dense order in which each family of disjoint intervals is countable must be the real line.
+- [Ensembles ordonnés et ramifiés](https://www.numdam.org/item/THESE_1935__175__1_0/) - Georges Kurepa, 1935, article (free), Publications Mathématiques de l'Université de Belgrade. In French. The first theory of trees of uncountable height, with applications to Suslin's problem. The link leads to his thesis with the same title.
+- [The consistency of the axiom of choice and of the generalized continuum-hypothesis](https://doi.org/10.1073/pnas.24.12.556) - Kurt Gödel, 1938, article (free), Proceedings of the National Academy of Sciences of the United States of America. Announces that the axiom of choice and the continuum hypothesis cannot be refuted from the other axioms of set theory, if these are consistent.
+- [Non-provability of Souslin's hypothesis](https://dml.cz/handle/10338.dmlcz/105112) - Tomáš Jech, 1967, article (free), Commentationes Mathematicae Universitatis Carolinae. A model of set theory in which Suslin's hypothesis is false, found independently of Tennenbaum.
+- [Souslin's problem](https://doi.org/10.1073/pnas.59.1.60) - S. Tennenbaum, 1968, article (free), Proceedings of the National Academy of Sciences of the United States of America. Uses forcing to get a model of ZFC with a Suslin tree.
+- [The fine structure of the constructible hierarchy](https://doi.org/10.1016/0003-4843(72)90001-0) - R. Björn Jensen, 1972, article (free), Annals of Mathematical Logic. The theory of the stages of L step by step. It contains the diamond principle and the construction of a Suslin tree in L.
+- [Iterated Cohen extensions and Souslin's problem](https://doi.org/10.2307/1970860) - R. M. Solovay and S. Tennenbaum, 1971, article, Annals of Mathematics. The first iteration of forcing. It gives a model of ZFC in which there is no Suslin tree.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### 4. Forcing posets, dense sets and generic filters
+
+[Read the chapter online](https://math3.tamnd.com/read/f9/forcing-posets/).
+
+Key ideas: forcing poset, compatible conditions, dense subset of a poset, generic filter, Rasiowa-Sikorski lemma, separative poset, regular open set, complete Boolean algebra and 3 more.
+
+- [Set Theory: The Third Millennium Edition, Revised and Expanded](https://doi.org/10.1007/3-540-44761-X) - Thomas Jech, 2003, book, Springer. The standard reference book of set theory at the graduate level. Chapters 2 and 3 treat ordinals, cardinals and the arithmetic of both.
+- **Set Theory** - Kenneth Kunen, 2011, book, College Publications. A graduate text on the axioms, ordinals, cardinals, the cumulative hierarchy, and the methods of independence proofs.
+- [Forcing for Mathematicians](https://doi.org/10.1142/8962) - Nik Weaver, 2014, book, World Scientific. A short introduction to forcing for readers from other parts of mathematics, with applications in analysis and algebra.
+- [Applications of the theory of Boolean rings to general topology](https://doi.org/10.1090/S0002-9947-1937-1501905-7) - Marshall H. Stone, 1937, article (free), Transactions of the American Mathematical Society. Studies the rings of continuous functions on compact spaces, and proves that an algebra of continuous functions that contains the constants and separates points is dense, the first form of the Stone-Weierstrass theorem.
+- [A proof of the completeness theorem of Gödel](https://doi.org/10.4064/fm-37-1-193-200) - Helena Rasiowa and Roman Sikorski, 1950, article (free), Fundamenta Mathematicae. An algebraic proof of the completeness theorem. The lemma on countably many dense sets of a poset carries the names of the two authors.
+- [The independence of the continuum hypothesis](https://doi.org/10.1073/pnas.50.6.1143) - Paul J. Cohen, 1963, article (free), Proceedings of the National Academy of Sciences of the United States of America. Introduces forcing and shows that the continuum hypothesis cannot be proved from the axioms of set theory with the axiom of choice. A second part followed in 1964.
+- [The independence of the continuum hypothesis, II](https://doi.org/10.1073/pnas.51.1.105) - Paul J. Cohen, 1964, article (free), Proceedings of the National Academy of Sciences of the United States of America. The second part of the paper that introduces forcing. It completes the proof that the continuum hypothesis cannot be proved from the axioms of set theory with the axiom of choice.
+- [A proof of the independence of the continuum hypothesis](https://doi.org/10.1007/bf01705520) - Dana Scott, 1967, article, Mathematical Systems Theory. Proves the independence of the continuum hypothesis with Boolean values in place of a generic filter.
+- [Unramified forcing](https://doi.org/10.1090/pspum/013.1/0280359) - Joseph R. Shoenfield, 1971, chapter, Axiomatic Set Theory, Part 1. Presents forcing over a countable transitive model with a partially ordered set of conditions and a generic filter.
+- [Cohen and set theory](https://doi.org/10.2178/bsl/1231081371) - Akihiro Kanamori, 2008, article, The Bulletin of Symbolic Logic. A history of the discovery of forcing and of its first years, with the steps from Cohen's sequences of conditions to partial orders, generic filters and Boolean values.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### 5. Names and the forcing theorem
+
+[Read the chapter online](https://math3.tamnd.com/read/f9/forcing-theorem/).
+
+Key ideas: name in forcing, canonical name, generic extension, forcing relation, forcing theorem, maximum principle of forcing, nice name, Boolean value.
+
+- **Set Theory and the Continuum Hypothesis** - Paul J. Cohen, 1966, book, W. A. Benjamin. Cohen's own account of his method. Covers logic, axiomatic set theory, the constructible sets and the independence of the continuum hypothesis and of the axiom of choice.
+- [Set Theory: The Third Millennium Edition, Revised and Expanded](https://doi.org/10.1007/3-540-44761-X) - Thomas Jech, 2003, book, Springer. The standard reference book of set theory at the graduate level. Chapters 2 and 3 treat ordinals, cardinals and the arithmetic of both.
+- **Set Theory** - Kenneth Kunen, 2011, book, College Publications. A graduate text on the axioms, ordinals, cardinals, the cumulative hierarchy, and the methods of independence proofs.
+- [The independence of the continuum hypothesis](https://doi.org/10.1073/pnas.50.6.1143) - Paul J. Cohen, 1963, article (free), Proceedings of the National Academy of Sciences of the United States of America. Introduces forcing and shows that the continuum hypothesis cannot be proved from the axioms of set theory with the axiom of choice. A second part followed in 1964.
+- [A beginner's guide to forcing](https://doi.org/10.1090/conm/479/09340) - Timothy Y. Chow, 2009, chapter (free), Communicating Mathematics. An informal explanation of forcing for mathematicians who know no set theory, with Boolean-valued models. A free version is on arXiv, 0712.1320.
+- [A formal proof of the independence of the continuum hypothesis](https://doi.org/10.1145/3372885.3373826) - Jesse Michael Han and Floris van Doorn, 2020, article (free), Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020). The Flypitch project. Boolean-valued models in Lean give both directions of the independence of the continuum hypothesis from ZFC.
+- [The method of forcing](https://doi.org/10.1016/j.topol.2025.109500) - Justin Tatch Moore, 2026, article (free), Topology and its Applications. An introduction to forcing for readers with little set theory, with weight on proofs of theorems of ZFC by forcing. A free version is on arXiv, 1902.03235.
+- [Semantical analysis of intuitionistic logic I](https://doi.org/10.1016/S0049-237X(08)71685-9) - Saul A. Kripke, 1965, chapter, Formal Systems and Recursive Functions. Models of intuitionistic logic in which a set of states of knowledge, ordered by growth, forces formulas. Proves that intuitionistic predicate logic is sound and complete for these models.
+- [A proof of the independence of the continuum hypothesis](https://doi.org/10.1007/bf01705520) - Dana Scott, 1967, article, Mathematical Systems Theory. Proves the independence of the continuum hypothesis with Boolean values in place of a generic filter.
+- [Unramified forcing](https://doi.org/10.1090/pspum/013.1/0280359) - Joseph R. Shoenfield, 1971, chapter, Axiomatic Set Theory, Part 1. Presents forcing over a countable transitive model with a partially ordered set of conditions and a generic filter.
+- [Cohen and set theory](https://doi.org/10.2178/bsl/1231081371) - Akihiro Kanamori, 2008, article, The Bulletin of Symbolic Logic. A history of the discovery of forcing and of its first years, with the steps from Cohen's sequences of conditions to partial orders, generic filters and Boolean values.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### 6. Cohen: the independence of CH
+
+[Read the chapter online](https://math3.tamnd.com/read/f9/independence-of-ch/).
+
+Key ideas: Δ-system, Δ-system lemma, countable chain condition, independence of the continuum hypothesis, Cohen real, Cohen forcing, symmetric submodel, hereditarily symmetric name and 1 more.
+
+- **Set Theory and the Continuum Hypothesis** - Paul J. Cohen, 1966, book, W. A. Benjamin. Cohen's own account of his method. Covers logic, axiomatic set theory, the constructible sets and the independence of the continuum hypothesis and of the axiom of choice.
+- [Set Theory: The Third Millennium Edition, Revised and Expanded](https://doi.org/10.1007/3-540-44761-X) - Thomas Jech, 2003, book, Springer. The standard reference book of set theory at the graduate level. Chapters 2 and 3 treat ordinals, cardinals and the arithmetic of both.
+- **Set Theory** - Kenneth Kunen, 2011, book, College Publications. A graduate text on the axioms, ordinals, cardinals, the cumulative hierarchy, and the methods of independence proofs.
+- [Forcing for Mathematicians](https://doi.org/10.1142/8962) - Nik Weaver, 2014, book, World Scientific. A short introduction to forcing for readers from other parts of mathematics, with applications in analysis and algebra.
+- [The independence of the continuum hypothesis](https://doi.org/10.1073/pnas.50.6.1143) - Paul J. Cohen, 1963, article (free), Proceedings of the National Academy of Sciences of the United States of America. Introduces forcing and shows that the continuum hypothesis cannot be proved from the axioms of set theory with the axiom of choice. A second part followed in 1964.
+- [The independence of the continuum hypothesis, II](https://doi.org/10.1073/pnas.51.1.105) - Paul J. Cohen, 1964, article (free), Proceedings of the National Academy of Sciences of the United States of America. The second part of the paper that introduces forcing. It completes the proof that the continuum hypothesis cannot be proved from the axioms of set theory with the axiom of choice.
+- [A formal proof of the independence of the continuum hypothesis](https://doi.org/10.1145/3372885.3373826) - Jesse Michael Han and Floris van Doorn, 2020, article (free), Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020). The Flypitch project. Boolean-valued models in Lean give both directions of the independence of the continuum hypothesis from ZFC.
+- **A theorem from the general theory of sets** - N. A. Shanin, 1946, article, Comptes Rendus (Doklady) de l'Académie des Sciences de l'URSS, Nouvelle Série. The source of the lemma that an uncountable family of finite sets has an uncountable subfamily with one common root.
+- [Intersection theorems for systems of sets](https://doi.org/10.1112/jlms/s1-35.1.85) - Paul Erdős and Richard Rado, 1960, article, Journal of the London Mathematical Society. Introduces sunflowers, which the paper calls Delta-systems, and proves that more than w!(p - 1)^w sets of size w contain a sunflower with p petals.
+- [2^aleph_0 can be anything it ought to be](https://doi.org/10.1016/b978-0-7204-2233-7.50051-4) - Robert M. Solovay, 1965, chapter, The Theory of Models (Proceedings of the 1963 International Symposium at Berkeley). An abstract of one page. It states which cardinals the continuum can be in a forcing extension.
+- **Remark on a combinatorial theorem of Erdős and Rado** - H. L. Abbott and B. Gardner, 1969, chapter, Recent Progress in Combinatorics. Finds that the largest family of triples without a sunflower with three petals has 20 members.
+- [Powers of regular cardinals](https://doi.org/10.1016/0003-4843(70)90012-4) - William B. Easton, 1970, article, Annals of Mathematical Logic. Proves with forcing that, on the regular cardinals, ZFC proves no more about the function that takes κ to 2^κ than that it is nondecreasing and that cf 2^κ > κ.
+- [The Boolean prime ideal theorem does not imply the axiom of choice](https://doi.org/10.1090/pspum/013.1/0284328) - J. D. Halpern and Azriel Lévy, 1971, chapter, Axiomatic Set Theory (Proceedings of Symposia in Pure Mathematics 13, Part 1). Proves that each Boolean algebra has a prime ideal in the basic Cohen model, in which the axiom of choice is false.
+- [Cohen and set theory](https://doi.org/10.2178/bsl/1231081371) - Akihiro Kanamori, 2008, article, The Bulletin of Symbolic Logic. A history of the discovery of forcing and of its first years, with the steps from Cohen's sequences of conditions to partial orders, generic filters and Boolean values.
+
+### 7. Chain conditions and the preservation of cardinals
+
+[Read the chapter online](https://math3.tamnd.com/read/f9/chain-conditions/).
+
+Key ideas: κ-chain condition, κ-closed poset, κ-distributive poset, product forcing, Knaster property, collapsing poset, Lévy collapse, Kurepa tree and 1 more.
+
+- [Proper and Improper Forcing](https://doi.org/10.1007/978-3-662-12831-2) - Saharon Shelah, 1998, book, Springer. The main source for proper forcing and for iterations with countable supports.
+- [Set Theory: The Third Millennium Edition, Revised and Expanded](https://doi.org/10.1007/3-540-44761-X) - Thomas Jech, 2003, book, Springer. The standard reference book of set theory at the graduate level. Chapters 2 and 3 treat ordinals, cardinals and the arithmetic of both.
+- **Set Theory** - Kenneth Kunen, 2011, book, College Publications. A graduate text on the axioms, ordinals, cardinals, the cumulative hierarchy, and the methods of independence proofs.
+- [Séparabilité et multiplication cartésienne des espaces topologiques](https://doi.org/10.4064/fm-34-1-127-143) - Edward Marczewski, 1947, article (free), Fundamenta Mathematicae. In French. Proves that Knaster's property (K) is preserved by products of topological spaces, and asks the same question for the countable chain condition.
+- [The independence of the continuum hypothesis](https://doi.org/10.1073/pnas.50.6.1143) - Paul J. Cohen, 1963, article (free), Proceedings of the National Academy of Sciences of the United States of America. Introduces forcing and shows that the continuum hypothesis cannot be proved from the axioms of set theory with the axiom of choice. A second part followed in 1964.
+- [Projective stationary sets and a strong reflection principle](https://doi.org/10.1112/S0024610798006462) - Qi Feng and Thomas Jech, 1998, article (free), Journal of the London Mathematical Society. Finds when the poset of countable continuous chains through a set of countable sets preserves the stationary subsets of the first uncountable cardinal.
+- [On families of mutually exclusive sets](https://doi.org/10.2307/1968767) - Paul Erdős and Alfred Tarski, 1943, article, Annals of Mathematics. Shows that the least infinite size that no antichain of a partial order has is a regular uncountable cardinal.
+- [Powers of regular cardinals](https://doi.org/10.1016/0003-4843(70)90012-4) - William B. Easton, 1970, article, Annals of Mathematical Logic. Proves with forcing that, on the regular cardinals, ZFC proves no more about the function that takes κ to 2^κ than that it is nondecreasing and that cf 2^κ > κ.
+- [A model of set-theory in which every set of reals is Lebesgue measurable](https://doi.org/10.2307/1970696) - Robert M. Solovay, 1970, article, Annals of Mathematics. Uses the collapse of all cardinals below an inaccessible cardinal to get a model of ZF with dependent choice in which each set of reals is measurable.
+- [The independence of Kurepa's conjecture and two-cardinal conjectures in model theory](https://doi.org/10.1090/pspum/013.1/0277379) - Jack Silver, 1971, paper, Axiomatic Set Theory. Collapses an inaccessible cardinal to the second uncountable one and gets a model without Kurepa trees.
+- [Adding a closed unbounded set](https://doi.org/10.2307/2272248) - James E. Baumgartner, Leo A. Harrington and others, 1976, article, The Journal of Symbolic Logic. Adds a club inside a stationary subset of the first uncountable cardinal without new reals.
+- [Martin's Maximum, saturated ideals, and non-regular ultrafilters. Part I](https://doi.org/10.2307/1971415) - Matthew Foreman, Menachem Magidor and others, 1988, article, Annals of Mathematics. Introduces the forcing axiom for all posets that preserve the stationary subsets of the first uncountable cardinal.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### 8. Easton's theorem on the continuum function
+
+[Read the chapter online](https://math3.tamnd.com/read/f9/easton/).
+
+Key ideas: continuum function, Easton function, Easton support, Easton's theorem, class forcing, singular cardinals hypothesis.
+
+- [Cardinal Arithmetic](https://doi.org/10.1093/oso/9780198537854.001.0001) - Saharon Shelah, 1994, book, Clarendon Press. The theory of possible cofinalities, with the bound on the power of aleph omega in ZFC.
+- [Set Theory: The Third Millennium Edition, Revised and Expanded](https://doi.org/10.1007/3-540-44761-X) - Thomas Jech, 2003, book, Springer. The standard reference book of set theory at the graduate level. Chapters 2 and 3 treat ordinals, cardinals and the arithmetic of both.
+- **Set Theory** - Kenneth Kunen, 2011, book, College Publications. A graduate text on the axioms, ordinals, cardinals, the cumulative hierarchy, and the methods of independence proofs.
+- **Der Potenzbegriff in der Mengenlehre** - Felix Hausdorff, 1904, article, Jahresbericht der Deutschen Mathematiker-Vereinigung. In German. A short paper with the recursion formula for powers of successor alephs.
+- [Zum Kontinuum-Problem](https://doi.org/10.1007/BF01677263) - Julius König, 1905, article, Mathematische Annalen. In German. A short paper on the continuum problem, with the same title as the talk of König at the congress of 1904.
+- [2^aleph_0 can be anything it ought to be](https://doi.org/10.1016/b978-0-7204-2233-7.50051-4) - Robert M. Solovay, 1965, chapter, The Theory of Models (Proceedings of the 1963 International Symposium at Berkeley). An abstract of one page. It states which cardinals the continuum can be in a forcing extension.
+- [Powers of regular cardinals](https://doi.org/10.1016/0003-4843(70)90012-4) - William B. Easton, 1970, article, Annals of Mathematical Logic. Proves with forcing that, on the regular cardinals, ZFC proves no more about the function that takes κ to 2^κ than that it is nondecreasing and that cf 2^κ > κ.
+- [On the singular cardinals problem](https://zbmath.org/0341.02057) - Jack Silver, 1975, chapter, Proceedings of the International Congress of Mathematicians, Vancouver 1974, Volume 1. Proves that GCH cannot fail for the first time at a singular cardinal of uncountable cofinality. The proof uses a generic ultrapower.
+- [On a theorem of Silver](https://doi.org/10.1016/0012-365X(76)90002-9) - James E. Baumgartner and Karel Prikry, 1976, article, Discrete Mathematics. A proof of the theorem of Silver with almost disjoint functions and Fodor's lemma, without forcing.
+- [On the singular cardinals problem I](https://doi.org/10.1007/BF02759779) - Menachem Magidor, 1977, article, Israel Journal of Mathematics. Starts from a model with a supercompact cardinal and makes aleph omega a strong limit cardinal whose power is larger than its successor.
+- [On the singular cardinals problem II](https://doi.org/10.2307/1971065) - Menachem Magidor, 1977, article, Annals of Mathematics. Starts from larger cardinals than the first part and gives a model in which GCH fails for the first time at aleph omega.
+- [Cohen and set theory](https://doi.org/10.2178/bsl/1231081371) - Akihiro Kanamori, 2008, article, The Bulletin of Symbolic Logic. A history of the discovery of forcing and of its first years, with the steps from Cohen's sequences of conditions to partial orders, generic filters and Boolean values.
+- [Class forcing, the forcing theorem and Boolean completions](https://doi.org/10.1017/jsl.2016.4) - Peter Holy, Regula Krapf and others, 2016, article, The Journal of Symbolic Logic. Studies when the forcing theorem holds for a class of conditions, with examples in which it fails.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### 9. Iterated forcing and Martin's axiom
+
+[Read the chapter online](https://math3.tamnd.com/read/f9/martins-axiom/).
+
+Key ideas: Martin's axiom, almost disjoint family, two-step iteration, iterated forcing, finite support iteration, cardinal characteristic of the continuum, bounding number, dominating number and 3 more.
+
+- [Proper and Improper Forcing](https://doi.org/10.1007/978-3-662-12831-2) - Saharon Shelah, 1998, book, Springer. The main source for proper forcing and for iterations with countable supports.
+- [Set Theory: The Third Millennium Edition, Revised and Expanded](https://doi.org/10.1007/3-540-44761-X) - Thomas Jech, 2003, book, Springer. The standard reference book of set theory at the graduate level. Chapters 2 and 3 treat ordinals, cardinals and the arithmetic of both.
+- **Set Theory** - Kenneth Kunen, 2011, book, College Publications. A graduate text on the axioms, ordinals, cardinals, the cumulative hierarchy, and the methods of independence proofs.
+- [On some problems of Hausdorff and of Sierpiński](https://doi.org/10.4064/fm-35-1-29-46) - Fritz Rothberger, 1948, article (free), Fundamenta Mathematicae. Studies towers and other sequences of sets of natural numbers modulo finite sets, long before Martin's axiom.
+- [On the combinatorial principle P(c)](https://doi.org/10.4064/fm-114-2-149-157) - Murray Bell, 1981, article (free), Fundamenta Mathematicae. Shows that the pseudo-intersection number is the place where Martin's axiom for σ-centered posets starts to fail.
+- [Internal Cohen extensions](https://doi.org/10.1016/0003-4843(70)90009-4) - D. A. Martin and R. M. Solovay, 1970, article, Annals of Mathematical Logic. States Martin's axiom and derives its first consequences, for category, measure and the powers of cardinals.
+- [Iterated Cohen extensions and Souslin's problem](https://doi.org/10.2307/1970860) - R. M. Solovay and S. Tennenbaum, 1971, article, Annals of Mathematics. The first iteration of forcing. It gives a model of ZFC in which there is no Suslin tree.
+- [Infinite abelian groups, Whitehead problem and some constructions](https://doi.org/10.1007/BF02757281) - Saharon Shelah, 1974, article, Israel Journal of Mathematics. Shows that the usual axioms of set theory do not decide if every abelian group A with Ext(A, Z) = 0 is free.
+- [Martin's Maximum, saturated ideals, and non-regular ultrafilters. Part I](https://doi.org/10.2307/1971415) - Matthew Foreman, Menachem Magidor and others, 1988, article, Annals of Mathematics. Introduces the forcing axiom for all posets that preserve the stationary subsets of the first uncountable cardinal.
+- [Combinatorial cardinal characteristics of the continuum](https://doi.org/10.1007/978-1-4020-5764-9_7) - Andreas Blass, 2010, chapter, Handbook of Set Theory. The standard survey of the sizes between the first uncountable cardinal and the continuum.
+- [The proper forcing axiom](https://doi.org/10.1142/9789814324359_0038) - Justin Tatch Moore, 2010, paper, Proceedings of the International Congress of Mathematicians 2010 (ICM 2010). A survey of the proper forcing axiom, its history and its consequences.
+- [Cofinality spectrum theorems in model theory, set theory, and general topology](https://doi.org/10.1090/jams830) - M. Malliaris and S. Shelah, 2016, article, Journal of the American Mathematical Society. Proves in ZFC that the pseudo-intersection number and the tower number are equal.
+- [Martin's Maximum++ implies Woodin's axiom (*)](https://doi.org/10.4007/annals.2021.193.3.3) - David Asperó and Ralf Schindler, 2021, article, Annals of Mathematics. Shows that a strong form of Martin's maximum implies an axiom of Woodin.
+
+### 10. Measurable cardinals and Scott's theorem
+
+[Read the chapter online](https://math3.tamnd.com/read/f9/measurable-cardinals/).
+
+Key ideas: measurable cardinal, κ-complete ultrafilter, normal ultrafilter, ultrapower of the universe, elementary embedding of the universe, critical point of an elementary embedding, zero sharp, Woodin cardinal and 1 more.
+
+- [Set Theory: The Third Millennium Edition, Revised and Expanded](https://doi.org/10.1007/3-540-44761-X) - Thomas Jech, 2003, book, Springer. The standard reference book of set theory at the graduate level. Chapters 2 and 3 treat ordinals, cardinals and the arithmetic of both.
+- [The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings](https://doi.org/10.1007/978-3-540-88867-3) - Akihiro Kanamori, 2003, book, Springer. The standard book on large cardinals. Sections 2, 5 and 7 to 9 are closest to Chapter 10 of F9.
+- [The Ultrapower Axiom](https://doi.org/10.1515/9783110719734) - Gabriel Goldberg, 2022, book, De Gruyter. The structure of countably complete ultrafilters under one axiom that compares ultrapowers.
+- [Zur Masstheorie in der allgemeinen Mengenlehre](https://doi.org/10.4064/fm-16-1-140-150) - Stanisław Ulam, 1930, article (free), Fundamenta Mathematicae. In German. Measures on all the subsets of a set; the matrix that shows that no such measure with the values 0 and 1 vanishes on points of a set of size aleph-one.
+- **Sur un problème de la théorie des relations** - Wacław Sierpiński, 1933, article (free), Annali della Scuola Normale Superiore di Pisa (2). A coloring of the pairs of real numbers with two colors and without uncountable homogeneous sets.
+- [Incompactness in languages with infinitely long expressions](https://doi.org/10.4064/fm-53-3-309-324) - W. Hanf, 1964, article (free), Fundamenta Mathematicae. The method that shows that the first inaccessible cardinal is not measurable.
+- [From accessible to inaccessible cardinals](https://doi.org/10.4064/fm-53-3-225-308) - H. J. Keisler and Alfred Tarski, 1964, article (free), Fundamenta Mathematicae. A long study of the properties of large cardinals, among them the measurable ones.
+- [Measurable cardinals and analytic games](https://doi.org/10.4064/fm-66-3-287-291) - Donald A. Martin, 1970, article (free), Fundamenta Mathematicae. A measurable cardinal implies that all analytic games are determined.
+- [A proof of projective determinacy](https://doi.org/10.1090/S0894-0347-1989-0955605-X) - Donald A. Martin and John R. Steel, 1989, article (free), Journal of the American Mathematical Society. Infinitely many Woodin cardinals imply that all projective games are determined.
+- [On the singular cardinal hypothesis](https://doi.org/10.1090/S0002-9947-1992-1073778-4) - William J. Mitchell, 1992, article (free), Transactions of the American Mathematical Society. A strong limit singular cardinal whose power is larger than its successor gives an inner model with large cardinals. The preprint is math/9204202 on arXiv.
+- [What is Cantor's continuum problem?](https://doi.org/10.2307/2304666) - Kurt Gödel, 1947, article, The American Mathematical Monthly. Gödel discusses why new axioms of set theory, among them strong axioms of infinity, can decide the continuum hypothesis.
+- **Measurable cardinals and constructible sets** - Dana Scott, 1961, article, Bulletin de l'Académie Polonaise des Sciences, Série des Sciences Mathématiques, Astronomiques et Physiques. The ultrapower of the universe, and the proof that V is not L if there is a measurable cardinal.
+- [Measurable cardinals and the continuum hypothesis](https://doi.org/10.1007/BF02771612) - Azriel Lévy and Robert M. Solovay, 1967, article, Israel Journal of Mathematics. Small forcing preserves measurable cardinals, so they do not decide the continuum hypothesis.
+- [A model of set-theory in which every set of reals is Lebesgue measurable](https://doi.org/10.2307/1970696) - Robert M. Solovay, 1970, article, Annals of Mathematics. Uses the collapse of all cardinals below an inaccessible cardinal to get a model of ZF with dependent choice in which each set of reals is measurable.
+- [Elementary embeddings and infinitary combinatorics](https://doi.org/10.2307/2269948) - Kenneth Kunen, 1971, article, Journal of Symbolic Logic. With the axiom of choice there is no nontrivial elementary embedding of the universe into itself.
+- [Some strong axioms of infinity incompatible with the axiom of constructibility](https://doi.org/10.1016/0003-4843(71)90009-X) - Frederick Rowbottom, 1971, article, Annals of Mathematical Logic. Partition properties of measurable cardinals, and the countability of the set of the constructible reals.
+- [Some applications of model theory in set theory](https://doi.org/10.1016/0003-4843(71)90010-6) - Jack H. Silver, 1971, article, Annals of Mathematical Logic. Indiscernibles for L, and the set of integers called zero sharp.
+- [Elementary embeddings of models of set-theory and certain subtheories](https://doi.org/10.1090/pspum/013.2/0376347) - Haim Gaifman, 1974, paper, Axiomatic Set Theory. Embeddings of models of set theory and their iterations.
+- [On the singular cardinals problem I](https://doi.org/10.1007/BF02759779) - Menachem Magidor, 1977, article, Israel Journal of Mathematics. Starts from a model with a supercompact cardinal and makes aleph omega a strong limit cardinal whose power is larger than its successor.
+- [On the singular cardinals problem II](https://doi.org/10.2307/1971065) - Menachem Magidor, 1977, article, Annals of Mathematics. Starts from larger cardinals than the first part and gives a model in which GCH fails for the first time at aleph omega.
+- [Large cardinals imply that every reasonably definable set of reals is Lebesgue measurable](https://doi.org/10.1007/BF02801471) - Saharon Shelah and Hugh Woodin, 1990, article, Israel Journal of Mathematics. Large cardinals such as supercompact ones give Lebesgue measurability for the sets of reals in L(R).
+- [No elementary embedding from V into V is definable from parameters](https://doi.org/10.2307/2586799) - Akira Suzuki, 1999, article, Journal of Symbolic Logic. A proof in ZF, without the axiom of choice, that no nontrivial elementary embedding of the universe into itself is defined by a formula with parameters.
+- [In search of Ultimate-L: the 19th Midrasha Mathematicae lectures](https://doi.org/10.1017/bsl.2016.34) - W. Hugh Woodin, 2017, article, The Bulletin of Symbolic Logic. Lectures on the HOD conjecture and the Ultimate-L conjecture.
+- [Large cardinals, structural reflection, and the HOD Conjecture](https://arxiv.org/abs/2411.11568) - Juan P. Aguilera, Joan Bagaria and others, 2024, preprint (free). Defines exacting and ultraexacting cardinals. First version of 18 November 2024, updated on 16 September 2025. The arXiv page named no journal on 25 December 2026.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### 11. A first look at descriptive set theory and determinacy
+
+[Read the chapter online](https://math3.tamnd.com/read/f9/descriptive-determinacy/).
+
+Key ideas: Borel hierarchy, analytic set, projective set, lightface class, Suslin's theorem, property of Baire, perfect set property, Shoenfield absoluteness and 6 more.
+
+- [Descriptive Set Theory](https://doi.org/10.1090/surv/155) - Yiannis N. Moschovakis, 2009, book (free), American Mathematical Society. The book on the effective theory, with games, projective sets and the constructible universe. The introduction and the remarks at the ends of the chapters tell the history. The author has the text on his page at UCLA.
+- [Measure and Category](https://doi.org/10.1007/978-1-4684-9339-9) - John C. Oxtoby, 1980, book, Springer. A short book that compares the small sets of measure theory with the meagre sets of the Baire category theorem, with the nowhere differentiable functions and the Banach-Mazur game.
+- [Classical Descriptive Set Theory](https://doi.org/10.1007/978-1-4612-4190-4) - Alexander S. Kechris, 1995, book, Springer. The standard text on the Borel and analytic sets of complete separable metric spaces. Its first chapter proves that each uncountable closed set contains a copy of the Cantor set, and the theorem of Cantor and Bendixson.
+- [Set Theory: The Third Millennium Edition, Revised and Expanded](https://doi.org/10.1007/3-540-44761-X) - Thomas Jech, 2003, book, Springer. The standard reference book of set theory at the graduate level. Chapters 2 and 3 treat ordinals, cardinals and the arithmetic of both.
+- [The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings](https://doi.org/10.1007/978-3-540-88867-3) - Akihiro Kanamori, 2003, book, Springer. The standard book on large cardinals. Sections 2, 5 and 7 to 9 are closest to Chapter 10 of F9.
+- **Sur les fonctions représentables analytiquement** - Henri Lebesgue, 1905, article (free), Journal de mathématiques pures et appliquées. In French, in series 6 of the journal. The first systematic study of the Borel sets and of the functions of Baire, with a famous error about projections. The data are those of zbMATH.
+- **Sur la classification de M. Baire** - Nikolai Lusin, 1917, article (free), Comptes rendus hebdomadaires des séances de l'Académie des sciences. In French. The paper on analytic sets that follows the one of Suslin. The data are those of zbMATH.
+- **Sur une définition des ensembles mesurables B sans nombres transfinis** - Mikhail Suslin, 1917, article (free), Comptes rendus hebdomadaires des séances de l'Académie des sciences. In French. The first paper on analytic sets. The data are those of zbMATH.
+- [On the axiom of determinateness](https://doi.org/10.4064/fm-53-2-205-224) - Jan Mycielski, 1964, article (free), Fundamenta Mathematicae. The first long study of the consequences of the axiom of determinacy.
+- [On the Lebesgue measurability and the axiom of determinateness](https://doi.org/10.4064/fm-54-1-67-71) - Jan Mycielski and S. Świerczkowski, 1964, article (free), Fundamenta Mathematicae. Under the axiom of determinacy each set of reals is Lebesgue measurable.
+- [Perfect subsets of definable sets of real numbers](https://doi.org/10.2140/pjm.1970.35.451) - Richard Mansfield, 1970, article (free), Pacific Journal of Mathematics. Perfect subsets of sets on the second level of the projective hierarchy, by trees.
+- [Measurable cardinals and analytic games](https://doi.org/10.4064/fm-66-3-287-291) - Donald A. Martin, 1970, article (free), Fundamenta Mathematicae. A measurable cardinal implies that all analytic games are determined.
+- [A proof of projective determinacy](https://doi.org/10.1090/S0894-0347-1989-0955605-X) - Donald A. Martin and John R. Steel, 1989, article (free), Journal of the American Mathematical Society. Infinitely many Woodin cardinals imply that all projective games are determined.
+- [A formalization of Borel determinacy in Lean](https://doi.org/10.46298/afm.15202) - Sven Manthe, 2026, article (free), Annals of Formalized Mathematics. Martin's theorem that Borel games are determined, in Lean 4. A free copy is arXiv 2502.03432.
+- **Über eine Anwendung der Mengenlehre auf die Theorie des Schachspiels** - Ernst Zermelo, 1913, paper, Proceedings of the Fifth International Congress of Mathematicians (Cambridge, 1912), Volume II, edited by E. W. Hobson and A. E. H. Love. The talk on chess at the congress of 1912. It asks what it means for a player to be in a winning position, and shows that a win from such a position takes no more moves than there are positions. An English translation is in the appendix of Schwalbe and Walker (2001).
+- [Infinite games with perfect information](https://doi.org/10.1515/9781400881970-014) - David Gale and F. M. Stewart, 1953, chapter, Contributions to the Theory of Games, Volume II. Shows that open games are determined and that some infinite game is not determined.
+- [The Banach-Mazur game and Banach category theorem](https://doi.org/10.1515/9781400882151-009) - John C. Oxtoby, 1957, chapter, Contributions to the Theory of Games, Volume III. Proves that the second player wins the game of Banach and Mazur exactly for the meagre sets, in each topological space.
+- **The problem of predicativity** - Joseph R. Shoenfield, 1961, chapter, Essays on the Foundations of Mathematics, dedicated to A. A. Fraenkel on his seventieth anniversary. Contains the absoluteness theorem of Shoenfield. The data are those of the bibliography of Moschovakis (2009); zbMATH gives the same pages and the year 1962.
+- **A mathematical axiom contradicting the axiom of choice** - Jan Mycielski and Hugo Steinhaus, 1962, article, Bulletin de l'Académie Polonaise des Sciences, Série des sciences mathématiques, astronomiques et physiques. Proposes the axiom of determinacy. The data are those of zbMATH and of the review in the Journal of Symbolic Logic.
+- [Infinite games of perfect information](https://doi.org/10.1515/9781400882014-008) - Morton Davis, 1964, chapter, Advances in Game Theory. Introduces the game for perfect subsets and shows that the games of the third level of the Borel hierarchy are determined.
+- [A model of set-theory in which every set of reals is Lebesgue measurable](https://doi.org/10.2307/1970696) - Robert M. Solovay, 1970, article, Annals of Mathematics. Uses the collapse of all cardinals below an inaccessible cardinal to get a model of ZF with dependent choice in which each set of reals is measurable.
+- [Higher set theory and mathematical practice](https://doi.org/10.1016/0003-4843(71)90018-0) - Harvey M. Friedman, 1971, article, Annals of Mathematical Logic. Shows that a proof of Borel determinacy needs the axiom of replacement.
+- [Borel determinacy](https://doi.org/10.2307/1971035) - Donald A. Martin, 1975, article, Annals of Mathematics. Proves in ZFC that each Borel game is determined.
+- [Analytic determinacy and 0#](https://doi.org/10.2307/2273508) - Leo Harrington, 1978, article, Journal of Symbolic Logic. The converse of the theorem of Martin on analytic games. Determinacy of these games gives zero sharp.
+- [Can you take Solovay's inaccessible away?](https://doi.org/10.1007/BF02760522) - Saharon Shelah, 1984, article, Israel Journal of Mathematics. Measurability of all sets of reals needs an inaccessible cardinal, and the property of Baire does not.
+- [Large cardinals imply that every reasonably definable set of reals is Lebesgue measurable](https://doi.org/10.1007/BF02801471) - Saharon Shelah and Hugh Woodin, 1990, article, Israel Journal of Mathematics. Large cardinals such as supercompact ones give Lebesgue measurability for the sets of reals in L(R).
+- [An elementary problem equivalent to the Riemann hypothesis](https://doi.org/10.1080/00029890.2002.11919883) - Jeffrey C. Lagarias, 2002, article, The American Mathematical Monthly. The data are those of Crossref.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### 12. Forcing in a proof assistant
+
+[Read the chapter online](https://math3.tamnd.com/read/f9/forcing-proof-assistant/).
+
+Key ideas: sets as trees, deep embedding, Boolean-valued model.
+
+- [The Relative Consistency of the Axiom of Choice Mechanized Using Isabelle/ZF](https://doi.org/10.1112/S1461157000000449) - Lawrence C. Paulson, 2003, article (free), LMS Journal of Computation and Mathematics. In Isabelle/ZF, the class L, a proof that L satisfies V = L, and a proof that V = L implies the axiom of choice. A free copy is arXiv 2104.12674.
+- [A formal proof of the independence of the continuum hypothesis](https://doi.org/10.1145/3372885.3373826) - Jesse Michael Han and Floris van Doorn, 2020, article (free), Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020). The Flypitch project. Boolean-valued models in Lean give both directions of the independence of the continuum hypothesis from ZFC.
+- [The Lean mathematical library](https://doi.org/10.1145/3372885.3373824) - The mathlib Community, 2020, article (free), Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020). The design of Mathlib, its type classes and its conventions for names.
+- [The formal verification of the ctm approach to forcing](https://doi.org/10.1016/j.apal.2024.103413) - Emmanuel Gunther, Miguel Pagano and others, 2024, article (free), Annals of Pure and Applied Logic. Countable transitive models and their generic extensions in Isabelle/ZF, with the list of the instances of replacement that the proof uses. A free copy is arXiv 2210.15609.
+- [Sets in types, types in sets](https://doi.org/10.1007/BFb0014566) - Benjamin Werner, 1997, paper, Theoretical Aspects of Computer Software, Third International Symposium, TACS'97, Sendai, Japan. Builds a set model of the calculus of inductive constructions with universes read as stages of the cumulative hierarchy at inaccessible cardinals, and encodes ZFC in the calculus with sets as well-founded trees, checked in Coq. The two hierarchies, with n universes and with n inaccessibles, interleave.
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Saharon Shelah** - Volumes: [F9](../volumes/F9-forcing.md), [A10](../volumes/A10-homological-algebra.md), [D7](../volumes/D7-extremal-combinatorics.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 7.
+- **Azriel Lévy** - Volumes: [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md). Cited works: 5.
+- **Dana Scott** - Volumes: [F9](../volumes/F9-forcing.md). Cited works: 3.
+- **Donald A. Martin** - Volumes: [F9](../volumes/F9-forcing.md). Cited works: 3.
+- **Jan Mycielski** - Volumes: [F9](../volumes/F9-forcing.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md). Cited works: 4.
+- **Kurt Gödel** - Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [F3](../volumes/F3-set-theory.md), [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md), [F9](../volumes/F9-forcing.md). Cited works: 7.
+- **Menachem Magidor** - Volumes: [F9](../volumes/F9-forcing.md). Cited works: 3.
+- **Paul J. Cohen** - Volumes: [F1](../volumes/F1-proofs.md), [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md). Cited works: 3.
+- **Robert M. Solovay** - Volumes: [F9](../volumes/F9-forcing.md). Cited works: 3.
+- **Akihiro Kanamori** - Volumes: [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md). Cited works: 3.
+- **Alfred Tarski** - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [F2](../volumes/F2-logic.md), [F3](../volumes/F3-set-theory.md), [F5](../volumes/F5-computability.md), [F9](../volumes/F9-forcing.md), [N6](../volumes/N6-measure.md), [N16](../volumes/N16-ergodic-theory.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 9.
+- **Ernst Zermelo** - Volumes: [F1](../volumes/F1-proofs.md), [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md), [N16](../volumes/N16-ergodic-theory.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 6.
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [A formalization of Borel determinacy in Lean](https://doi.org/10.46298/afm.15202) - Sven Manthe, 2026, article (free), Annals of Formalized Mathematics. Martin's theorem that Borel games are determined, in Lean 4. A free copy is arXiv 2502.03432.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+- [The method of forcing](https://doi.org/10.1016/j.topol.2025.109500) - Justin Tatch Moore, 2026, article (free), Topology and its Applications. An introduction to forcing for readers with little set theory, with weight on proofs of theorems of ZFC by forcing. A free version is on arXiv, 1902.03235.
+- [Large cardinals, structural reflection, and the HOD Conjecture](https://arxiv.org/abs/2411.11568) - Juan P. Aguilera, Joan Bagaria and others, 2024, preprint (free). Defines exacting and ultraexacting cardinals. First version of 18 November 2024, updated on 16 September 2025. The arXiv page named no journal on 25 December 2026.
+- [The formal verification of the ctm approach to forcing](https://doi.org/10.1016/j.apal.2024.103413) - Emmanuel Gunther, Miguel Pagano and others, 2024, article (free), Annals of Pure and Applied Logic. Countable transitive models and their generic extensions in Isabelle/ZF, with the list of the instances of replacement that the proof uses. A free copy is arXiv 2210.15609.
+- [Martin's Maximum++ implies Woodin's axiom (*)](https://doi.org/10.4007/annals.2021.193.3.3) - David Asperó and Ralf Schindler, 2021, article, Annals of Mathematics. Shows that a strong form of Martin's maximum implies an axiom of Woodin.
+- [A formal proof of the independence of the continuum hypothesis](https://doi.org/10.1145/3372885.3373826) - Jesse Michael Han and Floris van Doorn, 2020, article (free), Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020). The Flypitch project. Boolean-valued models in Lean give both directions of the independence of the continuum hypothesis from ZFC.
+- [The Lean mathematical library](https://doi.org/10.1145/3372885.3373824) - The mathlib Community, 2020, article (free), Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020). The design of Mathlib, its type classes and its conventions for names.
+
+### Recent research in the plan
+
+The theorem of Asperó and Schindler (2021) that Martin's maximum ++ implies Woodin's axiom (*), which joins two programs that decide the size of the continuum as $\aleph_2$; Malliaris and Shelah's proof that the cardinal characteristics $\mathfrak{p}$ and $\mathfrak{t}$ are equal (2016); Goldberg's Ultrapower Axiom; Woodin's HOD dichotomy and the Ultimate L program; the formal proofs of the independence of CH in Lean 3 (the Flypitch project of Han and van Doorn) and in Isabelle/ZF (Gunther, Pagano, Sánchez Terraf and Steinberg).
+
+## Formal mathematics
+
+Where the subject stands in [Mathlib](https://leanprover-community.github.io/mathlib4_docs/), the library of formal mathematics in Lean, as the plan of the volume says:
+
+`Mathlib/SetTheory/ZFC` (`ZFSet`, `Class.lean`, `Rank.lean`), `Mathlib/SetTheory/Cardinal` (`Continuum.lean`, `Regular.lean`, `Cofinality`), `Mathlib/Order/Filter`. Forcing is not in Mathlib; the Flypitch project is in Lean 3 and is not ported, so the forcing theorem is stated with a written reason until math3-lean or a port carries it.
+
+---
+
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

@@ -1,0 +1,92 @@
+# Contributing
+
+Thank you for your help. This guide tells you how to add an entry, how to correct an entry, and how the pages are made.
+
+## How the list is made
+
+The pages in `README.md`, `shelves/`, `volumes/` and `topics/` are generated. Do not edit them by hand. The generator `tools/awesome.py` reads two sources:
+
+- The data of [math3-handbook](https://github.com/tamnd/math3-handbook) at the commit in `data/handbook.lock`: the shelves, the levels, the volumes and their prerequisites, the chapters, the concepts, the reading paths and the references. To change one of these, open a pull request in math3-handbook.
+- The curated data in `data/`: courses, people, extra works and general resources. To change one of these, open a pull request here.
+
+## Set up
+
+You need [uv](https://docs.astral.sh/uv/). Then:
+
+```sh
+uv run tools/awesome.py sync      # fetch the handbook data and build the pages
+uv run tools/awesome.py check     # check the curated data
+uv run tools/awesome.py build     # build the pages again after a change
+uv run --group dev pytest         # run the tests
+```
+
+The `sync` command fetches only the data files of the handbook, about 50 MB.
+
+## Add an entry
+
+1. Open the page of the course, the person or the work. The page must show what the entry says: the title, the institution and the term of a course, the name of a person, the title and the authors of a work.
+2. Add a record to the file of its shelf: `data/courses/<shelf>.yaml`, `data/people/<shelf>.yaml` or `data/works/<shelf>.yaml`. General resources go in `data/resources.yaml`. The fields of each kind of record are in the section below.
+3. Write the note: one sentence in plain English, at most 40 words, that tells the reader what they get. Do not use em dashes or en dashes. Do not use words of praise, such as "beautiful" or "powerful". Say what the entry does.
+4. Set `checked` to the date on which you opened the page.
+5. Run `check` and `build`, and commit the data and the pages together.
+
+Do not add a link that you did not open. Do not make a link from a pattern, such as a course number put into the address of another course.
+
+## The fields of a record
+
+A course:
+
+```yaml
+- id: mit-18-06-2010
+  title: Linear Algebra
+  number: "18.06"
+  institution: MIT OpenCourseWare
+  instructors: [Gilbert Strang]
+  term: Spring 2010
+  url: https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/
+  materials: [video, notes, problems, exams]
+  free: true
+  level: undergraduate
+  volumes: [A1]
+  note: The video lectures of Strang, with problem sets and exams with solutions.
+  checked: 2026-12-27
+```
+
+The materials are `video`, `notes`, `problems`, `solutions`, `exams`, `book` and `code`. The levels are `elementary`, `middle`, `high`, `undergraduate`, `graduate` and `research`.
+
+A person:
+
+```yaml
+- id: noether-emmy
+  name: Emmy Noether
+  aliases: [E. Noether]
+  born: 1882
+  died: 1935
+  shelves: [A]
+  volumes: [A4, A7]
+  field: Abstract algebra
+  note: Made ideals and chain conditions the language of algebra.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/
+  checked: 2026-12-27
+```
+
+The link kinds are `homepage`, `mactutor`, `institution`, `wikipedia`, `blog`, `genealogy` and `orcid`. For a living person, give only professional facts and links. Do not add an email address, a social media account or a photo. The `aliases` join the forms of the name that the handbook uses, so that the people page counts the person one time. An organization has `kind: organization` and no `shelves`.
+
+An extra work has the fields of a reference of the handbook (`key`, `type`, `authors`, `title`, `year`, and `doi`, `url`, `arxiv` or `isbn`), with `volumes`, `note` and `checked`. Its key must not exist in the handbook. If the handbook already cites the work, the list prints the record of the handbook.
+
+A general resource has `id`, `group`, `title`, `url`, `free`, `note` and `checked`, and `shelves` if it is for some shelves only. The groups are `search`, `reference`, `questions`, `history`, `formal`, `software`, `texts` and `courses`.
+
+## Correct an entry
+
+If a link is dead or an entry is wrong, open an issue with the template "Dead link or wrong entry", or send a pull request that corrects the record. If the entry comes from the handbook, the correction goes to math3-handbook.
+
+## Pull requests
+
+- Keep one subject in one pull request.
+- Give the pull request the labels that fit: `kind/data` for data, `kind/feature` or `kind/fix` for the generator, `kind/ci` for the workflows, and a `shelf/<letter>` label for data of one shelf.
+- The CI workflow must pass.
+
+## Style
+
+Write in plain technical English, in the style of ASD-STE100: short sentences, one subject in each sentence, the active voice, and common words. Do not break a line in the middle of a sentence. Do not use em dashes or en dashes.
