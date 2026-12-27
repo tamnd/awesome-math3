@@ -331,6 +331,11 @@ Key ideas: second variation of area, stable minimal hypersurface, Simons' identi
 - [The stable Bernstein theorem in R^7](https://arxiv.org/abs/2609.15720) - Han Hong, Haizhong Li and others, 2026, preprint (free). Claims that a complete two-sided stable minimal hypersurface in R^7 is flat, with a positive eigenfunction of finite energy. Version 4 is of 24 December 2026.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
+## Courses
+
+- [Special Geometric Structures and Analysis](https://legacy.slmath.org/summer_schools/1066) - SLMath, Alessandro Pigati and Xuwen Zhu, Summer 2024, notes, problems, video (free). Summer school videos, lecture notes and problem sessions include a geometric measure theory course on rectifiable sets, currents and varifolds.
+- [Geometrische Maßtheorie](https://home.mathematik.uni-freiburg.de/analysis/GMT%20WS2017-2018/GMT%20im%20WS_2017-2018,%20Mathematisches%20Institut,%20Freiburg%20im%20Breisgau.html) - Universität Freiburg, Andrea Marchese, WS 2017-2018, notes, problems (free). The course page is in German, but the lecture notes are in English and cover measure theory, rectifiable sets and currents, with exercises.
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.
@@ -341,10 +346,10 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Herbert Federer** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md), [G9](../volumes/G9-differential-topology.md). Cited works: 6.
 - **A. S. Besicovitch** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 7.
 - **Guido De Philippis** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 5.
-- **Otis Chodosh** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 5.
+- **Otis Chodosh** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md), [N28](../volumes/N28-index-theory.md). Cited works: 6.
 - **David Preiss** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 4.
 - **Francesco Maggi** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 4.
-- **Chao Li** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 3.
+- **Chao Li** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md), [N28](../volumes/N28-index-theory.md). Cited works: 4.
 - **Emanuele Spadaro** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 3.
 - **Ennio De Giorgi** - Volumes: [N11](../volumes/N11-elliptic-equations.md), [N20](../volumes/N20-geometric-measure-theory.md), [G3](../volumes/G3-curves-and-surfaces.md). Cited works: 7.
 

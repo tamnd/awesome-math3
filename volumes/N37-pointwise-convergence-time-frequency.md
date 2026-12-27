@@ -14,13 +14,45 @@ Does the Fourier series of a square-integrable function converge at almost every
 
 **Milestone.** Carleson's theorem: the Fourier series of a function in L^2 of the circle converges almost everywhere, with Hunt's extension to L^p for p > 1.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Classical and Multilinear Harmonic Analysis](https://doi.org/10.1017/cbo9781139047081) - Camil Muscalu and Wilhelm Schlag, 2013, book, Cambridge University Press. Volume I covers Fourier series, Calderón-Zygmund theory, Littlewood-Paley theory, BMO and Hardy spaces, oscillatory integrals and restriction, with many exercises.
+- [Classical and Multilinear Harmonic Analysis](https://doi.org/10.1017/cbo9781139410397) - Camil Muscalu and Wilhelm Schlag, 2013, book, Cambridge University Press. Volume II treats multilinear operators, the bilinear Hilbert transform, Carleson's theorem by time-frequency analysis, and the Calderón commutators.
+- [Wave Packet Analysis](https://doi.org/10.1090/cbms/105) - Christoph Thiele, 2006, book, American Mathematical Society. Short lectures on time-frequency analysis that prove the boundedness of the bilinear Hilbert transform and Carleson's theorem with wave packets and tree selection.
+
 ## Chapters in the plan
 
 1 Pointwise convergence: Lusin's problem and Kolmogorov's counterexample; 2 Maximal operators and the Stein-Nikishin principle; 3 Wave packets and the time-frequency plane; 4 Carleson's theorem by Fefferman's method; 5 The proof of Lacey and Thiele; 6 The bilinear Hilbert transform; 7 Polynomial Carleson operators; 8 Variation and oscillation estimates; 9 Pointwise ergodic theorems along polynomials; 10 Discrete analogues and the circle method; 11 Sparse domination and the A_2 theorem; 12 A formal proof of Carleson's theorem.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Wave Packet Analysis](https://doi.org/10.1090/cbms/105) - Christoph Thiele, 2006, book, American Mathematical Society. Short lectures on time-frequency analysis that prove the boundedness of the bilinear Hilbert transform and Carleson's theorem with wave packets and tree selection.
+- [Classical and Multilinear Harmonic Analysis](https://doi.org/10.1017/cbo9781139047081) - Camil Muscalu and Wilhelm Schlag, 2013, book, Cambridge University Press. Volume I covers Fourier series, Calderón-Zygmund theory, Littlewood-Paley theory, BMO and Hardy spaces, oscillatory integrals and restriction, with many exercises.
+- [Classical and Multilinear Harmonic Analysis](https://doi.org/10.1017/cbo9781139410397) - Camil Muscalu and Wilhelm Schlag, 2013, book, Cambridge University Press. Volume II treats multilinear operators, the bilinear Hilbert transform, Carleson's theorem by time-frequency analysis, and the Calderón commutators.
+- [The Polynomial Carleson operator](https://arxiv.org/abs/1105.4504) - Victor Lie, 2020, article (free), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2020.192.1.2). Proves that the Carleson operator with polynomial phases of any degree is bounded on L^p for 1 < p < infinity, which answers a question of Stein.
+- [Pointwise ergodic theorems for non-conventional bilinear polynomial averages](https://arxiv.org/abs/2008.00857) - Ben Krause, Mariusz Mirek and others, 2022, article (free), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2022.195.3.4). Proves pointwise convergence of the bilinear averages along x and a polynomial of degree at least 2, with time-frequency methods and inverse theorems.
+
 ## Sources in the plan
 
 Thiele, *Wave Packet Analysis* (2006); Muscalu and Schlag, *Classical and Multilinear Harmonic Analysis* (2013); Grafakos, *Modern Fourier Analysis* (3rd edition, 2014).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Camil Muscalu** - Volumes: [N37](../volumes/N37-pointwise-convergence-time-frequency.md). Cited works: 2.
+- **Wilhelm Schlag** - Volumes: [N37](../volumes/N37-pointwise-convergence-time-frequency.md). Cited works: 2.
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [Pointwise ergodic theorems for non-conventional bilinear polynomial averages](https://arxiv.org/abs/2008.00857) - Ben Krause, Mariusz Mirek and others, 2022, article (free), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2022.195.3.4). Proves pointwise convergence of the bilinear averages along x and a polynomial of degree at least 2, with time-frequency methods and inverse theorems.
+- [The Polynomial Carleson operator](https://arxiv.org/abs/1105.4504) - Victor Lie, 2020, article (free), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2020.192.1.2). Proves that the Carleson operator with polynomial phases of any degree is bounded on L^p for 1 < p < infinity, which answers a question of Stein.
 
 ### Recent research in the plan
 

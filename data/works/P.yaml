@@ -1,0 +1,533 @@
+- key: andersonguionnetzeitouni2009
+  type: book
+  authors: [Greg W. Anderson, Alice Guionnet, Ofer Zeitouni]
+  title: An Introduction to Random Matrices
+  publisher: Cambridge University Press
+  series: Cambridge Studies in Advanced Mathematics
+  year: 2009
+  doi: 10.1017/cbo9780511801334
+  open: false
+  volumes: [P9]
+  note: A graduate text that proves the semicircle law, the Tracy and Widom limits and large deviations for Wigner and Gaussian ensembles, and adds free probability and the stochastic calculus that the proofs use.
+  checked: 2026-12-27
+- key: erdosyau2017
+  type: book
+  authors: [László Erdős, Horng-Tzer Yau]
+  title: A Dynamical Approach to Random Matrix Theory
+  publisher: American Mathematical Society
+  series: Courant Lecture Notes
+  year: 2017
+  doi: 10.1090/cln/028
+  open: false
+  volumes: [P9]
+  note: Lecture notes that prove local laws and the universality of local eigenvalue statistics for Wigner matrices with Dyson Brownian motion, in a three step method with full proofs.
+  checked: 2026-12-27
+- key: tao2012rmt
+  type: book
+  authors: [Terence Tao]
+  title: Topics in Random Matrix Theory
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics
+  year: 2012
+  doi: 10.1090/gsm/132
+  url: https://terrytao.files.wordpress.com/2011/02/matrix-book.pdf
+  open: true
+  volumes: [P9]
+  note: A free draft of a graduate text that starts with concentration of measure and the operator norm, then proves the semicircle and circular laws and gives the main ideas of local universality.
+  checked: 2026-12-27
+- key: grimmett1999
+  type: book
+  authors: [Geoffrey Grimmett]
+  title: Percolation
+  edition: 2
+  publisher: Springer
+  series: Grundlehren der mathematischen Wissenschaften
+  year: 1999
+  doi: 10.1007/978-3-662-03981-6
+  open: false
+  volumes: [P10]
+  note: The standard reference on bond percolation on the lattice, with the critical probability, the subcritical and supercritical phases, the uniqueness of the infinite cluster and the open problems at criticality.
+  checked: 2026-12-27
+- key: bollobasriordan2006
+  type: book
+  authors: [Béla Bollobás, Oliver Riordan]
+  title: Percolation
+  publisher: Cambridge University Press
+  year: 2006
+  doi: 10.1017/cbo9781139167383
+  open: false
+  volumes: [P10]
+  note: A short graduate text that proves the Harris and Kesten theorem for bond percolation in the plane, with sharp threshold methods, the Russo and Seymour and Welsh lemma and the conformal invariance of crossing probabilities.
+  checked: 2026-12-27
+- key: friedlivelenik2017
+  type: book
+  authors: [Sacha Friedli, Yvan Velenik]
+  title: 'Statistical Mechanics of Lattice Systems: A Concrete Mathematical Introduction'
+  publisher: Cambridge University Press
+  year: 2017
+  doi: 10.1017/9781316882603
+  open: false
+  volumes: [P10]
+  note: A text that builds Gibbs measures, phase transitions and the Peierls argument from the Ising model upward, with full proofs, exercises and chapters on the Gaussian free field and cluster expansions.
+  checked: 2026-12-27
+- key: frizhairer2020
+  type: book
+  authors: [Peter K. Friz, Martin Hairer]
+  title: A Course on Rough Paths
+  edition: 2
+  publisher: Springer
+  series: Universitext
+  year: 2020
+  doi: 10.1007/978-3-030-41556-3
+  open: false
+  volumes: [P11]
+  note: A course that solves rough differential equations driven by Brownian motion and other rough signals, and then gives a first introduction to regularity structures for singular stochastic PDEs.
+  checked: 2026-12-27
+- key: dapratozabczyk2014
+  type: book
+  authors: [Giuseppe Da Prato, Jerzy Zabczyk]
+  title: Stochastic Equations in Infinite Dimensions
+  edition: 2
+  publisher: Cambridge University Press
+  year: 2014
+  doi: 10.1017/cbo9781107295513
+  open: false
+  volumes: [P11]
+  note: A text on stochastic evolution equations in Hilbert spaces, with Wiener processes, stochastic convolutions, mild solutions, invariant measures and the semigroup method for linear and semilinear equations.
+  checked: 2026-12-27
+- key: hairer2014
+  type: article
+  authors: [Martin Hairer]
+  title: A theory of regularity structures
+  journal: Inventiones mathematicae
+  volume: 198
+  pages: 269-504
+  year: 2014
+  doi: 10.1007/s00222-014-0505-4
+  arxiv: '1303.5113'
+  url: https://arxiv.org/abs/1303.5113
+  open: true
+  volumes: [P11]
+  note: The paper that gives a solution theory for singular stochastic PDEs such as the KPZ equation and the dynamical Phi4 model in three dimensions, with renormalisation done by a structure of local expansions.
+  checked: 2026-12-27
+- key: lawler2005
+  type: book
+  authors: [Gregory F. Lawler]
+  title: Conformally Invariant Processes in the Plane
+  publisher: American Mathematical Society
+  series: Mathematical Surveys and Monographs
+  year: 2005
+  doi: 10.1090/surv/114
+  open: false
+  volumes: [P12]
+  note: A graduate text that builds the Schramm Loewner evolution from Loewner chains and complex Brownian motion, and proves its locality and restriction properties and the link to intersection exponents.
+  checked: 2026-12-27
+- key: berestyckipowell2025
+  type: book
+  authors: [Nathanaël Berestycki, Ellen Powell]
+  title: Gaussian Free Field and Liouville Quantum Gravity
+  publisher: Cambridge University Press
+  series: Cambridge Studies in Advanced Mathematics
+  year: 2025
+  doi: 10.1017/9781009405492
+  arxiv: '2404.16642'
+  url: https://arxiv.org/abs/2404.16642
+  open: true
+  volumes: [P12]
+  note: A graduate text, with a free preprint, that builds the Gaussian free field, Gaussian multiplicative chaos and the Liouville measure, and then explains the KPZ relation, quantum surfaces and the link to SLE.
+  checked: 2026-12-27
+- key: legallmiermont2012
+  type: incollection
+  authors: [Jean-François Le Gall, Grégory Miermont]
+  title: Scaling limits of random trees and planar maps
+  year: 2012
+  arxiv: '1101.4856'
+  url: https://arxiv.org/abs/1101.4856
+  open: true
+  volumes: [P12]
+  note: Lecture notes that go from discrete trees and the Brownian continuum random tree to the bijections for planar quadrangulations and the proof that random planar maps converge to the Brownian map.
+  checked: 2026-12-27
+- key: liggett1985
+  type: book
+  authors: [Thomas M. Liggett]
+  title: Interacting Particle Systems
+  publisher: Springer
+  series: Grundlehren der mathematischen Wissenschaften
+  year: 1985
+  doi: 10.1007/978-1-4613-8542-4
+  open: false
+  volumes: [P13]
+  note: The standard monograph that constructs interacting particle systems as Markov processes and studies the contact process, the voter model and the exclusion process with coupling and duality.
+  checked: 2026-12-27
+- key: romik2014
+  type: book
+  authors: [Dan Romik]
+  title: The Surprising Mathematics of Longest Increasing Subsequences
+  publisher: Cambridge University Press
+  series: Institute of Mathematical Statistics Textbooks
+  year: 2014
+  doi: 10.1017/cbo9781139872003
+  open: false
+  volumes: [P13]
+  note: A text that starts with the Ulam problem for random permutations and proves the Baik, Deift and Johansson theorem, with Young tableaux, the RSK algorithm, limit shapes and the Tracy and Widom law.
+  checked: 2026-12-27
+- key: corwin2012
+  type: article
+  authors: [Ivan Corwin]
+  title: The Kardar-Parisi-Zhang equation and universality class
+  journal: 'Random Matrices: Theory and Applications'
+  volume: 1
+  pages: '1130001'
+  year: 2012
+  doi: 10.1142/s2010326311300014
+  arxiv: '1106.1596'
+  url: https://arxiv.org/abs/1106.1596
+  open: true
+  volumes: [P13]
+  note: A survey of the KPZ equation and the models in its universality class, with exact formulas for the exclusion process and directed polymers and the Tracy and Widom limits of their fluctuations.
+  checked: 2026-12-27
+- key: aldousfill2002
+  type: book
+  authors: [David Aldous, James Allen Fill]
+  title: Reversible Markov Chains and Random Walks on Graphs
+  year: 2002
+  url: https://www.stat.berkeley.edu/~aldous/RWG/book.html
+  open: true
+  volumes: [P14]
+  note: A free draft book on reversible Markov chains and random walks on graphs, with hitting times, electrical networks, cover times, mixing times and many worked examples on special graphs.
+  checked: 2026-12-27
+- key: montenegrotetali2006
+  type: article
+  authors: [Ravi Montenegro, Prasad Tetali]
+  title: Mathematical Aspects of Mixing Times in Markov Chains
+  journal: Foundations and Trends in Theoretical Computer Science
+  volume: 1
+  pages: 237-354
+  year: 2006
+  doi: 10.1561/0400000003
+  open: false
+  volumes: [P14]
+  note: A survey of the analytic methods that bound the mixing time of a Markov chain, with spectral gap, conductance, log-Sobolev and Nash inequalities, evolving sets and their use for walks on groups and graphs.
+  checked: 2026-12-27
+- key: lubetzkysly2010
+  type: article
+  authors: [Eyal Lubetzky, Allan Sly]
+  title: Cutoff phenomena for random walks on random regular graphs
+  journal: Duke Mathematical Journal
+  volume: 153
+  pages: 475-510
+  year: 2010
+  doi: 10.1215/00127094-2010-029
+  arxiv: '0812.0060'
+  url: https://arxiv.org/abs/0812.0060
+  open: true
+  volumes: [P14]
+  note: The paper that proves cutoff for the simple and the nonbacktracking random walk on a random regular graph, and finds the cutoff location and the window of the transition.
+  checked: 2026-12-27
+- key: anariliuoveisgharan2020
+  type: inproceedings
+  authors: [Nima Anari, Kuikui Liu, Shayan Oveis Gharan]
+  title: Spectral Independence in High-Dimensional Expanders and Applications to the Hardcore Model
+  booktitle: 2020 IEEE 61st Annual Symposium on Foundations of Computer Science (FOCS)
+  pages: 1319-1330
+  year: 2020
+  doi: 10.1109/focs46700.2020.00125
+  arxiv: '2001.00303'
+  url: https://arxiv.org/abs/2001.00303
+  open: true
+  volumes: [P14]
+  note: The paper that defines spectral independence and uses local spectral expanders to prove fast mixing of Glauber dynamics for the hardcore model up to the uniqueness threshold.
+  checked: 2026-12-27
+- key: buhlmannvandegeer2011
+  type: book
+  authors: [Peter Bühlmann, Sara van de Geer]
+  title: 'Statistics for High-Dimensional Data: Methods, Theory and Applications'
+  publisher: Springer
+  series: Springer Series in Statistics
+  year: 2011
+  doi: 10.1007/978-3-642-20192-9
+  isbn: '9783642201912'
+  open: false
+  volumes: [P15]
+  note: A graduate text on the lasso and its variants, with oracle inequalities, compatibility conditions, variable selection, stability selection and p-values for sparse models.
+  checked: 2026-12-27
+- key: giraud2021
+  type: book
+  authors: [Christophe Giraud]
+  title: Introduction to High-Dimensional Statistics
+  edition: 2
+  publisher: Chapman and Hall/CRC
+  year: 2021
+  doi: 10.1201/9781003158745
+  open: false
+  volumes: [P15]
+  note: A short course on model selection, sparse regression, multiple testing, low-rank estimation and clustering in high dimension, with exercises after each chapter.
+  checked: 2026-12-27
+- key: bayatimontanari2011
+  type: article
+  authors: [Mohsen Bayati, Andrea Montanari]
+  title: The Dynamics of Message Passing on Dense Graphs, with Applications to Compressed Sensing
+  journal: IEEE Transactions on Information Theory
+  volume: 57
+  number: 2
+  pages: 764-785
+  year: 2011
+  doi: 10.1109/TIT.2010.2094817
+  arxiv: '1001.3448'
+  open: true
+  volumes: [P15]
+  note: Proves the state evolution formula for approximate message passing with Gaussian matrices, which gives exact asymptotic risks for the lasso and compressed sensing.
+  checked: 2026-12-27
+- key: javanmardmontanari2014
+  type: article
+  authors: [Adel Javanmard, Andrea Montanari]
+  title: Confidence Intervals and Hypothesis Testing for High-Dimensional Regression
+  journal: Journal of Machine Learning Research
+  volume: 15
+  pages: 2869-2909
+  year: 2014
+  arxiv: '1306.3171'
+  url: https://jmlr.org/papers/v15/javanmard14a.html
+  open: true
+  volumes: [P15]
+  note: Builds a debiased lasso estimator and uses it to get confidence intervals and p-values for single coefficients in sparse linear regression.
+  checked: 2026-12-27
+- key: bartlett2020
+  type: article
+  authors: [Peter L. Bartlett, Philip M. Long, Gábor Lugosi, Alexander Tsigler]
+  title: Benign overfitting in linear regression
+  journal: Proceedings of the National Academy of Sciences
+  volume: 117
+  number: 48
+  pages: 30063-30070
+  year: 2020
+  doi: 10.1073/pnas.1907378117
+  arxiv: '1906.11300'
+  open: true
+  volumes: [P15]
+  note: Gives conditions on the covariance spectrum under which the minimum norm interpolating estimator in linear regression has small prediction risk.
+  checked: 2026-12-27
+- key: imbensrubin2015
+  type: book
+  authors: [Guido W. Imbens, Donald B. Rubin]
+  title: 'Causal Inference for Statistics, Social, and Biomedical Sciences: An Introduction'
+  publisher: Cambridge University Press
+  year: 2015
+  doi: 10.1017/CBO9781139025751
+  isbn: '9780521885881'
+  open: false
+  volumes: [P16]
+  note: Develops the potential outcomes model from randomized experiments to observational studies, with propensity scores, matching, trimming and sensitivity analysis.
+  checked: 2026-12-27
+- key: pearl2009
+  type: book
+  authors: [Judea Pearl]
+  title: 'Causality: Models, Reasoning, and Inference'
+  edition: 2
+  publisher: Cambridge University Press
+  year: 2009
+  doi: 10.1017/CBO9780511803161
+  isbn: '9780521895606'
+  open: false
+  volumes: [P16]
+  note: A book on structural causal models, causal graphs, the do-calculus, the back-door and front-door criteria and counterfactuals.
+  checked: 2026-12-27
+- key: hernanrobins2020
+  type: book
+  authors: [Miguel A. Hernán, James M. Robins]
+  title: 'Causal Inference: What If'
+  publisher: Chapman and Hall/CRC
+  year: 2020
+  url: https://miguelhernan.org/whatifbook
+  open: true
+  volumes: [P16]
+  note: A free text on causal inference from observational data, with inverse probability weighting, the g-formula, g-estimation and time-varying treatments, plus code for each chapter.
+  checked: 2026-12-27
+- key: chernozhukov2018
+  type: article
+  authors: [Victor Chernozhukov, Denis Chetverikov, Mert Demirer, Esther Duflo, Christian Hansen, Whitney Newey, James Robins]
+  title: Double/debiased machine learning for treatment and structural parameters
+  journal: The Econometrics Journal
+  volume: 21
+  number: 1
+  pages: C1-C68
+  year: 2018
+  doi: 10.1111/ectj.12097
+  arxiv: '1608.00060'
+  open: true
+  volumes: [P16]
+  note: Shows how Neyman orthogonal scores and cross-fitting give root-n inference for treatment effects when machine learning methods estimate the nuisance functions.
+  checked: 2026-12-27
+- key: wagerathey2018
+  type: article
+  authors: [Stefan Wager, Susan Athey]
+  title: Estimation and Inference of Heterogeneous Treatment Effects using Random Forests
+  journal: Journal of the American Statistical Association
+  volume: 113
+  number: 523
+  pages: 1228-1242
+  year: 2018
+  doi: 10.1080/01621459.2017.1319839
+  arxiv: '1510.04342'
+  open: true
+  volumes: [P16]
+  note: Introduces causal forests and proves that their estimates of conditional treatment effects are consistent and asymptotically normal, so you can build confidence intervals.
+  checked: 2026-12-27
+- key: ghosalvandervaart2017
+  type: book
+  authors: [Subhashis Ghosal, Aad van der Vaart]
+  title: Fundamentals of Nonparametric Bayesian Inference
+  publisher: Cambridge University Press
+  year: 2017
+  doi: 10.1017/9781139029834
+  isbn: '9780521878265'
+  open: false
+  volumes: [P17]
+  note: A graduate text on Dirichlet processes, Gaussian process priors, posterior consistency and contraction rates, adaptation and Bernstein-von Mises theorems.
+  checked: 2026-12-27
+- key: ginenickl2015
+  type: book
+  authors: [Evarist Giné, Richard Nickl]
+  title: Mathematical Foundations of Infinite-Dimensional Statistical Models
+  publisher: Cambridge University Press
+  year: 2015
+  doi: 10.1017/CBO9781107337862
+  open: false
+  volumes: [P17]
+  note: Gives the empirical process, Gaussian process and function space tools for nonparametric statistics, then uses them for minimax rates, adaptation and confidence sets.
+  checked: 2026-12-27
+- key: nickl2023
+  type: book
+  authors: [Richard Nickl]
+  title: Bayesian Non-linear Statistical Inverse Problems
+  publisher: EMS Press
+  series: Zurich Lectures in Advanced Mathematics
+  year: 2023
+  doi: 10.4171/zlam/30
+  isbn: '9783985470532'
+  open: false
+  volumes: [P17]
+  note: Lecture notes on Gaussian process priors for inverse problems with partial differential equations, with posterior consistency, contraction rates and Bernstein-von Mises results.
+  checked: 2026-12-27
+- key: vandervaartvanzanten2008
+  type: article
+  authors: [A. W. van der Vaart, J. H. van Zanten]
+  title: Rates of contraction of posterior distributions based on Gaussian process priors
+  journal: The Annals of Statistics
+  volume: 36
+  number: 3
+  pages: 1435-1463
+  year: 2008
+  doi: 10.1214/009053607000000613
+  arxiv: '0806.3024'
+  open: true
+  volumes: [P17]
+  note: Links posterior contraction rates for Gaussian process priors to the small ball probability and the reproducing kernel Hilbert space of the prior.
+  checked: 2026-12-27
+- key: vovkgammermanshafer2022
+  type: book
+  authors: [Vladimir Vovk, Alexander Gammerman, Glenn Shafer]
+  title: Algorithmic Learning in a Random World
+  edition: 2
+  publisher: Springer
+  year: 2022
+  doi: 10.1007/978-3-031-06649-8
+  isbn: '9783031066481'
+  open: false
+  volumes: [P18]
+  note: A book on conformal prediction, with validity under exchangeability, conformal predictive distributions, Venn predictors and online testing of exchangeability.
+  checked: 2026-12-27
+- key: angelopoulosbates2023
+  type: article
+  authors: [Anastasios N. Angelopoulos, Stephen Bates]
+  title: 'Conformal Prediction: A Gentle Introduction'
+  journal: Foundations and Trends in Machine Learning
+  volume: 16
+  number: 4
+  pages: 494-591
+  year: 2023
+  doi: 10.1561/2200000101
+  arxiv: '2107.07511'
+  open: true
+  volumes: [P18]
+  note: A hands-on introduction to split conformal prediction and conformal risk control, with worked examples and code for classification and regression.
+  checked: 2026-12-27
+- key: ramdas2023
+  type: article
+  authors: [Aaditya Ramdas, Peter Grünwald, Vladimir Vovk, Glenn Shafer]
+  title: Game-Theoretic Statistics and Safe Anytime-Valid Inference
+  journal: Statistical Science
+  volume: 38
+  number: 4
+  pages: 576-601
+  year: 2023
+  doi: 10.1214/23-STS894
+  arxiv: '2210.01948'
+  open: true
+  volumes: [P18]
+  note: A survey of e-values, test martingales and confidence sequences, which give tests and intervals that stay valid when you stop sampling at any time.
+  checked: 2026-12-27
+- key: lei2018
+  type: article
+  authors: [Jing Lei, Max G'Sell, Alessandro Rinaldo, Ryan J. Tibshirani, Larry Wasserman]
+  title: Distribution-Free Predictive Inference for Regression
+  journal: Journal of the American Statistical Association
+  volume: 113
+  number: 523
+  pages: 1094-1111
+  year: 2018
+  doi: 10.1080/01621459.2017.1307116
+  arxiv: '1604.04173'
+  open: true
+  volumes: [P18]
+  note: Studies full and split conformal prediction intervals for regression, proves their coverage and length properties and uses them for variable importance.
+  checked: 2026-12-27
+- key: barbercandes2015
+  type: article
+  authors: [Rina Foygel Barber, Emmanuel J. Candès]
+  title: Controlling the false discovery rate via knockoffs
+  journal: The Annals of Statistics
+  volume: 43
+  number: 5
+  pages: 2055-2085
+  year: 2015
+  doi: 10.1214/15-AOS1337
+  arxiv: '1404.5609'
+  open: true
+  volumes: [P18]
+  note: Introduces the knockoff filter, which selects variables in linear regression with exact false discovery rate control in finite samples.
+  checked: 2026-12-27
+- key: richardsonurbanke2008
+  type: book
+  authors: [Tom Richardson, Rüdiger Urbanke]
+  title: Modern Coding Theory
+  publisher: Cambridge University Press
+  year: 2008
+  doi: 10.1017/CBO9780511791338
+  open: false
+  volumes: [P19]
+  note: A text on LDPC and turbo codes under iterative decoding, with density evolution, EXIT charts and threshold computations on the erasure and general channels.
+  checked: 2026-12-27
+- key: guruswamirudrasudan2025
+  type: book
+  authors: [Venkatesan Guruswami, Atri Rudra, Madhu Sudan]
+  title: Essential Coding Theory
+  year: 2025
+  url: https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/
+  open: true
+  volumes: [P19]
+  note: A free draft textbook on codes from the combinatorial and algorithmic view, with bounds, Reed-Solomon codes, list decoding, concatenation, expander codes and local decoding.
+  checked: 2026-12-27
+- key: panteleevkalachev2022
+  type: inproceedings
+  authors: [Pavel Panteleev, Gleb Kalachev]
+  title: Asymptotically good Quantum and locally testable classical LDPC codes
+  booktitle: Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing
+  pages: 375-388
+  year: 2022
+  doi: 10.1145/3519935.3520017
+  arxiv: '2111.03654'
+  open: true
+  volumes: [P19]
+  note: Constructs quantum LDPC codes with linear dimension and distance and classical LDPC codes that are locally testable with constant rate, distance and locality.
+  checked: 2026-12-27

@@ -1,0 +1,284 @@
+- id: polya-george
+  name: George Pólya
+  aliases: [G. Pólya, Georg Pólya, George Polya]
+  born: 1887
+  died: 1985
+  shelves: [P, N, D, F]
+  field: Probability, analysis and combinatorics
+  note: Proved that the simple random walk returns to its start in one and two dimensions but not in three, and named the central limit theorem.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Polya/'}
+  checked: 2026-12-27
+- id: kolmogorov-andrey
+  name: Andrey N. Kolmogorov
+  aliases: [Andrei N. Kolmogorov, Andrey Kolmogorov]
+  born: 1903
+  died: 1987
+  shelves: [P, N, F, G]
+  field: Probability theory, analysis and turbulence
+  note: Gave probability its axioms in measure theory, with conditional expectation, the extension theorem and the strong law of large numbers that the probability volumes build on.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Kolmogorov/'}
+  checked: 2026-12-27
+- id: tukey-john
+  name: John W. Tukey
+  born: 1915
+  died: 2000
+  shelves: [P, C, F, A]
+  field: Statistics and data analysis
+  note: Made exploratory data analysis a method, with the box plot and the stem and leaf display, and found the fast Fourier transform with Cooley.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Tukey/'}
+  checked: 2026-12-27
+- id: laplace-pierre-simon
+  name: Pierre-Simon Laplace
+  born: 1749
+  died: 1827
+  shelves: [P, N, S]
+  field: Probability, celestial mechanics and analysis
+  note: Wrote the first full theory of probability, with generating functions, inverse probability and an early form of the central limit theorem.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Laplace/'}
+  checked: 2026-12-27
+- id: peres-yuval
+  name: Yuval Peres
+  shelves: [P, N, A]
+  field: Probability, random walks and Brownian motion
+  note: Wrote books on Brownian motion, on Markov chains and mixing times, and on probability on trees and networks that the volumes on processes cite.
+  links: {homepage: 'https://yuvalperes.com/', wikipedia: 'https://en.wikipedia.org/wiki/Yuval_Peres'}
+  checked: 2026-12-27
+- id: fisher-ronald
+  name: Ronald A. Fisher
+  aliases: [R. A. Fisher]
+  born: 1890
+  died: 1962
+  shelves: [P, D, A, C]
+  field: Statistics and genetics
+  note: Founded much of modern statistics, with maximum likelihood, sufficiency, Fisher information, the analysis of variance and the design of experiments.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Fisher/'}
+  checked: 2026-12-27
+- id: pearson-karl
+  name: Karl Pearson
+  born: 1857
+  died: 1936
+  shelves: [P, C, A, S]
+  field: Statistics and biometry
+  note: Introduced the chi-squared test, the correlation coefficient in its standard form, the method of moments and principal components.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Pearson/'}
+  checked: 2026-12-27
+- id: galton-francis
+  name: Francis Galton
+  born: 1822
+  died: 1911
+  shelves: [P, D, S]
+  field: Statistics and heredity
+  note: Found regression to the mean and the idea of correlation in data on heredity, and studied the extinction of family names, the first branching process.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Galton/'}
+  checked: 2026-12-27
+- id: kesten-harry
+  name: Harry Kesten
+  aliases: [H. Kesten]
+  born: 1931
+  died: 2019
+  shelves: [P, G, D, N]
+  field: Probability, percolation and random walks
+  note: Proved that the critical probability of bond percolation on the square lattice is one half, and studied random walks on groups, branching processes and products of random matrices.
+  links: {institution: 'https://news.cornell.edu/stories/2019/04/probability-expert-harry-kesten-phd-58-dies-87', wikipedia: 'https://en.wikipedia.org/wiki/Harry_Kesten'}
+  checked: 2026-12-27
+- id: levy-paul
+  name: Paul Lévy
+  born: 1886
+  died: 1971
+  shelves: [P, N]
+  field: Probability theory
+  note: Built much of the theory of Brownian motion and of sums of independent variables, with characteristic functions, the continuity theorem, stable laws and martingales.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Levy_Paul/'}
+  checked: 2026-12-27
+- id: tropp-joel
+  name: Joel A. Tropp
+  shelves: [P, C, A]
+  field: Random matrices, numerical linear algebra and signal processing
+  note: Wrote the survey on matrix concentration inequalities, with the matrix Chernoff and Bernstein bounds that the high-dimensional probability volume uses for sums of random matrices.
+  links: {homepage: 'https://tropp.caltech.edu/', wikipedia: 'https://en.wikipedia.org/wiki/Joel_Tropp'}
+  checked: 2026-12-27
+- id: steele-j-michael
+  name: J. Michael Steele
+  shelves: [P, N, A, S]
+  field: Probability, combinatorial optimization and inequalities
+  note: Wrote books on inequalities, on stochastic calculus and on probability in combinatorial optimization, and proved limit laws for random travelling salesman problems.
+  links: {institution: 'https://statistics.wharton.upenn.edu/profile/steele/', wikipedia: 'https://en.wikipedia.org/wiki/J._Michael_Steele'}
+  checked: 2026-12-27
+- id: freedman-david
+  name: David Freedman
+  aliases: [David A. Freedman]
+  born: 1938
+  died: 2008
+  shelves: [P, S]
+  field: Statistics and probability
+  note: Wrote a statistics text for first-year students with Pisani and Purves, and worked on martingale inequalities, the bootstrap and the limits of regression models.
+  links: {homepage: 'https://www.stat.berkeley.edu/~freedman/', institution: 'https://statistics.berkeley.edu/about/memoriam/memory-david-freedman', wikipedia: 'https://en.wikipedia.org/wiki/David_A._Freedman'}
+  checked: 2026-12-27
+- id: feller-william
+  name: William Feller
+  born: 1906
+  died: 1970
+  shelves: [P, D, S]
+  field: Probability theory
+  note: Wrote the two volumes of An Introduction to Probability Theory and Its Applications, and proved the converse of the Lindeberg central limit theorem.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Feller/'}
+  checked: 2026-12-27
+- id: stigler-stephen
+  name: Stephen M. Stigler
+  shelves: [P, A, S]
+  field: History of statistics
+  note: Wrote The History of Statistics, which traces least squares, the normal law and correlation from Laplace and Gauss to Galton and Pearson.
+  links: {homepage: 'https://www.stat.uchicago.edu/~stigler/', wikipedia: 'https://en.wikipedia.org/wiki/Stephen_Stigler'}
+  checked: 2026-12-27
+- id: billingsley-patrick
+  name: Patrick Billingsley
+  born: 1925
+  died: 2011
+  shelves: [P, N]
+  field: Probability theory
+  note: Wrote Probability and Measure and Convergence of Probability Measures, two graduate texts on measure-theoretic probability and weak convergence.
+  links: {institution: 'https://news.uchicago.edu/story/patrick-billingsley-probability-theorist-and-actor-1925-2011', wikipedia: 'https://en.wikipedia.org/wiki/Patrick_Billingsley'}
+  checked: 2026-12-27
+- id: cover-thomas
+  name: Thomas M. Cover
+  born: 1938
+  died: 2012
+  shelves: [P, N, D, C]
+  field: Information theory and statistics
+  note: Wrote Elements of Information Theory with Joy Thomas, and worked on universal portfolios, nearest neighbour rules and the capacity of broadcast channels.
+  links: {wikipedia: 'https://en.wikipedia.org/wiki/Thomas_M._Cover'}
+  checked: 2026-12-27
+- id: de-moivre-abraham
+  name: Abraham de Moivre
+  born: 1667
+  died: 1754
+  shelves: [P, N, S]
+  field: Probability and analytic geometry
+  note: Wrote The Doctrine of Chances and found the normal approximation to the binomial distribution, the first case of the central limit theorem.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/De_Moivre/'}
+  checked: 2026-12-27
+- id: dvoretzky-aryeh
+  name: Aryeh Dvoretzky
+  born: 1916
+  died: 2008
+  shelves: [P]
+  field: Functional analysis, probability and statistics
+  note: Proved that every convex body of high dimension has almost Euclidean sections, and gave the inequality of Dvoretzky, Kiefer and Wolfowitz on the empirical distribution function.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Dvoretzky/'}
+  checked: 2026-12-27
+- id: hammersley-john
+  name: J. M. Hammersley
+  born: 1920
+  died: 2004
+  shelves: [P, D]
+  field: Probability and Monte Carlo methods
+  note: Founded percolation theory with Broadbent, wrote a book on Monte Carlo methods with Handscomb, and studied self-avoiding walks and subadditive processes.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Hammersley/'}
+  checked: 2026-12-27
+- id: maxwell-james-clerk
+  name: James Clerk Maxwell
+  born: 1831
+  died: 1879
+  shelves: [P, N, G]
+  field: Mathematical physics and kinetic theory of gases
+  note: Found the distribution of the velocities of the molecules of a gas, one of the first uses of probability in physics.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Maxwell/'}
+  checked: 2026-12-27
+- id: metropolis-nicholas
+  name: Nicholas Metropolis
+  born: 1915
+  died: 1999
+  shelves: [P, N]
+  field: Monte Carlo methods and computing
+  note: Developed the Monte Carlo method at Los Alamos with Ulam and von Neumann, and gave his name to the Metropolis algorithm for sampling from a distribution with a Markov chain.
+  links: {wikipedia: 'https://en.wikipedia.org/wiki/Nicholas_Metropolis'}
+  checked: 2026-12-27
+- id: robbins-herbert
+  name: Herbert Robbins
+  born: 1915
+  died: 2001
+  shelves: [P, C, S]
+  field: Statistics and probability
+  note: Introduced stochastic approximation with Monro, empirical Bayes methods and the multi-armed bandit problem, and wrote What is Mathematics? with Courant.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Robbins/'}
+  checked: 2026-12-27
+- id: wald-abraham
+  name: Abraham Wald
+  born: 1902
+  died: 1950
+  shelves: [P]
+  field: Statistical decision theory and sequential analysis
+  note: Founded statistical decision theory and sequential analysis, with the sequential probability ratio test, Wald's identity and the theory of minimax decision rules.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Wald/'}
+  checked: 2026-12-27
+- id: bayes-thomas
+  name: Thomas Bayes
+  born: 1702
+  died: 1761
+  shelves: [P, D, S]
+  field: Probability
+  note: Wrote the essay, published after his death in 1764, that finds the probability of a cause from its observed effects, the first form of Bayes' theorem.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Bayes/'}
+  checked: 2026-12-27
+- id: lehmann-erich
+  name: Erich L. Lehmann
+  aliases: [E. L. Lehmann]
+  born: 1917
+  died: 2009
+  shelves: [P, S]
+  field: Mathematical statistics
+  note: Wrote Testing Statistical Hypotheses and Theory of Point Estimation, and gave completeness and the Lehmann-Scheffé theorem on unbiased estimators of minimum variance.
+  links: {institution: 'https://statistics.berkeley.edu/about/memoriam/memory-erich-lehmann', wikipedia: 'https://en.wikipedia.org/wiki/Erich_Leo_Lehmann'}
+  checked: 2026-12-27
+- id: vershynin-roman
+  name: Roman Vershynin
+  shelves: [P, C]
+  field: High-dimensional probability and random matrices
+  note: Wrote High-Dimensional Probability, the text on concentration, random vectors and random matrices with uses in data science that the high-dimensional probability volume follows.
+  links: {homepage: 'https://webapps.math.uci.edu/~rvershyn/'}
+  checked: 2026-12-27
+- id: hodges-joseph
+  name: Joseph L. Hodges
+  aliases: [J. L. Hodges]
+  born: 1922
+  died: 2000
+  shelves: [P, C]
+  field: Statistics
+  note: Gave the Hodges-Lehmann estimator, the first nearest neighbour rule with Fix, and Hodges' example of a superefficient estimator.
+  links: {institution: 'https://statistics.berkeley.edu/about/memoriam/memory-joe-hodges', wikipedia: 'https://en.wikipedia.org/wiki/Joseph_Lawson_Hodges_Jr.'}
+  checked: 2026-12-27
+- id: neyman-jerzy
+  name: Jerzy Neyman
+  born: 1894
+  died: 1981
+  shelves: [P, S]
+  field: Mathematical statistics
+  note: Proved the Neyman-Pearson lemma on optimal tests with Egon Pearson, and introduced confidence intervals and the theory of sampling from finite populations.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Neyman/'}
+  checked: 2026-12-27
+- id: casella-george
+  name: George Casella
+  born: 1951
+  died: 2012
+  shelves: [P]
+  field: Statistics and Monte Carlo methods
+  note: Wrote Statistical Inference with Berger and Theory of Point Estimation with Lehmann, two texts for the statistics volumes, and worked on Markov chain Monte Carlo methods.
+  links: {wikipedia: 'https://en.wikipedia.org/wiki/George_Casella'}
+  checked: 2026-12-27
+- id: talagrand-michel
+  name: Michel Talagrand
+  born: 1952
+  shelves: [P, D]
+  field: Probability, concentration of measure and spin glasses
+  note: Proved concentration inequalities for product measures, built the generic chaining for bounds on the supremum of a random process, and proved the Parisi formula for spin glasses.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Talagrand/'}
+  checked: 2026-12-27
+- id: ito-kiyosi
+  name: Kiyosi Itô
+  born: 1915
+  died: 2008
+  shelves: [P]
+  field: Stochastic analysis
+  note: Built the stochastic integral and stochastic differential equations, and proved the change of variables formula that the stochastic calculus volume calls Itô's formula.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Ito/'}
+  checked: 2026-12-27

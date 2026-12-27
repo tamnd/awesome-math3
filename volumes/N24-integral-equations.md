@@ -51,13 +51,17 @@ Key ideas: resolvent kernel, iterated kernel, Volterra kernel with a weak singul
 - [A renewal theorem](https://doi.org/10.1215/s0012-7094-48-01517-8) - David Blackwell, 1948, article, Duke Mathematical Journal. The theorem on the mean number of renewals in a window far from the start, for non-arithmetic laws of the gaps.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
+## Courses
+
+- [18.307 Integral Equations](https://ocw.mit.edu/courses/18-307-integral-equations-spring-2006/) - MIT OpenCourseWare, Dionisios Margetis, Spring 2006, exams, problems, solutions (free). Problem sets, practice sets and a practice exam, all with solutions, cover Volterra and Fredholm equations, Hilbert-Schmidt kernels, the Wiener-Hopf method and singular integral equations of Cauchy type.
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.
 
 - **Francesco Mainardi** - Volumes: [N24](../volumes/N24-integral-equations.md). Cited works: 2.
-- **Norbert Wiener** - Volumes: [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N12](../volumes/N12-spectral-theory.md), [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [N24](../volumes/N24-integral-equations.md) and 4 more. Cited works: 12.
-- **Raymond E. A. C. Paley** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [N24](../volumes/N24-integral-equations.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D5](../volumes/D5-coding-theory.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md) and 1 more. Cited works: 9.
+- [Norbert Wiener](https://mathshistory.st-andrews.ac.uk/Biographies/Wiener_Norbert/) - 1894 to 1964, Harmonic analysis, Brownian motion and cybernetics. Built Brownian motion as a measure on paths, proved the Tauberian theorems and the Paley-Wiener theorems, and used Fourier analysis in the theory of signals. Volumes: [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N12](../volumes/N12-spectral-theory.md), [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [N24](../volumes/N24-integral-equations.md) and 4 more. Cited works: 12.
+- [Raymond E. A. C. Paley](https://mathshistory.st-andrews.ac.uk/Biographies/Paley/) - 1907 to 1933, Fourier series, random series and Walsh functions. Proved the Paley-Wiener theorem on Fourier transforms, worked with Zygmund on random Fourier series and with Littlewood on Littlewood-Paley theory. Volumes: [N8](../volumes/N8-fourier-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [N24](../volumes/N24-integral-equations.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D5](../volumes/D5-coding-theory.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md) and 1 more. Cited works: 9.
 - **Rudolf Gorenflo** - Volumes: [N24](../volumes/N24-integral-equations.md). Cited works: 2.
 
 ## Recent results

@@ -14,13 +14,37 @@ Elliott proposed that simple nuclear C*-algebras are determined by K-theory and 
 
 **Milestone.** The Kirchberg-Phillips theorem: separable, nuclear, purely infinite simple C*-algebras that satisfy the UCT are classified by their K-theory.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [C*-Algebras and Finite-Dimensional Approximations](https://doi.org/10.1090/gsm/088) - Nathanial P. Brown and Narutaka Ozawa, 2008, book, American Mathematical Society. Treats nuclear and exact C*-algebras, amenable groups and their group algebras, and quasidiagonality, with the approximation methods that the recent work on classification uses.
+- [Classification of Nuclear C*-Algebras. Entropy in Operator Algebras](https://doi.org/10.1007/978-3-662-04825-2) - Mikael Rørdam and Erling Størmer, 2002, book, Springer. The first part, by Rørdam, sets out the Elliott classification program, with AF and AT algebras, Kirchberg algebras, the Jiang-Su algebra and the first counterexamples.
+- [K-Theory for Operator Algebras](https://doi.org/10.1017/9781009701907) - Bruce Blackadar, 1998, book, Cambridge University Press. The K-theory and KK-theory of C*-algebras, with Bott periodicity, the six term exact sequence, the Kasparov product and the universal coefficient theorem.
+
 ## Chapters in the plan
 
 1 AF algebras and Elliott's theorem; 2 K-theory and the Elliott invariant; 3 Nuclearity and the completely positive approximation property; 4 Kirchberg algebras; 5 KK-theory and the universal coefficient theorem; 6 The Kirchberg-Phillips theorem; 7 The Jiang-Su algebra and Z-stability; 8 Nuclear dimension; 9 The Toms-Winter conjecture; 10 Quasidiagonality of traces; 11 Classification of simple stably finite algebras; 12 Classification of morphisms; 13 C*-algebras from dynamics and groups.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [K-Theory for Operator Algebras](https://doi.org/10.1017/9781009701907) - Bruce Blackadar, 1998, book, Cambridge University Press. The K-theory and KK-theory of C*-algebras, with Bott periodicity, the six term exact sequence, the Kasparov product and the universal coefficient theorem.
+- [Classification of Nuclear C*-Algebras. Entropy in Operator Algebras](https://doi.org/10.1007/978-3-662-04825-2) - Mikael Rørdam and Erling Størmer, 2002, book, Springer. The first part, by Rørdam, sets out the Elliott classification program, with AF and AT algebras, Kirchberg algebras, the Jiang-Su algebra and the first counterexamples.
+- [C*-Algebras and Finite-Dimensional Approximations](https://doi.org/10.1090/gsm/088) - Nathanial P. Brown and Narutaka Ozawa, 2008, book, American Mathematical Society. Treats nuclear and exact C*-algebras, amenable groups and their group algebras, and quasidiagonality, with the approximation methods that the recent work on classification uses.
+- [Nuclear dimension and Z-stability of pure C*-algebras](https://arxiv.org/abs/1006.2731) - Wilhelm Winter, 2012, article (free), Inventiones Mathematicae. [doi](https://doi.org/10.1007/s00222-011-0334-7). The proof that finite nuclear dimension gives absorption of the Jiang-Su algebra for simple unital C*-algebras, a main step of the Elliott classification program.
+- [Quasidiagonality of nuclear C*-algebras](https://arxiv.org/abs/1509.08318) - Aaron Tikuisis, Stuart White and others, 2017, article (free), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2017.185.1.4). The proof that faithful traces on separable nuclear C*-algebras in the UCT class are quasidiagonal, which completes the classification of simple C*-algebras of finite nuclear dimension.
+
 ## Sources in the plan
 
 Rørdam, *Classification of Nuclear C*-Algebras* (2002); Brown and Ozawa, *C*-Algebras and Finite-Dimensional Approximations* (2008); Blackadar, *K-Theory for Operator Algebras* (2nd edition, 1998).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Wilhelm Winter** - Volumes: [N44](../volumes/N44-classification-c-star-algebras.md). Cited works: 2.
 
 ### Recent research in the plan
 

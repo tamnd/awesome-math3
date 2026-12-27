@@ -179,6 +179,12 @@ Key ideas: discrete memoryless channel, channel capacity, Z-channel, symmetric c
 - [Strengthening Recursive Constructions for Zero-Error Shannon Capacity](https://arxiv.org/abs/2608.30273) - Ravi Tandon, 2026, preprint (free). Gives the lower bound 3.25883262 for the Shannon capacity of the cycle of length 7. Preprint of 31 August 2026.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
+## Courses
+
+- [6.441 Information Theory](https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/) - MIT OpenCourseWare, Yury Polyanskiy, Spring 2016, notes, problems (free). Lecture notes and problem sets on entropy, lossless compression, binary hypothesis testing, channel coding and lossy compression.
+- [EE 376A Information Theory](https://web.stanford.edu/class/ee376a/material.html) - Stanford University, Tsachy Weissman, Winter Quarter 2015-16, notes (free). Combined lecture notes on entropy and mutual information, lossless compression, channel capacity, the Gaussian channel and rate distortion theory.
+- [Information Theory, Pattern Recognition, and Neural Networks](https://www.inference.org.uk/itprnn_lectures/) - University of Cambridge, David MacKay, 2012, video (free). Sixteen recorded lectures with slides on entropy, data compression, the source coding theorem and noisy channel coding, which follow the free book of the lecturer.
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.

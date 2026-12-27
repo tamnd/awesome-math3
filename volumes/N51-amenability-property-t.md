@@ -14,13 +14,34 @@ Amenable groups admit invariant means; groups with property (T) are as far from 
 
 **Milestone.** Property (T) for Aut(F_n), n ≥ 5, proved by Kaluba, Nowak and Ozawa for n = 5 and by Kaluba, Kielak and Nowak for n ≥ 6 with Ozawa's semidefinite criterion.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Amenability of Discrete Groups by Examples](https://doi.org/10.1090/surv/266) - Kate Juschenko, 2022, book, American Mathematical Society. Teaches amenability through examples, from paradoxical decompositions and Følner sets to elementary amenable groups, groups of interval exchanges and a criterion of amenability through actions.
+- [C*-Algebras and Finite-Dimensional Approximations](https://doi.org/10.1090/gsm/088) - Nathanial P. Brown and Narutaka Ozawa, 2008, book, American Mathematical Society. Treats nuclear and exact C*-algebras, amenable groups and their group algebras, and quasidiagonality, with the approximation methods that the recent work on classification uses.
+
 ## Chapters in the plan
 
 1 Amenable groups: Følner sets, invariant means and paradoxical decompositions; 2 Amenable actions and exactness; 3 Property (T): definitions and examples; 4 Expanders from property (T); 5 The Haagerup property; 6 Weak amenability and the Cowling-Haagerup constant; 7 Approximation properties of group von Neumann algebras; 8 Strong property (T); 9 Ozawa's semidefinite criterion; 10 Property (T) for Aut(F_n); 11 Topological full groups: the theorem of Juschenko and Monod; 12 Monod's piecewise projective groups; 13 Thompson's group F and sofic groups: what is proved and what is claimed.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [C*-Algebras and Finite-Dimensional Approximations](https://doi.org/10.1090/gsm/088) - Nathanial P. Brown and Narutaka Ozawa, 2008, book, American Mathematical Society. Treats nuclear and exact C*-algebras, amenable groups and their group algebras, and quasidiagonality, with the approximation methods that the recent work on classification uses.
+- [Amenability of Discrete Groups by Examples](https://doi.org/10.1090/surv/266) - Kate Juschenko, 2022, book, American Mathematical Society. Teaches amenability through examples, from paradoxical decompositions and Følner sets to elementary amenable groups, groups of interval exchanges and a criterion of amenability through actions.
+- [Cantor systems, piecewise translations and simple amenable groups](https://arxiv.org/abs/1204.2132) - Kate Juschenko and Nicolas Monod, 2013, article (free), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2013.178.2.7). Gives the first finitely generated infinite simple amenable groups, through invariant states for piecewise translations of the integers.
+
 ## Sources in the plan
 
 Juschenko, *Amenability of Discrete Groups by Examples* (2022); Bekka, de la Harpe and Valette, *Kazhdan's Property (T)* (2008); Brown and Ozawa, *C*-Algebras and Finite-Dimensional Approximations* (2008).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Kate Juschenko** - Volumes: [N51](../volumes/N51-amenability-property-t.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
 
 ### Recent research in the plan
 

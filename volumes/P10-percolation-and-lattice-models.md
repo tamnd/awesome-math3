@@ -16,9 +16,25 @@ Percolation and the Ising model are the simplest models of a phase transition: a
 
 **Milestone.** Smirnov's theorem (2001): crossing probabilities of critical site percolation on the triangular lattice converge to Cardy's formula, and the scaling limit is conformally invariant.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Statistical Mechanics of Lattice Systems: A Concrete Mathematical Introduction](https://doi.org/10.1017/9781316882603) - Sacha Friedli and Yvan Velenik, 2017, book, Cambridge University Press. A text that builds Gibbs measures, phase transitions and the Peierls argument from the Ising model upward, with full proofs, exercises and chapters on the Gaussian free field and cluster expansions.
+- [Percolation](https://doi.org/10.1017/cbo9781139167383) - Béla Bollobás and Oliver Riordan, 2006, book, Cambridge University Press. A short graduate text that proves the Harris and Kesten theorem for bond percolation in the plane, with sharp threshold methods, the Russo and Seymour and Welsh lemma and the conformal invariance of crossing probabilities.
+- [Percolation](https://doi.org/10.1007/978-3-662-03981-6) - Geoffrey Grimmett, 1999, book, Springer. The standard reference on bond percolation on the lattice, with the critical probability, the subcritical and supercritical phases, the uniqueness of the infinite cluster and the open problems at criticality.
+
 ## Chapters in the plan
 
 1 Bond percolation and the phase transition; 2 Correlation inequalities and the BK inequality; 3 Russo's formula and sharp thresholds; 4 The Harris-Kesten theorem: p_c = 1/2 on Z^2; 5 Sharpness of the phase transition; 6 Uniqueness of the infinite cluster; 7 The Ising model and Peierls's argument; 8 The random cluster model; 9 Parafermionic observables and the connective constant of the hexagonal lattice; 10 Uniform spanning trees and Wilson's algorithm; 11 Cardy's formula and conformal invariance.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Percolation](https://doi.org/10.1007/978-3-662-03981-6) - Geoffrey Grimmett, 1999, book, Springer. The standard reference on bond percolation on the lattice, with the critical probability, the subcritical and supercritical phases, the uniqueness of the infinite cluster and the open problems at criticality.
+- [Percolation](https://doi.org/10.1017/cbo9781139167383) - Béla Bollobás and Oliver Riordan, 2006, book, Cambridge University Press. A short graduate text that proves the Harris and Kesten theorem for bond percolation in the plane, with sharp threshold methods, the Russo and Seymour and Welsh lemma and the conformal invariance of crossing probabilities.
+- [Statistical Mechanics of Lattice Systems: A Concrete Mathematical Introduction](https://doi.org/10.1017/9781316882603) - Sacha Friedli and Yvan Velenik, 2017, book, Cambridge University Press. A text that builds Gibbs measures, phase transitions and the Peierls argument from the Ising model upward, with full proofs, exercises and chapters on the Gaussian free field and cluster expansions.
 
 ## Sources in the plan
 

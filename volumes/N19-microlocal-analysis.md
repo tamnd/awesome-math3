@@ -16,13 +16,37 @@ Microlocal analysis studies functions in position and frequency at once. It tell
 
 **Milestone.** Hörmander's theorem on propagation of singularities: the wave front set of a solution of a real principal type equation is invariant under the bicharacteristic flow.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Semiclassical Analysis](https://doi.org/10.1090/gsm/138) - Maciej Zworski, 2012, book, American Mathematical Society. A graduate text on semiclassical quantization, with the stationary phase method, the symbol calculus, Egorov's theorem, quantum ergodicity and the Weyl law for the number of eigenvalues.
+- [The Analysis of Linear Partial Differential Operators IV: Fourier Integral Operators](https://doi.org/10.1007/978-3-642-00136-9) - Lars Hörmander, 2009, book, Springer. The fourth volume treats Lagrangian distributions, Fourier integral operators, the spectral asymptotics of elliptic operators and the solvability of operators of principal type; this edition reprints the 1985 text.
+- [The Analysis of Linear Partial Differential Operators III: Pseudo-Differential Operators](https://doi.org/10.1007/978-3-540-49938-1) - Lars Hörmander, 2007, book, Springer. The third volume, on the calculus of pseudodifferential operators, elliptic boundary problems, symplectic geometry and the propagation of singularities; this edition reprints the 1985 text.
+- [Microlocal Analysis for Differential Operators: An Introduction](https://doi.org/10.1017/CBO9780511721441) - Alain Grigis and Johannes Sjöstrand, 1994, book, Cambridge University Press. A short introduction to pseudodifferential operators with a small parameter, the wave front set, the propagation of singularities and the WKB method for eigenvalues.
+
 ## Chapters in the plan
 
 1 Distributions and the wave front set; 2 Oscillatory integrals; 3 Pseudodifferential operators on ℝ^n; 4 Symbol calculus and L^2 boundedness; 5 Elliptic regularity and parametrices; 6 Pseudodifferential operators on manifolds; 7 Fourier integral operators; 8 Propagation of singularities; 9 Semiclassical analysis; 10 WKB approximation and Lagrangian distributions; 11 The Weyl law for eigenvalues on a compact manifold; 12 Egorov's theorem and the quantum-classical correspondence.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Microlocal Analysis for Differential Operators: An Introduction](https://doi.org/10.1017/CBO9780511721441) - Alain Grigis and Johannes Sjöstrand, 1994, book, Cambridge University Press. A short introduction to pseudodifferential operators with a small parameter, the wave front set, the propagation of singularities and the WKB method for eigenvalues.
+- [The Analysis of Linear Partial Differential Operators III: Pseudo-Differential Operators](https://doi.org/10.1007/978-3-540-49938-1) - Lars Hörmander, 2007, book, Springer. The third volume, on the calculus of pseudodifferential operators, elliptic boundary problems, symplectic geometry and the propagation of singularities; this edition reprints the 1985 text.
+- [The Analysis of Linear Partial Differential Operators IV: Fourier Integral Operators](https://doi.org/10.1007/978-3-642-00136-9) - Lars Hörmander, 2009, book, Springer. The fourth volume treats Lagrangian distributions, Fourier integral operators, the spectral asymptotics of elliptic operators and the solvability of operators of principal type; this edition reprints the 1985 text.
+- [Semiclassical Analysis](https://doi.org/10.1090/gsm/138) - Maciej Zworski, 2012, book, American Mathematical Society. A graduate text on semiclassical quantization, with the stationary phase method, the symbol calculus, Egorov's theorem, quantum ergodicity and the Weyl law for the number of eigenvalues.
+
 ## Sources in the plan
 
 Hörmander, *The Analysis of Linear Partial Differential Operators* I to IV (1983 to 1985); Zworski, *Semiclassical Analysis* (2012); Grigis and Sjöstrand, *Microlocal Analysis for Differential Operators* (1994).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Lars Hörmander** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N13](../volumes/N13-harmonic-analysis.md), [N15](../volumes/N15-several-complex-variables.md), [N19](../volumes/N19-microlocal-analysis.md). Cited works: 6.
 
 ### Recent research in the plan
 

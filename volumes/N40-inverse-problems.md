@@ -14,13 +14,34 @@ A CT scanner measures integrals of the density of the body along lines and must 
 
 **Milestone.** The theorem of Sylvester and Uhlmann (1987): in dimension 3 and higher, the Dirichlet-to-Neumann map determines a smooth conductivity, proved by complex geometrical optics solutions.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Geometric Inverse Problems](https://doi.org/10.1017/9781009039901) - Gabriel P. Paternain, Mikko Salo and others, 2023, book, Cambridge University Press. The X-ray transform and tensor tomography on simple surfaces, with the transport equation, Fourier analysis on the circle bundle and boundary rigidity.
+
 ## Chapters in the plan
 
 1 Ill-posed problems and regularization; 2 The Radon transform and computed tomography; 3 The X-ray transform on manifolds; 4 Calderón's problem; 5 Complex geometrical optics solutions; 6 Calderón's problem in the plane; 7 Conductivities of low regularity; 8 Boundary rigidity and lens rigidity; 9 Local inversion by microlocal analysis; 10 Inverse problems for hyperbolic equations and the boundary control method; 11 Nonlinear interactions and the recovery of spacetime; 12 Stability and statistical methods.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Geometric Inverse Problems](https://doi.org/10.1017/9781009039901) - Gabriel P. Paternain, Mikko Salo and others, 2023, book, Cambridge University Press. The X-ray transform and tensor tomography on simple surfaces, with the transport equation, Fourier analysis on the circle bundle and boundary rigidity.
+- [Uniqueness in Calderón's problem with Lipschitz conductivities](https://arxiv.org/abs/1108.6068) - Boaz Haberman and Daniel Tataru, 2013, article (free), Duke Mathematical Journal. [doi](https://doi.org/10.1215/00127094-2019591). The proof of uniqueness in the Calderón problem for Lipschitz conductivities close to constant in dimension three and higher, with Bourgain type spaces for complex geometric optics.
+- [The inverse problem for the local geodesic ray transform](https://arxiv.org/abs/1210.2084) - Gunther Uhlmann and András Vasy, 2016, article (free), Inventiones Mathematicae. [doi](https://doi.org/10.1007/s00222-015-0631-7). The proof that the geodesic ray transform is locally invertible near a strictly convex boundary point, with the scattering calculus of Melrose and an artificial boundary.
+- [Calderón's inverse conductivity problem in the plane](https://doi.org/10.4007/annals.2006.163.265) - Kari Astala and Lassi Päivärinta, 2006, article, Annals of Mathematics. The proof that the Dirichlet to Neumann map fixes any bounded measurable conductivity in a plane domain, with quasiconformal maps and complex geometric optics solutions.
+
 ## Sources in the plan
 
 Natterer, *The Mathematics of Computerized Tomography* (1986); Isakov, *Inverse Problems for Partial Differential Equations* (3rd edition, 2017); Paternain, Salo and Uhlmann, *Geometric Inverse Problems* (2023).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Gunther Uhlmann** - Volumes: [N40](../volumes/N40-inverse-problems.md). Cited works: 2.
 
 ### Recent research in the plan
 

@@ -1,0 +1,246 @@
+- id: mit-18-05-2022
+  title: Introduction to Probability and Statistics
+  number: '18.05'
+  institution: MIT OpenCourseWare
+  instructors: [Jeremy Orloff, Jennifer French Kamrin]
+  term: Spring 2022
+  url: https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/
+  materials: [notes, problems, solutions, exams]
+  free: true
+  level: undergraduate
+  volumes: [P1, P2]
+  note: A first course that teaches probability and then Bayesian and frequentist statistics, with reading notes, problem sets and exams with solutions, and R exercises.
+  checked: 2026-12-27
+- id: mit-6-041sc-2013
+  title: Probabilistic Systems Analysis and Applied Probability
+  number: 6.041SC
+  institution: MIT OpenCourseWare
+  instructors: [John Tsitsiklis]
+  term: Fall 2013
+  url: https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/
+  materials: [video, problems, solutions, exams]
+  free: true
+  level: undergraduate
+  volumes: [P1]
+  note: Video lectures and problem-solving videos on probability models, random variables, limit theorems and Markov chains, with problem sets and exams with solutions.
+  checked: 2026-12-27
+- id: mit-18-600-2019
+  title: Probability and Random Variables
+  number: '18.600'
+  institution: MIT OpenCourseWare
+  instructors: [Scott Sheffield]
+  term: Fall 2019
+  url: https://ocw.mit.edu/courses/18-600-probability-and-random-variables-fall-2019/
+  materials: [notes, problems, exams, solutions]
+  free: true
+  level: undergraduate
+  volumes: [P1]
+  note: Lecture notes on the standard discrete and continuous distributions, conditional probability, joint distributions and the limit theorems, with problem sets and exams with solutions.
+  checked: 2026-12-27
+- id: mit-18-650-2016
+  title: Statistics for Applications
+  number: '18.650'
+  institution: MIT OpenCourseWare
+  instructors: [Philippe Rigollet]
+  term: Fall 2016
+  url: https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/
+  materials: [video, notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [P2]
+  note: Video lectures and lecture notes on estimation, maximum likelihood, hypothesis tests, Bayesian statistics and linear regression, with problem sets.
+  checked: 2026-12-27
+- id: mit-18-175-2014
+  title: Theory of Probability
+  number: '18.175'
+  institution: MIT OpenCourseWare
+  instructors: [Scott Sheffield]
+  term: Spring 2014
+  url: https://ocw.mit.edu/courses/18-175-theory-of-probability-spring-2014/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [P3]
+  note: Lecture notes and problem sets on measure theoretic probability, sums of independent random variables, the central limit theorem, infinitely divisible laws, conditioning, martingales and Brownian motion.
+  checked: 2026-12-27
+- id: mit-6-436j-2018
+  title: Fundamentals of Probability
+  number: 6.436J
+  institution: MIT OpenCourseWare
+  instructors: [Yury Polyanskiy]
+  term: Fall 2018
+  url: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/
+  materials: [notes, problems, exams]
+  free: true
+  level: graduate
+  volumes: [P3]
+  note: A rigorous first graduate course with lecture notes, problem sets and exams on probability spaces, random variables, expectation, transforms, Poisson processes, Markov chains and the limit theorems.
+  checked: 2026-12-27
+- id: cambridge-advanced-probability-sousi
+  title: Advanced Probability
+  number: Part III
+  institution: University of Cambridge
+  instructors: [Perla Sousi]
+  term: Michaelmas 2011
+  url: https://www.statslab.cam.ac.uk/~ps422/advprob.html
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [P3, P4]
+  note: Lecture notes and four example sheets on conditional expectation, martingales, weak convergence, large deviations, Brownian motion and Poisson random measures.
+  checked: 2026-12-27
+- id: mit-18-445-2015
+  title: Introduction to Stochastic Processes
+  number: '18.445'
+  institution: MIT OpenCourseWare
+  instructors: [Hao Wu]
+  term: Spring 2015
+  url: https://ocw.mit.edu/courses/18-445-introduction-to-stochastic-processes-spring-2015/
+  materials: [notes, problems, solutions]
+  free: true
+  level: graduate
+  volumes: [P4]
+  note: Lecture notes and problem sets with solutions on Markov chains, random walks, martingales and Galton-Watson trees.
+  checked: 2026-12-27
+- id: mit-15-070j-2013
+  title: Advanced Stochastic Processes
+  number: 15.070J
+  institution: MIT OpenCourseWare
+  instructors: [David Gamarnik]
+  term: Fall 2013
+  url: https://ocw.mit.edu/courses/15-070j-advanced-stochastic-processes-fall-2013/
+  materials: [notes, problems, solutions, exams]
+  free: true
+  level: graduate
+  volumes: [P4, P6]
+  note: Lecture notes, problem sets and exams with solutions on martingales, large deviations, Brownian motion, the Ito integral and Ito formula, and functional limit theorems.
+  checked: 2026-12-27
+- id: mit-6-441-2016
+  title: Information Theory
+  number: '6.441'
+  institution: MIT OpenCourseWare
+  instructors: [Yury Polyanskiy]
+  term: Spring 2016
+  url: https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [P5]
+  note: Lecture notes and problem sets on entropy, lossless compression, binary hypothesis testing, channel coding and lossy compression.
+  checked: 2026-12-27
+- id: stanford-ee376a-2016
+  title: Information Theory
+  number: EE 376A
+  institution: Stanford University
+  instructors: [Tsachy Weissman]
+  term: Winter Quarter 2015-16
+  url: https://web.stanford.edu/class/ee376a/material.html
+  materials: [notes]
+  free: true
+  level: graduate
+  volumes: [P5]
+  note: Combined lecture notes on entropy and mutual information, lossless compression, channel capacity, the Gaussian channel and rate distortion theory.
+  checked: 2026-12-27
+- id: cambridge-itprnn-mackay-2012
+  title: Information Theory, Pattern Recognition, and Neural Networks
+  institution: University of Cambridge
+  instructors: [David MacKay]
+  term: '2012'
+  url: https://www.inference.org.uk/itprnn_lectures/
+  materials: [video]
+  free: true
+  level: graduate
+  volumes: [P5]
+  note: Sixteen recorded lectures with slides on entropy, data compression, the source coding theorem and noisy channel coding, which follow the free book of the lecturer.
+  checked: 2026-12-27
+- id: cambridge-stochastic-calculus-2016
+  title: Stochastic Calculus
+  number: Part III
+  institution: University of Cambridge
+  instructors: [Jason Miller]
+  term: Lent 2016
+  url: https://www.statslab.cam.ac.uk/~jpm205/teaching/lent2016/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [P6]
+  note: Lecture notes and four example sheets on the stochastic integral, Ito calculus, stochastic differential equations and diffusion processes.
+  checked: 2026-12-27
+- id: mit-18-s096-2013
+  title: Topics in Mathematics with Applications in Finance
+  number: 18.S096
+  institution: MIT OpenCourseWare
+  instructors: [Peter Kempthorne, Choongbum Lee, Vasily Strela, Jake Xia]
+  term: Fall 2013
+  url: https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/
+  materials: [video, notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [P6]
+  note: Video lectures and notes that include Ito calculus, stochastic differential equations and the Black-Scholes formula with risk-neutral valuation, with problem sets.
+  checked: 2026-12-27
+- id: mit-18-655-2016
+  title: Mathematical Statistics
+  number: '18.655'
+  institution: MIT OpenCourseWare
+  instructors: [Peter Kempthorne]
+  term: Spring 2016
+  url: https://ocw.mit.edu/courses/18-655-mathematical-statistics-spring-2016/
+  materials: [notes, problems, exams]
+  free: true
+  level: graduate
+  volumes: [P7]
+  note: Lecture notes, problem sets and exams on decision theory, estimation, confidence intervals, hypothesis tests, exponential families and large sample theory with asymptotic efficiency.
+  checked: 2026-12-27
+- id: berkeley-stat-210a-2024
+  title: Theoretical Statistics
+  number: Stat 210A
+  institution: University of California, Berkeley
+  instructors: [Will Fithian]
+  term: Fall 2024
+  url: https://stat210a.berkeley.edu/fall-2024/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [P7]
+  note: Handwritten lecture notes and homework on sufficiency, exponential families, unbiased, Bayes and minimax estimation, optimal tests, likelihood asymptotics, the bootstrap and multiple testing.
+  checked: 2026-12-27
+- id: stanford-stats-300b-2021
+  title: Theory of Statistics II
+  number: Stats 300B
+  institution: Stanford University
+  instructors: [John Duchi]
+  term: Winter 2021
+  url: https://web.stanford.edu/class/stats300b/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [P7]
+  note: Lecture slides, notes and exercises on asymptotic statistics, uniform central limit theorems, efficiency, contiguity and local asymptotic normality.
+  checked: 2026-12-27
+- id: princeton-apc-550
+  title: Probability in High Dimension
+  number: APC 550
+  institution: Princeton University
+  instructors: [Ramon van Handel]
+  term: Spring 2014 and Fall 2016
+  url: https://web.math.princeton.edu/~rvan/APC550.pdf
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [P8]
+  note: The lecture notes of the course, with problems at the end of each section, on concentration of measure, the entropy method, chaining and the suprema of Gaussian processes.
+  checked: 2026-12-27
+- id: mit-18-s096-2015
+  title: Topics in Mathematics of Data Science
+  number: 18.S096
+  institution: MIT OpenCourseWare
+  instructors: [Afonso Bandeira]
+  term: Fall 2015
+  url: https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/
+  materials: [notes, problems]
+  free: true
+  level: undergraduate
+  volumes: [P8]
+  note: Lecture notes and problem sets that include scalar and matrix concentration inequalities, the Johnson-Lindenstrauss lemma and Gordon's theorem, with open problems.
+  checked: 2026-12-27

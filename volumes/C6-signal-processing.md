@@ -225,13 +225,13 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Ingrid Daubechies** - Volumes: [C4](../volumes/C4-optimization.md), [C6](../volumes/C6-signal-processing.md). Cited works: 6.
 - **Michael Elad** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 4.
 - **Albert Cohen** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 3.
-- **Emmanuel J. Candès** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md), [C6](../volumes/C6-signal-processing.md). Cited works: 9.
+- **Emmanuel J. Candès** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [P18](../volumes/P18-distribution-free-inference.md), [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md), [C6](../volumes/C6-signal-processing.md). Cited works: 10.
 - **Ronald DeVore** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [C6](../volumes/C6-signal-processing.md). Cited works: 3.
 - **Stéphane G. Mallat** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 3.
 - **Alfred M. Bruckstein** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 2.
 - **Karlheinz Gröchenig** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 2.
 - **Ronald W. Schafer** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 2.
-- **Terence Tao** - Volumes: [S20](../volumes/S20-sequences-and-series.md), [F1](../volumes/F1-proofs.md), [F4](../volumes/F4-formal-mathematics.md), [F22](../volumes/F22-proof-mining.md), [F24](../volumes/F24-large-scale-formalization.md), [A24](../volumes/A24-asymptotic-group-theory.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md) and 11 more. Cited works: 22.
+- [Terence Tao](https://www.math.ucla.edu/~tao/) - Born 1975, Harmonic analysis, partial differential equations and combinatorics. Writes textbooks and lecture notes on real analysis, measure theory and harmonic analysis that the analysis volumes cite, and works on dispersive equations and additive combinatorics. Volumes: [S20](../volumes/S20-sequences-and-series.md), [F1](../volumes/F1-proofs.md), [F4](../volumes/F4-formal-mathematics.md), [F22](../volumes/F22-proof-mining.md), [F24](../volumes/F24-large-scale-formalization.md), [A24](../volumes/A24-asymptotic-group-theory.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md) and 16 more. Cited works: 27.
 
 ## Recent results
 

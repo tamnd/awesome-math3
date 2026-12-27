@@ -14,9 +14,27 @@ Polynomials approximate |x| slowly, but rational functions approximate it with a
 
 **Milestone.** Newman's theorem that rational functions of degree n approximate |x| on [−1, 1] with error e^{-c√n}, with Stahl's sharp asymptotic 8 e^{-π√n} for the best error.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Logarithmic Potentials with External Fields](https://doi.org/10.1007/978-3-662-03329-6) - Edward B. Saff and Vilmos Totik, 1997, book, Springer. The weighted potential theory behind rational and polynomial approximation, with equilibrium measures in an external field, weighted polynomials and orthogonal polynomials.
+- [Padé Approximants](https://doi.org/10.1017/CBO9780511530074) - George A. Baker and Peter Graves-Morris, 1996, book, Cambridge University Press. The standard reference on Padé approximants, with the Padé table, continued fractions, convergence theorems and applications in physics.
+- [Rational Approximation of Real Functions](https://doi.org/10.1017/cbo9781107340756) - P. P. Petrushev and Vasil Atanasov Popov, 1988, book, Cambridge University Press. The rates of best rational approximation of real functions, with the Newman theorem for the absolute value, direct and inverse theorems and the relation to spline approximation.
+
 ## Chapters in the plan
 
 1 Best rational approximation and Chebyshev's alternation theorem; 2 Newman's theorem on |x|; 3 Zolotarev's problems; 4 Padé approximants and continued fractions; 5 Logarithmic potentials with external fields; 6 Convergence of Padé approximants: Stahl's theory; 7 The Gonchar-Rakhmanov theorem and the 1/9 problem; 8 The theorems of Runge and Mergelyan; 9 Hankel operators and the Adamyan-Arov-Krein theory; 10 Rational interpolation and the AAA algorithm; 11 Lightning solvers for Laplace's equation; 12 Rational functions in numerical linear algebra.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Rational Approximation of Real Functions](https://doi.org/10.1017/cbo9781107340756) - P. P. Petrushev and Vasil Atanasov Popov, 1988, book, Cambridge University Press. The rates of best rational approximation of real functions, with the Newman theorem for the absolute value, direct and inverse theorems and the relation to spline approximation.
+- [Padé Approximants](https://doi.org/10.1017/CBO9780511530074) - George A. Baker and Peter Graves-Morris, 1996, book, Cambridge University Press. The standard reference on Padé approximants, with the Padé table, continued fractions, convergence theorems and applications in physics.
+- [Logarithmic Potentials with External Fields](https://doi.org/10.1007/978-3-662-03329-6) - Edward B. Saff and Vilmos Totik, 1997, book, Springer. The weighted potential theory behind rational and polynomial approximation, with equilibrium measures in an external field, weighted polynomials and orthogonal polynomials.
+- [The AAA Algorithm for Rational Approximation](https://arxiv.org/abs/1612.00337) - Yuji Nakatsukasa, Olivier Sète and others, 2018, article (free), SIAM Journal on Scientific Computing. [doi](https://doi.org/10.1137/16m1106122). The AAA algorithm, which finds a rational approximation in barycentric form from sample data by greedy choice of support points and a least squares step.
+- [Best uniform rational approximation of x^α on \[0, 1\]](https://doi.org/10.1007/bf02392691) - Herbert R. Stahl, 2003, article, Acta Mathematica. The exact strong asymptotics of the error of best uniform rational approximation of x^α on [0, 1], which includes the case of the absolute value on [-1, 1].
 
 ## Sources in the plan
 

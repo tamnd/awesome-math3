@@ -120,19 +120,25 @@ Key ideas: generalized Neyman-Pearson lemma, unbiased test, uniformly most power
 - [Global optimality under amenable symmetry constraints](https://arxiv.org/abs/2402.07613) - Peter Orbanz, 2024, preprint (free). When an invariant convex problem has an invariant solution, for amenable groups. Section 5.3 states the theorem of Hunt and Stein.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
+## Courses
+
+- [18.655 Mathematical Statistics](https://ocw.mit.edu/courses/18-655-mathematical-statistics-spring-2016/) - MIT OpenCourseWare, Peter Kempthorne, Spring 2016, exams, notes, problems (free). Lecture notes, problem sets and exams on decision theory, estimation, confidence intervals, hypothesis tests, exponential families and large sample theory with asymptotic efficiency.
+- [Stats 300B Theory of Statistics II](https://web.stanford.edu/class/stats300b/) - Stanford University, John Duchi, Winter 2021, notes, problems (free). Lecture slides, notes and exercises on asymptotic statistics, uniform central limit theorems, efficiency, contiguity and local asymptotic normality.
+- [Stat 210A Theoretical Statistics](https://stat210a.berkeley.edu/fall-2024/) - University of California, Berkeley, Will Fithian, Fall 2024, notes, problems (free). Handwritten lecture notes and homework on sufficiency, exponential families, unbiased, Bayes and minimax estimation, optimal tests, likelihood asymptotics, the bootstrap and multiple testing.
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Erich L. Lehmann** - Volumes: [S22](../volumes/S22-statistics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 9.
+- [Erich L. Lehmann](https://statistics.berkeley.edu/about/memoriam/memory-erich-lehmann) - 1917 to 2009, Mathematical statistics. Wrote Testing Statistical Hypotheses and Theory of Point Estimation, and gave completeness and the Lehmann-Scheffé theorem on unbiased estimators of minimum variance. Volumes: [S22](../volumes/S22-statistics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 9.
 - **Charles Stein** - Volumes: [P7](../volumes/P7-mathematical-statistics.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 4.
-- [Jerzy Neyman](https://mathshistory.st-andrews.ac.uk/Biographies/Neyman/) - Volumes: [S22](../volumes/S22-statistics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 4.
+- [Jerzy Neyman](https://mathshistory.st-andrews.ac.uk/Biographies/Neyman/) - 1894 to 1981, Mathematical statistics. Proved the Neyman-Pearson lemma on optimal tests with Egon Pearson, and introduced confidence intervals and the theory of sampling from finite populations. Volumes: [S22](../volumes/S22-statistics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 4.
 - **Bradley Efron** - Volumes: [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md), [P8](../volumes/P8-high-dimensional-probability.md), [C5](../volumes/C5-data-analysis.md). Cited works: 10.
 - **Carl Morris** - Volumes: [P7](../volumes/P7-mathematical-statistics.md). Cited works: 2.
 - **E. J. G. Pitman** - Volumes: [P7](../volumes/P7-mathematical-statistics.md). Cited works: 2.
-- **George Casella** - Volumes: [P1](../volumes/P1-probability.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 3.
-- **Joseph L. Hodges** - Volumes: [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md), [C5](../volumes/C5-data-analysis.md). Cited works: 4.
-- [Ronald A. Fisher](https://mathshistory.st-andrews.ac.uk/Biographies/Fisher/) - Volumes: [S21](../volumes/S21-counting-and-probability.md), [S22](../volumes/S22-statistics.md), [A1](../volumes/A1-linear-algebra.md), [D5](../volumes/D5-coding-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md), [C5](../volumes/C5-data-analysis.md). Cited works: 9.
+- [George Casella](https://en.wikipedia.org/wiki/George_Casella) - 1951 to 2012, Statistics and Monte Carlo methods. Wrote Statistical Inference with Berger and Theory of Point Estimation with Lehmann, two texts for the statistics volumes, and worked on Markov chain Monte Carlo methods. Volumes: [P1](../volumes/P1-probability.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 3.
+- [Joseph L. Hodges](https://statistics.berkeley.edu/about/memoriam/memory-joe-hodges) - 1922 to 2000, Statistics. Gave the Hodges-Lehmann estimator, the first nearest neighbour rule with Fix, and Hodges' example of a superefficient estimator. Volumes: [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md), [C5](../volumes/C5-data-analysis.md). Cited works: 4.
+- [Ronald A. Fisher](https://mathshistory.st-andrews.ac.uk/Biographies/Fisher/) - 1890 to 1962, Statistics and genetics. Founded much of modern statistics, with maximum likelihood, sufficiency, Fisher information, the analysis of variance and the design of experiments. Volumes: [S21](../volumes/S21-counting-and-probability.md), [S22](../volumes/S22-statistics.md), [A1](../volumes/A1-linear-algebra.md), [D5](../volumes/D5-coding-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md), [C5](../volumes/C5-data-analysis.md). Cited works: 9.
 
 ## Recent results
 

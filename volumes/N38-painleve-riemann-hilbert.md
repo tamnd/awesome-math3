@@ -14,13 +14,36 @@ The Painlevé transcendents are the special functions of nonlinear problems: the
 
 **Milestone.** Universality of local eigenvalue statistics for unitary invariant random matrix ensembles with real analytic weights, proved by Deift, Kriecherbauer, McLaughlin, Venakides and Zhou (1999) with the Riemann-Hilbert problem for orthogonal polynomials.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Combinatorics and Random Matrix Theory](https://doi.org/10.1090/gsm/172) - Jinho Baik, Percy Deift and others, 2016, book, American Mathematical Society. Works through the longest increasing subsequence problem and its Tracy-Widom limit, and teaches the Riemann-Hilbert and steepest descent tools on the way.
+- [Painlevé Transcendents: The Riemann-Hilbert Approach](https://doi.org/10.1090/surv/128) - Athanassios S. Fokas, Alexander R. Its and others, 2006, book, American Mathematical Society. Treats the Painlevé equations as isomonodromy deformations and finds the asymptotics of their solutions with the Riemann-Hilbert method and Bäcklund transformations.
+- [Orthogonal Polynomials and Random Matrices: A Riemann-Hilbert Approach](https://doi.org/10.1090/cln/003) - Percy Deift, 2000, book, American Mathematical Society. Lecture notes that go from orthogonal polynomials and random matrix ensembles to the Riemann-Hilbert problem and the steepest descent method for universality.
+
 ## Chapters in the plan
 
 1 Matrix Riemann-Hilbert problems; 2 Orthogonal polynomials as a Riemann-Hilbert problem; 3 The Deift-Zhou method of nonlinear steepest descent; 4 Equilibrium measures and g-functions; 5 Universality in random matrix theory; 6 The Painlevé property and the six Painlevé equations; 7 Isomonodromic deformation and tau functions; 8 Asymptotics and connection formulas for Painlevé transcendents; 9 The Tracy-Widom distribution and Painlevé II; 10 Inverse scattering for NLS and KdV; 11 Long-time asymptotics of integrable equations; 12 Toeplitz and Hankel determinants and the Fisher-Hartwig asymptotics; 13 Painlevé VI and conformal blocks; 14 Discrete Painlevé equations.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Orthogonal Polynomials and Random Matrices: A Riemann-Hilbert Approach](https://doi.org/10.1090/cln/003) - Percy Deift, 2000, book, American Mathematical Society. Lecture notes that go from orthogonal polynomials and random matrix ensembles to the Riemann-Hilbert problem and the steepest descent method for universality.
+- [Painlevé Transcendents: The Riemann-Hilbert Approach](https://doi.org/10.1090/surv/128) - Athanassios S. Fokas, Alexander R. Its and others, 2006, book, American Mathematical Society. Treats the Painlevé equations as isomonodromy deformations and finds the asymptotics of their solutions with the Riemann-Hilbert method and Bäcklund transformations.
+- [Combinatorics and Random Matrix Theory](https://doi.org/10.1090/gsm/172) - Jinho Baik, Percy Deift and others, 2016, book, American Mathematical Society. Works through the longest increasing subsequence problem and its Tracy-Widom limit, and teaches the Riemann-Hilbert and steepest descent tools on the way.
+- [Asymptotics of Toeplitz, Hankel, and Toeplitz+Hankel determinants with Fisher-Hartwig singularities](https://arxiv.org/abs/0905.0443) - Percy Deift, Alexander Its and others, 2011, article (free), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2011.174.2.12). Proves the Fisher-Hartwig asymptotics for Toeplitz and Hankel determinants with general singularities by a Riemann-Hilbert analysis of orthogonal polynomials on the circle.
+
 ## Sources in the plan
 
 Deift, *Orthogonal Polynomials and Random Matrices: A Riemann-Hilbert Approach* (1999); Fokas, Its, Kapaev and Novokshenov, *Painlevé Transcendents: The Riemann-Hilbert Approach* (2006); Baik, Deift and Suidan, *Combinatorics and Random Matrix Theory* (2016).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Percy Deift** - Volumes: [N38](../volumes/N38-painleve-riemann-hilbert.md), [D4](../volumes/D4-probabilistic-method.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 4.
 
 ### Recent research in the plan
 

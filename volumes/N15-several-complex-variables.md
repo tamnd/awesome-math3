@@ -16,9 +16,25 @@ In two or more complex variables, new things happen: a function holomorphic on a
 
 **Milestone.** Hörmander's L^2 existence theorem for the ∂̄-equation on pseudoconvex domains, with the solution of the Levi problem.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Function Theory of Several Complex Variables](https://doi.org/10.1090/chel/340) - Steven G. Krantz, 2001, book, AMS Chelsea Publishing. A long text with integral formulas, the d-bar problem, the d-bar Neumann problem, the boundary behaviour of holomorphic functions and biholomorphic maps; this edition reprints the 1992 second edition with corrections.
+- **An Introduction to Complex Analysis in Several Variables** - Lars Hörmander, 1990, book, North-Holland. Builds the theory of several complex variables on L2 estimates for the d-bar operator, with domains of holomorphy, pseudoconvexity, Stein manifolds and coherent analytic sheaves.
+- [Holomorphic Functions and Integral Representations in Several Complex Variables](https://doi.org/10.1007/978-1-4757-1918-5) - R. Michael Range, 1986, book, Springer. Solves the Levi problem and the d-bar equation with explicit integral formulas of Cauchy-Fantappiè type, and gives history and many exercises.
+
 ## Chapters in the plan
 
 1 Holomorphic functions of several variables and Cauchy's formula on polydiscs; 2 The Hartogs extension phenomenon; 3 Domains of holomorphy and holomorphic convexity; 4 Plurisubharmonic functions and pseudoconvexity; 5 The ∂̄-equation and Hörmander's L^2 estimates; 6 The Levi problem; 7 The Weierstrass preparation theorem and local rings; 8 Analytic sets; 9 Coherent sheaves and Oka's theorem; 10 Stein manifolds and Cartan's theorems A and B; 11 The Bergman kernel and CR geometry; 12 The Ohsawa-Takegoshi extension theorem.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Holomorphic Functions and Integral Representations in Several Complex Variables](https://doi.org/10.1007/978-1-4757-1918-5) - R. Michael Range, 1986, book, Springer. Solves the Levi problem and the d-bar equation with explicit integral formulas of Cauchy-Fantappiè type, and gives history and many exercises.
+- **An Introduction to Complex Analysis in Several Variables** - Lars Hörmander, 1990, book, North-Holland. Builds the theory of several complex variables on L2 estimates for the d-bar operator, with domains of holomorphy, pseudoconvexity, Stein manifolds and coherent analytic sheaves.
+- [Function Theory of Several Complex Variables](https://doi.org/10.1090/chel/340) - Steven G. Krantz, 2001, book, AMS Chelsea Publishing. A long text with integral formulas, the d-bar problem, the d-bar Neumann problem, the boundary behaviour of holomorphic functions and biholomorphic maps; this edition reprints the 1992 second edition with corrections.
 
 ## Sources in the plan
 

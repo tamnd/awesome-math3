@@ -14,13 +14,34 @@ Shannon proved that capacity is reachable but gave no practical code. This volum
 
 **Milestone.** Polar codes achieve capacity (Arıkan, 2009): channel polarization turns n uses of a binary symmetric memoryless channel into channels that are almost perfect or almost useless, which gives capacity-achieving codes with encoding and decoding in O(n log n) time.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Essential Coding Theory](https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/) - Venkatesan Guruswami, Atri Rudra and others, 2025, book (free). A free draft textbook on codes from the combinatorial and algorithmic view, with bounds, Reed-Solomon codes, list decoding, concatenation, expander codes and local decoding.
+- [Modern Coding Theory](https://doi.org/10.1017/CBO9780511791338) - Tom Richardson and Rüdiger Urbanke, 2008, book, Cambridge University Press. A text on LDPC and turbo codes under iterative decoding, with density evolution, EXIT charts and threshold computations on the erasure and general channels.
+
 ## Chapters in the plan
 
 1 Capacity revisited and the gap to practical codes; 2 Factor graphs and belief propagation; 3 LDPC codes on the erasure channel and density evolution; 4 Thresholds and EXIT charts; 5 Spatial coupling and threshold saturation; 6 Finite blocklength and the normal approximation; 7 List decoding to capacity: folded Reed-Solomon codes; 8 Locally decodable and locally testable codes; 9 Quantum error correction and good quantum LDPC codes; 10 Reed-Muller codes and symmetry; 11 Channel polarization; 12 Polar codes achieve capacity.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Essential Coding Theory](https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/) - Venkatesan Guruswami, Atri Rudra and others, 2025, book (free). A free draft textbook on codes from the combinatorial and algorithmic view, with bounds, Reed-Solomon codes, list decoding, concatenation, expander codes and local decoding.
+- [Modern Coding Theory](https://doi.org/10.1017/CBO9780511791338) - Tom Richardson and Rüdiger Urbanke, 2008, book, Cambridge University Press. A text on LDPC and turbo codes under iterative decoding, with density evolution, EXIT charts and threshold computations on the erasure and general channels.
+- [Asymptotically good Quantum and locally testable classical LDPC codes](https://doi.org/10.1145/3519935.3520017) - Pavel Panteleev and Gleb Kalachev, 2022, paper (free), Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing. Constructs quantum LDPC codes with linear dimension and distance and classical LDPC codes that are locally testable with constant rate, distance and locality.
+
 ## Sources in the plan
 
 Richardson and Urbanke, Modern Coding Theory (2008); Guruswami, Rudra and Sudan, Essential Coding Theory (book draft, 2023); Arıkan, Channel polarization (IEEE Trans. Inform. Theory, 2009).
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [Asymptotically good Quantum and locally testable classical LDPC codes](https://doi.org/10.1145/3519935.3520017) - Pavel Panteleev and Gleb Kalachev, 2022, paper (free), Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing. Constructs quantum LDPC codes with linear dimension and distance and classical LDPC codes that are locally testable with constant rate, distance and locality.
 
 ### Recent research in the plan
 

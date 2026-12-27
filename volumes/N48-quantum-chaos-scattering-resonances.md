@@ -16,9 +16,25 @@ When the geodesic flow of a manifold is chaotic, what do the high-energy eigenfu
 
 **Milestone.** The theorem of Dyatlov and Jin (Acta Mathematica, 2018): on a compact hyperbolic surface, each semiclassical measure has full support, proved with the fractal uncertainty principle of Bourgain and Dyatlov.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Eigenfunctions of the Laplacian on a Riemannian Manifold](https://doi.org/10.1090/cbms/125) - Steve Zelditch, 2017, book, American Mathematical Society. Surveys local and global properties of Laplace eigenfunctions, with sup norm bounds, nodal sets, quantum ergodicity and the link between the geodesic flow and the spectrum.
+- [Spectral Theory of Infinite-Area Hyperbolic Surfaces](https://doi.org/10.1007/978-3-319-33877-4) - David Borthwick, 2016, book, Birkhäuser. Develops the resolvent, scattering resonances, the Selberg zeta function and resonance counting for convex cocompact hyperbolic surfaces, a main model of the volume.
+- [Semiclassical Analysis](https://doi.org/10.1090/gsm/138) - Maciej Zworski, 2012, book, American Mathematical Society. A graduate text on semiclassical quantization, with the stationary phase method, the symbol calculus, Egorov's theorem, quantum ergodicity and the Weyl law for the number of eigenvalues.
+
 ## Chapters in the plan
 
 1 Semiclassical measures; 2 Quantum ergodicity; 3 Quantum unique ergodicity: the conjecture and the arithmetic case (proved in X14); 4 Entropy bounds for semiclassical measures; 5 The fractal uncertainty principle; 6 Full support and control on hyperbolic surfaces; 7 Scattering resonances and meromorphic continuation; 8 Counting resonances; 9 Spectral gaps for convex cocompact hyperbolic surfaces; 10 Anisotropic spaces and Pollicott-Ruelle resonances; 11 The Ruelle zeta function; 12 Random waves and nodal sets.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Semiclassical Analysis](https://doi.org/10.1090/gsm/138) - Maciej Zworski, 2012, book, American Mathematical Society. A graduate text on semiclassical quantization, with the stationary phase method, the symbol calculus, Egorov's theorem, quantum ergodicity and the Weyl law for the number of eigenvalues.
+- [Spectral Theory of Infinite-Area Hyperbolic Surfaces](https://doi.org/10.1007/978-3-319-33877-4) - David Borthwick, 2016, book, Birkhäuser. Develops the resolvent, scattering resonances, the Selberg zeta function and resonance counting for convex cocompact hyperbolic surfaces, a main model of the volume.
+- [Eigenfunctions of the Laplacian on a Riemannian Manifold](https://doi.org/10.1090/cbms/125) - Steve Zelditch, 2017, book, American Mathematical Society. Surveys local and global properties of Laplace eigenfunctions, with sup norm bounds, nodal sets, quantum ergodicity and the link between the geodesic flow and the spectrum.
 
 ## Sources in the plan
 

@@ -16,9 +16,27 @@ This volume returns to complex analysis with the tools of measure and harmonic a
 
 **Milestone.** The measurable Riemann mapping theorem of Ahlfors and Bers: each measurable Beltrami coefficient with norm less than 1 is the dilatation of a quasiconformal map of the plane.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Lectures on Quasiconformal Mappings](https://doi.org/10.1090/ulect/038) - Lars V. Ahlfors, 2006, book, American Mathematical Society. A short course on quasiconformal maps, with the measurable Riemann mapping theorem and Teichmüller spaces, and new chapters on their later uses in dynamics.
+- [Harmonic Measure](https://doi.org/10.1017/CBO9780511546617) - John B. Garnett and Donald E. Marshall, 2005, book, Cambridge University Press. A graduate text on harmonic measure in plane domains, with extremal distance, the theorems of Makarov and Jones and Wolff, and many exercises.
+- [Potential Theory in the Complex Plane](https://doi.org/10.1017/CBO9780511623776) - Thomas Ransford, 1995, book, Cambridge University Press. A first text on potential theory in the plane, with subharmonic functions, the Dirichlet problem, capacity and harmonic measure, and their uses in complex analysis.
+- [Boundary Behaviour of Conformal Maps](https://doi.org/10.1007/978-3-662-02770-7) - Christian Pommerenke, 1992, book, Springer. Studies how a conformal map of the disk behaves at the boundary, with quasidisks, John domains, harmonic measure and the integral means spectrum.
+
 ## Chapters in the plan
 
 1 Subharmonic functions; 2 The Dirichlet problem and Perron's method; 3 Harmonic measure; 4 Logarithmic capacity and transfinite diameter; 5 Potential theory in ℝ^n and Wiener's test; 6 Boundary behaviour of conformal maps and prime ends; 7 Hardy spaces of the disc and inner-outer factorization; 8 Univalent functions and de Branges' theorem; 9 Extremal length; 10 Quasiconformal maps; 11 The measurable Riemann mapping theorem; 12 Nevanlinna theory.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Boundary Behaviour of Conformal Maps](https://doi.org/10.1007/978-3-662-02770-7) - Christian Pommerenke, 1992, book, Springer. Studies how a conformal map of the disk behaves at the boundary, with quasidisks, John domains, harmonic measure and the integral means spectrum.
+- [Potential Theory in the Complex Plane](https://doi.org/10.1017/CBO9780511623776) - Thomas Ransford, 1995, book, Cambridge University Press. A first text on potential theory in the plane, with subharmonic functions, the Dirichlet problem, capacity and harmonic measure, and their uses in complex analysis.
+- [Harmonic Measure](https://doi.org/10.1017/CBO9780511546617) - John B. Garnett and Donald E. Marshall, 2005, book, Cambridge University Press. A graduate text on harmonic measure in plane domains, with extremal distance, the theorems of Makarov and Jones and Wolff, and many exercises.
+- [Lectures on Quasiconformal Mappings](https://doi.org/10.1090/ulect/038) - Lars V. Ahlfors, 2006, book, American Mathematical Society. A short course on quasiconformal maps, with the measurable Riemann mapping theorem and Teichmüller spaces, and new chapters on their later uses in dynamics.
 
 ## Sources in the plan
 
