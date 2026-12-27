@@ -1,0 +1,60 @@
+name: Sync with the handbook
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Sync and open a pull request
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Sync
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: uv run tools/awesome.py sync
+
+      - name: Push the branch and open the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "The list is up to date with the handbook."
+            exit 0
+          fi
+          commit=$(sed -n 's/^commit: //p' data/handbook.lock | cut -c1-9)
+          release=$(sed -n 's/^release: //p' data/handbook.lock)
+          message="Sync with math3-handbook $commit ($release)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c sync/handbook
+          git add -A
+          git commit -q -m "$message"
+          git push --force origin sync/handbook
+          body="This pull request updates the list to math3-handbook commit $commit and release $release. The sync workflow made it. Read the diff of the generated pages before you merge."
+          number=$(gh pr list --head sync/handbook --state open --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh pr edit "$number" --title "$message" --body "$body"
+          else
+            gh pr create --base main --head sync/handbook --title "$message" --body "$body" --label kind/sync
+          fi
+          gh workflow run ci.yml --ref sync/handbook

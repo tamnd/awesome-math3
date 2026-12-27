@@ -1581,7 +1581,31 @@ def cmd_links(args) -> int:
     for d in dead:
         print("dead:", d, f"- try https://web.archive.org/web/{d.split(': ', 1)[1].split(' (')[0]}")
     print(f"{len(urls)} links, {len(dead)} dead, {len(soft)} blocked")
+    if args.report:
+        write_link_report(args.report, now, len(urls), dead, soft)
     return 1 if dead else 0
+
+
+def write_link_report(path: str, now: dt.datetime, total: int, dead: list[str], soft: list[str]):
+    """The body of the issue that the weekly link check opens."""
+    day = now.strftime("%Y-%m-%d")
+    L = [f"The link check of {day} opened {total} links. {plural(len(dead), 'link')} did not open, and {plural(len(soft), 'site')} refused the automated check.", ""]
+    if dead:
+        L += ["## Dead links", "", "Find the new address of each page, or use the copy in the Internet Archive. Then change the record and its `checked` date in a pull request.", ""]
+        for d in dead:
+            where, rest = d.split(": ", 1)
+            url, status = rest.rsplit(" (", 1)
+            L.append(f"- [ ] `{where}`: {url} ({status} [archive](https://web.archive.org/web/{url})")
+        L.append("")
+    if soft:
+        L += ["## Blocked by the site", "", "These sites refused the automated check with 401, 403 or 429. They can still open in a browser. Open each one by hand when you have time.", ""]
+        for x in soft:
+            where, rest = x.split(": ", 1)
+            L.append(f"- `{where}`: {rest}")
+        L.append("")
+    L.append("This issue was written by the link check workflow.")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("\n".join(L) + "\n")
 
 
 def cmd_sync(args) -> int:
@@ -1647,6 +1671,7 @@ def main() -> int:
     l = sub.add_parser("links")
     l.add_argument("--all", action="store_true")
     l.add_argument("--handbook")
+    l.add_argument("--report", help="write a Markdown report for the issue of the weekly check")
     y = sub.add_parser("sync")
     y.add_argument("--ref", default="main")
     args = ap.parse_args()

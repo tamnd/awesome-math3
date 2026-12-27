@@ -4,6 +4,12 @@ All important changes to this list and its tools are in this file. The format fo
 
 ## [Unreleased]
 
+### Added
+
+- The weekly link check workflow. Each Monday it opens all links in the data files. It opens an issue with the label `links/dead` when links are dead, updates that issue on the next runs, and closes it when all links open again.
+- The `--report` option of the `links` command. It writes the list of dead and blocked links as Markdown for the issue.
+- The daily sync workflow. Each day it syncs the list with the newest math3-handbook release. When the pages change, it opens or updates a pull request from the branch `sync/handbook` with the label `kind/sync`.
+
 ## [0.2.0] - 2026-12-27
 
 This release closes milestone M2, the resources and the people.
