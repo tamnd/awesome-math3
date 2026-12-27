@@ -1,6 +1,6 @@
 [project]
 name = "awesome-math3"
-version = "0.0.0"
+version = "0.1.0"
 description = "The generator and the checks of awesome-math3."
 readme = "README.md"
 license = "MIT"
