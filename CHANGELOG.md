@@ -4,6 +4,10 @@ All important changes to this list and its tools are in this file. The format fo
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-27
+
+This release closes milestone M3, the curation by shelf. The list now has 193 courses, 286 people and 764 works that are not in the handbook references. Each released volume has at least one course, and each planned volume has some works.
+
 ### Added
 
 - Curated data for shelves D and C: 30 courses (14 for D, 16 for C), 62 people (31 for each shelf) and 221 more works for the planned volumes of D and C. Eighteen works and two courses that other shelves already have now list the D and C volumes too.
@@ -69,7 +73,8 @@ This release closes milestone M1, the generator and the first pages.
 
 - The build gives the same pages on Linux and on macOS.
 
-[Unreleased]: https://github.com/tamnd/awesome-math3/compare/v0.2.2...HEAD
+[Unreleased]: https://github.com/tamnd/awesome-math3/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/tamnd/awesome-math3/compare/v0.2.2...v0.3.0
 [0.2.2]: https://github.com/tamnd/awesome-math3/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/tamnd/awesome-math3/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/tamnd/awesome-math3/compare/v0.1.0...v0.2.0
