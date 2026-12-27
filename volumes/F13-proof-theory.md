@@ -21,7 +21,7 @@ Gödel showed that arithmetic cannot prove its own consistency; Gentzen then mea
 The books that most chapters of this volume cite.
 
 - [Proof Theory: The First Step into Impredicativity](https://doi.org/10.1007/978-3-540-69319-2) - Wolfram Pohlers, 2009, book, Springer. A course in ordinal analysis, from the ordinal of Peano arithmetic to the first impredicative theory, the theory of one inductive definition.
-- **Proof Theory** - Gaisi Takeuti, 1987, book, North-Holland. The classic text on Gentzen's sequent calculus, cut elimination and the consistency proof of arithmetic with ordinals, with appendices by Kreisel, Pohlers, Simpson and Feferman.
+- **Proof Theory** - Gaisi Takeuti, 1987, book, North-Holland. A text on Gentzen's sequent calculus, cut elimination and the consistency proof of arithmetic with ordinals, with appendices by Kreisel, Pohlers, Simpson and Feferman.
 
 ## Chapters in the plan
 
@@ -31,7 +31,7 @@ The books that most chapters of this volume cite.
 
 Works that the handbook does not cite yet, chosen for this volume.
 
-- **Proof Theory** - Gaisi Takeuti, 1987, book, North-Holland. The classic text on Gentzen's sequent calculus, cut elimination and the consistency proof of arithmetic with ordinals, with appendices by Kreisel, Pohlers, Simpson and Feferman.
+- **Proof Theory** - Gaisi Takeuti, 1987, book, North-Holland. A text on Gentzen's sequent calculus, cut elimination and the consistency proof of arithmetic with ordinals, with appendices by Kreisel, Pohlers, Simpson and Feferman.
 - [Proof Theory: The First Step into Impredicativity](https://doi.org/10.1007/978-3-540-69319-2) - Wolfram Pohlers, 2009, book, Springer. A course in ordinal analysis, from the ordinal of Peano arithmetic to the first impredicative theory, the theory of one inductive definition.
 - [Pi^1_1-Comprehension as a Well-Ordering Principle](https://doi.org/10.1016/j.aim.2019.106767) - Anton Freund, 2019, article (free), Advances in Mathematics. Proves that Pi-1-1 comprehension is equivalent to a well-ordering principle on dilators, the result that the plan of F13 names.
 

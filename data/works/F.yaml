@@ -43,7 +43,7 @@
   doi: 10.1093/oso/9780198515982.001.0001
   open: false
   volumes: [F10]
-  note: The reference work on topos theory, which treats toposes from the sides of categories, geometry and logic, with classifying toposes and geometric morphisms.
+  note: A compendium in several volumes that treats toposes from the sides of categories, geometry and logic, with classifying toposes and geometric morphisms.
   checked: 2026-12-27
 - key: caramello2018
   type: book
@@ -196,7 +196,7 @@
   isbn: "9780444879431"
   open: false
   volumes: [F13]
-  note: The classic text on Gentzen's sequent calculus, cut elimination and the consistency proof of arithmetic with ordinals, with appendices by Kreisel, Pohlers, Simpson and Feferman.
+  note: A text on Gentzen's sequent calculus, cut elimination and the consistency proof of arithmetic with ordinals, with appendices by Kreisel, Pohlers, Simpson and Feferman.
   checked: 2026-12-27
 - key: pohlers2009
   type: book

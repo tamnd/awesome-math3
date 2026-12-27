@@ -310,7 +310,7 @@ Key ideas: time complexity, Cobham-Edmonds thesis, bounded halting problem.
 
 - [15-814 Types and Programming Languages](https://www.cs.cmu.edu/~fp/courses/15814-f21/) - Carnegie Mellon University, Frank Pfenning, Fall 2021, code, exams, notes, problems, solutions (free). Lecture notes, assignments, past midterms with solutions and code on the untyped lambda calculus, subject reduction, parametric polymorphism, recursive types, parametricity, types as propositions and linear types.
 - [18.404J Theory of Computation](https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/) - MIT OpenCourseWare, Michael Sipser, Fall 2020, exams, notes, problems, video (free). Video lectures, slides, problem sets and exams on Turing machines, decidability, the halting problem, reducibility, the recursion theorem, time complexity, P and NP, and space complexity.
-- [C1.2 Gödel's Incompleteness Theorems](https://courses.maths.ox.ac.uk/course/view.php?id=6162) - University of Oxford, Robin Knight, Hilary 2025-26, notes, problems, solutions (free). Lecture notes and problem sheets with solutions on Gödel numbering, the diagonal lemma, undefinability of truth, the arithmetical hierarchy, both incompleteness theorems, Löb's theorem and provability logic.
+- [C1.2 Gödel's Incompleteness Theorems](https://courses.maths.ox.ac.uk/course/view.php?id=6162) - University of Oxford, Robin Knight, Hilary 2026, notes, problems, solutions (free). Lecture notes and problem sheets with solutions on Gödel numbering, the diagonal lemma, undefinability of truth, the arithmetical hierarchy, both incompleteness theorems, Löb's theorem and provability logic.
 
 ## People
 

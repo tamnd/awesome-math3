@@ -212,7 +212,7 @@ Key ideas: universe level, pre-set.
 
 - [MATH 6870 Set Theory](https://pi.math.cornell.edu/~justin/6870/) - Cornell University, Justin Moore, Spring 2022, notes, problems (free). Course page with lecture notes, homework and a lecture schedule on clubs and stationary sets, Martin's Axiom, forcing and the ccc, the failure of CH, iterated forcing and the Solovay model.
 - [C1.4 Axiomatic Set Theory](https://courses.maths.ox.ac.uk/course/view.php?id=6127) - University of Oxford, Robin Knight, Michaelmas 2025-26, notes, problems, solutions (free). Lecture notes and problem sheets with solutions on absoluteness, the cumulative hierarchy, reflection, and Gödel's constructible universe, up to the proof that V=L implies AC and GCH.
-- [B1.2 Set Theory](https://courses.maths.ox.ac.uk/course/view.php?id=6100) - University of Oxford, Martin Bays, Hilary 2025-26, notes, problems (free). Lecture notes, four problem sheets and handouts on the axioms, the natural numbers and recursion, ordinals and ordinal arithmetic, cardinals, and the Axiom of Choice with Zorn's Lemma and well ordering.
+- [B1.2 Set Theory](https://courses.maths.ox.ac.uk/course/view.php?id=6100) - University of Oxford, Martin Bays, Hilary 2026, notes, problems (free). Lecture notes, four problem sheets and handouts on the axioms, the natural numbers and recursion, ordinals and ordinal arithmetic, cardinals, and the Axiom of Choice with Zorn's Lemma and well ordering.
 
 ## People
 

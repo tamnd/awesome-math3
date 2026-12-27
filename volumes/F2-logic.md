@@ -198,7 +198,7 @@ Key ideas: Gödel numbering, Gödel's beta function, representable function, dia
 ## Courses
 
 - [24.241 Logic I](https://ocw.mit.edu/courses/24-241-logic-i-fall-2009/) - MIT OpenCourseWare, Ephraim Glick, Fall 2009, exams, notes, problems, solutions (free). Lecture slides, problem sets with solutions and exams on sentential and predicate logic, truth tables, formal derivations, and soundness and completeness proofs for both systems.
-- [C1.2 Gödel's Incompleteness Theorems](https://courses.maths.ox.ac.uk/course/view.php?id=6162) - University of Oxford, Robin Knight, Hilary 2025-26, notes, problems, solutions (free). Lecture notes and problem sheets with solutions on Gödel numbering, the diagonal lemma, undefinability of truth, the arithmetical hierarchy, both incompleteness theorems, Löb's theorem and provability logic.
+- [C1.2 Gödel's Incompleteness Theorems](https://courses.maths.ox.ac.uk/course/view.php?id=6162) - University of Oxford, Robin Knight, Hilary 2026, notes, problems, solutions (free). Lecture notes and problem sheets with solutions on Gödel numbering, the diagonal lemma, undefinability of truth, the arithmetical hierarchy, both incompleteness theorems, Löb's theorem and provability logic.
 
 ## People
 

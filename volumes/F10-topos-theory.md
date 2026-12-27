@@ -22,7 +22,7 @@ The books that most chapters of this volume cite.
 
 - [Theories, Sites, Toposes](https://doi.org/10.1093/oso/9780198758914.001.0001) - Olivia Caramello, 2018, book, Oxford University Press. Shows how one classifying topos can have many sites, and uses this to move results between different theories of the same topos.
 - [Higher Topos Theory](https://doi.org/10.1515/9781400830558) - Jacob Lurie, 2009, book, Princeton University Press. Builds the theory of infinity-categories with quasicategories and defines infinity-toposes, which F10 meets as the higher form of a Grothendieck topos.
-- [Sketches of an Elephant: A Topos Theory Compendium](https://doi.org/10.1093/oso/9780198515982.001.0001) - Peter T. Johnstone, 2002, book, Oxford University Press. The reference work on topos theory, which treats toposes from the sides of categories, geometry and logic, with classifying toposes and geometric morphisms.
+- [Sketches of an Elephant: A Topos Theory Compendium](https://doi.org/10.1093/oso/9780198515982.001.0001) - Peter T. Johnstone, 2002, book, Oxford University Press. A compendium in several volumes that treats toposes from the sides of categories, geometry and logic, with classifying toposes and geometric morphisms.
 
 ## Chapters in the plan
 
@@ -32,7 +32,7 @@ The books that most chapters of this volume cite.
 
 Works that the handbook does not cite yet, chosen for this volume.
 
-- [Sketches of an Elephant: A Topos Theory Compendium](https://doi.org/10.1093/oso/9780198515982.001.0001) - Peter T. Johnstone, 2002, book, Oxford University Press. The reference work on topos theory, which treats toposes from the sides of categories, geometry and logic, with classifying toposes and geometric morphisms.
+- [Sketches of an Elephant: A Topos Theory Compendium](https://doi.org/10.1093/oso/9780198515982.001.0001) - Peter T. Johnstone, 2002, book, Oxford University Press. A compendium in several volumes that treats toposes from the sides of categories, geometry and logic, with classifying toposes and geometric morphisms.
 - [Higher Topos Theory](https://doi.org/10.1515/9781400830558) - Jacob Lurie, 2009, book, Princeton University Press. Builds the theory of infinity-categories with quasicategories and defines infinity-toposes, which F10 meets as the higher form of a Grothendieck topos.
 - [Theories, Sites, Toposes](https://doi.org/10.1093/oso/9780198758914.001.0001) - Olivia Caramello, 2018, book, Oxford University Press. Shows how one classifying topos can have many sites, and uses this to move results between different theories of the same topos.
 - [Pyknotic objects, I. Basic notions](https://arxiv.org/abs/1904.09966) - Clark Barwick and Peter Haine, 2019, preprint (free). Defines pyknotic sets as sheaves on a site of compact spaces, a variant of the condensed sets of Clausen and Scholze, and gives their first properties.

@@ -56,7 +56,7 @@
   number: "C1.2"
   institution: University of Oxford
   instructors: [Robin Knight]
-  term: Hilary 2025-26
+  term: Hilary 2026
   url: https://courses.maths.ox.ac.uk/course/view.php?id=6162
   materials: [notes, problems, solutions]
   free: true
@@ -70,7 +70,7 @@
   number: "B1.2"
   institution: University of Oxford
   instructors: [Martin Bays]
-  term: Hilary 2025-26
+  term: Hilary 2026
   url: https://courses.maths.ox.ac.uk/course/view.php?id=6100
   materials: [notes, problems]
   free: true

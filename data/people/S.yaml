@@ -287,7 +287,7 @@
   shelves: [S]
   volumes: [S16]
   field: Triangle geometry
-  note: Geometer who discovered the nine point circle of a triangle and proved in 1822 that it touches the inscribed circle and the three escribed circles.
+  note: Proved in 1822 that the nine point circle of a triangle touches the inscribed circle and the three escribed circles.
   links:
     mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Feuerbach/
   checked: 2026-12-27
