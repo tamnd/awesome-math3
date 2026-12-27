@@ -41,7 +41,7 @@ Friz and Hairer, A Course on Rough Paths (2nd ed., 2020); Da Prato and Zabczyk, 
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Martin Hairer** - Volumes: [P11](../volumes/P11-stochastic-pde.md). Cited works: 2.
+- **Martin Hairer** - Volumes: [P11](../volumes/P11-stochastic-pde.md), [C16](../volumes/C16-quantum-field-theory.md), [C35](../volumes/C35-model-uncertainty-and-rough-volatility.md). Cited works: 2.
 
 ### Recent research in the plan
 

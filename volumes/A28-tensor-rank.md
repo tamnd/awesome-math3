@@ -19,7 +19,7 @@ How fast can you multiply two $n \times n$ matrices? The answer is the rank of o
 The books that most chapters of this volume cite.
 
 - [Geometry and Complexity Theory](https://doi.org/10.1017/9781108183192) - J. M. Landsberg, 2017, book, Cambridge University Press. Studies the complexity of matrix multiplication and the permanent with algebraic geometry and representation theory, at the level of a graduate course.
-- [Algebraic Complexity Theory](https://doi.org/10.1007/978-3-662-03338-8) - Peter Bürgisser, Michael Clausen and others, 1997, book, Springer. The reference text on bilinear complexity, border rank, degeneration and the laser method of Coppersmith and Winograd.
+- [Algebraic Complexity Theory](https://doi.org/10.1007/978-3-662-03338-8) - Peter Bürgisser, Michael Clausen and others, 1997, book, Springer. A book on bilinear complexity, border rank, degeneration and the laser method of Coppersmith and Winograd.
 
 ## Chapters in the plan
 
@@ -29,7 +29,7 @@ The books that most chapters of this volume cite.
 
 Works that the handbook does not cite yet, chosen for this volume.
 
-- [Algebraic Complexity Theory](https://doi.org/10.1007/978-3-662-03338-8) - Peter Bürgisser, Michael Clausen and others, 1997, book, Springer. The reference text on bilinear complexity, border rank, degeneration and the laser method of Coppersmith and Winograd.
+- [Algebraic Complexity Theory](https://doi.org/10.1007/978-3-662-03338-8) - Peter Bürgisser, Michael Clausen and others, 1997, book, Springer. A book on bilinear complexity, border rank, degeneration and the laser method of Coppersmith and Winograd.
 - [Geometry and Complexity Theory](https://doi.org/10.1017/9781108183192) - J. M. Landsberg, 2017, book, Cambridge University Press. Studies the complexity of matrix multiplication and the permanent with algebraic geometry and representation theory, at the level of a graduate course.
 - [A Refined Laser Method and Faster Matrix Multiplication](https://doi.org/10.1137/1.9781611976465.32) - Josh Alman and Virginia Vassilevska Williams, 2021, paper (free), Proceedings of the 2021 ACM-SIAM Symposium on Discrete Algorithms (SODA). Improves the laser method with a finer analysis of the Coppersmith-Winograd tensor, and gets the bound omega < 2.37286 for the exponent of matrix multiplication.
 - [Polynomial interpolation in several variables](https://doi.org/10.1090/jag/1311347) - J. Alexander and A. Hirschowitz, 1995, article, Journal of Algebraic Geometry. Proves which secant varieties of Veronese varieties have the expected dimension, and so gives the generic rank of symmetric tensors.

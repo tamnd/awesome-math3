@@ -41,7 +41,7 @@ Demeter, *Fourier Restriction, Decoupling, and Applications* (2020); Guth, *Poly
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Larry Guth** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md), [N36](../volumes/N36-restriction-kakeya-decoupling.md). Cited works: 5.
+- **Larry Guth** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md), [N36](../volumes/N36-restriction-kakeya-decoupling.md), [D23](../volumes/D23-polynomial-method.md). Cited works: 6.
 - **Ruixiang Zhang** - Volumes: [N36](../volumes/N36-restriction-kakeya-decoupling.md). Cited works: 2.
 
 ## Recent results

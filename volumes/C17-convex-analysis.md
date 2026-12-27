@@ -16,9 +16,26 @@ Convex analysis is the theory behind duality, nonsmooth optimization and interio
 
 **Milestone.** Path-following interior point methods with a ν-self-concordant barrier reach accuracy ε in O(√ν log(ν/ε)) Newton steps (Nesterov and Nemirovski).
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Convex Analysis and Monotone Operator Theory in Hilbert Spaces](https://doi.org/10.1007/978-3-319-48311-5) - Heinz H. Bauschke and Patrick L. Combettes, 2017, book, Springer. A graduate text on convex analysis in Hilbert space, with conjugates, subdifferentials, Fenchel-Rockafellar duality, monotone operators, proximal maps and splitting algorithms.
+- [Lectures on Modern Convex Optimization: Analysis, Algorithms, and Engineering Applications](https://doi.org/10.1137/1.9780898718829) - Aharon Ben-Tal and Arkadi Nemirovski, 2001, book, Society for Industrial and Applied Mathematics. Lectures on conic programming, with conic duality, second-order cone and semidefinite programs, their applications and the complexity of interior point methods.
+
 ## Chapters in the plan
 
 1 Convex sets and separation in infinite dimension; 2 Convex functions and conjugates; 3 Subdifferentials; 4 Fenchel-Rockafellar duality; 5 Monotone operators and proximal maps; 6 Nonsmooth and variational analysis; 7 Polyhedra and the complexity of linear programming; 8 Conic programs; 9 Conic duality and facial reduction; 10 Hyperbolic polynomials and hyperbolic programming; 11 Self-concordant barriers; 12 Path-following interior point methods.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Lectures on Modern Convex Optimization: Analysis, Algorithms, and Engineering Applications](https://doi.org/10.1137/1.9780898718829) - Aharon Ben-Tal and Arkadi Nemirovski, 2001, book, Society for Industrial and Applied Mathematics. Lectures on conic programming, with conic duality, second-order cone and semidefinite programs, their applications and the complexity of interior point methods.
+- [Convex Analysis and Monotone Operator Theory in Hilbert Spaces](https://doi.org/10.1007/978-3-319-48311-5) - Heinz H. Bauschke and Patrick L. Combettes, 2017, book, Springer. A graduate text on convex analysis in Hilbert space, with conjugates, subdifferentials, Fenchel-Rockafellar duality, monotone operators, proximal maps and splitting algorithms.
+- [A counterexample to the Hirsch Conjecture](https://doi.org/10.4007/annals.2012.176.1.7) - Francisco Santos, 2012, article (free), Annals of Mathematics. The paper that builds a 43-dimensional polytope with 86 facets whose diameter is larger than 43, and so disproves the Hirsch conjecture on the diameter of polytopes.
+- [Log-Barrier Interior Point Methods Are Not Strongly Polynomial](https://doi.org/10.1137/17M1142132) - Xavier Allamigeon, Pascal Benchimol and others, 2018, article (free), SIAM Journal on Applied Algebra and Geometry. The paper that uses tropical geometry to build linear programs on which every log-barrier path-following method needs exponentially many iterations in the dimension.
+- [Solving linear programs in the current matrix multiplication time](https://doi.org/10.1145/3313276.3316303) - Michael B. Cohen, Yin Tat Lee and others, 2019, paper (free), Proceedings of the 51st Annual ACM SIGACT Symposium on Theory of Computing. The paper that solves linear programs in the time of matrix multiplication with a stochastic central path method and fast updates of the inverse of the system matrix.
 
 ## Sources in the plan
 

@@ -14,9 +14,25 @@ Light and radio waves obey Maxwell's equations, and the design of antennas, phot
 
 **Milestone.** Fefferman and Weinstein's theorem (2012): Schrödinger operators with honeycomb lattice potentials have Dirac points, and the associated wave packets obey a Dirac equation.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Inverse Acoustic and Electromagnetic Scattering Theory](https://doi.org/10.1007/978-3-030-30351-8) - David Colton and Rainer Kress, 2019, book, Springer. A text on direct and inverse scattering of acoustic and electromagnetic waves, with integral equation methods, uniqueness, and sampling and factorization methods for the inverse problem.
+- [Photonic Crystals: Molding the Flow of Light](https://doi.org/10.1515/9781400828241) - John D. Joannopoulos, Steven G. Johnson and others, 2008, book, Princeton University Press. An introduction to photonic crystals, with the Maxwell eigenproblem, Bloch modes, band gaps and defect and surface states.
+- [Finite Element Methods for Maxwell's Equations](https://doi.org/10.1093/acprof:oso/9780198508885.001.0001) - Peter Monk, 2003, book, Oxford University Press. A text on the analysis of finite element methods for Maxwell's equations, with the function spaces H(curl) and H(div), edge elements, error estimates and scattering problems.
+
 ## Chapters in the plan
 
 1 Maxwell's equations and their energy; 2 The Helmholtz equation and radiation conditions; 3 Boundary integral equations; 4 Electromagnetic obstacle scattering; 5 High-frequency asymptotics and diffraction; 6 Inverse scattering: sampling and factorization methods; 7 Floquet-Bloch theory; 8 Band gaps in photonic crystals; 9 Dirac points in honeycomb media; 10 Edge states and topological protection; 11 Transformation optics and cloaking; 12 Subwavelength resonators and metamaterials.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Finite Element Methods for Maxwell's Equations](https://doi.org/10.1093/acprof:oso/9780198508885.001.0001) - Peter Monk, 2003, book, Oxford University Press. A text on the analysis of finite element methods for Maxwell's equations, with the function spaces H(curl) and H(div), edge elements, error estimates and scattering problems.
+- [Photonic Crystals: Molding the Flow of Light](https://doi.org/10.1515/9781400828241) - John D. Joannopoulos, Steven G. Johnson and others, 2008, book, Princeton University Press. An introduction to photonic crystals, with the Maxwell eigenproblem, Bloch modes, band gaps and defect and surface states.
+- [Inverse Acoustic and Electromagnetic Scattering Theory](https://doi.org/10.1007/978-3-030-30351-8) - David Colton and Rainer Kress, 2019, book, Springer. A text on direct and inverse scattering of acoustic and electromagnetic waves, with integral equation methods, uniqueness, and sampling and factorization methods for the inverse problem.
 
 ## Sources in the plan
 

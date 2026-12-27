@@ -16,13 +16,37 @@ Statistical mechanics explains how phase transitions arise from many simple inte
 
 **Milestone.** The Peierls argument for the phase transition of the Ising model in two dimensions, and the exact critical point of the random-cluster model on ℤ^2 by self-duality (Beffara and Duminil-Copin 2012).
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Statistical Mechanics of Lattice Systems: A Concrete Mathematical Introduction](https://doi.org/10.1017/9781316882603) - Sacha Friedli and Yvan Velenik, 2017, book, Cambridge University Press. A text that builds Gibbs measures, phase transitions and the Peierls argument from the Ising model upward, with full proofs, exercises and chapters on the Gaussian free field and cluster expansions.
+- [Statistical Mechanics: Rigorous Results](https://doi.org/10.1142/4090) - David Ruelle, 1999, book, World Scientific and Imperial College Press. A monograph on the thermodynamic limit, ensembles, Gibbs states and the C*-algebra approach to quantum lattice systems.
+
 ## Chapters in the plan
 
 1 Ensembles and entropy; 2 The thermodynamic limit; 3 Gibbs measures and the DLR equations; 4 The Ising model and the Peierls argument; 5 Correlation inequalities: GKS, FKG and Lee-Yang; 6 Mean field theory and the Curie-Weiss model; 7 The random-cluster representation; 8 Uniqueness: Dobrushin's condition; 9 Continuous symmetry and the Mermin-Wagner theorem; 10 The renormalization group in outline; 11 Quantum statistical mechanics: KMS states and Bose-Einstein condensation of the free gas; 12 Glauber dynamics and mixing.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Statistical Mechanics: Rigorous Results](https://doi.org/10.1142/4090) - David Ruelle, 1999, book, World Scientific and Imperial College Press. A monograph on the thermodynamic limit, ensembles, Gibbs states and the C*-algebra approach to quantum lattice systems.
+- [Statistical Mechanics of Lattice Systems: A Concrete Mathematical Introduction](https://doi.org/10.1017/9781316882603) - Sacha Friedli and Yvan Velenik, 2017, book, Cambridge University Press. A text that builds Gibbs measures, phase transitions and the Peierls argument from the Ising model upward, with full proofs, exercises and chapters on the Gaussian free field and cluster expansions.
+- [Conformal invariance in random cluster models. I. Holomorphic fermions in the Ising model](https://doi.org/10.4007/annals.2010.172.1435) - Stanislav Smirnov, 2010, article (free), Annals of Mathematics. The paper that proves conformal invariance of the critical planar Ising model through a discrete holomorphic observable, the fermionic observable.
+- [The self-dual point of the two-dimensional random-cluster model is critical for q ≥ 1](https://doi.org/10.1007/s00440-011-0353-8) - Vincent Beffara and Hugo Duminil-Copin, 2012, article (free), Probability Theory and Related Fields. The paper that proves the critical point of the random-cluster model on ℤ^2 is the self-dual point for every q ≥ 1, which gives the critical temperature of the Potts models.
+- [Continuity of the Phase Transition for Planar Random-Cluster and Potts Models with 1 ≤ q ≤ 4](https://doi.org/10.1007/s00220-016-2759-8) - Hugo Duminil-Copin, Vladas Sidoravicius and others, 2017, article (free), Communications in Mathematical Physics. The paper that proves the phase transition of the planar random-cluster model is continuous for q between 1 and 4, with crossing estimates at criticality.
+- [Lectures on the Ising and Potts Models on the Hypercubic Lattice](https://doi.org/10.1007/978-3-030-32011-9_2) - Hugo Duminil-Copin, 2019, chapter (free), Random Graphs, Phase Transitions, and the Gaussian Free Field. Free lecture notes from the PIMS summer school 2017 on the Ising and Potts models, with proofs of the main theorems on their phase transitions and 61 exercises.
+
 ## Sources in the plan
 
 Friedli and Velenik, *Statistical Mechanics of Lattice Systems* (2017); Ruelle, *Statistical Mechanics: Rigorous Results* (1969); Duminil-Copin, *Lectures on the Ising and Potts Models on the Hypercubic Lattice* (2019).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Hugo Duminil-Copin** - Volumes: [C19](../volumes/C19-statistical-mechanics.md). Cited works: 3.
 
 ### Recent research in the plan
 

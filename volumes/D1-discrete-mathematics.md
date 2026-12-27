@@ -335,6 +335,11 @@ Key ideas: running time, loop invariant, big O, big Omega, big Theta, decision t
 - [Fibonacci heaps and their uses in improved network optimization algorithms](https://doi.org/10.1145/28869.28874) - Michael L. Fredman and Robert Endre Tarjan, 1987, article, Journal of the ACM. Introduces the Fibonacci heap, with which Dijkstra's algorithm runs in O(m + n log n) steps.
 - [On the solution of linear recurrence equations](https://doi.org/10.1023/A:1018373005182) - Mohamad Akra and Louay Bazzi, 1998, article, Computational Optimization and Applications. Solves divide and conquer recurrences with parts of different sizes, by the exponent p with the sum of a_i b_i^p equal to 1. The master theorem is a special case.
 
+## Courses
+
+- [18.314 Combinatorial Analysis](https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/) - MIT OpenCourseWare, Richard Stanley, Fall 2014, exams, problems, solutions (free). Twelve problem sets and three practice exams with solutions on enumeration, generating functions, recurrences, bijections and graph theory, following chapters 1 to 13 of the Bóna textbook.
+- [6.1200J Mathematics for Computer Science](https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/) - MIT OpenCourseWare, Erik Demaine, Zachary Abel and others, Spring 2024, notes, problems, video (free). Lecture videos, lecture notes and problem sets on proofs, recurrences, asymptotics, graphs, matching, coloring, counting and discrete probability, with the open textbook of Lehman, Leighton and Meyer.
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.

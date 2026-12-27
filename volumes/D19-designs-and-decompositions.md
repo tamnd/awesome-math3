@@ -14,13 +14,48 @@ Can the triples of a set be arranged so that every pair lies in exactly one? Can
 
 **Milestone.** The existence of designs (Keevash, 2014; a second proof by Glock, Kühn, Lo and Osthus by iterative absorption): for fixed q, r and k, every large enough set whose size satisfies the divisibility conditions carries a Steiner system and, more generally, a design with these parameters.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Handbook of Combinatorial Designs](https://doi.org/10.1201/9781420010541) - Charles J. Colbourn and Jeffrey H. Dinitz, 2006, book, Chapman and Hall/CRC. An edited reference collection with the known existence results and tables for block designs, Steiner systems, Latin squares, orthogonal arrays and related objects.
+
 ## Chapters in the plan
 
 1 Designs, Steiner systems and Kirkman's schoolgirls; 2 Algebraic constructions: finite geometries and difference sets; 3 Fisher's inequality and the Bruck-Ryser-Chowla theorem; 4 Latin squares and transversals; 5 The Rödl nibble and approximate designs; 6 Random greedy processes; 7 The absorption method; 8 Ringel's conjecture and packing trees; 9 Transversals in Latin squares: the Ryser-Brualdi-Stein conjecture; 10 Iterative absorption and graph decompositions; 11 High-girth Steiner triple systems; 12 The existence of designs.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Handbook of Combinatorial Designs](https://doi.org/10.1201/9781420010541) - Charles J. Colbourn and Jeffrey H. Dinitz, 2006, book, Chapman and Hall/CRC. An edited reference collection with the known existence results and tables for block designs, Steiner systems, Latin squares, orthogonal arrays and related objects.
+- [Resolution of the Oberwolfach problem](https://doi.org/10.4171/JEMS/1060) - Stefan Glock, Felix Joos and others, 2021, article (free), Journal of the European Mathematical Society. Decomposes the complete graph on 2n + 1 vertices into copies of any given 2-factor for all large n, and with it settles the Hamilton-Waterloo problem for large n.
+- [A proof of Ringel's conjecture](https://doi.org/10.1007/s00039-021-00576-2) - Richard Montgomery, Alexey Pokrovskiy and others, 2021, article (free), Geometric and Functional Analysis. Proves for large n that every tree with n edges packs 2n + 1 times into the complete graph on 2n + 1 vertices.
+- [The Existence of Designs via Iterative Absorption: Hypergraph F-designs for Arbitrary F](https://doi.org/10.1090/memo/1406) - Stefan Glock, Daniela Kühn and others, 2023, article (free), Memoirs of the American Mathematical Society. A second proof of the existence of designs, by iterative absorption with only probabilistic and combinatorial tools, that also gives F-designs for every hypergraph F.
+- [A proof of the Erdős-Faber-Lovász conjecture](https://doi.org/10.4007/annals.2023.198.2.2) - Dong Yeap Kang, Tom Kelly and others, 2023, article (free), Annals of Mathematics. Proves for large n that every linear hypergraph on n vertices has chromatic index at most n, with stability versions of the result.
+- [High-girth Steiner triple systems](https://doi.org/10.4007/annals.2024.200.3.4) - Matthew Kwan, Ashwin Sah and others, 2024, article (free), Annals of Mathematics. Proves the conjecture of Erdős that Steiner triple systems of arbitrarily high girth exist for all large admissible orders.
+
 ## Sources in the plan
 
 Colbourn and Dinitz (eds.), Handbook of Combinatorial Designs (2nd ed., 2007); Keevash, The existence of designs (2014); Glock, Kühn, Lo and Osthus, The existence of designs via iterative absorption (Mem. Amer. Math. Soc., 2023).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Daniela Kühn** - Volumes: [D19](../volumes/D19-designs-and-decompositions.md). Cited works: 3.
+- **Deryk Osthus** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md), [D19](../volumes/D19-designs-and-decompositions.md). Cited works: 4.
+- **Stefan Glock** - Volumes: [D19](../volumes/D19-designs-and-decompositions.md). Cited works: 2.
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [High-girth Steiner triple systems](https://doi.org/10.4007/annals.2024.200.3.4) - Matthew Kwan, Ashwin Sah and others, 2024, article (free), Annals of Mathematics. Proves the conjecture of Erdős that Steiner triple systems of arbitrarily high girth exist for all large admissible orders.
+- [The Existence of Designs via Iterative Absorption: Hypergraph F-designs for Arbitrary F](https://doi.org/10.1090/memo/1406) - Stefan Glock, Daniela Kühn and others, 2023, article (free), Memoirs of the American Mathematical Society. A second proof of the existence of designs, by iterative absorption with only probabilistic and combinatorial tools, that also gives F-designs for every hypergraph F.
+- [A proof of the Erdős-Faber-Lovász conjecture](https://doi.org/10.4007/annals.2023.198.2.2) - Dong Yeap Kang, Tom Kelly and others, 2023, article (free), Annals of Mathematics. Proves for large n that every linear hypergraph on n vertices has chromatic index at most n, with stability versions of the result.
+- [Resolution of the Oberwolfach problem](https://doi.org/10.4171/JEMS/1060) - Stefan Glock, Felix Joos and others, 2021, article (free), Journal of the European Mathematical Society. Decomposes the complete graph on 2n + 1 vertices into copies of any given 2-factor for all large n, and with it settles the Hamilton-Waterloo problem for large n.
+- [A proof of Ringel's conjecture](https://doi.org/10.1007/s00039-021-00576-2) - Richard Montgomery, Alexey Pokrovskiy and others, 2021, article (free), Geometric and Functional Analysis. Proves for large n that every tree with n edges packs 2n + 1 times into the complete graph on 2n + 1 vertices.
 
 ### Recent research in the plan
 

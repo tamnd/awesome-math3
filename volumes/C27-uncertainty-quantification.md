@@ -14,9 +14,26 @@ A simulation is only as good as its inputs, and most inputs are uncertain. Uncer
 
 **Milestone.** Stuart's theorem: under natural conditions on the forward map, the posterior of a Bayesian inverse problem in function space exists, is unique and depends Lipschitz-continuously on the data in the Hellinger metric.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Introduction to Uncertainty Quantification](https://doi.org/10.1007/978-3-319-23395-6) - T. J. Sullivan, 2015, book, Springer. A graduate text that covers Bayesian inverse problems, filtering, orthogonal polynomials and polynomial chaos, sensitivity analysis, Monte Carlo and quadrature, and distributional uncertainty.
+- [An Introduction to Computational Stochastic PDEs](https://doi.org/10.1017/CBO9781139017329) - Gabriel J. Lord, Catherine E. Powell and others, 2014, book, Cambridge University Press. A text on random fields, elliptic PDEs with random coefficients, stochastic Galerkin and Monte Carlo finite element methods, and the numerical solution of stochastic evolution equations, with MATLAB code.
+- [Uncertainty Quantification: Theory, Implementation, and Applications](https://doi.org/10.1137/1.9781611973228) - Ralph C. Smith, 2014, book, Society for Industrial and Applied Mathematics. An applied text on parameter estimation, sensitivity analysis, surrogate models and uncertainty propagation, with worked examples from physical and biological models.
+
 ## Chapters in the plan
 
 1 Sources of uncertainty; 2 Random fields and the Karhunen-Loève expansion; 3 Elliptic PDEs with random coefficients; 4 Multilevel Monte Carlo; 5 Quasi-Monte Carlo for PDEs; 6 Polynomial chaos and stochastic Galerkin methods; 7 Sparse approximation and holomorphy in infinite dimension; 8 Gaussian process surrogates; 9 Bayesian inverse problems; 10 Well-posedness of the posterior; 11 MCMC in function space: the pCN method; 12 Data assimilation and the ensemble Kalman filter.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [An Introduction to Computational Stochastic PDEs](https://doi.org/10.1017/CBO9781139017329) - Gabriel J. Lord, Catherine E. Powell and others, 2014, book, Cambridge University Press. A text on random fields, elliptic PDEs with random coefficients, stochastic Galerkin and Monte Carlo finite element methods, and the numerical solution of stochastic evolution equations, with MATLAB code.
+- [Uncertainty Quantification: Theory, Implementation, and Applications](https://doi.org/10.1137/1.9781611973228) - Ralph C. Smith, 2014, book, Society for Industrial and Applied Mathematics. An applied text on parameter estimation, sensitivity analysis, surrogate models and uncertainty propagation, with worked examples from physical and biological models.
+- [Introduction to Uncertainty Quantification](https://doi.org/10.1007/978-3-319-23395-6) - T. J. Sullivan, 2015, book, Springer. A graduate text that covers Bayesian inverse problems, filtering, orthogonal polynomials and polynomial chaos, sensitivity analysis, Monte Carlo and quadrature, and distributional uncertainty.
+- [Inverse problems: A Bayesian perspective](https://doi.org/10.1017/S0962492910000061) - A. M. Stuart, 2010, article, Acta Numerica. Sets Bayesian inverse problems in function space and proves that the posterior is well posed and Lipschitz in the data in the Hellinger metric, the milestone of the volume.
 
 ## Sources in the plan
 

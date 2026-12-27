@@ -14,9 +14,25 @@ The n-body problem is the oldest problem of dynamics and still has open question
 
 **Milestone.** Arnold's theorem on the stability of planetary systems: for small masses, the planetary problem has a set of quasi-periodic motions of positive measure (completed by Féjoz 2004 and Chierchia and Pinzari 2011).
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Introduction to Hamiltonian Dynamical Systems and the N-Body Problem](https://doi.org/10.1007/978-0-387-09724-4) - Kenneth R. Meyer, Glen R. Hall and others, 2009, book, Springer. A graduate text on Hamiltonian systems and the n-body problem, with the integrals, central configurations, the restricted three-body problem, normal forms and stability of orbits.
+- [Mathematical Aspects of Classical and Celestial Mechanics](https://doi.org/10.1007/978-3-540-48926-9) - Vladimir I. Arnold, Valery V. Kozlov and others, 2006, book, Springer. A survey of classical and celestial mechanics, with the n-body problem, integrability, perturbation theory, KAM theory, Arnold diffusion and averaging.
+- [Lectures on Celestial Mechanics](https://doi.org/10.1007/978-3-642-87284-6) - Carl Ludwig Siegel and Jürgen K. Moser, 1971, book, Springer. A text on the three-body problem, with collisions and regularization, periodic solutions, and the stability of motion by small-divisor methods.
+
 ## Chapters in the plan
 
 1 The n-body problem, its integrals and reduction; 2 The Kepler problem and regularization; 3 Central configurations and Smale's sixth problem; 4 Collisions and Sundman's theorem; 5 The restricted three-body problem; 6 Periodic orbits by variational methods: the figure eight; 7 KAM theory and planetary stability; 8 Nekhoroshev estimates; 9 Arnold diffusion; 10 Oscillatory motions and Chazy's classification; 11 Stellar dynamics and the Vlasov-Poisson system; 12 The long-term stability of the solar system.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Lectures on Celestial Mechanics](https://doi.org/10.1007/978-3-642-87284-6) - Carl Ludwig Siegel and Jürgen K. Moser, 1971, book, Springer. A text on the three-body problem, with collisions and regularization, periodic solutions, and the stability of motion by small-divisor methods.
+- [Mathematical Aspects of Classical and Celestial Mechanics](https://doi.org/10.1007/978-3-540-48926-9) - Vladimir I. Arnold, Valery V. Kozlov and others, 2006, book, Springer. A survey of classical and celestial mechanics, with the n-body problem, integrability, perturbation theory, KAM theory, Arnold diffusion and averaging.
+- [Introduction to Hamiltonian Dynamical Systems and the N-Body Problem](https://doi.org/10.1007/978-0-387-09724-4) - Kenneth R. Meyer, Glen R. Hall and others, 2009, book, Springer. A graduate text on Hamiltonian systems and the n-body problem, with the integrals, central configurations, the restricted three-body problem, normal forms and stability of orbits.
 
 ## Sources in the plan
 

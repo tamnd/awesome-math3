@@ -16,9 +16,26 @@ Integrals in high dimension and samples from complex distributions are computed 
 
 **Milestone.** Geometric ergodicity of the Metropolis-Hastings chain under a drift and a minorization condition, and the central limit theorem for Markov chain averages.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Log-Concave Sampling](https://chewisinho.github.io/main.pdf) - Sinho Chewi, 2026, book (free). A free book draft on the complexity of sampling from log-concave distributions, with non-asymptotic bounds for Langevin and other Markov chain Monte Carlo methods.
+
 ## Chapters in the plan
 
 1 Monte Carlo integration and the central limit theorem; 2 Generating random variables; 3 Variance reduction; 4 Importance sampling; 5 Quasi-Monte Carlo and discrepancy; 6 Markov chains on general state spaces; 7 Metropolis-Hastings and Gibbs sampling; 8 Convergence: drift, minorization and coupling; 9 Langevin and Hamiltonian Monte Carlo; 10 Sequential Monte Carlo; 11 Multilevel Monte Carlo.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Log-Concave Sampling](https://chewisinho.github.io/main.pdf) - Sinho Chewi, 2026, book (free). A free book draft on the complexity of sampling from log-concave distributions, with non-asymptotic bounds for Langevin and other Markov chain Monte Carlo methods.
+- [The No-U-Turn Sampler: Adaptively Setting Path Lengths in Hamiltonian Monte Carlo](https://jmlr.org/papers/v15/hoffman14a.html) - Matthew D. Hoffman and Andrew Gelman, 2014, article (free), Journal of Machine Learning Research. The paper that introduces the no-U-turn sampler, a Hamiltonian Monte Carlo method that chooses its path length by itself.
+- [Theoretical guarantees for approximate sampling from smooth and log-concave densities](https://doi.org/10.1111/rssb.12183) - Arnak S. Dalalyan, 2017, article (free), Journal of the Royal Statistical Society Series B: Statistical Methodology. The paper that gives non-asymptotic bounds in total variation for the unadjusted Langevin algorithm on smooth strongly log-concave targets, with explicit dependence on the dimension.
+- [Nonasymptotic convergence analysis for the unadjusted Langevin algorithm](https://doi.org/10.1214/16-AAP1238) - Alain Durmus and Éric Moulines, 2017, article (free), The Annals of Applied Probability. The paper that bounds the distance between the unadjusted Langevin algorithm and its target in total variation, for constant and decreasing step sizes.
+- [The Zig-Zag process and super-efficient sampling for Bayesian analysis of big data](https://doi.org/10.1214/18-AOS1715) - Joris Bierkens, Paul Fearnhead and others, 2019, article (free), The Annals of Statistics. The paper that introduces the zig-zag sampler, a non-reversible piecewise deterministic Markov process, and shows that subsampling makes its cost per sample independent of the data size.
+- [Rapid Convergence of the Unadjusted Langevin Algorithm: Isoperimetry Suffices](https://arxiv.org/abs/1903.08568) - Santosh S. Vempala and Andre Wibisono, 2019, preprint (free). The paper that proves convergence of the unadjusted Langevin algorithm in KL and Rényi divergence under a log-Sobolev inequality, without log-concavity of the target.
 
 ## Sources in the plan
 

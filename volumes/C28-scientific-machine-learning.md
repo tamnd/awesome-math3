@@ -18,9 +18,28 @@ Neural networks now solve PDEs, learn solution operators and forecast the weathe
 
 1 The operator learning problem; 2 Neural network approximation in Sobolev spaces; 3 Physics-informed neural networks; 4 The deep Ritz method; 5 Deep BSDE methods for high-dimensional PDEs; 6 Universal approximation of operators: Chen and Chen; 7 DeepONets; 8 Fourier neural operators and neural operators; 9 Approximation rates and parametric complexity; 10 Sample complexity of operator learning; 11 Hybrid solvers; 12 Learned weather prediction.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [An overview on deep learning-based approximation methods for partial differential equations](https://doi.org/10.3934/dcdsb.2022238) - Christian Beck, Martin Hutzenthaler and others, 2023, article (free), Discrete and Continuous Dynamical Systems - B. An introduction to deep learning and related Monte Carlo methods for high-dimensional PDEs, which revisits selected approximation results, sketches their proofs and surveys the literature.
+- [Neural Operator: Learning Maps Between Function Spaces With Applications to PDEs](https://jmlr.org/papers/v24/21-1524.html) - Nikola Kovachki, Zongyi Li and others, 2023, article (free), Journal of Machine Learning Research. Defines neural operators, including the Fourier neural operator, and proves that they approximate continuous nonlinear operators between function spaces, the milestone of the volume.
+- [Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations](https://doi.org/10.1016/j.jcp.2018.10.045) - M. Raissi, P. Perdikaris and others, 2019, article, Journal of Computational Physics. Introduces physics-informed neural networks, which put the PDE residual into the loss and solve forward and inverse problems from sparse data.
+- [Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators](https://doi.org/10.1038/s42256-021-00302-5) - Lu Lu, Pengzhan Jin and others, 2021, article, Nature Machine Intelligence. Introduces the DeepONet, a branch and trunk network built on the Chen-Chen universal approximation theorem for operators, and tests it on ODE and PDE solution operators.
+- [Operator Learning: Algorithms and Analysis](https://arxiv.org/abs/2402.15715) - Nikola B. Kovachki, Samuel Lanthaler and others, 2024, preprint (free). A review of operator learning with a focus on neural operators, which sums up what is known about their approximation theory for maps between Banach spaces of functions.
+
 ## Sources in the plan
 
 Kovachki, Li, Liu, Azizzadenesheli, Bhattacharya, Stuart and Anandkumar, "Neural operator: learning maps between function spaces" (*JMLR*, 2023); Kovachki, Lanthaler and Stuart, "Operator learning: algorithms and analysis" (2024); Beck, Hutzenthaler, Jentzen and Kuckuck, "An overview on machine learning methods for partial differential equations" (2023).
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [Operator Learning: Algorithms and Analysis](https://arxiv.org/abs/2402.15715) - Nikola B. Kovachki, Samuel Lanthaler and others, 2024, preprint (free). A review of operator learning with a focus on neural operators, which sums up what is known about their approximation theory for maps between Banach spaces of functions.
+- [An overview on deep learning-based approximation methods for partial differential equations](https://doi.org/10.3934/dcdsb.2022238) - Christian Beck, Martin Hutzenthaler and others, 2023, article (free), Discrete and Continuous Dynamical Systems - B. An introduction to deep learning and related Monte Carlo methods for high-dimensional PDEs, which revisits selected approximation results, sketches their proofs and surveys the literature.
+- [Neural Operator: Learning Maps Between Function Spaces With Applications to PDEs](https://jmlr.org/papers/v24/21-1524.html) - Nikola Kovachki, Zongyi Li and others, 2023, article (free), Journal of Machine Learning Research. Defines neural operators, including the Fourier neural operator, and proves that they approximate continuous nonlinear operators between function spaces, the milestone of the volume.
+- [Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators](https://doi.org/10.1038/s42256-021-00302-5) - Lu Lu, Pengzhan Jin and others, 2021, article, Nature Machine Intelligence. Introduces the DeepONet, a branch and trunk network built on the Chen-Chen universal approximation theorem for operators, and tests it on ODE and PDE solution operators.
 
 ### Recent research in the plan
 

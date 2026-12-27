@@ -18,9 +18,34 @@ A random graph is the simplest model of a large network, and it shows sharp phas
 
 1 G(n, p), G(n, m) and thresholds revisited; 2 Small subgraphs and Poisson approximation; 3 The giant component and branching processes; 4 Connectivity, hitting times and perfect matchings; 5 Hamilton cycles and Pósa rotations; 6 Spread measures and spanning structures at the expectation threshold; 7 The chromatic number of G(n, 1/2): concentration and non-concentration; 8 Random regular graphs and the configuration model; 9 Sharp thresholds and random k-SAT; 10 The cavity method and the satisfiability threshold for large k; 11 Belief propagation on trees and the reconstruction problem; 12 The stochastic block model and the Kesten-Stigum threshold.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Community detection thresholds and the weak Ramanujan property](https://doi.org/10.1145/2591796.2591857) - Laurent Massoulié, 2014, paper (free), Proceedings of the Forty-Sixth Annual ACM Symposium on Theory of Computing (STOC 2014). An independent proof of detection above the Kesten-Stigum threshold, by the spectrum of a matrix that counts self-avoiding paths in the graph.
+- [Community Detection and Stochastic Block Models](https://doi.org/10.1561/0100000067) - Emmanuel Abbe, 2018, article (free), Foundations and Trends in Communications and Information Theory. A monograph on the stochastic block model that covers exact recovery, weak recovery at the Kesten-Stigum threshold, partial recovery and the gaps between statistical and computational limits.
+- [A Proof of the Block Model Threshold Conjecture](https://doi.org/10.1007/s00493-016-3238-8) - Elchanan Mossel, Joe Neeman and others, 2018, article (free), Combinatorica. Gives an efficient algorithm that detects the two communities of the sparse block model above the Kesten-Stigum threshold, which is the positive half of the milestone of the volume.
+- [A new proof of Friedman's second eigenvalue theorem and its extension to random lifts](https://doi.org/10.24033/asens.2450) - Charles Bordenave, 2020, article (free), Annales scientifiques de l'École normale supérieure. A new proof of Friedman's theorem that random regular graphs are almost Ramanujan, with an extension to random lifts of graphs.
+- [Non-concentration of the chromatic number of a random graph](https://doi.org/10.1090/jams/957) - Annika Heckel, 2021, article (free), Journal of the American Mathematical Society. Shows that the chromatic number of G(n, 1/2) is not concentrated on fewer than n^(1/4 - epsilon) consecutive values for infinitely many n, which addresses a long-standing question of Erdős.
+- [Proof of the satisfiability conjecture for large k](https://doi.org/10.4007/annals.2022.196.1.1) - Jian Ding, Allan Sly and others, 2022, article (free), Annals of Mathematics. Proves that random k-SAT has a sharp satisfiability threshold for all large k, at the value that the one-step replica symmetry breaking heuristic of statistical physics predicts.
+
 ## Sources in the plan
 
 Janson, Łuczak and Ruciński, Random Graphs (2000); Frieze and Karoński, Introduction to Random Graphs (2016); Abbe, Community detection and stochastic block models (Found. Trends Commun. Inf. Theory, 2018).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Allan Sly** - Volumes: [D15](../volumes/D15-randomized-algorithms.md), [D18](../volumes/D18-random-graphs.md), [P14](../volumes/P14-mixing-times.md). Cited works: 4.
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [Proof of the satisfiability conjecture for large k](https://doi.org/10.4007/annals.2022.196.1.1) - Jian Ding, Allan Sly and others, 2022, article (free), Annals of Mathematics. Proves that random k-SAT has a sharp satisfiability threshold for all large k, at the value that the one-step replica symmetry breaking heuristic of statistical physics predicts.
+- [Non-concentration of the chromatic number of a random graph](https://doi.org/10.1090/jams/957) - Annika Heckel, 2021, article (free), Journal of the American Mathematical Society. Shows that the chromatic number of G(n, 1/2) is not concentrated on fewer than n^(1/4 - epsilon) consecutive values for infinitely many n, which addresses a long-standing question of Erdős.
+- [A new proof of Friedman's second eigenvalue theorem and its extension to random lifts](https://doi.org/10.24033/asens.2450) - Charles Bordenave, 2020, article (free), Annales scientifiques de l'École normale supérieure. A new proof of Friedman's theorem that random regular graphs are almost Ramanujan, with an extension to random lifts of graphs.
 
 ### Recent research in the plan
 

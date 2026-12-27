@@ -14,13 +14,35 @@ Classical finance assumes one known model, but markets show that every model is 
 
 **Milestone.** The superhedging duality for martingale optimal transport (Beiglböck, Henry-Labordère and Penkner 2013): the cheapest model-free hedge equals the highest price over all martingale models that fit the market.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Rough Volatility](https://doi.org/10.1137/1.9781611977783) - Christian Bayer, Peter K. Friz and others, 2023, book, Society for Industrial and Applied Mathematics. An edited collection of the papers that founded rough volatility, with the rough Heston model, pricing under rough volatility, asymptotics and the statistical evidence, each with a new introduction.
+- [A Course on Rough Paths](https://doi.org/10.1007/978-3-030-41556-3) - Peter K. Friz and Martin Hairer, 2020, book, Springer. A course that solves rough differential equations driven by Brownian motion and other rough signals, and then gives a first introduction to regularity structures for singular stochastic PDEs.
+- [Model-Free Hedging: A Martingale Optimal Transport Viewpoint](https://doi.org/10.1201/9781315161747) - Pierre Henry-Labordère, 2017, book, Chapman and Hall/CRC. A monograph on model-free pricing and hedging of options by martingale optimal transport, with the superhedging duality of the milestone of the volume.
+
 ## Chapters in the plan
 
 1 Where Black-Scholes fails; 2 The fundamental theorem of asset pricing revisited; 3 Superhedging duality; 4 Quasi-sure analysis; 5 The Bouchard-Nutz theorem; 6 Martingale optimal transport; 7 The left-curtain coupling; 8 Fractional Brownian motion and rough paths; 9 Evidence for rough volatility; 10 The rough Heston model; 11 Pricing and asymptotics under rough volatility; 12 Hedging with learned strategies.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Model-Free Hedging: A Martingale Optimal Transport Viewpoint](https://doi.org/10.1201/9781315161747) - Pierre Henry-Labordère, 2017, book, Chapman and Hall/CRC. A monograph on model-free pricing and hedging of options by martingale optimal transport, with the superhedging duality of the milestone of the volume.
+- [A Course on Rough Paths](https://doi.org/10.1007/978-3-030-41556-3) - Peter K. Friz and Martin Hairer, 2020, book, Springer. A course that solves rough differential equations driven by Brownian motion and other rough signals, and then gives a first introduction to regularity structures for singular stochastic PDEs.
+- [Rough Volatility](https://doi.org/10.1137/1.9781611977783) - Christian Bayer, Peter K. Friz and others, 2023, book, Society for Industrial and Applied Mathematics. An edited collection of the papers that founded rough volatility, with the rough Heston model, pricing under rough volatility, asymptotics and the statistical evidence, each with a new introduction.
+
 ## Sources in the plan
 
 Henry-Labordère, *Model-free Hedging: A Martingale Optimal Transport Viewpoint* (2017); Bayer, Friz, Fukasawa, Gatheral, Jacquier and Rosenbaum (editors), *Rough Volatility* (SIAM, 2023); Friz and Hairer, *A Course on Rough Paths* (2nd edition, 2020).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Peter K. Friz** - Volumes: [P11](../volumes/P11-stochastic-pde.md), [C35](../volumes/C35-model-uncertainty-and-rough-volatility.md). Cited works: 2.
 
 ### Recent research in the plan
 

@@ -21,7 +21,7 @@ Rings of differential operators, group algebras and quantum planes do not commut
 The books that most chapters of this volume cite.
 
 - [An Introduction to Noncommutative Noetherian Rings](https://doi.org/10.1017/CBO9780511841699) - K. R. Goodearl and R. B. Warfield, Jr., 2004, book, Cambridge University Press. A first course built on examples such as the Weyl algebra and skew polynomial rings, from Goldie's theorem to prime ideals and localization.
-- [Noncommutative Noetherian Rings](https://doi.org/10.1090/gsm/030) - J. C. McConnell and J. C. Robson, 2001, book, American Mathematical Society. The reference text on Ore localization, Goldie's theorem, rings of differential operators and Gelfand-Kirillov dimension.
+- [Noncommutative Noetherian Rings](https://doi.org/10.1090/gsm/030) - J. C. McConnell and J. C. Robson, 2001, book, American Mathematical Society. A book on Ore localization, Goldie's theorem, rings of differential operators and Gelfand-Kirillov dimension.
 
 ## Chapters in the plan
 
@@ -31,7 +31,7 @@ The books that most chapters of this volume cite.
 
 Works that the handbook does not cite yet, chosen for this volume.
 
-- [Noncommutative Noetherian Rings](https://doi.org/10.1090/gsm/030) - J. C. McConnell and J. C. Robson, 2001, book, American Mathematical Society. The reference text on Ore localization, Goldie's theorem, rings of differential operators and Gelfand-Kirillov dimension.
+- [Noncommutative Noetherian Rings](https://doi.org/10.1090/gsm/030) - J. C. McConnell and J. C. Robson, 2001, book, American Mathematical Society. A book on Ore localization, Goldie's theorem, rings of differential operators and Gelfand-Kirillov dimension.
 - [An Introduction to Noncommutative Noetherian Rings](https://doi.org/10.1017/CBO9780511841699) - K. R. Goodearl and R. B. Warfield, Jr., 2004, book, Cambridge University Press. A first course built on examples such as the Weyl algebra and skew polynomial rings, from Goldie's theorem to prime ideals and localization.
 - [The Structure of Prime Rings Under Ascending Chain Conditions](https://doi.org/10.1112/plms/s3-8.4.589) - A. W. Goldie, 1958, article, Proceedings of the London Mathematical Society. The paper that proves the milestone of the volume, that a prime right Goldie ring has a simple Artinian ring of quotients.
 - [The Jacobian Conjecture is Stably Equivalent to the Dixmier Conjecture](https://doi.org/10.17323/1609-4514-2007-7-2-209-218) - A. Belov-Kanel and M. Kontsevich, 2007, article, Moscow Mathematical Journal. Proves by reduction to positive characteristic that the Jacobian conjecture in dimension 2n implies the Dixmier conjecture for the n-th Weyl algebra, so that the two conjectures are stably equivalent.

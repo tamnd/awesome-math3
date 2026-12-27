@@ -16,9 +16,29 @@ Solids, fluids, heat and light obey field equations that come from balance laws 
 
 **Milestone.** Leray's theorem: the Navier-Stokes equations in three dimensions have global weak solutions that satisfy the energy inequality.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Mathematical Elasticity: Three-Dimensional Elasticity](https://doi.org/10.1137/1.9781611976786) - Philippe G. Ciarlet, 2021, book, Society for Industrial and Applied Mathematics. A mathematical text on three-dimensional elasticity, with Cauchy's stress theorem, constitutive laws, Korn's inequality, linear elasticity and existence for nonlinear hyperelasticity.
+- [The Mechanics and Thermodynamics of Continua](https://doi.org/10.1017/CBO9780511762956) - Morton E. Gurtin, Eliot Fried and others, 2010, book, Cambridge University Press. A graduate text that derives kinematics, balance laws, frame indifference and the second law in one frame, and applies them to fluids, elastic solids and plasticity.
+- **Classical Electrodynamics** - John David Jackson, 1999, book, Wiley. A graduate physics text on Maxwell's equations, with boundary value problems, waveguides, radiation, diffraction and special relativity.
+- [A Mathematical Introduction to Fluid Mechanics](https://doi.org/10.1007/978-1-4612-0883-9) - Alexandre J. Chorin and Jerrold E. Marsden, 1993, book, Springer. A short text that derives the Euler and Navier-Stokes equations, treats vorticity, Kelvin's theorem and boundary layers, and ends with gas dynamics and shocks.
+
 ## Chapters in the plan
 
 1 Kinematics of deformation; 2 Balance laws and Cauchy's stress theorem; 3 Constitutive laws and frame indifference; 4 Linear elasticity and Korn's inequality; 5 Nonlinear hyperelasticity; 6 The Euler equations, vorticity and Kelvin's theorem; 7 The Navier-Stokes equations and Leray's theorem; 8 Waves, shocks and elastic waves; 9 Thermodynamics and the Clausius-Duhem inequality; 10 Heat conduction and the Stefan problem; 11 Maxwell's equations; 12 Optics: geometric optics, diffraction and the eikonal equation.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [A Mathematical Introduction to Fluid Mechanics](https://doi.org/10.1007/978-1-4612-0883-9) - Alexandre J. Chorin and Jerrold E. Marsden, 1993, book, Springer. A short text that derives the Euler and Navier-Stokes equations, treats vorticity, Kelvin's theorem and boundary layers, and ends with gas dynamics and shocks.
+- **Classical Electrodynamics** - John David Jackson, 1999, book, Wiley. A graduate physics text on Maxwell's equations, with boundary value problems, waveguides, radiation, diffraction and special relativity.
+- [The Mechanics and Thermodynamics of Continua](https://doi.org/10.1017/CBO9780511762956) - Morton E. Gurtin, Eliot Fried and others, 2010, book, Cambridge University Press. A graduate text that derives kinematics, balance laws, frame indifference and the second law in one frame, and applies them to fluids, elastic solids and plasticity.
+- [Mathematical Elasticity: Three-Dimensional Elasticity](https://doi.org/10.1137/1.9781611976786) - Philippe G. Ciarlet, 2021, book, Society for Industrial and Applied Mathematics. A mathematical text on three-dimensional elasticity, with Cauchy's stress theorem, constitutive laws, Korn's inequality, linear elasticity and existence for nonlinear hyperelasticity.
+- [A proof of Onsager's conjecture](https://doi.org/10.4007/annals.2018.188.3.4) - Philip Isett, 2018, article (free), Annals of Mathematics. The paper that builds, by convex integration, Hölder continuous weak solutions of the three-dimensional Euler equations with compact support in time that do not conserve energy.
+- [Onsager's Conjecture for Admissible Weak Solutions](https://doi.org/10.1002/cpa.21781) - Tristan Buckmaster, Camillo De Lellis and others, 2019, article (free), Communications on Pure and Applied Mathematics. The paper that builds Hölder continuous weak solutions of the Euler equations whose energy strictly decreases, so that the dissipative case of Onsager's conjecture holds.
 
 ## Sources in the plan
 

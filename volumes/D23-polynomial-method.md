@@ -14,13 +14,39 @@ How many distinct distances must n points in the plane determine? How many incid
 
 **Milestone.** The distinct distances theorem (Guth and Katz, 2015): n points in the plane determine at least c n / log n distinct distances, by the Elekes-Sharir framework and polynomial partitioning in R^3.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Polynomial Methods in Combinatorics](https://doi.org/10.1090/ulect/064) - Larry Guth, 2016, book, American Mathematical Society. Teaches the polynomial method from the finite field Kakeya problem to polynomial partitioning and the distinct distances problem, with exercises.
+- [Lectures on Discrete Geometry](https://doi.org/10.1007/978-1-4613-0039-7) - Jiří Matoušek, 2002, book, Springer. A graduate text on convexity, incidence bounds, crossing numbers, Erdős-Szekeres problems, epsilon-nets and embeddings of finite metric spaces.
+- [Combinatorial Geometry](https://doi.org/10.1002/9781118033203) - János Pach and Pankaj K. Agarwal, 1995, book, Wiley. A text on packing and covering, incidences of points and curves, distinct and repeated distances and geometric graphs, with exercises.
+
 ## Chapters in the plan
 
 1 The Szemerédi-Trotter theorem and the crossing lemma; 2 Unit distances and distinct distances: the problems of Erdős; 3 Dvir's proof of the finite field Kakeya conjecture; 4 Slice rank and the cap set problem revisited; 5 The joints problem; 6 Polynomial partitioning; 7 The real algebraic geometry that is needed: Bézout and Milnor-Thom; 8 Incidences in three dimensions; 9 The Elekes-Sharir framework; 10 Lines in R^3: the Guth-Katz incidence bound; 11 The distinct distances theorem.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Combinatorial Geometry](https://doi.org/10.1002/9781118033203) - János Pach and Pankaj K. Agarwal, 1995, book, Wiley. A text on packing and covering, incidences of points and curves, distinct and repeated distances and geometric graphs, with exercises.
+- [Lectures on Discrete Geometry](https://doi.org/10.1007/978-1-4613-0039-7) - Jiří Matoušek, 2002, book, Springer. A graduate text on convexity, incidence bounds, crossing numbers, Erdős-Szekeres problems, epsilon-nets and embeddings of finite metric spaces.
+- [Polynomial Methods in Combinatorics](https://doi.org/10.1090/ulect/064) - Larry Guth, 2016, book, American Mathematical Society. Teaches the polynomial method from the finite field Kakeya problem to polynomial partitioning and the distinct distances problem, with exercises.
+- [Algebraic methods in discrete analogs of the Kakeya problem](https://doi.org/10.1016/j.aim.2010.05.015) - Larry Guth and Nets Hawk Katz, 2010, article (free), Advances in Mathematics. Solves the joints problem in three dimensions with a polynomial argument in the style of Dvir.
+- [On the Erdős distinct distances problem in the plane](https://arxiv.org/abs/1011.4105) - Larry Guth and Nets Hawk Katz, 2015, article (free), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2015.181.1.2). Proves that N points in the plane give at least cN/log N distinct distances, with polynomial partitioning and a count of lines in three dimensions.
+- [On the Erdős-Szekeres convex polygon problem](https://doi.org/10.1090/jams/869) - Andrew Suk, 2017, article (free), Journal of the American Mathematical Society. Proves that every set of 2^(n + o(n)) points in general position in the plane contains n points in convex position, which almost matches the conjecture of Erdős and Szekeres.
+
 ## Sources in the plan
 
 Guth, Polynomial Methods in Combinatorics (2016); Matoušek, Lectures on Discrete Geometry (2002); Pach and Agarwal, Combinatorial Geometry (1995).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Larry Guth** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md), [N36](../volumes/N36-restriction-kakeya-decoupling.md), [D23](../volumes/D23-polynomial-method.md). Cited works: 6.
+- **Nets Hawk Katz** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N36](../volumes/N36-restriction-kakeya-decoupling.md), [D7](../volumes/D7-extremal-combinatorics.md), [D23](../volumes/D23-polynomial-method.md). Cited works: 4.
 
 ### Recent research in the plan
 

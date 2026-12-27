@@ -23,7 +23,7 @@ The books that most chapters of this volume cite.
 - [Algebraic Spaces and Stacks](https://doi.org/10.1090/coll/062) - Martin Olsson, 2016, book, American Mathematical Society. A graduate text that builds Grothendieck topologies, descent, algebraic spaces and algebraic stacks and applies them to moduli of curves, the material of chapters 4 to 6.
 - [Geometry of Algebraic Curves, Volume II](https://doi.org/10.1007/978-3-540-69392-5) - Enrico Arbarello, Maurizio Cornalba and others, 2011, book, Springer Berlin Heidelberg. Builds the moduli of stable curves with nodal curves, deformation theory and the Deligne-Mumford compactification, and develops tautological classes on it, the matter of chapters 6 and 9.
 - [Moduli of Curves](https://doi.org/10.1007/b98867) - Joe Harris and Ian Morrison, 1998, book, Springer-Verlag. Introduces the moduli of stable curves with Hilbert schemes, GIT and the stable reduction theorem and computes with its divisor classes, through many examples.
-- [Geometric Invariant Theory](https://doi.org/10.1007/978-3-642-57916-5) - David Mumford, John Fogarty and others, 1994, book, Springer Berlin Heidelberg. The reference for quotients by reductive groups, stability and the Hilbert-Mumford criterion, with the GIT construction of moduli of curves and of abelian varieties, the subject of chapter 3.
+- [Geometric Invariant Theory](https://doi.org/10.1007/978-3-642-57916-5) - David Mumford, John Fogarty and others, 1994, book, Springer Berlin Heidelberg. A book on quotients by reductive groups, stability and the Hilbert-Mumford criterion, with the GIT construction of moduli of curves and of abelian varieties, the subject of chapter 3.
 
 ## Chapters in the plan
 
@@ -33,7 +33,7 @@ The books that most chapters of this volume cite.
 
 Works that the handbook does not cite yet, chosen for this volume.
 
-- [Geometric Invariant Theory](https://doi.org/10.1007/978-3-642-57916-5) - David Mumford, John Fogarty and others, 1994, book, Springer Berlin Heidelberg. The reference for quotients by reductive groups, stability and the Hilbert-Mumford criterion, with the GIT construction of moduli of curves and of abelian varieties, the subject of chapter 3.
+- [Geometric Invariant Theory](https://doi.org/10.1007/978-3-642-57916-5) - David Mumford, John Fogarty and others, 1994, book, Springer Berlin Heidelberg. A book on quotients by reductive groups, stability and the Hilbert-Mumford criterion, with the GIT construction of moduli of curves and of abelian varieties, the subject of chapter 3.
 - [Moduli of Curves](https://doi.org/10.1007/b98867) - Joe Harris and Ian Morrison, 1998, book, Springer-Verlag. Introduces the moduli of stable curves with Hilbert schemes, GIT and the stable reduction theorem and computes with its divisor classes, through many examples.
 - [Geometry of Algebraic Curves, Volume II](https://doi.org/10.1007/978-3-540-69392-5) - Enrico Arbarello, Maurizio Cornalba and others, 2011, book, Springer Berlin Heidelberg. Builds the moduli of stable curves with nodal curves, deformation theory and the Deligne-Mumford compactification, and develops tautological classes on it, the matter of chapters 6 and 9.
 - [Algebraic Spaces and Stacks](https://doi.org/10.1090/coll/062) - Martin Olsson, 2016, book, American Mathematical Society. A graduate text that builds Grothendieck topologies, descent, algebraic spaces and algebraic stacks and applies them to moduli of curves, the material of chapters 4 to 6.

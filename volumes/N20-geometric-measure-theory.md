@@ -342,7 +342,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - [Samuel Eilenberg](https://mathshistory.st-andrews.ac.uk/Biographies/Eilenberg/) - 1913 to 1998, Algebraic topology, homological algebra and category theory. Founded category theory with Mac Lane, wrote Homological Algebra with Cartan, and gave the axioms of homology with Steenrod. Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md), [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [N20](../volumes/N20-geometric-measure-theory.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 10.
 - **Leon Simon** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 8.
-- **Camillo De Lellis** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 7.
+- **Camillo De Lellis** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md), [C18](../volumes/C18-continuum-mechanics-and-fields.md). Cited works: 8.
 - **Herbert Federer** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md), [G9](../volumes/G9-differential-topology.md). Cited works: 6.
 - **A. S. Besicovitch** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 7.
 - **Guido De Philippis** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 5.

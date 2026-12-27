@@ -1,0 +1,313 @@
+- id: knuth-donald
+  name: Donald E. Knuth
+  born: 1938
+  shelves: [D, F, N, T]
+  field: Analysis of algorithms and combinatorics
+  note: Wrote The Art of Computer Programming and, with Graham and Patashnik, Concrete Mathematics; D1, D2 and D12 use these books, his string matching algorithm with Morris and Pratt, and his meanings of O, Omega and Theta.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Knuth/
+    homepage: https://www-cs-faculty.stanford.edu/~knuth/
+  checked: 2026-12-27
+- id: erdos-paul
+  name: Paul Erdős
+  aliases: [P. Erdős]
+  born: 1913
+  died: 1996
+  shelves: [D, P, T, F]
+  field: Combinatorics, graph theory and number theory
+  note: Proved the random lower bound for Ramsey numbers and started the theory of random graphs with Rényi; the probabilistic method of D4 and many extremal theorems of D3 and D7 come from his papers.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Erdos/
+  checked: 2026-12-27
+- id: graham-ronald
+  name: Ronald L. Graham
+  aliases: [R. L. Graham]
+  born: 1935
+  died: 2020
+  shelves: [D, N, P, F]
+  field: Combinatorics and discrete mathematics
+  note: Wrote Concrete Mathematics with Knuth and Patashnik and Ramsey Theory with Rothschild and Spencer, and defined quasi-random graphs with Chung and Wilson; D1, D4 and D7 cite these works.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Graham/
+  checked: 2026-12-27
+- id: shannon-claude
+  name: Claude E. Shannon
+  aliases: [C. E. Shannon]
+  born: 1916
+  died: 2001
+  shelves: [D, P, C, F]
+  field: Information theory and switching circuits
+  note: Founded information theory in 1948; D5 starts from his noisy channel, D3 proves his bound of 3d/2 colours for the edges of a multigraph, and D14 uses his count that most Boolean functions need large circuits.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Shannon/
+  checked: 2026-12-27
+- id: lovasz-laszlo
+  name: László Lovász
+  aliases: [L. Lovász]
+  born: 1948
+  shelves: [D, C, T]
+  field: Combinatorics, graph theory and combinatorial optimization
+  note: Proved the local lemma with Erdős and the weak perfect graph theorem, and built the theory of graph limits; D1 follows his textbook with Pelikán and Vesztergombi, and D3, D4 and D7 use his theorems.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Lovasz/
+  checked: 2026-12-27
+- id: karp-richard
+  name: Richard M. Karp
+  shelves: [D, C, F]
+  field: Algorithms and computational complexity
+  note: Showed in 1972 that many combinatorial problems are NP-complete by reductions from satisfiability; D12 proves these reductions and teaches his flow algorithm with Edmonds and his matching algorithm with Hopcroft.
+  links:
+    institution: https://www2.eecs.berkeley.edu/Faculty/Homepages/karp.html
+  checked: 2026-12-27
+- id: motzkin-theodore
+  name: Theodore Motzkin
+  aliases: [T. S. Motzkin, Th. Motzkin, Theodore S. Motzkin]
+  born: 1908
+  died: 1970
+  shelves: [D, F, A, N]
+  field: Combinatorics, convexity and linear inequalities
+  note: Introduced the Motzkin numbers in a 1948 paper on partitions of polygons, and with Straus proved Turán's theorem again by maximizing a quadratic form; D2 and D3 cite both papers.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Motzkin/
+  checked: 2026-12-27
+- id: strassen-volker
+  name: Volker Strassen
+  aliases: [V. Strassen]
+  born: 1936
+  shelves: [D, A, C, T]
+  field: Algebraic complexity and probability
+  note: Multiplied two n by n matrices with order n^(log2 7) operations and, with Schönhage, gave fast integer multiplication; D12 teaches both, and D14 uses the Solovay-Strassen primality test.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Strassen/
+  checked: 2026-12-27
+- id: chvatal-vasek
+  name: Vašek Chvátal
+  aliases: [V. Chvátal, Václav Chvátal]
+  shelves: [D, P, C]
+  field: Graph theory and combinatorial optimization
+  note: Proved the Chvátal-Erdős condition and, with Bondy, the closure method for Hamiltonian cycles, the art gallery theorem and the bound for greedy set cover; D3, D11 and D12 use these results.
+  links:
+    homepage: https://users.encs.concordia.ca/~chvatal/
+  checked: 2026-12-27
+- id: de-bruijn-nicolaas
+  name: Nicolaas G. de Bruijn
+  aliases: [N. G. de Bruijn]
+  born: 1918
+  died: 2012
+  shelves: [D, F, G]
+  field: Combinatorics, asymptotics and formal mathematics
+  note: Counted the de Bruijn sequences, counted Euler circuits with van Aardenne-Ehrenfest by the BEST theorem, and split divisors into symmetric chains; D3, D7 and D11 use these, and D2 his book on asymptotics.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/De_Bruijn/
+  checked: 2026-12-27
+- id: sylvester-james
+  name: James Joseph Sylvester
+  aliases: [J. J. Sylvester]
+  born: 1814
+  died: 1897
+  shelves: [D, A, N, G]
+  field: Algebra, invariant theory and partitions
+  note: Gave bijective proofs of partition identities, called the diagrams of chemistry graphs in an 1878 note, and found the greedy method for unit fractions; D1, D2 and D11 cite these papers.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Sylvester/
+  checked: 2026-12-27
+- id: alon-noga
+  name: Noga Alon
+  aliases: [N. Alon]
+  shelves: [D, P, C]
+  field: Combinatorics and theoretical computer science
+  note: Wrote The Probabilistic Method with Spencer, the main source of D4, and proved the Combinatorial Nullstellensatz and the spectral bound for expanders that D7 and D3 use.
+  links:
+    homepage: https://web.math.princeton.edu/~nalon/
+  checked: 2026-12-27
+- id: spencer-joel
+  name: Joel Spencer
+  aliases: [J. H. Spencer, J. Spencer, Joel H. Spencer]
+  born: 1946
+  shelves: [D, P, N]
+  field: Probabilistic combinatorics and discrepancy
+  note: Wrote The Probabilistic Method with Alon and proved that six standard deviations suffice in discrepancy; D4 follows his book and proves this theorem in its chapter on discrepancy.
+  links:
+    homepage: https://cs.nyu.edu/~spencer/
+  checked: 2026-12-27
+- id: lucas-edouard
+  name: Édouard Lucas
+  aliases: [Edouard Lucas]
+  born: 1842
+  died: 1891
+  shelves: [D, T, F, S]
+  field: Number theory and recreational mathematics
+  note: Invented the towers of Hanoi, published Walecki's split of a complete graph into Hamiltonian cycles, and studied the Fibonacci and Lucas numbers; D1 and D3 cite his books of mathematical games.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Lucas/
+  checked: 2026-12-27
+- id: rivest-ronald
+  name: Ronald L. Rivest
+  shelves: [D, C, F, T]
+  field: Algorithms and cryptography
+  note: Wrote Introduction to Algorithms with Cormen, Leiserson and Stein, which D1, D3 and D12 use, and found with Blum, Floyd, Pratt and Tarjan the linear-time selection algorithm of D12.
+  links:
+    homepage: https://people.csail.mit.edu/rivest/
+  checked: 2026-12-27
+- id: wilf-herbert
+  name: Herbert S. Wilf
+  aliases: [H. S. Wilf]
+  born: 1931
+  died: 2012
+  shelves: [D, F, A]
+  field: Enumerative combinatorics and graph theory
+  note: Wrote generatingfunctionology, a source of D1 and D2, and proved that the chromatic number of a graph is at most one more than the largest eigenvalue of its adjacency matrix, a bound in D3.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Wilf/
+  checked: 2026-12-27
+- id: gale-david
+  name: David Gale
+  born: 1921
+  died: 2008
+  shelves: [D, F, C]
+  field: Game theory, linear programming and combinatorics
+  note: Found with Shapley the deferred acceptance algorithm for stable matchings, proved that Hex cannot end in a draw, and invented the game later called Chomp; D1, D3 and D11 use these results.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Gale/
+  checked: 2026-12-27
+- id: stanley-richard
+  name: Richard P. Stanley
+  born: 1944
+  shelves: [D, A]
+  volumes: [D20]
+  field: Enumerative and algebraic combinatorics
+  note: Wrote Enumerative Combinatorics and Catalan Numbers, the main sources of D2, and proved that the chromatic polynomial at -1 counts the acyclic orientations of a graph, a theorem of D3.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Stanley/
+    homepage: https://math.mit.edu/~rstan/
+  checked: 2026-12-27
+- id: babai-laszlo
+  name: László Babai
+  born: 1950
+  shelves: [D, A, C]
+  field: Combinatorics, group theory and complexity
+  note: Decided graph isomorphism in quasi-polynomial time, cited in D1 and D14, and wrote with Frankl the notes on linear algebra methods in combinatorics that D7 uses.
+  links:
+    homepage: https://people.cs.uchicago.edu/~laci/
+  checked: 2026-12-27
+- id: boppana-ravi
+  name: Ravi Boppana
+  aliases: [Ravi B. Boppana]
+  shelves: [D, S]
+  field: Combinatorics and theoretical computer science
+  note: Proved with Spencer a correlation inequality that D4 uses and gave an inequality for the binary entropy function that D7 uses; he also co-wrote the Prealgebra book of the Art of Problem Solving.
+  links:
+    institution: https://math.mit.edu/directory/profile.html?pid=1659
+    genealogy: https://www.mathgenealogy.org/id.php?id=69423
+  checked: 2026-12-27
+- id: kirchhoff-gustav
+  name: Gustav Kirchhoff
+  born: 1824
+  died: 1887
+  shelves: [D, A, N]
+  field: Mathematical physics and electric networks
+  note: Counted the spanning trees of an electric network by a determinant in 1847, the matrix-tree theorem that D1, D3 and D4 use.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Kirchhoff/
+  checked: 2026-12-27
+- id: renyi-alfred
+  name: Alfréd Rényi
+  aliases: [A. Rényi]
+  born: 1921
+  died: 1970
+  shelves: [D, P, N]
+  field: Probability theory and random graphs
+  note: Started the theory of random graphs with Erdős in 1959 and 1960, and proved the friendship theorem with Erdős and Sós; D4 and D3 use these papers.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Renyi/
+  checked: 2026-12-27
+- id: gowers-timothy
+  name: W. T. Gowers
+  aliases: [W. Timothy Gowers, William Timothy Gowers]
+  born: 1963
+  shelves: [D, N, P, F]
+  volumes: [D8]
+  field: Additive combinatorics and functional analysis
+  note: Proved that the regularity lemma needs tower-type bounds and gave Fourier proofs of Szemerédi's theorem; D4 and D7 use these papers, and D8 plans his polynomial Freiman-Ruzsa theorem with Green, Manners and Tao.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Gowers/
+    homepage: https://www.dpmms.cam.ac.uk/~wtg10/
+  checked: 2026-12-27
+- id: hopcroft-john
+  name: John E. Hopcroft
+  aliases: [John Hopcroft]
+  shelves: [D, C]
+  field: Algorithms and theory of computation
+  note: Found with Karp the n^(5/2) matching algorithm for bipartite graphs and with Tarjan the linear-time planarity test; D1, D3, D12 and D14 cite these and his work on set merging and on time versus space.
+  links:
+    institution: https://www.cs.cornell.edu/people/john-hopcroft
+  checked: 2026-12-27
+- id: cook-stephen
+  name: Stephen A. Cook
+  aliases: [Stephen Cook]
+  shelves: [D, F]
+  field: Computational complexity and proof complexity
+  note: Proved in 1971 that satisfiability is NP-complete, the Cook-Levin theorem that D12 proves as its milestone; D14 also uses his hierarchy theorem for nondeterministic time.
+  links:
+    homepage: https://www.cs.toronto.edu/~sacook/
+  checked: 2026-12-27
+- id: fischer-michael
+  name: Michael J. Fischer
+  born: 1942
+  shelves: [D, F, N]
+  field: Algorithms, complexity and distributed computing
+  note: Gave with Galler the union-find forest, with Wagner the table method for edit distance, and with Pippenger circuits of size T log T for Turing machines; D1, D12 and D14 use these results.
+  links:
+    homepage: https://www.cs.yale.edu/homes/fischer/
+  checked: 2026-12-27
+- id: levin-leonid
+  name: Leonid A. Levin
+  born: 1948
+  shelves: [D, F, C]
+  field: Computational complexity and randomness
+  note: Defined universal search problems and showed that several natural problems are universal, independently of Cook; D12 and D14 use this result, and D5 his list decoder for the Hadamard code with Goldreich.
+  links:
+    homepage: https://www.cs.bu.edu/fac/lnd/
+  checked: 2026-12-27
+- id: rado-richard
+  name: Richard Rado
+  aliases: [R. Rado]
+  born: 1906
+  died: 1989
+  shelves: [D, F]
+  field: Combinatorics and set theory
+  note: Proved the sunflower bound with Erdős and the Erdős-Ko-Rado theorem with Erdős and Ko, built the Rado graph, and proved that the greedy choice works in matroids; D4, D7, D11 and D12 use these results.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Rado_Richard/
+  checked: 2026-12-27
+- id: turan-paul
+  name: Paul Turán
+  aliases: [P. Turán]
+  born: 1910
+  died: 1976
+  shelves: [D, N]
+  field: Extremal graph theory and number theory
+  note: Proved Turán's theorem on graphs without a complete subgraph and, with Kővári and Sós, the bound for bipartite graphs; D3 and D7 use both, and D4 his variance proof of the Hardy-Ramanujan theorem.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Turan/
+  checked: 2026-12-27
+- id: hall-philip
+  name: Philip Hall
+  aliases: [P. Hall]
+  born: 1904
+  died: 1982
+  shelves: [D, A, G]
+  field: Group theory and combinatorics
+  note: Proved in 1935 the theorem on distinct representatives that D1 and D12 use for matchings, and counted generating sets of groups by Möbius inversion, cited in D2.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Hall/
+  checked: 2026-12-27
+- id: tarjan-robert
+  name: Robert E. Tarjan
+  aliases: [R. Endre Tarjan, Robert Endre Tarjan, Robert Tarjan]
+  shelves: [D, C]
+  field: Algorithms and data structures
+  note: Found linear-time graph algorithms by depth-first search, analysed union-find with the inverse Ackermann function, and invented splay trees and Fibonacci heaps; D1, D3 and D12 teach these with his amortized analysis.
+  links:
+    institution: https://www.cs.princeton.edu/people/profile/ret
+  checked: 2026-12-27

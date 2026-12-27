@@ -109,7 +109,7 @@
   edition: 2
   doi: 10.1017/CBO9780511809088
   open: false
-  volumes: [A14]
+  volumes: [A14, D13]
   note: A first text on ordered sets, lattices, Boolean algebras and Priestley duality, with many exercises.
   checked: 2026-12-27
 - key: burrissankappanavar1981
@@ -208,7 +208,7 @@
   doi: 10.1017/CBO9780511608681
   open: false
   volumes: [A16, A27]
-  note: The reference text on depth, Cohen-Macaulay and Gorenstein rings, canonical modules, Stanley-Reisner rings and Hilbert functions.
+  note: A book on depth, Cohen-Macaulay and Gorenstein rings, canonical modules, Stanley-Reisner rings and Hilbert functions.
   checked: 2026-12-27
 - key: iyengaretal2007
   type: book
@@ -271,7 +271,7 @@
   doi: 10.4007/annals.2015.182.1.7
   arxiv: "1304.4132"
   open: true
-  volumes: [A17]
+  volumes: [A17, D22]
   note: Introduces the method of interlacing families of real-rooted polynomials and uses it to show that bipartite Ramanujan graphs of every degree exist.
   checked: 2026-12-27
 - key: marcusspielmansrivastava2015b
@@ -284,7 +284,7 @@
   doi: 10.4007/annals.2015.182.1.8
   arxiv: "1306.3969"
   open: true
-  volumes: [A17]
+  volumes: [A17, D22]
   note: Solves the Kadison-Singer problem with bounds on the roots of mixed characteristic polynomials, an argument that uses only linear algebra and real-rooted polynomials.
   checked: 2026-12-27
 
@@ -299,7 +299,7 @@
   doi: 10.1090/gsm/030
   open: false
   volumes: [A18]
-  note: The reference text on Ore localization, Goldie's theorem, rings of differential operators and Gelfand-Kirillov dimension.
+  note: A book on Ore localization, Goldie's theorem, rings of differential operators and Gelfand-Kirillov dimension.
   checked: 2026-12-27
 - key: goodearlwarfield2004
   type: book
@@ -733,7 +733,7 @@
   year: 2006
   doi: 10.1017/CBO9780511755149
   open: false
-  volumes: [A24]
+  volumes: [A24, D8]
   note: Gives the sum set estimates and approximate group methods that the growth theorems in groups of Lie type use.
   checked: 2026-12-27
 - key: helfgott2008
@@ -908,7 +908,7 @@
   doi: 10.1007/978-3-662-03338-8
   open: false
   volumes: [A28]
-  note: The reference text on bilinear complexity, border rank, degeneration and the laser method of Coppersmith and Winograd.
+  note: A book on bilinear complexity, border rank, degeneration and the laser method of Coppersmith and Winograd.
   checked: 2026-12-27
 - key: alexanderhirschowitz1995
   type: article
@@ -1126,7 +1126,7 @@
   doi: 10.1093/acprof:oso/9780199296866.001.0001
   open: false
   volumes: [A32]
-  note: The standard text on derived categories of coherent sheaves, with Orlov's theorem, the Bondal-Orlov reconstruction and the derived categories of K3 and abelian surfaces.
+  note: A text on derived categories of coherent sheaves, with Orlov's theorem, the Bondal-Orlov reconstruction and the derived categories of K3 and abelian surfaces.
   checked: 2026-12-27
 - key: bartoccibruzzohernandezruiperez2009
   type: book
@@ -1187,7 +1187,7 @@
   doi: 10.1007/978-1-4471-4393-2
   open: false
   volumes: [A33]
-  note: The reference text on the cyclotomic trace, with the proof that relative K-theory and relative topological cyclic homology agree for nilpotent extensions.
+  note: A book on the cyclotomic trace, with the proof that relative K-theory and relative topological cyclic homology agree for nilpotent extensions.
   checked: 2026-12-27
 - key: nikolausscholze2018
   type: article

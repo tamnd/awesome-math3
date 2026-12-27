@@ -1,0 +1,297 @@
+- id: trefethen-lloyd
+  name: Lloyd N. Trefethen
+  shelves: [C, N, A, P]
+  field: Numerical analysis and approximation theory
+  note: Wrote Numerical Linear Algebra with Bau and Approximation Theory and Approximation Practice, and studied pseudospectra, barycentric interpolation and the trapezoidal rule that the C1 and C3 volumes use.
+  links:
+    homepage: https://people.maths.ox.ac.uk/trefethen/
+    genealogy: https://www.mathgenealogy.org/id.php?id=25178
+  checked: 2026-12-27
+- id: golub-gene
+  name: Gene H. Golub
+  aliases: [G. Golub, G. H. Golub, Gene Golub]
+  born: 1932
+  died: 2007
+  shelves: [C, A, P, N]
+  field: Numerical linear algebra
+  note: Gave with Kahan the bidiagonalization method that computes the singular value decomposition, and wrote Matrix Computations with Van Loan, a source of the C3 volume.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Golub/
+    genealogy: https://www.mathgenealogy.org/id.php?id=39145
+  checked: 2026-12-27
+- id: higham-nicholas
+  name: Nicholas J. Higham
+  born: 1961
+  died: 2024
+  shelves: [C, A, N, G]
+  field: Numerical linear algebra and rounding error analysis
+  note: Wrote Accuracy and Stability of Numerical Algorithms, and studied the polar decomposition, norm estimation, iterative refinement and probabilistic rounding error analysis that the C1 and C3 volumes use.
+  links:
+    homepage: https://nhigham.com/
+    institution: https://www.siam.org/publications/siam-news/articles/remembering-nick-higham-1961-2024
+    genealogy: https://www.mathgenealogy.org/id.php?id=96012
+  checked: 2026-12-27
+- id: van-loan-charles
+  name: Charles Van Loan
+  aliases: [Charles F. Van Loan]
+  shelves: [C, A, N, P]
+  field: Matrix computations
+  note: Wrote Matrix Computations with Golub, gave the WY representation of products of Householder matrices, and surveyed with Moler the ways to compute the matrix exponential.
+  links:
+    homepage: https://www.cs.cornell.edu/cv/
+    genealogy: https://www.mathgenealogy.org/id.php?id=5337
+  checked: 2026-12-27
+- id: hoffman-alan
+  name: Alan J. Hoffman
+  aliases: [A. J. Hoffman]
+  born: 1924
+  died: 2021
+  shelves: [C, D, A]
+  field: Linear algebra, graph theory and optimization
+  note: Proved the Hoffman-Wielandt theorem on the spectra of normal matrices, gave eigenvalue bounds for graph colorings and partitions, and generalized the max-flow min-cut theorem.
+  links:
+    institution: https://www.nasonline.org/directory-entry/alan-j-hoffman-bndohe/
+    genealogy: https://www.mathgenealogy.org/id.php?id=32641
+  checked: 2026-12-27
+- id: schrijver-alexander
+  name: Alexander Schrijver
+  shelves: [C, D]
+  field: Combinatorial optimization
+  note: "Wrote Theory of Linear and Integer Programming and Combinatorial Optimization: Polyhedra and Efficiency, and showed with Grötschel and Lovász how the ellipsoid method solves combinatorial problems."
+  links:
+    homepage: https://homepages.cwi.nl/~lex/
+    genealogy: https://www.mathgenealogy.org/id.php?id=59207
+  checked: 2026-12-27
+- id: hairer-ernst
+  name: Ernst Hairer
+  shelves: [C, N, S]
+  field: Numerical solution of differential equations
+  note: Wrote Solving Ordinary Differential Equations I with Nørsett and Wanner, volume II on stiff problems with Wanner, and Geometric Numerical Integration with Lubich and Wanner, sources for the C1 volume.
+  links:
+    homepage: https://www.unige.ch/~hairer/
+    genealogy: https://www.mathgenealogy.org/id.php?id=35715
+  checked: 2026-12-27
+- id: wanner-gerhard
+  name: Gerhard Wanner
+  born: 1942
+  shelves: [C, N, S]
+  field: Numerical solution of differential equations
+  note: Wrote Solving Ordinary Differential Equations I and II and Geometric Numerical Integration with Hairer, introduced order stars to prove stability theorems, and wrote Analysis by Its History.
+  links:
+    homepage: https://www.unige.ch/~wanner/
+    genealogy: https://www.mathgenealogy.org/id.php?id=79309
+  checked: 2026-12-27
+- id: adleman-leonard
+  name: Leonard Adleman
+  born: 1945
+  shelves: [C, T, D, F]
+  field: Cryptography and computational number theory
+  note: Invented the RSA public-key cryptosystem with Rivest and Shamir, and gave a subexponential algorithm for the discrete logarithm problem.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Adleman/
+    genealogy: https://www.mathgenealogy.org/id.php?id=62298
+  checked: 2026-12-27
+- id: hestenes-magnus
+  name: Magnus R. Hestenes
+  born: 1906
+  died: 1991
+  shelves: [C, A]
+  field: Calculus of variations and optimization
+  note: Introduced the conjugate gradient method with Stiefel in 1952, and the method of multipliers, also called the augmented Lagrangian method, for constrained optimization.
+  links:
+    institution: https://history.computer.org/pioneers/hestenes.html
+    genealogy: https://www.mathgenealogy.org/id.php?id=6174
+  checked: 2026-12-27
+- id: efron-bradley
+  name: Bradley Efron
+  shelves: [C, P]
+  field: Statistics
+  note: Introduced the bootstrap, studied Stein's estimator and cross-validation, gave least angle regression with Hastie, Johnstone and Tibshirani, and wrote Computer Age Statistical Inference with Hastie.
+  links:
+    institution: https://dbds.stanford.edu/people/bradley-efron/
+  checked: 2026-12-27
+- id: candes-emmanuel
+  name: Emmanuel J. Candès
+  aliases: [Emmanuel Candès]
+  shelves: [C, P]
+  field: Compressed sensing and statistics
+  note: Proved with Romberg and Tao that sparse signals can be recovered exactly from few measurements, gave the restricted isometry property, and proved with Recht that convex optimization completes low-rank matrices.
+  links:
+    homepage: https://candes.su.domains/
+  checked: 2026-12-27
+- id: goldwasser-shafi
+  name: Shafi Goldwasser
+  shelves: [C, T]
+  field: Cryptography and complexity theory
+  note: Defined probabilistic encryption with Micali, introduced interactive and zero-knowledge proofs with Micali and Rackoff, and built pseudorandom functions with Goldreich and Micali.
+  links:
+    institution: https://www.csail.mit.edu/person/shafi-goldwasser
+  checked: 2026-12-27
+- id: kahan-william
+  name: William Kahan
+  aliases: [W. Kahan, William M. Kahan, W. M. Kahan]
+  shelves: [C, A]
+  field: Numerical analysis and floating-point arithmetic
+  note: Led the design of the IEEE 754 floating-point standard, gave with Golub the bidiagonalization step of the SVD, and proved with Davis the sin theta theorem on perturbed eigenvectors.
+  links:
+    institution: https://www2.eecs.berkeley.edu/Faculty/Homepages/kahan.html
+  checked: 2026-12-27
+- id: radon-johann
+  name: Johann Radon
+  born: 1887
+  died: 1956
+  shelves: [C, N, G]
+  field: Measure theory and integral geometry
+  note: Showed that a function is determined by its integrals along lines, the Radon transform behind tomography, and proved Radon's theorem on partitions of point sets in convex geometry.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Radon/
+  checked: 2026-12-27
+- id: shamir-adi
+  name: Adi Shamir
+  shelves: [C, T, F, S]
+  field: Cryptography
+  note: Invented the RSA cryptosystem with Rivest and Adleman, gave with Fiat a signature scheme from identification protocols, and introduced with Biham the differential cryptanalysis of block ciphers.
+  links:
+    institution: https://www.academy.ac.il/Index2/Entry.aspx?nodeId=809&entryId=18295
+  checked: 2026-12-27
+- id: stewart-g-w
+  name: G. W. Stewart
+  born: 1940
+  died: 2026
+  shelves: [C, A, G]
+  field: Numerical linear algebra
+  note: Gave the Krylov-Schur algorithm for large eigenproblems and a method to generate random orthogonal matrices, and wrote a history of the singular value decomposition.
+  links:
+    institution: https://www.cs.umd.edu/node/28231
+  checked: 2026-12-27
+- id: donoho-david
+  name: David L. Donoho
+  aliases: [David Donoho]
+  born: 1957
+  shelves: [C, P, N]
+  field: Statistics and signal processing
+  note: Introduced wavelet shrinkage with Johnstone, basis pursuit with Chen and Saunders, and compressed sensing, and found phase transitions for sparse recovery with Tanner.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Donoho/
+  checked: 2026-12-27
+- id: tibshirani-robert
+  name: Robert Tibshirani
+  shelves: [C]
+  field: Statistics and machine learning
+  note: Introduced the lasso, wrote The Elements of Statistical Learning with Hastie and Friedman, and gave with them the coordinate descent paths for regularized linear models.
+  links:
+    homepage: https://tibshirani.su.domains/
+    institution: https://dbds.stanford.edu/people/robert-tibshirani/
+    genealogy: https://www.mathgenealogy.org/id.php?id=15880
+  checked: 2026-12-27
+- id: wilkinson-james
+  name: James H. Wilkinson
+  aliases: [J. H. Wilkinson]
+  born: 1919
+  died: 1986
+  shelves: [C, A]
+  field: Numerical linear algebra and rounding error analysis
+  note: Developed backward error analysis in Rounding Errors in Algebraic Processes and The Algebraic Eigenvalue Problem, and showed how ill-conditioned the zeros of polynomials can be.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Wilkinson/
+  checked: 2026-12-27
+- id: goldreich-oded
+  name: Oded Goldreich
+  shelves: [C, D]
+  field: Cryptography and complexity theory
+  note: Built pseudorandom functions with Goldwasser and Micali, proved with Micali and Wigderson that all NP languages have zero-knowledge proofs, and wrote Foundations of Cryptography.
+  links:
+    homepage: https://www.wisdom.weizmann.ac.il/~oded/
+    genealogy: https://www.mathgenealogy.org/id.php?id=19348
+  checked: 2026-12-27
+- id: recht-benjamin
+  name: Benjamin Recht
+  shelves: [C, P]
+  field: Optimization and machine learning
+  note: Introduced random features for kernel machines with Rahimi, proved that nuclear norm minimization completes low-rank matrices, and showed that gradient descent converges only to minimizers.
+  links:
+    homepage: https://people.eecs.berkeley.edu/~brecht/
+  checked: 2026-12-27
+- id: hastad-johan
+  name: Johan Håstad
+  shelves: [C, D, A]
+  field: Computational complexity and cryptography
+  note: Proved near-optimal lower bounds for small-depth circuits, broke RSA with low exponents by solving modular equations, proved tensor rank NP-complete, and built pseudorandom generators from any one-way function.
+  links:
+    institution: https://www.kth.se/profile/johanh
+    genealogy: https://www.mathgenealogy.org/id.php?id=79819
+  checked: 2026-12-27
+- id: bauer-friedrich
+  name: Friedrich L. Bauer
+  born: 1924
+  died: 2015
+  shelves: [C, A]
+  field: Numerical analysis and computer science
+  note: Proved with Fike the Bauer-Fike theorem on eigenvalue perturbation, and studied absolute and monotonic norms and the optimal scaling of matrices.
+  links:
+    institution: https://www.cit.tum.de/en/cit/news/article/akademnische-gedenkfeier-f-l-bauer/
+    genealogy: https://www.mathgenealogy.org/id.php?id=21232
+  checked: 2026-12-27
+- id: edelman-alan
+  name: Alan Edelman
+  shelves: [C, P]
+  field: Random matrices and numerical linear algebra
+  note: Found the distribution of condition numbers of random matrices, disproved the complete pivoting conjecture for Gaussian elimination, and studied polynomial roots as companion matrix eigenvalues.
+  links:
+    homepage: https://math.mit.edu/~edelman/
+    genealogy: https://www.mathgenealogy.org/id.php?id=25177
+  checked: 2026-12-27
+- id: lenstra-arjen
+  name: Arjen K. Lenstra
+  shelves: [C, T]
+  field: Computational number theory and cryptography
+  note: Gave with H. W. Lenstra and Lovász the LLL lattice reduction algorithm for factoring polynomials, and led the factorizations of RSA-129 and of a 768-bit RSA modulus.
+  links:
+    institution: https://people.epfl.ch/arjen.lenstra
+    genealogy: https://www.mathgenealogy.org/id.php?id=47905
+  checked: 2026-12-27
+- id: vapnik-vladimir
+  name: Vladimir N. Vapnik
+  aliases: [Vladimir Vapnik, V. N. Vapnik]
+  shelves: [C, P]
+  field: Statistical learning theory
+  note: Proved with Chervonenkis the uniform convergence of frequencies to probabilities, the start of VC theory, and introduced support vector machines with Boser, Guyon and Cortes.
+  links:
+    institution: https://www.engineering.columbia.edu/faculty-staff/directory/vladimir-vapnik
+    genealogy: https://www.mathgenealogy.org/id.php?id=204970
+  checked: 2026-12-27
+- id: kepler-johannes
+  name: Johannes Kepler
+  born: 1571
+  died: 1630
+  shelves: [C, S]
+  field: Astronomy and mathematics
+  note: Found the laws of planetary motion in Astronomia nova and Harmonices mundi, the laws that the C8 volume derives from Newton's laws in the two-body problem.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Kepler/
+  checked: 2026-12-27
+- id: hastie-trevor
+  name: Trevor Hastie
+  shelves: [C, P]
+  field: Statistics and machine learning
+  note: Wrote The Elements of Statistical Learning and Computer Age Statistical Inference, and introduced the elastic net with Zou, the gap statistic and regularization paths for generalized linear models.
+  links:
+    homepage: https://hastie.su.domains/
+  checked: 2026-12-27
+- id: micali-silvio
+  name: Silvio Micali
+  shelves: [C, D]
+  field: Cryptography
+  note: Defined probabilistic encryption with Goldwasser, introduced zero-knowledge proofs, built pseudorandom generators with Blum, and gave with Vazirani a fast matching algorithm for general graphs.
+  links:
+    institution: https://www.csail.mit.edu/person/silvio-micali
+  checked: 2026-12-27
+- id: daubechies-ingrid
+  name: Ingrid Daubechies
+  born: 1954
+  shelves: [C]
+  field: Wavelets and signal processing
+  note: Constructed orthonormal bases of compactly supported wavelets, wrote Ten Lectures on Wavelets, and gave with Defrise and De Mol the iterative thresholding algorithm for sparse inverse problems.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Daubechies/
+  checked: 2026-12-27

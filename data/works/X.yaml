@@ -541,7 +541,7 @@
   year: 2014
   doi: 10.1017/CBO9781107298019
   open: false
-  volumes: [X13]
+  volumes: [X13, C12]
   note: A textbook on PAC learning, VC dimension, stochastic gradient descent, neural networks and online learning, the learning theory that the reader needs before the systems of chapters 3 to 9.
   checked: 2026-12-27
 

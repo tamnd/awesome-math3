@@ -20,7 +20,7 @@ The books that most chapters of this volume cite.
 
 - [Buildings](https://doi.org/10.1007/978-0-387-78835-7) - Peter Abramenko and Kenneth S. Brown, 2008, book, Springer. A graduate text on Coxeter groups, chamber systems, buildings and BN-pairs, with the Bruhat-Tits building of SL_n over a field with a discrete valuation.
 - **Projective Geometry: From Foundations to Applications** - Albrecht Beutelspacher and Ute Rosenbaum, 1998, book, Cambridge University Press. An undergraduate text on the axioms of projective planes and spaces, coordinates, quadrics and polar spaces, with applications of finite geometry to codes and cryptography.
-- [Generalized Polygons](https://doi.org/10.1007/978-3-0348-0271-0) - Hendrik Van Maldeghem, 1998, book, Birkhäuser. The reference on generalized polygons, with the classical polygons, the Moufang condition, ovoids and spreads, characterizations and topological polygons.
+- [Generalized Polygons](https://doi.org/10.1007/978-3-0348-0271-0) - Hendrik Van Maldeghem, 1998, book, Birkhäuser. A book on generalized polygons, with the classical polygons, the Moufang condition, ovoids and spreads, characterizations and topological polygons.
 - **Projective Planes** - D. R. Hughes and F. C. Piper, 1973, book, Springer-Verlag. A graduate text on projective planes, with coordinatization by ternary rings, collineations, the theorems of Desargues and Pappus, and non-Desarguesian and finite planes.
 
 ## Chapters in the plan
@@ -33,7 +33,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 - **Projective Planes** - D. R. Hughes and F. C. Piper, 1973, book, Springer-Verlag. A graduate text on projective planes, with coordinatization by ternary rings, collineations, the theorems of Desargues and Pappus, and non-Desarguesian and finite planes.
 - **Projective Geometry: From Foundations to Applications** - Albrecht Beutelspacher and Ute Rosenbaum, 1998, book, Cambridge University Press. An undergraduate text on the axioms of projective planes and spaces, coordinates, quadrics and polar spaces, with applications of finite geometry to codes and cryptography.
-- [Generalized Polygons](https://doi.org/10.1007/978-3-0348-0271-0) - Hendrik Van Maldeghem, 1998, book, Birkhäuser. The reference on generalized polygons, with the classical polygons, the Moufang condition, ovoids and spreads, characterizations and topological polygons.
+- [Generalized Polygons](https://doi.org/10.1007/978-3-0348-0271-0) - Hendrik Van Maldeghem, 1998, book, Birkhäuser. A book on generalized polygons, with the classical polygons, the Moufang condition, ovoids and spreads, characterizations and topological polygons.
 - [Buildings](https://doi.org/10.1007/978-0-387-78835-7) - Peter Abramenko and Kenneth S. Brown, 2008, book, Springer. A graduate text on Coxeter groups, chamber systems, buildings and BN-pairs, with the Bruhat-Tits building of SL_n over a field with a discrete valuation.
 
 ## Sources in the plan

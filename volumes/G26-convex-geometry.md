@@ -20,7 +20,7 @@ Of all bodies with a given volume, the ball has the least surface area. This vol
 
 The books that most chapters of this volume cite.
 
-- [Convex Bodies: The Brunn-Minkowski Theory](https://doi.org/10.1017/CBO9781139003858) - Rolf Schneider, 2013, book, Cambridge University Press. The second expanded edition of the reference on convex bodies, with support functions, mixed volumes, the Alexandrov-Fenchel inequality, the Minkowski problem and valuations.
+- [Convex Bodies: The Brunn-Minkowski Theory](https://doi.org/10.1017/CBO9781139003858) - Rolf Schneider, 2013, book, Cambridge University Press. The second expanded edition of a book on convex bodies, with support functions, mixed volumes, the Alexandrov-Fenchel inequality, the Minkowski problem and valuations.
 - [Convex and Discrete Geometry](https://doi.org/10.1007/978-3-540-71133-9) - Peter M. Gruber, 2007, book, Springer. A survey text on convex functions and bodies, the Brunn-Minkowski theory, symmetrization, polytopes, the geometry of numbers and packings.
 - [A Course in Convexity](https://doi.org/10.1090/gsm/054) - Alexander Barvinok, 2002, book, American Mathematical Society. A graduate course on convex sets, polarity, the theorems of Helly and Carathéodory, ellipsoids and John's theorem, with applications to optimization and lattices.
 - [Lectures on Polytopes](https://doi.org/10.1007/978-1-4613-8431-1) - Günter M. Ziegler, 1995, book, Springer. A graduate text on polytopes, with the Minkowski-Weyl theorem, face lattices, shellings, the Dehn-Sommerville relations, Gale diagrams and fans.
@@ -36,7 +36,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 - [Lectures on Polytopes](https://doi.org/10.1007/978-1-4613-8431-1) - Günter M. Ziegler, 1995, book, Springer. A graduate text on polytopes, with the Minkowski-Weyl theorem, face lattices, shellings, the Dehn-Sommerville relations, Gale diagrams and fans.
 - [A Course in Convexity](https://doi.org/10.1090/gsm/054) - Alexander Barvinok, 2002, book, American Mathematical Society. A graduate course on convex sets, polarity, the theorems of Helly and Carathéodory, ellipsoids and John's theorem, with applications to optimization and lattices.
 - [Convex and Discrete Geometry](https://doi.org/10.1007/978-3-540-71133-9) - Peter M. Gruber, 2007, book, Springer. A survey text on convex functions and bodies, the Brunn-Minkowski theory, symmetrization, polytopes, the geometry of numbers and packings.
-- [Convex Bodies: The Brunn-Minkowski Theory](https://doi.org/10.1017/CBO9781139003858) - Rolf Schneider, 2013, book, Cambridge University Press. The second expanded edition of the reference on convex bodies, with support functions, mixed volumes, the Alexandrov-Fenchel inequality, the Minkowski problem and valuations.
+- [Convex Bodies: The Brunn-Minkowski Theory](https://doi.org/10.1017/CBO9781139003858) - Rolf Schneider, 2013, book, Cambridge University Press. The second expanded edition of a book on convex bodies, with support functions, mixed volumes, the Alexandrov-Fenchel inequality, the Minkowski problem and valuations.
 
 ## Sources in the plan
 

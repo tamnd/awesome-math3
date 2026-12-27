@@ -40,9 +40,9 @@ Horn and Johnson, Matrix Analysis (2013); Bhatia, Matrix Analysis (1997); Bhatia
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Adam W. Marcus** - Volumes: [A17](../volumes/A17-matrix-analysis.md). Cited works: 2.
-- **Daniel A. Spielman** - Volumes: [A17](../volumes/A17-matrix-analysis.md), [D5](../volumes/D5-coding-theory.md), [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md). Cited works: 6.
-- **Nikhil Srivastava** - Volumes: [A17](../volumes/A17-matrix-analysis.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 3.
+- **Adam W. Marcus** - Volumes: [A17](../volumes/A17-matrix-analysis.md), [D22](../volumes/D22-spectral-graph-theory.md). Cited works: 2.
+- **Daniel A. Spielman** - Volumes: [A17](../volumes/A17-matrix-analysis.md), [D5](../volumes/D5-coding-theory.md), [D22](../volumes/D22-spectral-graph-theory.md), [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md). Cited works: 8.
+- **Nikhil Srivastava** - Volumes: [A17](../volumes/A17-matrix-analysis.md), [D22](../volumes/D22-spectral-graph-theory.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 4.
 
 ### Recent research in the plan
 

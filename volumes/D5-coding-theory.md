@@ -266,6 +266,11 @@ Key ideas: decoding radius, list decoding, Johnson bound, list decoding capacity
 - [Advances in List Decoding of Polynomial Codes](https://arxiv.org/abs/2603.03841) - Mrinal Kumar and Noga Ron-Zewi, 2026, preprint (free). A survey of list decoding of codes from polynomials up to capacity. Its last section lists explicit capacity-achieving codes over a small fixed alphabet as an open problem.
 - **List decoding** - John M. Wozencraft, 1958, report, Research Laboratory of Electronics, Massachusetts Institute of Technology. Introduced list decoding, independently of the report of Elias.
 
+## Courses
+
+- [15-859V Introduction to Coding Theory](https://www.cs.cmu.edu/~venkatg/teaching/codingtheory/) - Carnegie Mellon University, Venkatesan Guruswami, Spring 2010, notes, problems (free). Lecture notes and three problem sets on bounds, the MacWilliams identities and LP bound, Reed-Solomon, BCH and Reed-Muller codes, expander codes and list decoding up to folded Reed-Solomon codes.
+- [CS250/EE387 Algebraic Error Correcting Codes](https://web.stanford.edu/class/archive/cs/cs250/cs250.1254/index.html) - Stanford University, Mary Wootters, Winter 2025, notes, problems, solutions, video (free). Lecture videos, notes for each class, problem sets and solved in-class exercises on linear codes, bounds, Reed-Solomon, BCH and Reed-Muller codes, Welch-Berlekamp decoding and list decoding.
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.

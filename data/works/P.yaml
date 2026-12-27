@@ -46,7 +46,7 @@
   doi: 10.1007/978-3-662-03981-6
   open: false
   volumes: [P10]
-  note: The standard reference on bond percolation on the lattice, with the critical probability, the subcritical and supercritical phases, the uniqueness of the infinite cluster and the open problems at criticality.
+  note: A book on bond percolation on the lattice, with the critical probability, the subcritical and supercritical phases, the uniqueness of the infinite cluster and the open problems at criticality.
   checked: 2026-12-27
 - key: bollobasriordan2006
   type: book
@@ -67,7 +67,7 @@
   year: 2017
   doi: 10.1017/9781316882603
   open: false
-  volumes: [P10]
+  volumes: [P10, C19]
   note: A text that builds Gibbs measures, phase transitions and the Peierls argument from the Ising model upward, with full proofs, exercises and chapters on the Gaussian free field and cluster expansions.
   checked: 2026-12-27
 - key: frizhairer2020
@@ -80,7 +80,7 @@
   year: 2020
   doi: 10.1007/978-3-030-41556-3
   open: false
-  volumes: [P11]
+  volumes: [P11, C35]
   note: A course that solves rough differential equations driven by Brownian motion and other rough signals, and then gives a first introduction to regularity structures for singular stochastic PDEs.
   checked: 2026-12-27
 - key: dapratozabczyk2014
@@ -107,7 +107,7 @@
   arxiv: '1303.5113'
   url: https://arxiv.org/abs/1303.5113
   open: true
-  volumes: [P11]
+  volumes: [P11, C16]
   note: The paper that gives a solution theory for singular stochastic PDEs such as the KPZ equation and the dynamical Phi4 model in three dimensions, with renormalisation done by a structure of local expansions.
   checked: 2026-12-27
 - key: lawler2005
@@ -157,7 +157,7 @@
   doi: 10.1007/978-1-4613-8542-4
   open: false
   volumes: [P13]
-  note: The standard monograph that constructs interacting particle systems as Markov processes and studies the contact process, the voter model and the exclusion process with coupling and duality.
+  note: A monograph that constructs interacting particle systems as Markov processes and studies the contact process, the voter model and the exclusion process with coupling and duality.
   checked: 2026-12-27
 - key: romik2014
   type: book
@@ -235,7 +235,7 @@
   arxiv: '2001.00303'
   url: https://arxiv.org/abs/2001.00303
   open: true
-  volumes: [P14]
+  volumes: [P14, D15]
   note: The paper that defines spectral independence and uses local spectral expanders to prove fast mixing of Glauber dynamics for the hardcore model up to the uniqueness threshold.
   checked: 2026-12-27
 - key: buhlmannvandegeer2011
@@ -304,7 +304,7 @@
   doi: 10.1073/pnas.1907378117
   arxiv: '1906.11300'
   open: true
-  volumes: [P15]
+  volumes: [P15, C12]
   note: Gives conditions on the covariance spectrum under which the minimum norm interpolating estimator in linear regression has small prediction risk.
   checked: 2026-12-27
 - key: imbensrubin2015

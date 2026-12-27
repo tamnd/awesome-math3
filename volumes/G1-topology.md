@@ -216,7 +216,7 @@ Key ideas: topology of pointwise convergence, topology of compact convergence, c
 
 ## Courses
 
-- [18.901 Introduction to Topology](https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/) - MIT OpenCourseWare, James Munkres, Fall 2004, notes, problems (free). Lecture notes and problem sets on point-set topology, with connectedness, compactness, countability and separation axioms, as taught by the author of the standard textbook.
+- [18.901 Introduction to Topology](https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/) - MIT OpenCourseWare, James Munkres, Fall 2004, notes, problems (free). Lecture notes and problem sets on point-set topology, with connectedness, compactness, countability and separation axioms, taught by Munkres, the author of the textbook Topology.
 
 ## People
 

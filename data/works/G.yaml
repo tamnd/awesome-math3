@@ -598,7 +598,7 @@
   doi: 10.1007/978-3-662-02421-8
   open: false
   volumes: [G14, G38]
-  note: The standard text on Chow groups, Chern classes and intersection products, which gives the reader the cycle theory of chapter 11 of G14 and the intersection numbers that G38 counts with.
+  note: A text on Chow groups, Chern classes and intersection products, which gives the reader the cycle theory of chapter 11 of G14 and the intersection numbers that G38 counts with.
   checked: 2026-12-27
 
 - key: antieaubhattmathew2021
@@ -666,7 +666,7 @@
   isbn: 0-691-08238-3
   open: false
   volumes: [G19]
-  note: The standard reference for étale morphisms, sites, étale sheaves, base change theorems, Poincaré duality and the Lefschetz trace formula, with full proofs for schemes.
+  note: A book on étale morphisms, sites, étale sheaves, base change theorems, Poincaré duality and the Lefschetz trace formula, with full proofs for schemes.
   checked: 2026-12-27
 
 - key: milne2013
@@ -790,7 +790,7 @@
   doi: 10.1007/978-3-642-57916-5
   open: false
   volumes: [G23]
-  note: The reference for quotients by reductive groups, stability and the Hilbert-Mumford criterion, with the GIT construction of moduli of curves and of abelian varieties, the subject of chapter 3.
+  note: A book on quotients by reductive groups, stability and the Hilbert-Mumford criterion, with the GIT construction of moduli of curves and of abelian varieties, the subject of chapter 3.
   checked: 2026-12-27
 
 - key: arbarellocornalbagriffiths2011
@@ -877,7 +877,7 @@
   doi: 10.1007/978-3-540-77017-6
   open: false
   volumes: [G37]
-  note: The reference on Deligne's mixed Hodge structures, limit mixed Hodge structures for degenerations and variations of mixed Hodge structure, the matter of chapters 5 and 6.
+  note: A book on Deligne's mixed Hodge structures, limit mixed Hodge structures for degenerations and variations of mixed Hodge structure, the matter of chapters 5 and 6.
   checked: 2026-12-27
 
 - key: kockvainsencher2007
@@ -935,7 +935,7 @@
   doi: 10.1090/gsm/161
   open: false
   volumes: [G39]
-  note: The standard graduate text on tropical hypersurfaces, tropicalization and the fundamental theorem, tropical linear spaces and Grassmannians and tropical curves, chapters 1 to 6 of G39.
+  note: A graduate text on tropical hypersurfaces, tropicalization and the fundamental theorem, tropical linear spaces and Grassmannians and tropical curves, chapters 1 to 6 of G39.
   checked: 2026-12-27
 
 - key: mikhalkin2005
@@ -1054,7 +1054,7 @@
   doi: 10.1093/oso/9780198535539.001.0001
   open: false
   volumes: [G21]
-  note: The standard text on instantons on 4-manifolds, with Uhlenbeck compactness, the moduli spaces of anti-self-dual connections, the diagonalization theorem and Donaldson invariants.
+  note: A text on instantons on 4-manifolds, with Uhlenbeck compactness, the moduli spaces of anti-self-dual connections, the diagonalization theorem and Donaldson invariants.
   checked: 2026-12-27
 - key: freeduhlenbeck1984
   type: book
@@ -1125,7 +1125,7 @@
   doi: 10.1007/978-3-0348-0271-0
   open: false
   volumes: [G25]
-  note: The reference on generalized polygons, with the classical polygons, the Moufang condition, ovoids and spreads, characterizations and topological polygons.
+  note: A book on generalized polygons, with the classical polygons, the Moufang condition, ovoids and spreads, characterizations and topological polygons.
   checked: 2026-12-27
 - key: abramenkobrown2008
   type: book
@@ -1149,7 +1149,7 @@
   doi: 10.1017/CBO9781139003858
   open: false
   volumes: [G26]
-  note: The second expanded edition of the reference on convex bodies, with support functions, mixed volumes, the Alexandrov-Fenchel inequality, the Minkowski problem and valuations.
+  note: The second expanded edition of a book on convex bodies, with support functions, mixed volumes, the Alexandrov-Fenchel inequality, the Minkowski problem and valuations.
   checked: 2026-12-27
 - key: ziegler1995
   type: book
@@ -1198,7 +1198,7 @@
   isbn: "9780821887462"
   open: false
   volumes: [G36]
-  note: The second edition of the reference on pseudoholomorphic curves, with Fredholm theory, transversality, Gromov compactness, gluing and quantum cohomology that Floer theory needs.
+  note: The second edition of a book on pseudoholomorphic curves, with Fredholm theory, transversality, Gromov compactness, gluing and quantum cohomology that Floer theory needs.
   checked: 2026-12-27
 - key: audindamian2014
   type: book

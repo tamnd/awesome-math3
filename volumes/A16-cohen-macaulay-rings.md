@@ -21,7 +21,7 @@ Regular rings are the rings of smooth points. Cohen-Macaulay and Gorenstein ring
 The books that most chapters of this volume cite.
 
 - [Twenty-Four Hours of Local Cohomology](https://doi.org/10.1090/gsm/087) - Srikanth B. Iyengar, Graham J. Leuschke and others, 2007, book, American Mathematical Society. Lectures that introduce local cohomology from many sides, with sheaves, D-modules, computation and applications to combinatorics.
-- [Cohen-Macaulay Rings](https://doi.org/10.1017/CBO9780511608681) - Winfried Bruns and H. Jürgen Herzog, 1998, book, Cambridge University Press. The reference text on depth, Cohen-Macaulay and Gorenstein rings, canonical modules, Stanley-Reisner rings and Hilbert functions.
+- [Cohen-Macaulay Rings](https://doi.org/10.1017/CBO9780511608681) - Winfried Bruns and H. Jürgen Herzog, 1998, book, Cambridge University Press. A book on depth, Cohen-Macaulay and Gorenstein rings, canonical modules, Stanley-Reisner rings and Hilbert functions.
 
 ## Chapters in the plan
 
@@ -31,7 +31,7 @@ The books that most chapters of this volume cite.
 
 Works that the handbook does not cite yet, chosen for this volume.
 
-- [Cohen-Macaulay Rings](https://doi.org/10.1017/CBO9780511608681) - Winfried Bruns and H. Jürgen Herzog, 1998, book, Cambridge University Press. The reference text on depth, Cohen-Macaulay and Gorenstein rings, canonical modules, Stanley-Reisner rings and Hilbert functions.
+- [Cohen-Macaulay Rings](https://doi.org/10.1017/CBO9780511608681) - Winfried Bruns and H. Jürgen Herzog, 1998, book, Cambridge University Press. A book on depth, Cohen-Macaulay and Gorenstein rings, canonical modules, Stanley-Reisner rings and Hilbert functions.
 - [Twenty-Four Hours of Local Cohomology](https://doi.org/10.1090/gsm/087) - Srikanth B. Iyengar, Graham J. Leuschke and others, 2007, book, American Mathematical Society. Lectures that introduce local cohomology from many sides, with sheaves, D-modules, computation and applications to combinatorics.
 - [Betti numbers of graded modules and cohomology of vector bundles](https://doi.org/10.1090/S0894-0347-08-00620-6) - David Eisenbud and Frank-Olaf Schreyer, 2008, article (free), Journal of the American Mathematical Society. Proves the Boij-Söderberg conjectures on the cone of Betti tables of Cohen-Macaulay modules, and finds a duality with the cohomology tables of vector bundles.
 - [Small subalgebras of polynomial rings and Stillman's Conjecture](https://doi.org/10.1090/jams/932) - Tigran Ananyan and Melvin Hochster, 2019, article (free), Journal of the American Mathematical Society. Proves Stillman's conjecture, a bound on the projective dimension of an ideal that depends only on the number and degrees of its generators.

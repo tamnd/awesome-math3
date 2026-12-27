@@ -18,9 +18,31 @@ Random sketches compress a large matrix to a small one that keeps the informatio
 
 1 Why randomize; 2 Tools from random matrix theory; 3 Trace estimation: Hutchinson and Hutch++; 4 The randomized range finder and randomized SVD; 5 Power iteration and block Krylov methods; 6 Subspace embeddings; 7 Sketch-and-solve and sketch-and-precondition for least squares; 8 CUR and interpolative decompositions; 9 Nyström approximation and randomly pivoted Cholesky; 10 Fast solvers for Laplacian systems; 11 Random perturbation and pseudospectral shattering; 12 Fast matrix multiplication and open problems.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Low rank approximation and regression in input sparsity time](https://doi.org/10.1145/2488608.2488620) - Kenneth L. Clarkson and David P. Woodruff, 2013, paper (free), Proceedings of the 45th Annual ACM Symposium on Theory of Computing (STOC 2013). Proves that the sparse CountSketch matrix is a subspace embedding, which solves regression and low-rank approximation in time proportional to the number of nonzero entries.
+- [OSNAP: Faster Numerical Linear Algebra Algorithms via Sparser Subspace Embeddings](https://doi.org/10.1109/FOCS.2013.21) - Jelani Nelson and Huy L. Nguyen, 2013, paper (free), 2013 IEEE 54th Annual Symposium on Foundations of Computer Science (FOCS). Introduces the OSNAP family of sparse subspace embeddings and proves near-optimal bounds on their dimension and sparsity.
+- [Sketching as a Tool for Numerical Linear Algebra](https://doi.org/10.1561/0400000060) - David P. Woodruff, 2014, article (free), Foundations and Trends in Theoretical Computer Science. A monograph on subspace embeddings and their use for least squares, low-rank approximation and regression in input-sparsity time, with lower bounds.
+- [Randomized numerical linear algebra: Foundations and algorithms](https://doi.org/10.1017/S0962492920000021) - Per-Gunnar Martinsson and Joel A. Tropp, 2020, article (free), Acta Numerica. A survey of the field that covers random embeddings, the randomized range finder and SVD, trace estimation, Nystrom approximation, sketched least squares and Krylov methods, with proofs and error bounds.
+- [Blendenpik: Supercharging LAPACK's Least-Squares Solver](https://doi.org/10.1137/090767911) - Haim Avron, Petar Maymounkov and others, 2010, article, SIAM Journal on Scientific Computing. Builds a preconditioner for dense least squares from a randomized sketch and shows that the solver runs faster than LAPACK on large problems.
+
 ## Sources in the plan
 
 Martinsson and Tropp, "Randomized numerical linear algebra: foundations and algorithms" (*Acta Numerica*, 2020); Halko, Martinsson and Tropp, "Finding structure with randomness" (*SIAM Review*, 2011); Woodruff, *Sketching as a Tool for Numerical Linear Algebra* (2014); Tropp, *An Introduction to Matrix Concentration Inequalities* (2015).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **David P. Woodruff** - Volumes: [P5](../volumes/P5-information-theory.md), [C26](../volumes/C26-randomized-numerical-linear-algebra.md). Cited works: 3.
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [Randomized numerical linear algebra: Foundations and algorithms](https://doi.org/10.1017/S0962492920000021) - Per-Gunnar Martinsson and Joel A. Tropp, 2020, article (free), Acta Numerica. A survey of the field that covers random embeddings, the randomized range finder and SVD, trace estimation, Nystrom approximation, sketched least squares and Krylov methods, with proofs and error bounds.
 
 ### Recent research in the plan
 
