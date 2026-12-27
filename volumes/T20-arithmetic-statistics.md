@@ -42,7 +42,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Manjul Bhargava** - Volumes: [T4](../volumes/T4-elliptic-curves.md), [T16](../volumes/T16-arithmetic-of-elliptic-curves.md), [T20](../volumes/T20-arithmetic-statistics.md). Cited works: 6.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The average size of 2-Selmer, 3-Selmer and 5-Selmer groups (Bhargava and Shankar); the rank part of the Birch and Swinnerton-Dyer conjecture for a positive proportion of curves (Bhargava, Skinner and Zhang, 2014); the second main term in the Davenport-Heilbronn theorem (Bhargava, Shankar and Tsimerman, 2013); the Poonen-Rains model (2012); the Cohen-Lenstra heuristics over function fields by homological stability of Hurwitz spaces (Ellenberg, Venkatesh and Westerland, 2016); Klüners's counterexample to Malle's conjecture (2005); the inverse Galois problem for every finite group, open.
 

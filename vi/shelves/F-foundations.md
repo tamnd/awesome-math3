@@ -20,7 +20,7 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 
 ### Sau đại học
 
-- [F8 Lý thuyết mô hình](../volumes/F8-model-theory.md) - Sau đại học, đang viết; cần F2, F3, A5. Đọc: [Đọc trực tuyến](https://math3.tamnd.com/vi/read/f8/). 3 tài liệu.
+- [F8 Lý thuyết mô hình](../volumes/F8-model-theory.md) - Sau đại học, đang viết; cần F2, F3, A5. Đọc: [Đọc trực tuyến](https://math3.tamnd.com/vi/read/f8/). 3 tài liệu, 1 khóa học.
 - [F9 Phương pháp forcing](../volumes/F9-forcing.md) - Sau đại học, đã phát hành; cần F2, G1. Đọc: [Đọc trực tuyến](https://math3.tamnd.com/vi/read/f9/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing-vi.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing-vi.epub), [PDF tiếng Anh](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing.pdf), [EPUB tiếng Anh](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing.epub). 114 tài liệu, 3 khóa học.
 - [F10 Topos Theory](../volumes/F10-topos-theory.md) - Sau đại học, đã lên kế hoạch; cần F2, F6. 4 tài liệu.
 - [F11 Homotopy Type Theory](../volumes/F11-homotopy-type-theory.md) - Sau đại học, đã lên kế hoạch; cần F7, G5. 5 tài liệu.
@@ -86,6 +86,7 @@ Những cuốn sách mà các chương của kệ này trích dẫn nhiều nh�
 - [C1.4 Axiomatic Set Theory](https://courses.maths.ox.ac.uk/course/view.php?id=6127) - University of Oxford, Robin Knight, Michaelmas 2025-26, bài giảng, bài tập, lời giải (miễn phí). Lecture notes and problem sheets with solutions on absoluteness, the cumulative hierarchy, reflection, and Gödel's constructible universe, up to the proof that V=L implies AC and GCH. Dùng cho [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md).
 - [C2.7 Category Theory](https://courses.maths.ox.ac.uk/course/view.php?id=6124) - University of Oxford, Andre Henriques, Michaelmas 2025-26, bài giảng, bài tập (miễn phí). Lecture notes and problem sheets on categories, functors, equivalences, adjunctions, representables and the Yoneda lemma, limits and colimits, and monads with the Barr-Beck theorem. Dùng cho [F6](../volumes/F6-category-theory.md).
 - [C1.2 Gödel's Incompleteness Theorems](https://courses.maths.ox.ac.uk/course/view.php?id=6162) - University of Oxford, Robin Knight, Hilary 2026, bài giảng, bài tập, lời giải (miễn phí). Lecture notes and problem sheets with solutions on Gödel numbering, the diagonal lemma, undefinability of truth, the arithmetical hierarchy, both incompleteness theorems, Löb's theorem and provability logic. Dùng cho [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md).
+- [C1.1 Model Theory](https://courses.maths.ox.ac.uk/course/view.php?id=6128) - University of Oxford, Jamshid Derakhshan, Michaelmas 2025, bài giảng, bài tập (miễn phí). Lecture notes and four problem sheets on compactness, ultraproducts, types and saturation, omitting types, the Ryll-Nardzewski theorem, model completeness and quantifier elimination, with algebraically and real closed fields as the main examples. Dùng cho [F8](../volumes/F8-model-theory.md).
 
 ## Tài nguyên
 

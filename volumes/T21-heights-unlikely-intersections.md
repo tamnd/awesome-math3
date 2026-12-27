@@ -50,7 +50,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Uniformity in Mordell-Lang for curves](https://doi.org/10.4007/annals.2021.194.1.4) - Vesselin Dimitrov, Ziyang Gao and others, 2021, article, Annals of Mathematics. Bounds the number of rational points of a curve of genus at least 2 by a constant that depends on the genus and the Mordell-Weil rank.
 - [Equidistribution in families of abelian varieties and uniformity](https://arxiv.org/abs/2101.10272) - Lars Kühne, 2021, preprint (free). Proves an equidistribution theorem for small points in families of abelian varieties, which removes the last condition from the uniform bound of Dimitrov, Gao and Habegger.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Uniformity in the Mordell conjecture (Dimitrov, Gao and Habegger, 2021) and Kühne's equidistribution theorem (2021), extended to uniform Mordell-Lang by Gao, Ge and Kühne; simultaneous torsion in the Legendre family and its generalizations (Masser and Zannier); unlikely intersections in arithmetic dynamics (Baker and DeMarco, 2011); uniform Manin-Mumford for a family of genus 2 curves (DeMarco, Krieger and Ye, 2020); adelic line bundles on quasi-projective varieties (Yuan and Zhang). As of December 2026 no refereed proof is known of the Zilber-Pink conjecture. Preprints of OpenAI claim it for abelian varieties (September 2026) and for complex mixed Shimura varieties (December 2026).
 

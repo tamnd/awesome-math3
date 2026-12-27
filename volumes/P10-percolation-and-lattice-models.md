@@ -42,7 +42,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Grimmett, Percolation (2nd ed., 1999); Bollobás and Riordan, Percolation (2006); Friedli and Velenik, Statistical Mechanics of Lattice Systems (2017).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Duminil-Copin and Smirnov (2012) proved that the connective constant of the hexagonal lattice is sqrt(2 + sqrt 2). Duminil-Copin and Tassion (2016) gave a short proof of sharpness, and Duminil-Copin, Raoufi and Tassion (2019) proved sharpness for random cluster and Potts models with the OSSS inequality. Aizenman, Duminil-Copin and Sidoravicius (2015) proved that the 3D Ising phase transition is continuous, and Aizenman and Duminil-Copin (2021) proved marginal triviality of the 4D Ising and phi^4 models. Duminil-Copin, Kozlowski, Krachun, Manolescu and Oulamara (2020) proved rotational invariance of critical planar random cluster models. Duminil-Copin, Goswami, Raoufi, Severo and Yadin (2020) proved p_c < 1 on transitive graphs of superlinear growth, and Easo and Hutchcroft (2023) proved Schramm's locality conjecture. Duminil-Copin received the Fields Medal in 2022. As of December 2026 no refereed proof is known that the phase transition of 3D percolation is continuous; a preprint of OpenAI of September 2026 claims one on the cubic lattice.
 

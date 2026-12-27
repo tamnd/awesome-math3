@@ -49,7 +49,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [Abelian surfaces over totally real fields are potentially modular](https://doi.org/10.1007/s10240-021-00128-2) - George Boxer, Frank Calegari and others, 2021, article, Publications Mathématiques de l'IHÉS. Proves that abelian surfaces over totally real fields are potentially modular, and deduces the meromorphic continuation of their L-functions.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The averaged Colmez conjecture (Andreatta, Goren, Howard and Madapusi Pera; Yuan and Zhang, 2018) and Tsimerman's proof of André-Oort for $\mathcal{A}_g$ (2018); the modularity of abelian surfaces (Boxer, Calegari, Gee and Pilloni, 2021) (T12); the attack on the SIDH cryptosystem (Castryck and Decru, 2022), built on isogenies of abelian surfaces.
 

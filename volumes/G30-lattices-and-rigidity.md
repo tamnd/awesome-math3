@@ -53,7 +53,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Zimmer's conjecture: Subexponential growth, measure rigidity, and strong property (T)](https://arxiv.org/abs/1608.04995) - Aaron Brown, David Fisher and others, 2022, article (free), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2022.196.3.1). Proves Zimmer's conjecture for actions of cocompact lattices in SL_n(R) on low-dimensional manifolds, the result that chapter 12 states, and shows how measure rigidity and strong property (T) work together.
 - [Arithmeticity, superrigidity, and totally geodesic submanifolds](https://arxiv.org/abs/1903.08467) - Uri Bader, David Fisher and others, 2021, article (free), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2021.193.3.4). Proves that a finite-volume real hyperbolic manifold with infinitely many maximal totally geodesic submanifolds is arithmetic, with a new superrigidity theorem in rank one that links chapters 9 to 11.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The proof of Zimmer's conjecture for actions of cocompact lattices in SL_n(R) (Brown, Fisher and Hurtado, 2022). Arithmeticity of hyperbolic manifolds with infinitely many maximal totally geodesic submanifolds (Bader, Fisher, Miller and Stover, 2021), and in dimension 3 by Margulis and Mohammadi. The growth of L^2-invariants for sequences of lattices (Abert, Bergeron, Biringer, Gelander, Nikolov, Raimbault and Samet, 2017). Stationary measures on homogeneous spaces (Benoist and Quint, 2011). Open: Zimmer's conjecture for non-uniform lattices in full, and whether lattices in higher rank are profinitely rigid.
 

@@ -46,7 +46,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Wald, *General Relativity* (1984); Hawking and Ellis, *The Large Scale Structure of Space-Time* (1973); Choquet-Bruhat, *General Relativity and the Einstein Equations* (2009); Ringström, *The Cauchy Problem in General Relativity* (2009).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Klainerman and Szeftel, with Giorgi (2022), proved the nonlinear stability of Kerr for small angular momentum. Hintz and Vasy (2018) proved the stability of Kerr-de Sitter for small angular momentum. Dafermos, Holzegel and Rodnianski (2019) proved the linear stability of Schwarzschild. Dafermos and Luk (2017) proved the C^0 stability of the Kerr Cauchy horizon. Christodoulou (2009) proved that trapped surfaces form from regular data. LIGO observed gravitational waves in 2015, and Penrose received the Nobel Prize in 2020 for the singularity theorem.
 

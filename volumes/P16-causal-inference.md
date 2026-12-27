@@ -42,7 +42,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Imbens and Rubin, Causal Inference for Statistics, Social, and Biomedical Sciences (2015); Pearl, Causality (2nd ed., 2009); Hernán and Robins, Causal Inference: What If (2020).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Chernozhukov and coauthors (2018) introduced double machine learning, and Wager and Athey (2018) built causal forests for heterogeneous effects. Goodman-Bacon (2021) and Callaway and Sant'Anna (2021) showed the problems of two-way fixed effects under staggered adoption and gave estimators that avoid them. Peters, Bühlmann and Meinshausen (2016) introduced invariant causal prediction. VanderWeele and Ding (2017) introduced the E-value for sensitivity analysis. Card, Angrist and Imbens received the 2021 Nobel Memorial Prize in Economic Sciences, the last two for the analysis of causal relationships.
 

@@ -50,7 +50,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **Hugo Duminil-Copin** - Các tập: [C19](../volumes/C19-statistical-mechanics.md). Số công trình được trích dẫn: 3.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Duminil-Copin received the Fields Medal in 2022 for work on phase transitions. Duminil-Copin, Sidoravicius and Tassion (2017) proved that the random-cluster phase transition on ℤ^2 is continuous for q in [1, 4]. Aizenman and Duminil-Copin (2021) proved that the Ising and φ^4 scaling limits are Gaussian in four dimensions. Smirnov (2010) and Chelkak and Smirnov (2012) proved conformal invariance of the critical Ising model. Duminil-Copin, Raoufi and Tassion (2019) proved sharpness of the phase transition by randomized algorithms.
 

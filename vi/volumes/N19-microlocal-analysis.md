@@ -50,7 +50,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **Lars Hörmander** - Các tập: [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N13](../volumes/N13-harmonic-analysis.md), [N15](../volumes/N15-several-complex-variables.md), [N19](../volumes/N19-microlocal-analysis.md). Số công trình được trích dẫn: 6.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Vasy (Inventiones, 2013) gave a microlocal theory of the wave equation on asymptotically hyperbolic and Kerr-de Sitter spaces. Hintz and Vasy (Acta Mathematica, 2018) proved the nonlinear stability of slowly rotating Kerr-de Sitter black holes. Dyatlov and Zworski (2016) proved the meromorphic continuation of Ruelle zeta functions with microlocal methods.
 

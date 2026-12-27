@@ -49,7 +49,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **James S. Milne** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [G19](../volumes/G19-etale-cohomology.md), [T6](../volumes/T6-class-field-theory.md), [T10](../volumes/T10-abelian-varieties.md). Cited works: 5.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The pro-étale site (Bhatt and Scholze, 2015). Diamonds and the étale cohomology of perfectoid spaces (Scholze). The geometrization of the local Langlands correspondence (Fargues and Scholze, 2021). Étale sites, the pro-étale site and l-adic cohomology in Mathlib.
 

@@ -45,7 +45,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **Vladimir Voevodsky** - Các tập: [X9](../volumes/X9-motives.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Voevodsky's proof of the Bloch-Kato conjecture (2011); Brown's theorem that the motivic multiple zeta values span the periods of mixed Tate motives over $\mathbb{Z}$ (2012); the book of Cisinski and Déglise on triangulated categories of mixed motives (2019); the computation of stable homotopy groups of spheres through motivic homotopy theory (Isaksen, Wang and Xu); norms in motivic homotopy theory (Bachmann and Hoyois, 2021); motivic infinite loop spaces (Elmanto, Hoyois, Khan, Sosnilo and Yakerson, 2021); the standard conjectures, open.
 

@@ -50,7 +50,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 - **Larry Guth** - Các tập: [N13](../volumes/N13-harmonic-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md), [N36](../volumes/N36-restriction-kakeya-decoupling.md), [D23](../volumes/D23-polynomial-method.md). Số công trình được trích dẫn: 6.
 - **Nets Hawk Katz** - Các tập: [N13](../volumes/N13-harmonic-analysis.md), [N36](../volumes/N36-restriction-kakeya-decoupling.md), [D7](../volumes/D7-extremal-combinatorics.md), [D23](../volumes/D23-polynomial-method.md). Số công trình được trích dẫn: 4.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Dvir (2009) proved the finite field Kakeya conjecture with a short polynomial argument. Guth and Katz solved the joints problem (2010) and the Erdős distinct distances problem (2015). Ellenberg and Gijswijt (2017) solved the cap set problem. Suk (2017) proved that the Erdős-Szekeres number for convex n-gons is 2^(n + o(n)). Cohen, Pohoata and Zakharov (2023) improved the upper bound in Heilbronn's triangle problem. Wang and Zahl (2025) proved the Kakeya conjecture in R^3. Tóth (2015) proved the Szemerédi-Trotter theorem over the complex numbers with the same exponents as over the real numbers. In May 2026 OpenAI announced a counterexample to the Erdős unit distance conjecture (`openai2026d`), and Alon and others explained the construction in a preprint (`alonbloom2026`). A preprint of OpenAI of September 2026 claims an upper bound with an exponent below 4/3 (`openai2026c`). As of December 2026 these three texts are not refereed.
 

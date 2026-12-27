@@ -45,7 +45,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Kate Juschenko** - Volumes: [N51](../volumes/N51-amenability-property-t.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Lafforgue (2008): strong property (T) for SL(3,ℝ). Lafforgue and de la Salle (2011): noncommutative L^p spaces without the approximation property. Haagerup and de Laat (2013): simple Lie groups without the approximation property. Juschenko and Monod (Annals of Mathematics, 2013): simple finitely generated infinite amenable groups. Monod (2013): nonamenable groups of piecewise projective homeomorphisms without free subgroups. Ozawa (2016): the semidefinite characterization of property (T). Kaluba, Nowak and Ozawa (2019): Aut(F_5) has property (T). Kaluba, Kielak and Nowak (Annals of Mathematics, 2021): Aut(F_n) has property (T) for n ≥ 6. As of December 2026 no refereed proof settles whether Thompson's group F is amenable or whether all groups are sofic. Preprints of OpenAI of September 2026 claim that F is not amenable (`openai2026thompson`) and that a nonsofic group exists.
 

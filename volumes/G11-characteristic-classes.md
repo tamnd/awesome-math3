@@ -60,7 +60,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Intersection forms of spin 4-manifolds and the Pin(2)-equivariant Mahowald invariant](https://arxiv.org/abs/1812.04052) - Michael J. Hopkins, Jianfeng Lin and others, 2022, article (free), Communications of the American Mathematical Society. [doi](https://doi.org/10.1090/cams/4). Proves a 10/8+4 theorem for the intersection forms of closed spin 4-manifolds by Pin(2)-equivariant Mahowald invariants, cell diagrams and the Atiyah-Hirzebruch spectral sequence.
 - [Reflection positivity and invertible topological phases](https://arxiv.org/abs/1604.06527) - Daniel S. Freed and Michael J. Hopkins, 2021, article (free), Geometry & Topology. [doi](https://doi.org/10.2140/gt.2021.25.1165). Gives a formula for the group of symmetry protected topological phases in terms of Thom's bordism spectra, by reflection positivity and stable homotopy theory, with computations for fermionic systems.
 
-### Recent research in the plan
+## Recent research in the plan
 
 An improvement of Furuta's 10/8 inequality for spin 4-manifolds, by equivariant stable homotopy theory (Hopkins, Lin, Shi and Xu). The classification of invertible topological phases of matter by bordism groups (Freed and Hopkins, 2021). Fibre bundles and vector bundles are in Mathlib; characteristic classes are not yet.
 

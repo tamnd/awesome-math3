@@ -56,7 +56,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 
 - [Geometric Langlands \[after Gaitsgory, Raskin, ...\]](https://people.mpim-bonn.mpg.de/scholze/Exp1252_Scholze.pdf) - Peter Scholze, 2026, báo cáo (miễn phí), Séminaire Bourbaki, exposé 1252. A Bourbaki report of March 2026 that explains the statement and the structure of the 2024 proof, with sheaves on Bun_G, the spectral action, Whittaker coefficients, Eisenstein series and cusp forms, for chapters 6 and 7.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The formulation of the conjecture with nilpotent singular support by Arinkin and Gaitsgory (2015); the restricted variant and its trace formula by Arinkin, Gaitsgory, Kazhdan, Raskin, Rozenblyum and Varshavsky; the series of five papers (2024) by Gaitsgory and Raskin with Arinkin, Beraldo, Campbell, Chen, Faergeman, Lin and Rozenblyum that proves the de Rham conjecture; the Breakthrough Prize to Gaitsgory (2025); relative Langlands duality of Ben-Zvi, Sakellaridis and Venkatesh (2024 preprint); the link to $\mathcal{N} = 4$ gauge theory of Kapustin and Witten (2007).
 

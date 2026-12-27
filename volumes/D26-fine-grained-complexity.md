@@ -52,7 +52,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [Negative-Weight Single-Source Shortest Paths in Near-linear Time](https://doi.org/10.1109/FOCS54457.2022.00063) - Aaron Bernstein, Danupon Nanongkai and others, 2022, paper (free), 2022 IEEE 63rd Annual Symposium on Foundations of Computer Science (FOCS). A combinatorial algorithm for single-source shortest paths with negative integer weights in near-linear time, by a graph decomposition and elementary combinatorial tools.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Backurs and Indyk (2015) showed that edit distance has no strongly subquadratic algorithm unless SETH fails. Chen, Kyng, Liu, Peng, Probst Gutenberg and Sachdeva (2022) computed maximum flows in almost-linear time. Bernstein, Nanongkai and Wulff-Nilsen (2022) computed single-source shortest paths with negative weights in near-linear time. Duan, Mao, Mao, Shu and Yin (2025) broke the sorting barrier for directed single-source shortest paths. The bound on omega was lowered below 2.372 by work of 2023 and 2024. As of December 2026 no refereed proof settles whether omega = 2 or whether SETH holds. A preprint of OpenAI of October 2026 claims that ETH is false, and then SETH is false too. Another, of November 2026, claims omega = 9/4.
 

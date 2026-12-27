@@ -42,7 +42,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Hill, Hopkins and Ravenel, Equivariant Stable Homotopy Theory and the Kervaire Invariant Problem (2021); May and others, Equivariant Homotopy and Cohomology Theory (CBMS, 1996); Lewis, May and Steinberger, Equivariant Stable Homotopy Theory (1986); Schwede, Global Homotopy Theory (2018).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The Kervaire invariant theorem (Hill, Hopkins and Ravenel, 2016) and its full account (Hill, Hopkins and Ravenel, 2021). N∞ operads and norms (Blumberg and Hill, 2015). Real orientations of Lubin-Tate spectra (Hahn and Shi, 2020). Global homotopy theory (Schwede, 2018). The last dimension, 126, settled by the existence of θ_6 (Lin, Wang and Xu, 2024).
 

@@ -47,7 +47,7 @@ Hatcher, Algebraic Topology (2002), chapter 4; May, A Concise Course in Algebrai
 - [18.906 Algebraic Topology II](https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/) - MIT OpenCourseWare, Haynes Miller, Spring 2020, bài giảng, bài tập (miễn phí). The second term of graduate algebraic topology, with lecture notes and problem sets on homotopy theory, obstruction theory, classifying spaces, spectral sequences, characteristic classes and Steenrod operations.
 - [18.917 Topics in Algebraic Topology: The Sullivan Conjecture](https://ocw.mit.edu/courses/18-917-topics-in-algebraic-topology-the-sullivan-conjecture-fall-2007/) - MIT OpenCourseWare, Jacob Lurie, Fall 2007, bài giảng (miễn phí). Lecture notes on the tools of homotopy theory that enter the proof of the Sullivan conjecture.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The stable stems through dimension 90 at the prime 2, computed with the Adams spectral sequence, computer calculation and C-motivic homotopy theory (Isaksen, Wang and Xu, 2023); G34 treats them. Spectra recast as a stable ∞-category in Lurie's Higher Algebra, with its home on shelf X (X1). Simplicial sets, Kan complexes, model categories and quasi-categories in Mathlib.
 

@@ -53,7 +53,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 - **Pierre-Louis Lions** - Các tập: [N9](../volumes/N9-partial-differential-equations.md), [N13](../volumes/N13-harmonic-analysis.md), [N35](../volumes/N35-mean-field-games.md), [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md). Số công trình được trích dẫn: 6.
 - **René Carmona** - Các tập: [N35](../volumes/N35-mean-field-games.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Lasry and Lions (2006 to 2007) and Huang, Malhamé and Caines (2006): the founding papers. Achdou and Capuzzo-Dolcetta (2010): finite difference methods for MFG. Lacker (2016): a general characterization of the limits of N-player equilibria. Carmona and Delarue (2018): the probabilistic theory of MFG. Cardaliaguet, Delarue, Lasry and Lions (2019): the master equation and the convergence problem. Mei, Montanari and Nguyen, and Chizat and Bach (2018): the mean-field limit of two-layer neural networks. Gangbo, Mészáros, Mou and Zhang: well-posedness of the master equation under displacement monotonicity. Open: uniqueness and convergence without monotonicity.
 

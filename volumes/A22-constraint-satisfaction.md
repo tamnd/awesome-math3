@@ -49,7 +49,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [A Proof of the CSP Dichotomy Conjecture](https://doi.org/10.1145/3402029) - Dmitriy Zhuk, 2020, article (free), Journal of the ACM. The full journal proof that every finite-domain CSP is in P or NP-complete, with an algorithm for templates that have a weak near-unanimity polymorphism.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The Siggers term (2010) and cyclic terms (Barto and Kozik, 2012); the characterization of bounded width (Barto and Kozik, 2014); the dichotomy theorem, proved on independent lines by Bulatov and by Zhuk (2017); the complexity classification of finite-valued constraint problems (Thapper and Živný, 2016) and of general-valued ones (Kolmogorov, Krokhin and Rolínek, 2017); the algebraic theory of promise problems (Barto, Bulín, Krokhin and Opršal, 2021) and its topological methods; Schaefer-type theorems for infinite templates (Bodirsky and Pinsker, 2015). As of December 2026 no refereed proof settles the complexity of approximate graph colouring. A preprint of OpenAI of September 2026 claims that it is NP-hard to colour a 3-colourable graph with any fixed number of colours.
 

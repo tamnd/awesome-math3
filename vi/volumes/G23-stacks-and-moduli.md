@@ -44,7 +44,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Olsson, Algebraic Spaces and Stacks (2016); Harris and Morrison, Moduli of Curves (1998); Mumford, Fogarty and Kirwan, Geometric Invariant Theory (1994); Arbarello, Cornalba and Griffiths, Geometry of Algebraic Curves II (2011).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Good moduli spaces (Alper, 2013) and a criterion for their existence (Alper, Halpern-Leistner and Heinloth, 2023). The Luna étale slice theorem for algebraic stacks (Alper, Hall and Rydh, 2020). Θ-stratifications and the structure of instability (Halpern-Leistner). The moduli of stable varieties and pairs (Kollár, 2023). The top weight cohomology of M_g grows at least exponentially (Chan, Galatius and Payne, 2021). The Stacks Project as an open reference.
 

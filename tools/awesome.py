@@ -1481,7 +1481,7 @@ class Pages:
             L += [work_line(m, k, lang=lang) for k in recent]
             L.append("")
         if plan.get("Recent research"):
-            L += ["### " + self.t("vol.plan_recent"), "", plan["Recent research"], ""]
+            L += ["## " + self.t("vol.plan_recent"), "", plan["Recent research"], ""]
         if plan.get("Mathlib"):
             L += ["## " + self.t("vol.formal"), "", self.t("vol.formal_text"), "", plan["Mathlib"], ""]
         L += self.footer()

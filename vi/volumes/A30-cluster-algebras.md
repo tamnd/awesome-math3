@@ -49,7 +49,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 - **Sergey Fomin** - Các tập: [A30](../volumes/A30-cluster-algebras.md). Số công trình được trích dẫn: 4.
 - **Lauren Williams** - Các tập: [A30](../volumes/A30-cluster-algebras.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Positivity for skew-symmetric cluster algebras (Lee and Schiffler, 2015); positivity and theta bases from scattering diagrams (Gross, Hacking, Keel and Kontsevich, 2018); quivers with potentials and sign coherence (Derksen, Weyman and Zelevinsky); monoidal categorification by representations of quantum affine algebras (Hernandez and Leclerc, 2010) and of quantum unipotent coordinate rings (Kang, Kashiwara, Kim and Oh, 2018); cluster structures on positroid varieties (Galashin and Lam); cluster algebras in scattering amplitudes and the amplituhedron.
 

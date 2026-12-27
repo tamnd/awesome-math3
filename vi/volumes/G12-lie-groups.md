@@ -325,7 +325,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, phần mềm (miễn phí). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 - [The Hilbert-Smith conjecture in every finite dimension](https://github.com/openai/math/blob/main/preprints/The-Hilbert-Smith-conjecture-in-every-finite-dimension-September-23-2026/paper.pdf) - OpenAI, 2026, báo cáo (miễn phí), OpenAI. Claims a proof of the Hilbert-Smith conjecture for each finite dimension. Not refereed.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The Gleason-Yamabe theorem, the solution of Hilbert's fifth problem, as the engine of the classification of approximate groups (Breuillard, Green and Tao, 2012). The Hilbert-Smith conjecture for actions on 3-manifolds (Pardon, 2013). As of December 2026 no refereed proof is known in higher dimensions; a preprint of OpenAI of September 2026 claims one (`openai2026ab`). Lie groups and the Lie algebra of a Lie group in Mathlib.
 

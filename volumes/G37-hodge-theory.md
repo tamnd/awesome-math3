@@ -48,7 +48,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Claire Voisin** - Volumes: [G15](../volumes/G15-complex-geometry.md), [G37](../volumes/G37-hodge-theory.md). Cited works: 2.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Algebraicity of Hodge loci by o-minimal geometry (Bakker, Klingler and Tsimerman, 2020). The Ax-Schanuel theorem for variations of Hodge structure (Bakker and Tsimerman, 2019). O-minimal GAGA and Griffiths's conjecture on the image of period maps (Bakker, Brunebarbe and Tsimerman, 2023). The distribution of the Hodge locus (Baldi, Klingler and Ullmo, 2024). A Hodge-theoretic proof of the decomposition theorem (de Cataldo and Migliorini, 2005). Integrality of cohomologically rigid local systems (Esnault and Groechenig, 2018). Open: the Hodge conjecture, and the conjecture that every Hodge class is absolute, which Deligne proved for abelian varieties (1982).
 

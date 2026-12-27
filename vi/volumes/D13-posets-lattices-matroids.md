@@ -49,7 +49,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 
 - [Rota's basis conjecture holds asymptotically](https://arxiv.org/abs/2008.06045) - Alexey Pokrovskiy, 2020, bản thảo (miễn phí). Proves that for n bases of a rank n matroid, one can find n minus o(n) disjoint transversal bases, an asymptotic form of Rota's basis conjecture.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Adiprasito, Huh and Katz (2018) proved the log-concavity of the coefficients of the characteristic polynomial of every matroid (X11 Combinatorial Hodge Theory). Geelen, Gerards and Whittle announced (2013) a proof of Rota's conjecture that matroids representable over a fixed finite field have finitely many excluded minors; the write-up is in progress. Pokrovskiy (2020) proved an asymptotic form of Rota's basis conjecture. The 1/3-2/3 conjecture on linear extensions is open, and the best constant is that of Brightwell, Felsner and Trotter (1995).
 

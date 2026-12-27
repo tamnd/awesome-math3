@@ -48,7 +48,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 
 - [The McKay Conjecture on character degrees](https://doi.org/10.4007/annals.2026.203.3.5) - Marc Cabanes và Britta Späth, 2026, bài báo (miễn phí), Annals of Mathematics. Completes the proof of the McKay conjecture for all finite groups, with the inductive McKay condition for the last simple groups of Lie type.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The proof of the McKay conjecture (Cabanes and Späth, 2024) after the reduction theorem of Isaacs, Malle and Navarro (2007); the proof of Brauer's height zero conjecture (Malle, Navarro, Schaeffer Fry and Tiep, 2024); Broué's conjecture for symmetric groups (Chuang and Rouquier, 2008) and derived equivalences from Deligne-Lusztig varieties (Bonnafé, Dat and Rouquier, 2017); the decomposition numbers of finite groups of Lie type in non-defining characteristic. As of December 2026 no refereed proof is known of the Alperin weight conjecture; a preprint of OpenAI of September 2026 claims a proof of its blockwise form.
 

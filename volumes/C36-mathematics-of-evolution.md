@@ -41,7 +41,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Etheridge, *Some Mathematical Models from Population Genetics* (2011); Durrett, *Probability Models for DNA Sequence Evolution* (2nd edition, 2008); Berestycki, *Recent Progress in Coalescent Theory* (2009); Hofbauer and Sigmund, *Evolutionary Games and Population Dynamics* (1998).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Barton, Etheridge and Véber (2010) introduced the spatial Λ-Fleming-Viot process. Berestycki, Berestycki and Schweinsberg (2013) proved that the genealogy of branching Brownian motion with absorption is the Bolthausen-Sznitman coalescent. Schweinsberg proved similar results for rapidly adapting populations. Galanis, Göbel, Goldberg, Lapinskas and Richerby (2017) built strong amplifiers of selection on graphs. Friedland and Gross (2012) and Bates and Oeding (2011) proved the set-theoretic salmon conjecture on phylogenetic invariants. Champagnat (2006) derived the canonical equation of adaptive dynamics from individual-based models.
 

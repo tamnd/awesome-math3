@@ -44,7 +44,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Dacorogna, *Direct Methods in the Calculus of Variations* (2nd edition, 2008); Giusti, *Direct Methods in the Calculus of Variations* (2003); Struwe, *Variational Methods* (4th edition, 2008); Bardi and Capuzzo-Dolcetta, *Optimal Control and Viscosity Solutions of Hamilton-Jacobi-Bellman Equations* (1997).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Figalli, Maggi and Pratelli (Inventiones, 2010) proved a sharp quantitative form of the Wulff isoperimetric inequality. Evans and Smart (2011) proved that infinity-harmonic functions are differentiable everywhere. Cabré, Figalli, Ros-Oton and Serra (Acta Mathematica, 2020) proved that stable solutions of semilinear elliptic equations are smooth up to dimension 9.
 

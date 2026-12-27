@@ -46,7 +46,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [A Refined Laser Method and Faster Matrix Multiplication](https://doi.org/10.1137/1.9781611976465.32) - Josh Alman and Virginia Vassilevska Williams, 2021, paper (free), Proceedings of the 2021 ACM-SIAM Symposium on Discrete Algorithms (SODA). Improves the laser method with a finer analysis of the Coppersmith-Winograd tensor, and gets the bound omega < 2.37286 for the exponent of matrix multiplication.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The bound $\omega < 2.37286$ of Alman and Vassilevska Williams (2021) and later improvements by Duan, Wu and Zhou (2023); barriers to the laser method (Ambainis, Filmus and Le Gall, 2015); the cap set bound of Ellenberg and Gijswijt (2017) and its slice rank form (Tao, 2016); a counterexample to Comon's conjecture on symmetric rank (Shitov, 2018); the failure of occurrence obstructions in geometric complexity theory (Bürgisser, Ikenmeyer and Panova, 2019); the asymptotic spectrum of tensors and quantum functionals (Christandl, Vrana and Zuiddam). As of December 2026 no refereed proof gives the value of the exponent. Preprints of OpenAI claim $\omega \le 9/4$ over $\mathbb{C}$ (October 2026) and $\omega = 9/4$ over every field (November 2026).
 

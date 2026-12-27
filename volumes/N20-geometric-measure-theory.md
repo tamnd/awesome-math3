@@ -382,7 +382,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Furstenberg sets estimate in the plane](https://arxiv.org/abs/2308.08819) - Kevin Ren and Hong Wang, 2023, preprint (free). A preprint, version 3 of January 19, 2025. The sharp bound for all Furstenberg sets in the plane.
 - [The singular structure and regularity of stationary varifolds](https://doi.org/10.4171/jems/987) - Aaron Naber and Daniele Valtorta, 2020, article, Journal of the European Mathematical Society. Shows that the strata of the singular set of an integral varifold with bounded mean curvature are rectifiable, and that the singular set of a minimizing hypersurface in dimension n has finite measure of dimension n - 8. Zbl 1460.35143.
 
-### Recent research in the plan
+## Recent research in the plan
 
 De Lellis and Spadaro (2014 to 2016) gave a new proof of Almgren's regularity theorem for area-minimizing currents. Naber and Valtorta (Annals of Mathematics, 2017) proved that singular sets of harmonic maps are rectifiable. De Philippis and Rindler (Annals of Mathematics, 2016) described the singular parts of measures that satisfy a linear PDE constraint.
 

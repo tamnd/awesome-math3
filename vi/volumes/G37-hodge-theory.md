@@ -48,7 +48,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **Claire Voisin** - Các tập: [G15](../volumes/G15-complex-geometry.md), [G37](../volumes/G37-hodge-theory.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Algebraicity of Hodge loci by o-minimal geometry (Bakker, Klingler and Tsimerman, 2020). The Ax-Schanuel theorem for variations of Hodge structure (Bakker and Tsimerman, 2019). O-minimal GAGA and Griffiths's conjecture on the image of period maps (Bakker, Brunebarbe and Tsimerman, 2023). The distribution of the Hodge locus (Baldi, Klingler and Ullmo, 2024). A Hodge-theoretic proof of the decomposition theorem (de Cataldo and Migliorini, 2005). Integrality of cohomologically rigid local systems (Esnault and Groechenig, 2018). Open: the Hodge conjecture, and the conjecture that every Hodge class is absolute, which Deligne proved for abelian varieties (1982).
 

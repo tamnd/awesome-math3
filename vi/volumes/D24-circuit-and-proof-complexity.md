@@ -50,7 +50,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [A survey of lower bounds in arithmetic circuit complexity](https://github.com/dasarpmar/lowerbounds-survey) - Ramprasad Saptharishi, 2021, bài giảng (miễn phí). A free survey, written with other contributors, of lower bounds for arithmetic circuits, from depth-three and depth-four circuits to the 2021 bound for constant-depth circuits of Limaye, Srinivasan and Tavenas.
 - [Automating Resolution is NP-Hard](https://doi.org/10.1145/3409472) - Albert Atserias và Moritz Müller, 2020, bài báo, Journal of the ACM. Proves that it is NP-hard to find resolution refutations of a size polynomial in the size of the shortest one.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Williams (2011) proved NEXP not in ACC^0, and Murray and Williams (2018) extended it to NQP. Limaye, Srinivasan and Tavenas (2021) proved the first superpolynomial lower bounds for constant-depth algebraic circuits over fields of characteristic zero. Chen, Hirahara and Ren, and then Li (2023), proved that symmetric exponential time needs circuits of near-maximum size. Atserias and Müller (2019) proved that automating resolution is NP-hard. Oliveira and Santhanam (2018) found hardness magnification: weak lower bounds for some problems would imply strong ones. Superpolynomial lower bounds for general Boolean circuits, and for Frege proofs, are open. As of December 2026 no refereed proof is known of Valiant's conjecture that VP and VNP differ; a preprint of OpenAI of November 2026 claims one over every field.
 

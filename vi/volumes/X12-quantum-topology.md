@@ -45,7 +45,7 @@ Ohtsuki, Quantum Invariants (2002); Turaev, Quantum Invariants of Knots and 3-Ma
 
 - [MAT1350F Algebraic Knot Theory and Computation](https://www.math.toronto.edu/~drorbn/classes/21-1350-KnotTheory/) - University of Toronto, Dror Bar-Natan, Fall 2021, bài giảng, video (miễn phí). Videos and handouts of a graduate course on knot invariants with good algebraic properties, with the Yang-Baxter equation, Hopf algebras and code that computes the invariants.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Unknot detection by Khovanov homology (Kronheimer and Mrowka, 2011); Rasmussen's invariant and the slice genus (2010); Piccirillo's proof that the Conway knot is not slice (2020); a Khovanov stable homotopy type (Lipshitz and Sarkar, 2014); Webster's knot invariants from categorified quantum groups; the 3-manifold invariants $\hat{Z}$ of Gukov, Pei, Putrov and Vafa and their predictions; the theorem of Ren and Willis that skein lasagna modules from Khovanov homology detect exotic smooth structures on 4-manifolds (2024 preprint); the volume conjecture, open.
 

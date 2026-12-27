@@ -47,7 +47,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [Moduli spaces of manifolds: a user's guide](https://arxiv.org/abs/1811.08151) - Søren Galatius and Oscar Randal-Williams, 2020, chapter (free), Handbook of Homotopy Theory. [doi](https://doi.org/10.1201/9781351251624-12). A survey of the stable homology of moduli spaces of manifolds, from Madsen-Tillmann spectra and cobordism categories to homological stability in high dimension, which follows chapters 5 to 9 (arXiv 2018, published 2020).
 
-### Recent research in the plan
+## Recent research in the plan
 
 The Mumford conjecture (Madsen and Weiss, 2007). The homotopy type of the cobordism category (Galatius, Madsen, Tillmann and Weiss, 2009). Stable moduli spaces of manifolds of high dimension (Galatius and Randal-Williams, 2014). The group of diffeomorphisms of the 4-disc fixed on the boundary is not contractible (Watanabe, 2018), against the 4-dimensional Smale conjecture. The generalized Smale conjecture for spherical space forms, by Ricci flow (Bamler and Kleiner, 2019). Diffeomorphisms of discs of even dimension (Kupers and Randal-Williams). Knotted 3-balls in S^4 (Budney and Gabai, 2019).
 

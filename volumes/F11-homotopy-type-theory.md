@@ -48,7 +48,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Michael Shulman** - Volumes: [F7](../volumes/F7-type-theory.md), [F11](../volumes/F11-homotopy-type-theory.md), [F23](../volumes/F23-univalent-foundations.md). Cited works: 4.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The Homotopy Type Theory book (2013); the proof that $\pi_1(S^1) \simeq \mathbb{Z}$ by Licata and Shulman (2013); Brunerie's proof that $\pi_4(S^3) \simeq \mathbb{Z}/2$ (thesis, 2016), and the later computation in Cubical Agda that the Brunerie number is $\pm 2$ (Ljungström and Mörtberg); cubical type theory (Cohen, Coquand, Huber and Mörtberg, 2018) and Cubical Agda, in which univalence computes; Shulman's models in every (∞,1)-topos (2019); synthetic ∞-categories in simplicial type theory (Riehl and Shulman, 2017). F23 takes these further.
 

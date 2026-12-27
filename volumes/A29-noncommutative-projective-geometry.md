@@ -40,7 +40,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **M. Van den Bergh** - Volumes: [A29](../volumes/A29-noncommutative-projective-geometry.md). Cited works: 2.
 - **Michael Artin** - Volumes: [A29](../volumes/A29-noncommutative-projective-geometry.md), [N10](../volumes/N10-dynamical-systems.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 3.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Noncommutative crepant resolutions (Van den Bergh) and their study by Iyama and Wemyss; noncommutative resolutions of quotient singularities for reductive groups (Špenko and Van den Bergh, 2017); Calabi-Yau algebras from superpotentials (Ginzburg); the classification of maximal orders in the Sklyanin algebra by Rogalski, Sierra and Stafford; Artin's conjecture on the birational classes of noncommutative surfaces, open.
 

@@ -53,7 +53,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **John R. Ringrose** - Volumes: [N14](../volumes/N14-operator-algebras.md). Cited works: 2.
 - **Richard V. Kadison** - Volumes: [N14](../volumes/N14-operator-algebras.md). Cited works: 2.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Ji, Natarajan, Vidick, Wright and Yuen (2020) proved MIP* = RE, which gives a negative answer to the Connes embedding problem. Tikuisis, White and Winter (Annals of Mathematics, 2017) proved that faithful traces on separable nuclear C*-algebras in the UCT class are quasidiagonal. Elliott, Gong, Lin and Niu (2015) completed a large part of the classification of simple nuclear C*-algebras. Ioana, Popa and Vaes (Annals of Mathematics, 2013) found groups that their group von Neumann algebras remember.
 

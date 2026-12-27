@@ -39,7 +39,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Liggett, Interacting Particle Systems (1985); Romik, The Surprising Mathematics of Longest Increasing Subsequences (2015); Corwin, The Kardar-Parisi-Zhang equation and universality class (Random Matrices Theory Appl., 2012).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Borodin and Corwin (2014) built Macdonald processes, and Borodin, Corwin and Gorin (2016) found the stochastic six-vertex model. Matetski, Quastel and Remenik (2021) built the KPZ fixed point, and Dauvergne, Ortmann and Virág (2022) built the directed landscape. Quastel and Sarkar (2023) and Virág proved that the KPZ equation converges to the KPZ fixed point. Universality of the KPZ fixed point for non-integrable models is open.
 

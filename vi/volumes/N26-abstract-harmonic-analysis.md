@@ -39,7 +39,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Folland, *A Course in Abstract Harmonic Analysis* (2nd edition, 2016); Knapp, *Representation Theory of Semisimple Groups* (1986); Bekka, de la Harpe and Valette, *Kazhdan's Property (T)* (2008).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Kaluba, Nowak and Ozawa (2019) proved with a computer-checked certificate that Aut(F_5) has property (T). Lafforgue and de la Salle (2011) found noncommutative L^p spaces without the approximation property, using lattices in SL(3,ℝ).
 

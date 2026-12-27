@@ -40,7 +40,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Guedj and Zeriahi, *Degenerate Complex Monge-Ampère Equations* (2017); Székelyhidi, *An Introduction to Extremal Kähler Metrics* (2014); Klimek, *Pluripotential Theory* (1991).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Eyssidieux, Guedj and Zeriahi (Journal of the AMS, 2009): singular Kähler-Einstein metrics. Błocki (Inventiones, 2013): the Suita conjecture. Chen, Donaldson and Sun (Journal of the AMS, 2015) and Tian (CPAM, 2015): Fano manifolds with K-stability carry Kähler-Einstein metrics. Guan and Zhou (Annals of Mathematics, 2015): the strong openness conjecture. Berman, Boucksom and Jonsson (Journal of the AMS, 2021): a variational approach to the Yau-Tian-Donaldson conjecture. Chen and Cheng (Journal of the AMS, 2021): a priori estimates and existence for constant scalar curvature Kähler metrics. Liu, Xu and Zhuang (Annals of Mathematics, 2022): finite generation and the properness of the K-moduli. Guo, Phong and Tong (Annals of Mathematics, 2023): L^∞ estimates for complex Monge-Ampère equations by PDE methods. Open: the Yau-Tian-Donaldson conjecture for general polarizations.
 

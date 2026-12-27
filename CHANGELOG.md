@@ -4,6 +4,14 @@ All important changes to this list and its tools are in this file. The format fo
 
 ## [Unreleased]
 
+### Added
+
+- A course for F8 Model Theory: C1.1 Model Theory of the University of Oxford, with lecture notes and problem sheets. Now each volume that is released or being written has at least one course.
+
+### Fixed
+
+- The section "Recent research in the plan" of the volume pages has a level 2 heading. Before, it had a level 3 heading and showed as a part of the section above it, for example "Courses" or "People".
+
 ## [0.5.0] - 2026-12-27
 
 This release closes milestone M5, the Vietnamese edition. The list now has a Vietnamese README and Vietnamese pages for the 10 shelves, the 302 volumes and the topics (#25).

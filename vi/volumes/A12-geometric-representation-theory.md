@@ -53,7 +53,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 - **Geordie Williamson** - Các tập: [A12](../volumes/A12-geometric-representation-theory.md), [X11](../volumes/X11-combinatorial-hodge-theory.md), [X13](../volumes/X13-mathematics-and-machine-learning.md). Số công trình được trích dẫn: 5.
 - **Ben Elias** - Các tập: [A12](../volumes/A12-geometric-representation-theory.md), [X11](../volumes/X11-combinatorial-hodge-theory.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The algebraic proof of Kazhdan-Lusztig positivity through the Hodge theory of Soergel bimodules (Elias and Williamson, 2014); Williamson's torsion explosion (2017), which showed that Lusztig's character formula fails for many primes far beyond the Coxeter number; tilting characters and the p-canonical basis (Riche and Williamson); Koszul duality for Kac-Moody groups (Achar, Makisumi, Riche and Williamson, 2019); the localization theorems in positive characteristic of Bezrukavnikov, Mirković and Rumynin; Coulomb branches of three-dimensional gauge theories (Braverman, Finkelberg and Nakajima); the proof of the geometric Langlands conjecture by Gaitsgory, Raskin and others (2024), treated on X4; relative Langlands duality (Ben-Zvi, Sakellaridis and Venkatesh).
 

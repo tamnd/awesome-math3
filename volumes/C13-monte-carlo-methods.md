@@ -43,7 +43,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Robert and Casella, *Monte Carlo Statistical Methods* (2nd edition, 2004); Owen, *Monte Carlo Theory, Methods and Examples* (2013); Levin and Peres, *Markov Chains and Mixing Times* (2nd edition, 2017); Chewi, *Log-Concave Sampling* (draft).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Dalalyan (2017), Durmus and Moulines (2017) and Vempala and Wibisono (2019) gave non-asymptotic bounds for Langevin sampling. Hoffman and Gelman (2014) introduced the no-U-turn sampler. Bierkens, Fearnhead and Roberts (2019) introduced the zig-zag sampler, and Bouchard-Côté, Vollmer and Doucet (2018) the bouncy particle sampler. Kuo, Schwab and Sloan (2012) proved dimension-free rates for quasi-Monte Carlo on PDEs with random coefficients. The proximal sampler of Lee, Shen and Tian (2021) gave sharp rates for log-concave sampling.
 

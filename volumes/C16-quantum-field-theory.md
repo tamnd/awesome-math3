@@ -46,7 +46,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Glimm and Jaffe, *Quantum Physics: A Functional Integral Point of View* (2nd edition, 1987); Streater and Wightman, *PCT, Spin and Statistics, and All That* (1964); Talagrand, *What Is a Quantum Field Theory?* (2022); Folland, *Quantum Field Theory: A Tourist Guide for Mathematicians* (2008).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Hairer (2014) built regularity structures, and Gubinelli, Imkeller and Perkowski (2015) built paracontrolled calculus; Gubinelli and Hofmanová (2021) used them to construct Φ^4_3 by a PDE method. Aizenman and Duminil-Copin (2021) proved that φ^4_4 lattice limits are Gaussian. David, Kupiainen, Rhodes and Vargas (2016) built Liouville theory on the sphere, Kupiainen, Rhodes and Vargas (2020) proved the DOZZ formula, and Guillarmou, Kupiainen, Rhodes and Vargas proved the conformal bootstrap for it. The numerical conformal bootstrap has bounded critical exponents of the three-dimensional Ising model since 2012. Chandra, Chevyrev, Hairer and Shen (2022) built the Langevin dynamics of Yang-Mills in two and three dimensions. Chatterjee started a probabilistic program on lattice gauge theories. Bauerschmidt, Brydges and Slade (2019) gave a rigorous renormalization group, and Bauerschmidt, Bodineau and Dagallier used the Polchinski equation to prove log-Sobolev inequalities. The Yang-Mills existence and mass gap problem is open.
 

@@ -47,7 +47,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Douglas N. Arnold** - Volumes: [C10](../volumes/C10-numerical-pde.md), [C25](../volumes/C25-finite-element-exterior-calculus.md). Cited works: 2.
 - **Ragnar Winther** - Volumes: [C10](../volumes/C10-numerical-pde.md), [C25](../volumes/C25-finite-element-exterior-calculus.md). Cited works: 2.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Arnold, Falk and Winther (2006, 2010) founded the theory, and Arnold (2018) wrote its textbook. Arnold and Hu (2021) derived new complexes from old ones by the BGG construction. Conforming elements now exist for the Hessian, elasticity and divdiv complexes. Christiansen introduced Regge finite elements for metrics, and later work uses them to discretize curvature. Holst and Stern (2012) extended the theory to variational crimes on surfaces. Structure-preserving methods for magnetohydrodynamics use the same complexes.
 

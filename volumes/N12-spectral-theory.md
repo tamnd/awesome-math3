@@ -299,7 +299,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Strict Dirichlet Pólya inequality for simply connected planar domains](https://arxiv.org/abs/2610.13139) - Quanyu Tang and Zuoqin Wang, 2026, preprint (free). Preprint of 9 October 2026 (math.AP, math.SP). Claims the strict Dirichlet Pólya inequality on every bounded simply connected planar domain. Not refereed when this chapter was written.
 - [Pólya's conjecture for Euclidean balls](https://doi.org/10.1007/s00222-023-01198-1) - Nikolay Filonov, Michael Levitin and others, 2023, article (free), Inventiones Mathematicae. Proves Pólya's conjecture for the Dirichlet and Neumann eigenvalues of the disk and of planar sectors, and for the Dirichlet eigenvalues of balls in every dimension, by counting lattice points under curves that come from uniform bounds for the zeros of Bessel functions.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Avila and Jitomirskaya (Annals of Mathematics, 2009) solved the Ten Martini problem: the spectrum of the almost Mathieu operator is a Cantor set for all irrational frequencies. Ding and Smart (Inventiones, 2020) proved Anderson localization near the edge of the spectrum for the Bernoulli model in dimension 2. Dyatlov and Zworski (2019) wrote the theory of scattering resonances as one book.
 

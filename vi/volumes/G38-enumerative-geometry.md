@@ -48,7 +48,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **Rahul Pandharipande** - Các tập: [G38](../volumes/G38-enumerative-geometry.md), [X5](../volumes/X5-mirror-symmetry.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Pixton's relations hold in the Chow ring of the moduli of curves (Pandharipande, Pixton and Zvonkine, 2015). Pixton's formula for the double ramification cycle (Janda, Pandharipande, Pixton and Zvonkine, 2017). The Gromov-Witten/pairs correspondence for the quintic threefold (Pandharipande and Pixton, 2017). The Katz-Klemm-Vafa conjecture for K3 surfaces (Pandharipande and Thomas, 2016). The integrality of Gopakumar-Vafa invariants (Ionel and Parker, 2018). The Gromov-Witten/Donaldson-Thomas correspondence for toric threefolds (Maulik, Oblomkov, Okounkov and Pandharipande, 2011).
 

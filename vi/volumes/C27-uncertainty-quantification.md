@@ -41,7 +41,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Sullivan, *Introduction to Uncertainty Quantification* (2015); Stuart, "Inverse problems: a Bayesian perspective" (*Acta Numerica*, 2010); Smith, *Uncertainty Quantification: Theory, Implementation, and Applications* (2014); Lord, Powell and Shardlow, *An Introduction to Computational Stochastic PDEs* (2014).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Stuart (2010) set Bayesian inverse problems in function space. Cliffe, Giles, Scheichl and Teckentrup (2011) applied multilevel Monte Carlo to elliptic PDEs with random coefficients. Kuo, Schwab and Sloan (2012) proved dimension-free quasi-Monte Carlo rates. Cohen, DeVore and Schwab (2010) proved best n-term rates for parametric PDEs. Cotter, Roberts, Stuart and White (2013) gave the pCN sampler, whose rate does not degrade with the mesh. Iglesias, Law and Stuart (2013) introduced ensemble Kalman inversion. Liu and Wang (2016) introduced Stein variational gradient descent, and transport maps give a further route to sampling posteriors.
 

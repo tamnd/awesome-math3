@@ -48,7 +48,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **Terry Gannon** - Các tập: [X15](../volumes/X15-vertex-algebras-and-moonshine.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The observation of Eguchi, Ooguri and Tachikawa that the elliptic genus of K3 surfaces decomposes into representations of the Mathieu group $M_{24}$ (2011) and Gannon's proof of the existence of the modules (2016); umbral moonshine (Cheng, Duncan and Harvey, 2014) and its proof by Duncan, Griffin and Ono (2015); the classification of holomorphic vertex operator algebras of central charge 24 with nonzero weight-one space, completed through the work of van Ekeren, Möller, Scheithauer, Lam, Shimakura and others; the uniqueness of the moonshine module, open.
 

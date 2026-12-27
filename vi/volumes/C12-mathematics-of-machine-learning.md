@@ -51,7 +51,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 
 - [Benign overfitting in linear regression](https://doi.org/10.1073/pnas.1907378117) - Peter L. Bartlett, Philip M. Long và cs., 2020, bài báo (miễn phí), Proceedings of the National Academy of Sciences. Gives conditions on the covariance spectrum under which the minimum norm interpolating estimator in linear regression has small prediction risk.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Jacot, Gabriel and Hongler (2018) found the neural tangent kernel. Zhang, Bengio, Hardt, Recht and Vinyals (2017) showed that networks fit random labels. Belkin, Hsu, Ma and Mandal (2019) described double descent, and Bartlett, Long, Lugosi and Tsigler (2020) proved benign overfitting in linear regression. Mei, Montanari and Nguyen (2018) and Chizat and Bach (2018) gave the mean-field limit of two-layer networks. Alon, Bun, Livni, Malliaris and Moran (2022) proved that private learnability is equivalent to finite Littlestone dimension. Ben-David, Hrubeš, Moran, Shpilka and Yehudayoff (2019) found a learning problem whose learnability is independent of ZFC. Brukhim, Carmon, Dinur, Moran and Yehudayoff (2022) characterized multiclass learnability by the DS dimension. Chen, Chewi, Li, Li, Salim and Zhang (2023) proved that diffusion models sample well when the score is learned well.
 

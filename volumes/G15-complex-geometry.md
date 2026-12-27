@@ -42,7 +42,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Griffiths and Harris, Principles of Algebraic Geometry (1978); Huybrechts, Complex Geometry (2005); Voisin, Hodge Theory and Complex Algebraic Geometry I (2002); Wells, Differential Analysis on Complex Manifolds (1980).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Kähler-Einstein metrics on Fano manifolds exist exactly when the manifold is K-polystable (Chen, Donaldson and Sun, 2015), the subject of G40. Compact Kähler manifolds that are not homotopy equivalent to any projective manifold (Voisin, 2004), which settle Kodaira's problem. Open: the Hodge conjecture, the subject of G37.
 

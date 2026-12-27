@@ -45,7 +45,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **Martin Hairer** - Các tập: [P11](../volumes/P11-stochastic-pde.md), [C16](../volumes/C16-quantum-field-theory.md), [C35](../volumes/C35-model-uncertainty-and-rough-volatility.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Hairer (2013) solved the KPZ equation by rough paths and built the theory of regularity structures (2014). Gubinelli, Imkeller and Perkowski (2015) introduced paracontrolled distributions. Gubinelli and Perkowski (2018) proved uniqueness of energy solutions of KPZ. Mourrat and Weber (2017) proved that Phi^4_3 comes down from infinity. Bruned, Hairer and Zambotti (2019) built the algebraic renormalization of regularity structures, and Chandra, Chevyrev, Hairer and Shen (2022) built the Langevin dynamics of 2D Yang-Mills theory.
 

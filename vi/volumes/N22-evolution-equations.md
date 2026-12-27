@@ -42,7 +42,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Pazy, *Semigroups of Linear Operators and Applications to Partial Differential Equations* (1983); Evans, *Partial Differential Equations* (2nd edition, 2010), part II; Tao, *Nonlinear Dispersive Equations* (2006); Robinson, Rodrigo and Sadowski, *The Three-Dimensional Navier-Stokes Equations* (2016).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Kenig and Merle (Inventiones, 2006) introduced the concentration compactness and rigidity method for critical dispersive equations. Tao (Journal of the AMS, 2016) proved finite-time blow-up for an averaged form of the Navier-Stokes equations. Buckmaster and Vicol (Annals of Mathematics, 2019) proved that weak solutions of the Navier-Stokes equations with finite energy are not unique.
 

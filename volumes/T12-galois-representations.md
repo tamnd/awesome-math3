@@ -55,7 +55,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Modularity lifting theorems](https://doi.org/10.2140/ent.2022.1.73) - Toby Gee, 2022, article, Essential Number Theory. Lecture notes on modularity lifting theorems for two-dimensional Galois representations, with the Taylor-Wiles-Kisin patching method in full.
 - [Abelian surfaces over totally real fields are potentially modular](https://doi.org/10.1007/s10240-021-00128-2) - George Boxer, Frank Calegari and others, 2021, article, Publications Mathématiques de l'IHÉS. Proves that abelian surfaces over totally real fields are potentially modular, and deduces the meromorphic continuation of their L-functions.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The proof of Serre's modularity conjecture (Khare and Wintenberger, 2009); the Sato-Tate conjecture (Barnet-Lamb, Geraghty, Harris and Taylor, 2011); modularity of elliptic curves over real quadratic fields (Freitas, Le Hung and Siksek, 2015); Galois representations for torsion classes (Scholze, 2015); modularity lifting beyond the Taylor-Wiles method (Calegari and Geraghty, 2018); potential automorphy over CM fields by Allen, Calegari, Caraiani, Gee, Helm, Le Hung, Newton, Scholze, Taylor and Thorne; modularity of abelian surfaces (Boxer, Calegari, Gee and Pilloni, 2021); modularity of elliptic curves over imaginary quadratic fields (Caraiani and Newton, 2023); new cases of the Fontaine-Mazur conjecture by Pan; the Lean formalization of Fermat's Last Theorem led by Buzzard.
 

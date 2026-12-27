@@ -42,7 +42,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Tao, *Nonlinear Dispersive Equations* (2006); Cazenave, *Semilinear Schrödinger Equations* (2003); Koch, Tataru and Vişan, *Dispersive Equations and Nonlinear Waves* (2014).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Colliander, Keel, Staffilani, Takaoka and Tao (Annals of Mathematics, 2008): scattering for the energy-critical NLS on ℝ^3. Dodson: global well-posedness and scattering for the defocusing mass-critical NLS in all dimensions. Duyckaerts, Kenig and Merle (2013): soliton resolution for the radial energy-critical wave equation in dimension 3. Sterbenz and Tataru (2010) and Krieger and Schlag (2012): global regularity and scattering for energy-critical wave maps below the ground state. Lindblad and Rodnianski (Annals of Mathematics, 2010): global stability of Minkowski space in wave coordinates. Killip and Vişan (Annals of Mathematics, 2019): global well-posedness of KdV in H^{-1}. Deng, Nahmod and Yue (Inventiones, 2022): random tensors and probabilistic well-posedness for NLS. Open: soliton resolution for general nonradial data.
 

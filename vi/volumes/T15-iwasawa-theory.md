@@ -41,7 +41,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Washington, Introduction to Cyclotomic Fields (1997); Coates and Sujatha, Cyclotomic Fields and Zeta Values (2006); Rubin, Euler Systems (2000).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The Iwasawa main conjecture for $\mathrm{GL}_2$ (Skinner and Urban, 2014); Euler systems for Rankin-Selberg convolutions (Kings, Loeffler and Zerbes, 2017) and for $\mathrm{GSp}_4$ (Loeffler and Zerbes), with new cases of the Birch and Swinnerton-Dyer conjecture for abelian surfaces; the Gross-Stark conjecture (Dasgupta, Kakde and Ventullo, 2018); Bhargava, Skinner and Zhang's use of the main conjecture to prove BSD for a positive proportion of curves (2014); the vanishing of the $\mu$-invariant for elliptic curves, open.
 

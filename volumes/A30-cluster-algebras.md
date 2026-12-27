@@ -49,7 +49,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Sergey Fomin** - Volumes: [A30](../volumes/A30-cluster-algebras.md). Cited works: 4.
 - **Lauren Williams** - Volumes: [A30](../volumes/A30-cluster-algebras.md). Cited works: 2.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Positivity for skew-symmetric cluster algebras (Lee and Schiffler, 2015); positivity and theta bases from scattering diagrams (Gross, Hacking, Keel and Kontsevich, 2018); quivers with potentials and sign coherence (Derksen, Weyman and Zelevinsky); monoidal categorification by representations of quantum affine algebras (Hernandez and Leclerc, 2010) and of quantum unipotent coordinate rings (Kang, Kashiwara, Kim and Oh, 2018); cluster structures on positroid varieties (Galashin and Lam); cluster algebras in scattering amplitudes and the amplituhedron.
 

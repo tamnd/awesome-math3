@@ -49,7 +49,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 - **Derek W. Robinson** - Các tập: [C39](../volumes/C39-quantum-many-body-systems.md). Số công trình được trích dẫn: 2.
 - **Ola Bratteli** - Các tập: [C39](../volumes/C39-quantum-many-body-systems.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Yau and Yin (2009) and Fournais and Solovej (2020) proved the Lee-Huang-Yang formula, and Basti, Cenatiempo and Schlein gave a second proof of the upper bound. Boccato, Brennecke, Cenatiempo and Schlein (2019) proved Bogoliubov theory in the Gross-Pitaevskii regime. Erdős, Schlein and Yau (2010) derived the Gross-Pitaevskii equation. Lewin, Nam and Rougerie (2014) derived Hartree theory from many-body ground states. Hastings (2007) proved the area law in one dimension. Hastings and Michalakis (2015) proved quantization of Hall conductance. Bachmann, Michalakis, Nachtergaele and Sims (2012) proved automorphic equivalence of gapped phases. Ogata defined an index for symmetry-protected phases in one dimension. Imbrie (2016) proved many-body localization for a spin chain under an assumption on level statistics. Cubitt, Perez-Garcia and Wolf (2015) proved that the spectral gap is undecidable. As of December 2026 no refereed proof is known of the Haldane conjecture, or of Bose-Einstein condensation at positive temperature in the thermodynamic limit. Preprints of OpenAI claim the conjecture for spin one (September 2026) and condensation for dilute hard spheres (October 2026).
 

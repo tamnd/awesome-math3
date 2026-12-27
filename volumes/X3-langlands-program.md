@@ -46,7 +46,7 @@ Bump, Automorphic Forms and Representations (1997); Gelbart, An elementary intro
 
 - [Geometrization of the local Langlands correspondence](https://people.mpim-bonn.mpg.de/scholze/Geometrization/) - Universität Bonn, Peter Scholze, Winter 2020/21, notes (free). Notes of 27 lectures on the approach of Fargues and Scholze, which treats the local Langlands correspondence as geometric Langlands on the Fargues-Fontaine curve.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Ngô's proof of the fundamental lemma (2010); V. Lafforgue's construction of the automorphic to Galois direction for reductive groups over function fields (2018); Scholze's construction of Galois representations attached to torsion classes (2015) and the theorem of Harris, Lan, Taylor and Thorne (2016); the geometrization of the local Langlands correspondence by Fargues and Scholze (2021); the proof of the Sato-Tate conjecture for elliptic curves over totally real fields (Barnet-Lamb, Geraghty, Harris and Taylor, 2011); the modularity of elliptic curves over imaginary quadratic fields in many cases, from the ten-author paper on potential automorphy (2023); the symmetric power functoriality for holomorphic modular forms of Newton and Thorne (2021); the modularity of abelian surfaces in many cases (Boxer, Calegari, Gee and Pilloni, 2021).
 

@@ -50,7 +50,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **Robert Lazarsfeld** - Các tập: [G22](../volumes/G22-birational-geometry.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The existence of minimal models for varieties of log general type (Birkar, Cascini, Hacon and McKernan, 2010). The boundedness of Fano varieties with bounded singularities, the BAB conjecture (Birkar, 2019 and 2021). The boundedness of moduli of varieties of general type (Hacon, McKernan and Xu, 2018). The minimal model program for threefolds in characteristic p > 5 (Hacon and Xu, 2015) and for Kähler threefolds (Höring and Peternell, 2016). The moduli of stable varieties (Kollár, Families of Varieties of General Type, 2023). As of December 2026 no refereed proof is known of the abundance conjecture from dimension 4, or of minimal models in every dimension for varieties not of general type. Preprints of OpenAI of September 2026 claim both in characteristic zero.
 

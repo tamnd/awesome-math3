@@ -50,7 +50,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Condensed Mathematics and Complex Geometry](https://people.mpim-bonn.mpg.de/scholze/Complex.pdf) - Dustin Clausen and Peter Scholze, 2022, lecture notes (free), University of Bonn. Notes of the course of summer 2022 that apply liquid vector spaces to complex analytic geometry and holomorphic functions, and continue the analytic rings of chapter 8 toward the analytic stacks of chapter 10.
 - [Lectures on Analytic Geometry](https://people.mpim-bonn.mpg.de/scholze/Analytic.pdf) - Peter Scholze, 2020, lecture notes (free), University of Bonn. Notes of the Bonn course of winter 2019/20, with results joint with Dustin Clausen, that develop liquid vector spaces, analytic rings and the main theorem that the liquid tensor experiment checked, for chapters 6 to 8.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The lectures of Scholze on condensed mathematics (2019) and on analytic geometry (2020), and of Clausen and Scholze on complex geometry (2022); pyknotic sets (Barwick and Haine, 2019), a variant built on the same site; the completion of the liquid tensor experiment in July 2022; light condensed sets and the course on analytic stacks of Clausen and Scholze (2023 to 2024); condensed sets, light condensed sets and solid modules in Mathlib.
 

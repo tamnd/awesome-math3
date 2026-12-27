@@ -56,7 +56,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Homogeneous Dynamics and Applications](https://tbward0.wixsite.com/books/homogeneous) - Manfred Einsiedler and Thomas Ward, 2026, lecture notes (free). Draft chapters on the space of lattices, mixing on homogeneous spaces, quantitative non-divergence, horospherical counting and unipotent dynamics with Ratner's theorem, for chapters 1, 2, 6 and 9.
 - [Entropy in Ergodic Theory and Topological Dynamics](https://tbward0.wixsite.com/books/entropy) - Manfred Einsiedler, Elon Lindenstrauss and others, 2021, lecture notes (free). Draft chapters on measure theoretic entropy, conditional entropy, entropy of continuous maps and commuting automorphisms, the entropy tools that the measure rigidity of chapters 7 and 8 uses.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The classification of stationary measures for random walks on homogeneous spaces (Benoist and Quint, 2011); the classification of invariant measures and orbit closures for the $\mathrm{SL}_2(\mathbb{R})$ action on moduli spaces of translation surfaces (Eskin and Mirzakhani, 2018; Eskin, Mirzakhani and Mohammadi, 2015); Mirzakhani's Fields Medal (2014) and Lindenstrauss's (2010); effective equidistribution of unipotent orbits with polynomial rates, by Lindenstrauss, Mohammadi, Wang and coauthors; the Littlewood conjecture, still open, with the set of exceptions of Hausdorff dimension zero (Einsiedler, Katok and Lindenstrauss, 2006).
 

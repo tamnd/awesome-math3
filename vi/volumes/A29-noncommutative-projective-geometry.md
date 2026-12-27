@@ -40,7 +40,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 - **M. Van den Bergh** - Các tập: [A29](../volumes/A29-noncommutative-projective-geometry.md). Số công trình được trích dẫn: 2.
 - **Michael Artin** - Các tập: [A29](../volumes/A29-noncommutative-projective-geometry.md), [N10](../volumes/N10-dynamical-systems.md), [G5](../volumes/G5-algebraic-topology.md). Số công trình được trích dẫn: 3.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Noncommutative crepant resolutions (Van den Bergh) and their study by Iyama and Wemyss; noncommutative resolutions of quotient singularities for reductive groups (Špenko and Van den Bergh, 2017); Calabi-Yau algebras from superpotentials (Ginzburg); the classification of maximal orders in the Sklyanin algebra by Rogalski, Sierra and Stafford; Artin's conjecture on the birational classes of noncommutative surfaces, open.
 

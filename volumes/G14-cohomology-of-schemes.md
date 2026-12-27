@@ -57,7 +57,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Prisms and prismatic cohomology](https://doi.org/10.4007/annals.2022.196.3.5) - Bhargav Bhatt and Peter Scholze, 2022, article, Annals of Mathematics. Defines prisms and prismatic cohomology, a p-adic cohomology that specializes to the crystalline, de Rham and étale theories.
 - [Counterexamples to Hochschild-Kostant-Rosenberg in characteristic p](https://arxiv.org/abs/1909.11437) - Benjamin Antieau, Bhargav Bhatt and others, 2021, article (free), Forum of Mathematics, Sigma. [doi](https://doi.org/10.1017/fms.2021.20). Gives smooth varieties in characteristic p whose Hochschild homology and de Rham complex do not split as the HKR theorem predicts, a test case for the algebraic de Rham cohomology of chapter 10.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Prismatic cohomology (Bhatt and Scholze, 2022), which joins de Rham, crystalline and étale cohomology in mixed characteristic; its home is T14. Counterexamples to the Hochschild-Kostant-Rosenberg theorem in characteristic p (Antieau, Bhatt and Mathew, 2021). Sheaf cohomology on a site in Mathlib.
 

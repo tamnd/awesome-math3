@@ -40,7 +40,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Gray, Plato's Ghost: The Modernist Transformation of Mathematics (2008); Corry, Modern Algebra and the Rise of Mathematical Structures (2004); Krömer, Tool and Object: A History and Philosophy of Category Theory (2007).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The edition of Hilbert's lectures on the foundations of arithmetic and logic, 1917 to 1933 (Ewald and Sieg, 2013); the publication of Grothendieck's Récoltes et Semailles by Gallimard (2022) and the online publication of his Montpellier manuscripts by the University of Montpellier; the online archive of the Bourbaki congresses; the publication of Gödel's philosophical notebooks (from 2019); the online collected works of Langlands at the Institute for Advanced Study; the study of the structural turn by Corry and of category theory by Krömer; the history of computer proof from the four colour theorem to the formal proofs of the 2020s, as an open field.
 

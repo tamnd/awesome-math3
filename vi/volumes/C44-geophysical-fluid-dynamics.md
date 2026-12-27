@@ -42,7 +42,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Vallis, *Atmospheric and Oceanic Fluid Dynamics* (2nd edition, 2017); Majda, *Introduction to PDEs and Waves for the Atmosphere and Ocean* (2003); Pedlosky, *Geophysical Fluid Dynamics* (2nd edition, 1987); Lannes, *The Water Waves Problem* (2013).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Cao and Titi (2007) proved global regularity of the primitive equations, while Renardy (2009) and Han-Kwan and Nguyen (2016) proved ill-posedness of the inviscid hydrostatic equations. Babin, Mahalov and Nicolaenko proved global regularity for fast rotation. Kiselev, Nazarov and Volberg (2007) and Caffarelli and Vasseur (2010) proved global regularity of the critical SQG equation, and Buckmaster, Shkoller and Vicol (2019) proved non-uniqueness of weak solutions. Wu (2009, 2011), Germain, Masmoudi and Shatah (2012) and Ionescu and Pusateri (2015) proved long-time existence for water waves, and Castro, Córdoba, Fefferman, Gancedo and Gómez-Serrano (2013) proved splash singularities. Azouani, Olson and Titi (2014) gave continuous data assimilation. Delplace, Marston and Venaille (2017) explained equatorial waves by topology. Global regularity for large data in the inviscid SQG equation is open.
 

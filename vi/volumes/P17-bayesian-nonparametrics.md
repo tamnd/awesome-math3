@@ -47,7 +47,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **Richard Nickl** - Các tập: [P17](../volumes/P17-bayesian-nonparametrics.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 van der Vaart and van Zanten (2008) found contraction rates of Gaussian process priors through their reproducing kernel Hilbert spaces. Castillo and Nickl (2013, 2014) proved nonparametric Bernstein-von Mises theorems in weak topologies. Szabó, van der Vaart and van Zanten (2015) proved coverage of adaptive credible sets under self-similarity. Stuart (2010) set Bayesian inverse problems on function space, and Nickl (2023) proved frequentist guarantees for nonlinear inverse problems with PDE constraints. Guarantees for variational approximations of the posterior are an active field.
 

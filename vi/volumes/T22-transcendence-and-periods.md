@@ -46,7 +46,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 
 - [The unbounded denominators conjecture](https://doi.org/10.1090/jams/1053) - Frank Calegari, Vesselin Dimitrov và cs., 2025, bài báo, Journal of the American Mathematical Society. Proves that a modular form for a noncongruence subgroup has Fourier coefficients with unbounded denominators, by arithmetic holonomy bounds.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Brown's theorem that the motivic multiple zeta values are spanned by those with arguments 2 and 3 (2012); many odd zeta values are irrational (Fischler, Sprang and Zudilin, 2019); the unbounded denominators theorem (Calegari, Dimitrov and Tang, 2021) and their proof of the linear independence of $1$, $\zeta(2)$ and $L(2, \chi_{-3})$ (2024) by arithmetic holonomy bounds; Ayoub's work on a function field form of the Kontsevich-Zagier conjecture; the theory of Nori motives and their periods (Huber and Müller-Stach, 2017). As of December 2026 no refereed proof is known that $\zeta(5)$ is irrational. Preprints of OpenAI of that month claim that $\pi$ and the odd zeta values are algebraically independent, and claim Schanuel's conjecture (`openai2026j`).
 

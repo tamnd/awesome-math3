@@ -40,7 +40,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Arnold, Gusein-Zade and Varchenko, Singularities of Differentiable Maps I (1985); Milnor, Singular Points of Complex Hypersurfaces (1968); Golubitsky and Guillemin, Stable Mappings and Their Singularities (1973); Wall, Singular Points of Plane Curves (2004); Kollár, Lectures on Resolution of Singularities (2007).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Resolution of singularities by weighted blow-ups (Abramovich, Temkin and Włodarczyk). Resolution of threefolds in positive characteristic (Cossart and Piltant). Reeb orbits and the minimal discrepancy of an isolated singularity (McLean, 2016), a link from symplectic topology to the minimal model program. Open: resolution of singularities in positive characteristic in dimension 4 and above. Zariski asked whether the multiplicity of a hypersurface singularity is a topological invariant. As of December 2026 no refereed answer is known; a preprint of OpenAI of September 2026 claims a counterexample.
 

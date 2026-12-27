@@ -46,7 +46,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Marcelo Viana** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [N42](../volumes/N42-smooth-ergodic-theory-rigidity.md). Cited works: 3.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Avila and Viana (Acta Mathematica, 2007): simplicity of Lyapunov spectra and the Zorich-Kontsevich conjecture. Sarig (Journal of the AMS, 2013): symbolic dynamics for surface diffeomorphisms. Eskin and Mirzakhani (2018) and Eskin, Mirzakhani and Mohammadi (Annals of Mathematics, 2015): invariant measures and orbit closures for the SL(2,ℝ) action on moduli space. Filip (Annals of Mathematics, 2016): orbit closures are algebraic varieties. Brown and Rodriguez Hertz (Journal of the AMS, 2017): measure rigidity for random dynamics on surfaces. Buzzi, Crovisier and Sarig (Annals of Mathematics, 2022): finiteness of measures of maximal entropy for surface diffeomorphisms. Brown, Fisher and Hurtado (Annals of Mathematics, 2022): Zimmer's conjecture for actions of cocompact lattices in SL(n,ℝ). Tsujii and Zhang: exponential mixing for 3-dimensional Anosov flows. Open: Palis's conjecture. As of December 2026 no refereed proof is known of Katok's entropy rigidity conjecture; a preprint of OpenAI of September 2026 claims one for negative curvature in dimension 3 and higher.
 

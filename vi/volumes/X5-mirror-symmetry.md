@@ -51,7 +51,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **Sheldon Katz** - Các tập: [G38](../volumes/G38-enumerative-geometry.md), [X5](../volumes/X5-mirror-symmetry.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The reconstruction of mirrors from toric degenerations by Gross and Siebert (2011); mirrors of log Calabi-Yau surfaces (Gross, Hacking and Keel, 2015) and canonical bases for cluster algebras (Gross, Hacking, Keel and Kontsevich, 2018); homological mirror symmetry for Calabi-Yau hypersurfaces in projective space (Sheridan, 2015); the description of wrapped Fukaya categories by Ganatra, Pardon and Shende (2020); Yang Li's work on metric SYZ fibrations for Calabi-Yau hypersurfaces near a large complex structure limit; enumerative mirror symmetry in higher genus and the work on BCOV theory.
 

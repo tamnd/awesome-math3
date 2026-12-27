@@ -44,7 +44,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [Combinatorics and Hodge theory](https://ems.press/books/standalone/273/5393) - June Huh, 2023, paper (free), International Congress of Mathematicians 2022. [doi](https://doi.org/10.4171/ICM2022/205). Huh's ICM lecture on Lorentzian polynomials and on the Hodge theory of matroids, with the top-heavy conjecture, for chapters 6 to 8.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Huh's proof of Read's conjecture for matroids realizable over a field of characteristic 0 (2012); the Kähler package for matroids (Adiprasito, Huh and Katz, 2018); Lorentzian polynomials (Brändén and Huh, 2020) and the proofs of the strongest form of Mason's conjecture by Anari, Liu, Oveis Gharan and Vinzant and by Brändén and Huh; Lagrangian geometry of matroids (Ardila, Denham and Huh, 2023); the singular Hodge theory of matroids and the top-heavy conjecture (Braden, Huh, Matherne, Proudfoot and Wang); the Hodge theory of Soergel bimodules (Elias and Williamson, 2014); Huh's Fields Medal (2022).
 

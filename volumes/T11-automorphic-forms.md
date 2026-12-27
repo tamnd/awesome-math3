@@ -54,7 +54,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [Symmetric power functoriality for holomorphic modular forms](https://doi.org/10.1007/s10240-021-00127-3) - James Newton and Jack A. Thorne, 2021, article, Publications Mathématiques de l'IHÉS. Proves that each symmetric power of a level one holomorphic newform is automorphic.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Ngô's proof of the fundamental lemma (2010); Arthur's endoscopic classification for classical groups (2013); the Gan-Gross-Prasad conjecture for unitary groups (Beuzart-Plessis, Liu, Zhang and Zhu, 2021); symmetric power functoriality for holomorphic modular forms (Newton and Thorne, 2021) (T17); torsion classes in the cohomology of locally symmetric spaces and their Galois representations (Scholze, 2015) (T12).
 

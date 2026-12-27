@@ -46,7 +46,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **Jerry E. Vaughan** - Các tập: [G43](../volumes/G43-set-theoretic-topology.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 A ZFC L-space (Moore, 2006). A five-element basis for the uncountable linear orders under the proper forcing axiom (Moore, 2006). Outer automorphisms of the Calkin algebra under the continuum hypothesis (Phillips and Weaver, 2007), and under the open colouring axiom all its automorphisms are inner (Farah, 2011). Open: Efimov's problem in ZFC, the Katowice problem, and whether a Dowker space of size ℵ_1 exists in ZFC.
 

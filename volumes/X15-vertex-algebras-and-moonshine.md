@@ -48,7 +48,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Terry Gannon** - Volumes: [X15](../volumes/X15-vertex-algebras-and-moonshine.md). Cited works: 2.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The observation of Eguchi, Ooguri and Tachikawa that the elliptic genus of K3 surfaces decomposes into representations of the Mathieu group $M_{24}$ (2011) and Gannon's proof of the existence of the modules (2016); umbral moonshine (Cheng, Duncan and Harvey, 2014) and its proof by Duncan, Griffin and Ono (2015); the classification of holomorphic vertex operator algebras of central charge 24 with nonzero weight-one space, completed through the work of van Ekeren, Möller, Scheithauer, Lam, Shimakura and others; the uniqueness of the moonshine module, open.
 

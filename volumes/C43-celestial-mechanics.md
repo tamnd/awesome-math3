@@ -40,7 +40,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Arnold, Kozlov and Neishtadt, *Mathematical Aspects of Classical and Celestial Mechanics* (3rd edition, 2006); Siegel and Moser, *Lectures on Celestial Mechanics* (1971); Meyer, Hall and Offin, *Introduction to Hamiltonian Dynamical Systems and the N-Body Problem* (2nd edition, 2009).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Hampton and Moeckel (2006) proved that four bodies have finitely many central configurations, and Albouy and Kaloshin (2012) proved it for five bodies in the plane with generic masses. Chenciner and Montgomery (2000) found the figure-eight orbit. Féjoz (2004) and Chierchia and Pinzari (2011) completed Arnold's planetary theorem. Bernard, Kaloshin and Zhang (2016) and Kaloshin and Zhang (2020) proved Arnold diffusion for generic perturbations of a priori unstable and convex systems. Guardia, Martín and Seara (2016) proved oscillatory motions in the restricted three-body problem for all mass ratios. Laskar and Gastineau (2009) computed that Mercury has a chance of about 1 percent of collision within 5 billion years. Lemou, Méhats and Raphaël (2012) proved orbital stability of galactic models.
 

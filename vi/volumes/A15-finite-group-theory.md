@@ -43,7 +43,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Isaacs, Finite Group Theory (2008); Kurzweil and Stellmacher, The Theory of Finite Groups (2004); Dixon and Mortimer, Permutation Groups (1996); Wilson, The Finite Simple Groups (2009).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The Ore conjecture, that every element of a finite non-abelian simple group is a commutator (Liebeck, O'Brien, Shalev and Tiep, 2010); the proof of the McKay conjecture (Cabanes and Späth, 2024) and of Brauer's height zero conjecture (Malle, Navarro, Schaeffer Fry and Tiep, 2024), both by reduction to simple groups (A26); Babai's quasipolynomial algorithm for graph isomorphism (announced 2015), built on permutation group theory; the second-generation proof of the classification by Gorenstein, Lyons and Solomon, still being published.
 

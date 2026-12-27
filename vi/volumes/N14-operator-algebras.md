@@ -53,7 +53,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 - **John R. Ringrose** - Các tập: [N14](../volumes/N14-operator-algebras.md). Số công trình được trích dẫn: 2.
 - **Richard V. Kadison** - Các tập: [N14](../volumes/N14-operator-algebras.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Ji, Natarajan, Vidick, Wright and Yuen (2020) proved MIP* = RE, which gives a negative answer to the Connes embedding problem. Tikuisis, White and Winter (Annals of Mathematics, 2017) proved that faithful traces on separable nuclear C*-algebras in the UCT class are quasidiagonal. Elliott, Gong, Lin and Niu (2015) completed a large part of the classification of simple nuclear C*-algebras. Ioana, Popa and Vaes (Annals of Mathematics, 2013) found groups that their group von Neumann algebras remember.
 

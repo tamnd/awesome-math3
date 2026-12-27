@@ -50,7 +50,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **Yong-Geun Oh** - Các tập: [G36](../volumes/G36-floer-theory.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The Weinstein conjecture in dimension 3 (Taubes, 2007). The Arnold conjecture with coefficients in Morava K-theories (Abouzaid and Blumberg, 2021) and over the integers (Bai and Xu; Rezchikov, 2022). The group of area-preserving homeomorphisms of the disc is not simple (Cristofaro-Gardiner, Humilière and Seyfaddini, 2024). Functorial wrapped Floer theory on Liouville sectors (Ganatra, Pardon and Shende, 2020). The Hofer-Zehnder conjecture (Shelukhin, 2022). The dense existence of periodic Reeb orbits in dimension 3 (Irie, 2015) and a C^∞ closing lemma for area-preserving maps of surfaces (Asaoka and Irie, 2016). The strong Arnold conjecture counts fixed points by critical points of a Morse function. As of December 2026 no refereed proof settles it; a preprint of OpenAI of September 2026 claims a counterexample in dimension 12.
 

@@ -361,7 +361,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Growth of periodic Grigorchuk groups](https://doi.org/10.1007/s00222-019-00922-0) - Anna Erschler and Tianyi Zheng, 2020, article, Inventiones mathematicae. Finds the exponent of growth of Grigorchuk's group, with random walks for the lower bound.
 - [Computer proofs for Property (T), and SDP duality](https://arxiv.org/abs/2009.05134) - Martin Nitsche, 2020, preprint (free). Version 3 is of December 2022. It has a computer proof of property (T) for the automorphism group of the free group of rank 4.
 
-### Recent research in the plan
+## Recent research in the plan
 
 A new proof of Gromov's theorem (Kleiner, 2010) and the structure of approximate groups (Breuillard, Green and Tao, 2012). The hyperbolicity of the free factor complex (Bestvina and Feighn, 2014). Property (T) for Aut(F_5) by a computer-checked certificate (Kaluba, Nowak and Ozawa, 2019), and for Aut(F_n), n ≥ 6 (Kaluba, Kielak and Nowak, 2021). A counterexample to Kaplansky's unit conjecture for group rings (Gardam, 2021). Agol's virtual Haken theorem through special cube complexes (G31).
 

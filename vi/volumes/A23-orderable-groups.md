@@ -46,7 +46,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **Dale Rolfsen** - Các tập: [A23](../volumes/A23-orderable-groups.md), [G18](../volumes/G18-low-dimensional-topology.md). Số công trình được trích dẫn: 3.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Linnell's theorem on the space of orders (2011); the L-space conjecture of Boyer, Gordon and Watson (2013), which ties left-orderability, taut foliations and Heegaard Floer homology, and its proof for graph manifolds by Hanselman, Rasmussen, Rasmussen and Watson; Gardam's counterexample to the unit conjecture (2021) in a torsion-free group that is not left-orderable; the proof by Deroin and Hurtado that lattices in higher-rank simple Lie groups are not left-orderable; the dynamical approach to orders of Navas and Rivas.
 

@@ -162,7 +162,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 - [Formalization of Brownian motion in Lean](https://arxiv.org/abs/2511.20118) - Rémy Degenne, David Ledvinka and others, 2025, preprint (free). A preprint of November 25, 2025, revised on December 1, 2025. Builds Brownian motion in Lean on top of Mathlib, with the extension theorems of Carathéodory and Kolmogorov, Gaussian measures on Banach spaces and the theorem of Kolmogorov and Chentsov for continuous paths. Not refereed when the P6 plan was written.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Lyons's rough paths (1998) and Hairer's regularity structures (2014; Fields Medal 2014) extend stochastic calculus to equations that Itô's theory cannot treat (P11). Gatheral, Jaisson and Rosenbaum (2018) found that volatility in markets is rough, which started the study of models driven by fractional Brownian motion with small Hurst index. Mean field games, introduced by Lasry and Lions (2007) and by Huang, Malhamé and Caines, are studied by the master equation of Cardaliaguet, Delarue, Lasry and Lions (2019). Score-based diffusion models for generating images (2021) rest on the time reversal of diffusions (Anderson, 1982), and their convergence is an active field.
 

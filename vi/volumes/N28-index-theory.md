@@ -51,7 +51,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [Generalized soap bubbles and the topology of manifolds with positive scalar curvature](https://arxiv.org/abs/2008.11888) - Otis Chodosh và Chao Li, 2024, bài báo (miễn phí), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2024.199.2.3). Uses generalized soap bubbles, a weighted form of minimal hypersurfaces, to show that some manifolds carry no metric of positive scalar curvature, in cases that the Dirac method does not reach.
 - [Four Lectures on Scalar Curvature](https://arxiv.org/abs/1908.10612) - Misha Gromov, 2023, chương sách (miễn phí), Perspectives in Scalar Curvature, Volume 1. [doi](https://doi.org/10.1142/9789811273223_0001). Long lectures that collect the methods for scalar curvature, with Dirac operators and index theory next to minimal hypersurfaces and mu-bubbles.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Chodosh and Li (Annals of Mathematics, 2024) used generalized soap bubbles to prove topological obstructions to positive scalar curvature that the Dirac method does not reach. Gromov's lectures on scalar curvature (2023) collect the methods that compete with index theory in this problem.
 

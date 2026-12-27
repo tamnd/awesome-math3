@@ -45,7 +45,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **Sergiu Klainerman** - Các tập: [C40](../volumes/C40-black-hole-stability.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Giorgi, Klainerman and Szeftel (2022) proved Kerr stability for small angular momentum, after Klainerman and Szeftel (2020) did polarized perturbations of Schwarzschild. Dafermos, Holzegel, Rodnianski and Taylor (2021) proved Schwarzschild stability without symmetry in codimension three. Hintz and Vasy (2018) proved the stability of Kerr-de Sitter. Dafermos, Holzegel and Rodnianski (2019) proved linear stability of Schwarzschild. Shlapentokh-Rothman and Teixeira da Costa proved decay for the Teukolsky equation in the full subextremal range. Dafermos and Luk (2017) proved C^0 stability of the Kerr Cauchy horizon, which disproves the C^0 form of strong cosmic censorship. Kehle and Unger (2022 preprint) disproved the third law of black hole thermodynamics. Lindblad and Rodnianski (2010) proved Minkowski stability in harmonic gauge. Christodoulou (2009) and Klainerman and Rodnianski (2012) proved that trapped surfaces form. Moschidis proved instability of anti-de Sitter space for the Einstein-null dust system.
 

@@ -46,7 +46,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Gurtin, Fried and Anand, *The Mechanics and Thermodynamics of Continua* (2010); Ciarlet, *Mathematical Elasticity I* (1988); Chorin and Marsden, *A Mathematical Introduction to Fluid Mechanics* (3rd edition, 1993); Jackson, *Classical Electrodynamics* (3rd edition, 1999).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Isett (2018) and Buckmaster, De Lellis, Székelyhidi and Vicol (2019) proved Onsager's conjecture on energy dissipation in the Euler equations. Elgindi (2021) proved finite-time blowup for C^{1,α} solutions of the three-dimensional Euler equations. Ball's list of open problems in elasticity (2002) still guides the field. Deng, Hani and Ma (preprints, 2025) derived the Boltzmann equation for long times and from it the equations of fluids, a step toward Hilbert's sixth problem.
 

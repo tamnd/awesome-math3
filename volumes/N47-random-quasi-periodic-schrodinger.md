@@ -40,7 +40,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Aizenman and Warzel, *Random Operators* (2015); Damanik and Fillman, *One-Dimensional Ergodic Schrödinger Operators* I (2022); Cycon, Froese, Kirsch and Simon, *Schrödinger Operators* (1987).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Avila and Jitomirskaya (2009): the Ten Martini problem. Avila (Acta Mathematica, 2015): the global theory of one-frequency Schrödinger operators. Aizenman and Warzel (2015): a book on random operators, with resonant delocalization on trees. Avila, You and Zhou (Duke, 2017): sharp phase transitions for the almost Mathieu operator. Jitomirskaya and Liu (Annals of Mathematics, 2018): the sharp arithmetic phase transition in frequency. Ding and Smart (Inventiones, 2020): localization near the edge for the Bernoulli model in dimension 2. Li and Zhang: the corresponding result in dimension 3. As of December 2026 no refereed proof is known of delocalization for the Anderson model in dimension 3 and higher at weak disorder; a preprint of OpenAI of September 2026 claims one.
 

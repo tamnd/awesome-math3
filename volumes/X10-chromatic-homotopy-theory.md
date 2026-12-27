@@ -56,7 +56,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [Chromatic structures in stable homotopy theory](https://arxiv.org/abs/1901.09004) - Tobias Barthel and Agnès Beaudry, 2020, chapter (free), Handbook of Homotopy Theory. [doi](https://doi.org/10.1201/9781351251624-5). A survey of the chromatic filtration, Morava K-theories and E-theories, the nilpotence and periodicity theorems, chromatic convergence and the telescope conjecture as it stood in 2019.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The solution of the Kervaire invariant problem in all dimensions except 126 (Hill, Hopkins and Ravenel, 2016) and the construction of a manifold of Kervaire invariant one in dimension 126 (Lin, Wang and Xu, 2024 preprint); the disproof of the telescope conjecture (Burklund, Hahn, Levy and Schlank, 2023 preprint); the redshift theorem for algebraic K-theory (Hahn and Wilson, 2022; Burklund, Schlank and Yuan with the chromatic Nullstellensatz); the asymptotic algebraicity of chromatic homotopy theory (Barthel, Schlank and Stapleton, 2020); the computation of stable stems up to dimension 90 and beyond by Isaksen, Wang and Xu.
 

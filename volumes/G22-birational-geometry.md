@@ -50,7 +50,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Robert Lazarsfeld** - Volumes: [G22](../volumes/G22-birational-geometry.md). Cited works: 2.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The existence of minimal models for varieties of log general type (Birkar, Cascini, Hacon and McKernan, 2010). The boundedness of Fano varieties with bounded singularities, the BAB conjecture (Birkar, 2019 and 2021). The boundedness of moduli of varieties of general type (Hacon, McKernan and Xu, 2018). The minimal model program for threefolds in characteristic p > 5 (Hacon and Xu, 2015) and for Kähler threefolds (Höring and Peternell, 2016). The moduli of stable varieties (Kollár, Families of Varieties of General Type, 2023). As of December 2026 no refereed proof is known of the abundance conjecture from dimension 4, or of minimal models in every dimension for varieties not of general type. Preprints of OpenAI of September 2026 claim both in characteristic zero.
 

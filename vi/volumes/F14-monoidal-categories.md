@@ -196,7 +196,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [Normalization for planar string diagrams and a quadratic equivalence algorithm](https://doi.org/10.46298/lmcs-18(1:10)2022) - Antonin Delpeuch và Jamie Vicary, 2022, bài báo (miễn phí), Logical Methods in Computer Science. Shows that exchanges in one direction terminate for connected string diagrams, and gives a linear algorithm for equality of connected diagrams and a quadratic one in general.
 - [A synthetic approach to Markov kernels, conditional independence and theorems on sufficient statistics](https://doi.org/10.1016/j.aim.2020.107239) - Tobias Fritz, 2020, bài báo (miễn phí), Advances in Mathematics. Defines Markov categories (Definition 2.1) and proves theorems of statistics in them. Free on arXiv as 1908.07021.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The theory of symmetric tensor categories in positive characteristic, where Verlinde categories take the place of super vector spaces (Coulembier, Etingof and Ostrik); Markov categories as a synthetic probability theory (Fritz, 2020); string diagrams in quantum information (Coecke and Kissinger, 2017); the monoidal coherence tactics and Tannaka duality for finite groups in Mathlib (2025).
 

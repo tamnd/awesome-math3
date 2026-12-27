@@ -39,7 +39,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Kohlenbach, Applied Proof Theory: Proof Interpretations and their Use in Mathematics (2008); Avigad and Feferman, Gödel's Functional ("Dialectica") Interpretation (Handbook of Proof Theory, 1998); Tao, Structure and Randomness (2008), for metastability.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The rates of metastability for ergodic averages of Avigad, Gerhardy and Towsner (2010); Kohlenbach's ICM address on proof-theoretic methods in nonlinear analysis (2018); quantitative results on Fejér monotone sequences (Kohlenbach, Leuştean and Nicolae, 2018); rates for Halpern-type iterations and for the proximal point algorithm in Hilbert and CAT(0) spaces; the use of proof mining in convex optimization and in the analysis of algorithms of machine learning; formalized functional interpretations, still small.
 

@@ -42,7 +42,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Jantzen, Lectures on Quantum Groups (1996); Lusztig, Introduction to Quantum Groups (1993); Kassel, Quantum Groups (1995); Hong and Kang, Introduction to Quantum Groups and Crystal Bases (2002).
 
-### Recent research in the plan
+## Recent research in the plan
 
 The categorification of quantum groups by Khovanov and Lauda (2009) and by Rouquier (2008), and the proof that indecomposable projective modules give the canonical basis in characteristic 0 (Varagnolo and Vasserot, 2011; Rouquier, 2012); categorification of tensor products (Webster); canonical bases for iquantum groups (Bao and Wang, 2018); generalized quantum affine Schur-Weyl duality (Kang, Kashiwara and Kim, 2018); cluster structures on categories of modules over quantum affine algebras (Hernandez and Leclerc, 2010).
 

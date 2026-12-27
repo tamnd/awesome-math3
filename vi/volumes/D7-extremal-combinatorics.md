@@ -473,7 +473,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [On almost k-covers of hypercubes](https://doi.org/10.1007/s00493-019-4221-y) - Alexander Clifton và Hao Huang, 2020, bài báo, Combinatorica. Covers every vertex of the cube but one at least k times.
 - [Coding for sunflowers](https://arxiv.org/abs/1909.04774) - Anup Rao, 2020, bài báo (miễn phí), Discrete Analysis. [doi](https://doi.org/10.19086/da.11887). Proves that more than (C p log(p w))^w sets of size w contain a sunflower with p petals, by an argument on the length of codes.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The container method (2015) became a standard tool for counting problems in sparse random settings. The cap set problem was solved by Ellenberg and Gijswijt (2017), after Croot, Lev and Pach. Alweiss, Lovett, Wu and Zhang (2021) improved the sunflower bound to (C log k log log k)^k for a fixed number of petals. Rao (2020) and Bell, Chueluecha and Warnke (2021) reached (C log k)^k. Gilmer (2022) proved that some element lies in a constant fraction of the sets of any union-closed family, and several groups improved the constant to (3 - sqrt 5)/2 within weeks. Sidorenko's conjecture is known for many classes of bipartite graphs. As of December 2026 no refereed proof settles it in general; a preprint of OpenAI of September 2026 claims a counterexample with 35 vertices. The Turán density of the complete 3-graph on four vertices is still unknown, and flag algebra computations give the best upper bounds.
 

@@ -41,7 +41,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Friedlander and Iwaniec, Opera de Cribro (2010); Halberstam and Richert, Sieve Methods (1974); Granville, Primes in intervals of bounded length (2015).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Zhang's bounded gaps theorem (2013); the multidimensional sieve of Maynard (2015) and of Tao; the Polymath8 project, which brought the bound to 246; large gaps between primes (Ford, Green, Konyagin, Maynard and Tao, 2018); primes with a missing digit (Maynard, 2019); multiplicative functions in short intervals (Matomäki and Radziwiłł, 2016) and the logarithmic two-point Chowla conjecture (Tao, 2016); the twin prime conjecture, open, and the parity barrier that blocks it.
 

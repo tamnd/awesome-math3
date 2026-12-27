@@ -47,7 +47,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Xavier Tolsa** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md), [N52](../volumes/N52-harmonic-measure-rectifiability.md). Cited works: 5.
 - **Alexander Volberg** - Volumes: [N52](../volumes/N52-harmonic-measure-rectifiability.md). Cited works: 2.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Hofmann and Martell (2014): uniform rectifiability and harmonic measure. Nazarov, Tolsa and Volberg (Acta Mathematica, 2014): boundedness of the Riesz transform implies rectifiability in codimension 1. Azzam, Hofmann, Martell, Mayboroda, Mourgoglou, Tolsa and Volberg (GAFA, 2016): rectifiability of harmonic measure. Azzam, Hofmann, Martell, Mourgoglou and Tolsa (Inventiones, 2020): a geometric characterization of the domains where harmonic measure satisfies A_∞. Hofmann, Martell, Mayboroda, Toro and Zhao: the converse to the Dahlberg-Kenig-Pipher theorem for elliptic measure. As of December 2026 no refereed proof is known for the David-Semmes problem in higher codimension; a preprint of OpenAI of September 2026 claims a positive answer for the Riesz transform.
 

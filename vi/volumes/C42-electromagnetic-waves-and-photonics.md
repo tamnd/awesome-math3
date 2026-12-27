@@ -40,7 +40,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Colton and Kress, *Inverse Acoustic and Electromagnetic Scattering Theory* (4th edition, 2019); Monk, *Finite Element Methods for Maxwell's Equations* (2003); Kuchment, "An overview of periodic elliptic operators" (*Bull. AMS*, 2016); Joannopoulos, Johnson, Winn and Meade, *Photonic Crystals: Molding the Flow of Light* (2nd edition, 2008).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Fefferman and Weinstein (2012) proved the existence of Dirac points in honeycomb media, and Fefferman, Lee-Thorp and Weinstein proved the existence of topologically protected edge states. Drouot proved a bulk-edge correspondence for continuum models. Greenleaf, Lassas and Uhlmann (2003) and Pendry, Schurig and Smith (2006) proposed invisibility cloaks by transformation optics. Kirsch and Grinberg (2008) set out the factorization method. Kuchment (2016) surveyed the spectral theory of periodic operators. Ammari and coworkers built a theory of subwavelength resonators for metamaterials. Many questions on band gaps for general periodic media are open.
 

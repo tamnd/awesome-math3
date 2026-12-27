@@ -151,7 +151,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [E-statistics, group invariance and anytime-valid testing](https://doi.org/10.1214/24-AOS2394) - Muriel Felipe Pérez-Ortiz, Tyron Lardy and others, 2024, article (free), The Annals of Statistics. Tests that stay valid at every time, for models with a group. Section 1 describes the condition of Hunt and Stein on the group and gives examples.
 - [Charles Stein and invariance: Beginning with the Hunt-Stein theorem](https://doi.org/10.1214/21-AOS2075) - Morris L. Eaton and Edward I. George, 2021, article, The Annals of Statistics. The history of the theorem of Hunt and Stein and of Stein's later work on invariance.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Lugosi and Mendelson (2019) built mean estimators with sub-Gaussian error under only a second moment, and Diakonikolas, Kamath, Kane, Li, Moitra and Stewart (2016) and Lai, Rao and Vempala (2016) gave the first efficient robust estimators in high dimension. Duchi, Jordan and Wainwright (2018) found the minimax rates under local differential privacy. Barber and Candès (2015) controlled the false discovery rate with knockoffs (P18). The Bernstein-von Mises theorem for semiparametric and nonparametric models is still an active field (P17).
 

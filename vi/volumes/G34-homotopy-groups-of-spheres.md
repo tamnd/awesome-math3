@@ -42,7 +42,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Ravenel, Complex Cobordism and Stable Homotopy Groups of Spheres (1986; second edition 2003); Adams, Stable Homotopy and Generalised Homology (1974); Isaksen, Stable Stems (Memoirs of the AMS, 2019); McCleary, A User's Guide to Spectral Sequences (2001).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The stable stems through dimension 90 (Isaksen, Wang and Xu, 2023). The 61-stem is zero, so S^61 has a unique smooth structure (Wang and Xu, 2017). The special fibre of the motivic deformation of the stable homotopy category is algebraic (Gheorghe, Wang and Xu, 2021). Synthetic spectra (Pstrągowski, 2023). The groups of homotopy spheres that bound highly connected manifolds (Burklund, Hahn and Senger, 2023). The Kervaire invariant one element in dimension 126 exists (Lin, Wang and Xu, 2024). Nonexistence above dimension 126 is G35. Open: a pattern for the stems beyond dimension 90.
 

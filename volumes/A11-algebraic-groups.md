@@ -52,7 +52,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Gopal Prasad** - Volumes: [A11](../volumes/A11-algebraic-groups.md), [A21](../volumes/A21-representations-of-p-adic-groups.md). Cited works: 2.
 
-### Recent research in the plan
+## Recent research in the plan
 
 The classification of pseudo-reductive groups over imperfect fields (Conrad, Gabber and Prasad, 2010), which completed the structure theory of smooth affine groups; a new approach to Bruhat-Tits theory by Kaletha and Prasad (2023); the essential dimension of algebraic groups, which counts the parameters needed to describe torsors; the representation theory of reductive groups in positive characteristic, where the character formula of simple modules is still open for small primes (see A12 and A26).
 

@@ -41,7 +41,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Takeuti, Proof Theory (1987); Troelstra and Schwichtenberg, Basic Proof Theory (2000); Pohlers, Proof Theory: The First Step into Impredicativity (2009).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Kohlenbach's proof mining, which extracts explicit rates from proofs in analysis (F22); the study of well-ordering principles, with Freund's equivalence of $\Pi^1_1$ comprehension with a higher well-ordering principle; ordinal analyses beyond $\Pi^1_1$ comprehension (Rathjen, Arai), still not complete for full second-order arithmetic; lower bounds in proof complexity and their link to bounded arithmetic; the formal termination proof of the hydra game in Mathlib.
 

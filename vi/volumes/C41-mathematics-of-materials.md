@@ -40,7 +40,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Ball, "Some open problems in elasticity" (2002); Müller, "Variational models for microstructure and phase transitions" (1999); Bhattacharya, *Microstructure of Martensite* (2003); Braides, *Γ-convergence for Beginners* (2002); Armstrong, Kuusi and Mourrat, *Quantitative Stochastic Homogenization and Large-Scale Regularity* (2019).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Friesecke, James and Müller (2002, 2006) proved geometric rigidity and derived a hierarchy of plate theories. Theil (2006) proved crystallization in two dimensions for a class of potentials. Gloria and Otto (2011) proved optimal error bounds in stochastic homogenization, Armstrong and Smart (2016) gave a quantitative theory, and Armstrong, Kuusi and Mourrat (2019) wrote it up as a book. Figalli, Ros-Oton and Serra proved generic regularity of free boundaries in the Stefan problem. Garroni, Leoni and Ponsiglione (2010) derived line tension for dislocations by Γ-convergence. Ball and Majumdar (2010) studied the Landau-de Gennes model of liquid crystals. Song et al. (2013) built alloys with low hysteresis by the compatibility conditions of the theory. Many of Ball's open problems (2002), such as regularity of minimizers in nonlinear elasticity, are open.
 

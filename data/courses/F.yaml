@@ -229,3 +229,16 @@
   chapters: [F14/01-monoidal-categories, F14/02-coherence, F14/04-hopf-algebras]
   note: Full lecture notes and problem sets on monoidal categories and functors, MacLane's coherence theorem, rigid and spherical categories, Hopf algebras and quantum groups, fusion categories and module categories.
   checked: 2026-12-27
+- id: oxford-c1-1-2025
+  title: Model Theory
+  number: "C1.1"
+  institution: University of Oxford
+  instructors: [Jamshid Derakhshan]
+  term: Michaelmas 2025
+  url: https://courses.maths.ox.ac.uk/course/view.php?id=6128
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [F8]
+  note: Lecture notes and four problem sheets on compactness, ultraproducts, types and saturation, omitting types, the Ryll-Nardzewski theorem, model completeness and quantifier elimination, with algebraically and real closed fields as the main examples.
+  checked: 2026-12-27

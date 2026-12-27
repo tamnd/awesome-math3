@@ -45,7 +45,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 - [The asymptotics of r(4,t)](https://doi.org/10.4007/annals.2024.199.2.8) - Sam Mattheus and Jacques Verstraete, 2024, article, Annals of Mathematics. Proves that r(4,t) grows as t cubed up to logarithmic factors, with random subgraphs of a graph built from the Hermitian unital.
 - [Lower bounds for multicolor Ramsey numbers](https://doi.org/10.1016/j.aim.2020.107528) - David Conlon and Asaf Ferber, 2021, article, Advances in Mathematics. Gives an exponential improvement of the lower bound for diagonal Ramsey numbers with three or more colors, from a coloring built over a finite field.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Campos, Griffiths, Morris and Sahasrabudhe (2023) proved R(k, k) at most (4 - epsilon)^k, and later work in 2024 raised epsilon. Mattheus and Verstraete (2024) proved that R(4, t) grows as t^3 up to logarithmic factors. Conlon and Ferber (2021) improved the lower bound for multicolour diagonal Ramsey numbers, with further gains by Wigderson and by Sawin. Lee (2017) proved the Burr-Erdős conjecture on graphs of bounded degeneracy. For R(3, k) the triangle-free process (Bohman and Keevash; Fiz Pontiveros, Griffiths and Morris) gave a lower bound within a factor 4 of Shearer's upper bound. Angeltveit and McKay (2024) proved R(5, 5) at most 46 by computer. The lower bound sqrt(2)^k for R(k, k) has not been improved by an exponential factor since Erdős (1947).
 

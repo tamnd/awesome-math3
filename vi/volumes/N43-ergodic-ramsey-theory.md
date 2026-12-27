@@ -47,7 +47,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 - **Tamar Ziegler** - Các tập: [N43](../volumes/N43-ergodic-ramsey-theory.md), [D21](../volumes/D21-higher-order-fourier-analysis.md). Số công trình được trích dẫn: 2.
 - [Terence Tao](https://www.math.ucla.edu/~tao/) - Sinh năm 1975, Harmonic analysis, partial differential equations and combinatorics. Writes textbooks and lecture notes on real analysis, measure theory and harmonic analysis that the analysis volumes cite, and works on dispersive equations and additive combinatorics. Các tập: [S20](../volumes/S20-sequences-and-series.md), [F1](../volumes/F1-proofs.md), [F4](../volumes/F4-formal-mathematics.md), [F22](../volumes/F22-proof-mining.md), [F24](../volumes/F24-large-scale-formalization.md), [A24](../volumes/A24-asymptotic-group-theory.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md) và 18 tập khác. Số công trình được trích dẫn: 28.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Ziegler (Journal of the AMS, 2007): universal characteristic factors. Green and Tao (Annals of Mathematics, 2008): the primes contain arbitrarily long arithmetic progressions. Green, Tao and Ziegler (Annals of Mathematics, 2012): the inverse theorem for the Gowers norms. Tao (2016): the logarithmic Chowla conjecture for two-point correlations, and the Erdős discrepancy problem. Moreira, Richter and Robertson (Annals of Mathematics, 2019): sets of positive density contain B ⊕ B for an infinite set B. Kra, Moreira, Richter and Robertson: infinite sumsets B + B + t in sets of positive density. Leng, Sah and Sawhney (2024): quasipolynomial bounds in Szemerédi's theorem. Open: Sarnak's conjecture.
 

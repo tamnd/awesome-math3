@@ -46,7 +46,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Jerry E. Vaughan** - Volumes: [G43](../volumes/G43-set-theoretic-topology.md). Cited works: 2.
 
-### Recent research in the plan
+## Recent research in the plan
 
 A ZFC L-space (Moore, 2006). A five-element basis for the uncountable linear orders under the proper forcing axiom (Moore, 2006). Outer automorphisms of the Calkin algebra under the continuum hypothesis (Phillips and Weaver, 2007), and under the open colouring axiom all its automorphisms are inner (Farah, 2011). Open: Efimov's problem in ZFC, the Katowice problem, and whether a Dowker space of size ℵ_1 exists in ZFC.
 

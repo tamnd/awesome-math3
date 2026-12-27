@@ -40,7 +40,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Benedetti and Petronio, Lectures on Hyperbolic Geometry (1992); Marden, Hyperbolic Manifolds (2016); Aschenbrenner, Friedl and Wilton, 3-Manifold Groups (2015); Wise, The Structure of Groups with a Quasiconvex Hierarchy (2021).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Every closed hyperbolic 3-manifold contains an immersed essential surface (Kahn and Markovic, 2012), and the Ehrenpreis conjecture (Kahn and Markovic, 2015). The ending lamination theorem (Brock, Canary and Minsky, 2012). Tameness of hyperbolic 3-manifolds (Agol; Calegari and Gabai, 2006). The virtual Haken and virtual fibering theorems (Agol, 2013, with Wise). Some arithmetic Kleinian groups are profinitely rigid among all finitely generated residually finite groups (Bridson, McReynolds, Reid and Spitler, 2020); finite quotients distinguish the geometry of a 3-manifold (Wilton and Zalesskii, 2017). Open: whether every hyperbolic 3-manifold is profinitely rigid, and the volume conjecture.
 

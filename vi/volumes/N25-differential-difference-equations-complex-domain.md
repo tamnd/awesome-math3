@@ -42,7 +42,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Ilyashenko and Yakovenko, *Lectures on Analytic Differential Equations* (2008); Wasow, *Asymptotic Expansions for Ordinary Differential Equations* (1965); Elaydi, *An Introduction to Difference Equations* (3rd edition, 2005); Fokas, Its, Kapaev and Novokshenov, *Painlevé Transcendents* (2006).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Gamayun, Iorgov and Lisovyy (2012) wrote the tau function of Painlevé VI as a series of conformal blocks. Iwaki and Nakanishi linked exact WKB analysis to cluster algebras. Sakai (2001) classified discrete Painlevé equations by rational surfaces, and this classification guides work on discrete integrable systems.
 

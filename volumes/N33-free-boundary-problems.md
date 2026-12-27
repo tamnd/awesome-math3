@@ -42,7 +42,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Petrosyan, Shahgholian and Uraltseva, *Regularity of Free Boundaries in Obstacle-Type Problems* (2012); Caffarelli and Salsa, *A Geometric Approach to Free Boundary Problems* (2005); Velichkov, *Regularity of the One-Phase Free Boundaries* (2023); Fernández-Real and Ros-Oton, *Regularity Theory for Elliptic PDE* (2022).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Athanasopoulos, Caffarelli and Salsa (2008): optimal regularity for the thin obstacle problem. De Silva (2011): improvement of flatness for the one-phase problem by a viscosity method. Jerison and Savin (2015): stable one-phase cones in dimension 4 are flat, so the critical dimension is between 5 and 7. Figalli and Serra (Inventiones, 2019): fine structure of the singular set in the obstacle problem. Figalli, Ros-Oton and Serra (Publications Mathématiques de l'IHÉS, 2020): generic regularity of free boundaries in the obstacle problem. De Philippis, Spolaor and Velichkov: regularity of the two-phase free boundary. Figalli, Ros-Oton and Serra: the singular set in the Stefan problem.
 

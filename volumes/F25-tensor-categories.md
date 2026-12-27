@@ -41,7 +41,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Etingof, Gelaki, Nikshych and Ostrik, Tensor Categories (2015); Bakalov and Kirillov, Lectures on Tensor Categories and Modular Functors (2001); Turaev, Quantum Invariants of Knots and 3-Manifolds (2016).
 
-### Recent research in the plan
+## Recent research in the plan
 
 The congruence property of modular data (Ng and Schauenburg, 2010); rank-finiteness (Bruillard, Ng, Rowell and Wang, 2016) and the classification of modular categories of small rank; the extended Haagerup subfactor and its fusion categories (Bigelow, Morrison, Peters and Snyder, 2012), which no quantum group is known to give; Frobenius exact symmetric tensor categories in positive characteristic (Coulembier, Etingof and Ostrik); fusion 2-categories (Douglas and Reutter); the classification of topological orders in terms of higher fusion categories (Johnson-Freyd); the property F conjecture on braid group images, open.
 

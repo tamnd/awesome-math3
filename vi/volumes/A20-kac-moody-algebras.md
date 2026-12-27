@@ -46,7 +46,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - **John F. R. Duncan** - Các tập: [A20](../volumes/A20-kac-moody-algebras.md), [X15](../volumes/X15-vertex-algebras-and-moonshine.md). Số công trình được trích dẫn: 2.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Umbral moonshine (Cheng, Duncan and Harvey, 2014) and its proof (Duncan, Griffin and Ono, 2015); the categorification of Kac-Moody algebras by Khovanov, Lauda and Rouquier (A31); the Feigin-Frenkel centre of the affine algebra at the critical level, an input to geometric Langlands; Kac-Moody groups over finite fields as lattices in the automorphism groups of buildings.
 

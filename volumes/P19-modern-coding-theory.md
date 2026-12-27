@@ -45,7 +45,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [Asymptotically good Quantum and locally testable classical LDPC codes](https://doi.org/10.1145/3519935.3520017) - Pavel Panteleev and Gleb Kalachev, 2022, paper (free), Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing. Constructs quantum LDPC codes with linear dimension and distance and classical LDPC codes that are locally testable with constant rate, distance and locality.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Kudekar, Richardson and Urbanke (2013) proved that spatially coupled LDPC codes reach capacity under belief propagation. Guruswami and Rudra (2008) list decoded folded Reed-Solomon codes to capacity, and Brakensiek, Gopi and Makam (2023) proved that generic Reed-Solomon codes do so too. Reed-Muller codes reach capacity on binary symmetric memoryless channels (Abbe and Sandon, 2023). Panteleev and Kalachev (2022) built good quantum LDPC codes, with later constructions by Leverrier and Zémor. Alrabiah, Guruswami, Kothari and Manohar (2023) proved a near-cubic lower bound for 3-query locally decodable codes. The right length of locally decodable codes with a constant number of queries is open.
 

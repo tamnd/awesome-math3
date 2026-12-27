@@ -43,7 +43,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Föllmer and Schied, *Stochastic Finance* (4th edition, 2016); Shreve, *Stochastic Calculus for Finance II* (2004); Delbaen and Schachermayer, *The Mathematics of Arbitrage* (2006).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Gatheral, Jaisson and Rosenbaum (2018) gave evidence that volatility is rough. Beiglböck, Henry-Labordère and Penkner (2013) and Galichon, Henry-Labordère and Touzi (2014) founded martingale optimal transport for model-independent pricing. Bouchard and Nutz (2015) proved the fundamental theorem under model uncertainty in discrete time. Buehler, Gonon, Teichmann and Wood (2019) introduced deep hedging.
 

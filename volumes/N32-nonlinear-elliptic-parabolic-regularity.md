@@ -42,7 +42,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 Caffarelli and Cabré, *Fully Nonlinear Elliptic Equations* (1995); Fernández-Real and Ros-Oton, *Regularity Theory for Elliptic PDE* (2022); Figalli, *The Monge-Ampère Equation and Its Applications* (2017); Armstrong, Kuusi and Mourrat, *Quantitative Stochastic Homogenization and Large-Scale Regularity* (2019).
 
-### Recent research in the plan
+## Recent research in the plan
 
 Caffarelli and Silvestre (2007): the extension problem for the fractional Laplacian. Savin (2009): De Giorgi's conjecture up to dimension 8 under a limit condition. del Pino, Kowalczyk and Wei (2011): a counterexample to De Giorgi's conjecture in dimension 9. Evans and Smart (2011): everywhere differentiability of infinity-harmonic functions. Nadirashvili and Vlăduţ: singular solutions of fully nonlinear elliptic equations in dimension 5 and higher; dimensions 3 and 4 are open. Armstrong and Smart (2016) and Armstrong, Kuusi and Mourrat (2019): quantitative stochastic homogenization. Cabré, Figalli, Ros-Oton and Serra (Acta Mathematica, 2020): stable solutions of semilinear equations are smooth up to dimension 9.
 

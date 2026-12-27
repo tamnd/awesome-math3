@@ -60,7 +60,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 - [Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid](https://doi.org/10.4007/annals.2024.199.1.4) - Nima Anari, Kuikui Liu và cs., 2024, bài báo, Annals of Mathematics. Proves that the bases-exchange walk of a matroid mixes fast, with log-concave polynomials, and so gives a randomized approximation scheme for the number of bases.
 - [Spectral Independence in High-Dimensional Expanders and Applications to the Hardcore Model](https://arxiv.org/abs/2001.00303) - Nima Anari, Kuikui Liu và cs., 2020, bài báo hội nghị (miễn phí), 2020 IEEE 61st Annual Symposium on Foundations of Computer Science (FOCS). [doi](https://doi.org/10.1109/focs46700.2020.00125). The paper that defines spectral independence and uses local spectral expanders to prove fast mixing of Glauber dynamics for the hardcore model up to the uniqueness threshold.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Moser and Tardos (2010) made the local lemma algorithmic. Anari, Liu and Oveis Gharan (2020) introduced spectral independence, which gave fast mixing of Glauber dynamics for the hardcore model up to the uniqueness threshold; Sly (2010) had shown that approximate counting is hard beyond it. Anari, Liu, Oveis Gharan and Vinzant (2019) proved the Mihail-Vazirani conjecture on the bases-exchange walk and counted bases of matroids approximately. Chen, Kyng, Liu, Peng, Probst Gutenberg and Sachdeva (2022) computed maximum flows in almost-linear time. Derandomizing polynomial identity testing is open.
 

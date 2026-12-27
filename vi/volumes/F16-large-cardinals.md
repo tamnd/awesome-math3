@@ -37,7 +37,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 Kanamori, The Higher Infinite (2003); Foreman and Kanamori (eds.), Handbook of Set Theory (2010); Jech, Set Theory (2003).
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 The theorem of Asperó and Schindler (2021) that Martin's maximum ++ implies Woodin's axiom (*); Woodin's HOD dichotomy theorem and his HOD conjecture, open; the Ultimate L program and its axiom V = Ultimate L, proposed by Woodin; Goldberg's Ultrapower Axiom and its consequences for the order of supercompact cardinals (his book, 2022); Sargsyan's work on the core model induction and hod mice; the equiconsistency of PFA with a supercompact cardinal, open in one direction; Steel's handbook outline of inner model theory (2010), still the map of the field.
 

@@ -54,7 +54,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [Improved bounds for Szemerédi's theorem](https://arxiv.org/abs/2402.17995) - James Leng, Ashwin Sah and others, 2024, preprint (free). Gives the first bounds of the form N times exp of a power of log log N for sets without k-term progressions, for every k at least 5.
 
-### Recent research in the plan
+## Recent research in the plan
 
 Green, Tao and Ziegler (2012) proved the inverse theorem for all Gowers norms, which completed the program of linear equations in primes. Manners (2018) gave the first inverse theorem for all Gowers norms with explicit bounds, and Leng, Sah and Sawhney (2024) gave quasi-polynomial bounds and with them improved bounds for Szemerédi's theorem for all progression lengths. Kelley and Meka (2023) proved a quasi-polynomial bound for three-term progressions. Peluse (2020) proved power-saving bounds for polynomial progressions with distinct degrees. Tao (2016) proved the logarithmic Chowla conjecture for two-point correlations and with it the Erdős discrepancy problem. The right bounds for four-term progressions are open.
 

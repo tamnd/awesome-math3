@@ -48,7 +48,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 - [Terence Tao](https://www.math.ucla.edu/~tao/) - Sinh năm 1975, Harmonic analysis, partial differential equations and combinatorics. Writes textbooks and lecture notes on real analysis, measure theory and harmonic analysis that the analysis volumes cite, and works on dispersive equations and additive combinatorics. Các tập: [S20](../volumes/S20-sequences-and-series.md), [F1](../volumes/F1-proofs.md), [F4](../volumes/F4-formal-mathematics.md), [F22](../volumes/F22-proof-mining.md), [F24](../volumes/F24-large-scale-formalization.md), [A24](../volumes/A24-asymptotic-group-theory.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md) và 18 tập khác. Số công trình được trích dẫn: 28.
 
-### Nghiên cứu gần đây trong kế hoạch
+## Nghiên cứu gần đây trong kế hoạch
 
 Helfgott's product theorem for $\mathrm{SL}_2(p)$ (2008) and the expansion theorem of Bourgain and Gamburd (2008); the structure of approximate groups (Breuillard, Green and Tao, 2012); growth in groups of Lie type of bounded rank (Pyber and Szabó, 2016); the Waring problem for finite simple groups (Larsen, Shalev and Tiep, 2011); the Ore conjecture (Liebeck, O'Brien, Shalev and Tiep, 2010); the quasipolynomial diameter bound for symmetric groups (Helfgott and Seress, 2014); Babai's conjecture for classical groups of high rank with random generators (Eberhard and Jezernik).
 
