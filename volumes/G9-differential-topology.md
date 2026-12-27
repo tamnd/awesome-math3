@@ -289,18 +289,18 @@ Key ideas: regular homotopy, Whitney-Graustein theorem, formal immersion, partia
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **John Milnor** - Volumes: [A10](../volumes/A10-homological-algebra.md), [N10](../volumes/N10-dynamical-systems.md), [G4](../volumes/G4-manifolds.md), [G8](../volumes/G8-riemannian-geometry.md), [G9](../volumes/G9-differential-topology.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 14.
-- **Stephen Smale** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [G9](../volumes/G9-differential-topology.md). Cited works: 8.
+- **John Milnor** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [A10](../volumes/A10-homological-algebra.md), [N10](../volumes/N10-dynamical-systems.md), [G3](../volumes/G3-curves-and-surfaces.md), [G4](../volumes/G4-manifolds.md), [G5](../volumes/G5-algebraic-topology.md), [G8](../volumes/G8-riemannian-geometry.md), [G9](../volumes/G9-differential-topology.md) and 1 more. Cited works: 19.
+- **Stephen Smale** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [G5](../volumes/G5-algebraic-topology.md), [G9](../volumes/G9-differential-topology.md). Cited works: 11.
 - **Hassler Whitney** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A6](../volumes/A6-modules.md), [N11](../volumes/N11-elliptic-equations.md), [N20](../volumes/N20-geometric-measure-theory.md), [G3](../volumes/G3-curves-and-surfaces.md), [G4](../volumes/G4-manifolds.md), [G5](../volumes/G5-algebraic-topology.md), [G8](../volumes/G8-riemannian-geometry.md) and 4 more. Cited works: 13.
 - **Michel A. Kervaire** - Volumes: [G4](../volumes/G4-manifolds.md), [G9](../volumes/G9-differential-topology.md). Cited works: 4.
 - **Raoul Bott** - Volumes: [G4](../volumes/G4-manifolds.md), [G5](../volumes/G5-algebraic-topology.md), [G8](../volumes/G8-riemannian-geometry.md), [G9](../volumes/G9-differential-topology.md). Cited works: 4.
 - **Guozhen Wang** - Volumes: [G9](../volumes/G9-differential-topology.md). Cited works: 3.
 - **Heinz Hopf** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [A10](../volumes/A10-homological-algebra.md), [N4](../volumes/N4-ordinary-differential-equations.md), [G3](../volumes/G3-curves-and-surfaces.md), [G4](../volumes/G4-manifolds.md), [G5](../volumes/G5-algebraic-topology.md), [G8](../volumes/G8-riemannian-geometry.md), [G9](../volumes/G9-differential-topology.md) and 2 more. Cited works: 14.
 - **Henri Poincaré** - Volumes: [A9](../volumes/A9-lie-algebras.md), [N2](../volumes/N2-multivariable-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md), [G1](../volumes/G1-topology.md), [G2](../volumes/G2-classical-geometry.md), [G3](../volumes/G3-curves-and-surfaces.md) and 8 more. Cited works: 18.
-- **John W. Milnor** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [G3](../volumes/G3-curves-and-surfaces.md), [G4](../volumes/G4-manifolds.md), [G5](../volumes/G5-algebraic-topology.md), [G9](../volumes/G9-differential-topology.md). Cited works: 5.
 - **Luitzen Egbertus Jan Brouwer** - Volumes: [N3](../volumes/N3-real-analysis.md), [G4](../volumes/G4-manifolds.md), [G5](../volumes/G5-algebraic-topology.md), [G9](../volumes/G9-differential-topology.md). Cited works: 4.
 - **Morris W. Hirsch** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [G9](../volumes/G9-differential-topology.md). Cited works: 5.
 - **René Thom** - Volumes: [G9](../volumes/G9-differential-topology.md). Cited works: 3.
+- **Zhouli Xu** - Volumes: [G9](../volumes/G9-differential-topology.md). Cited works: 3.
 
 ## Recent results
 

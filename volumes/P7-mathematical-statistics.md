@@ -101,13 +101,13 @@ Key ideas: unbiased estimator of zero, nuisance parameter, efficient information
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **E. L. Lehmann** - Volumes: [S22](../volumes/S22-statistics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 6.
+- **Erich L. Lehmann** - Volumes: [S22](../volumes/S22-statistics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 8.
+- **Charles Stein** - Volumes: [P7](../volumes/P7-mathematical-statistics.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 4.
 - **Bradley Efron** - Volumes: [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md), [P8](../volumes/P8-high-dimensional-probability.md), [C5](../volumes/C5-data-analysis.md). Cited works: 10.
 - **Carl Morris** - Volumes: [P7](../volumes/P7-mathematical-statistics.md). Cited works: 2.
-- **Charles Stein** - Volumes: [P7](../volumes/P7-mathematical-statistics.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 3.
 - **E. J. G. Pitman** - Volumes: [P7](../volumes/P7-mathematical-statistics.md). Cited works: 2.
 - **George Casella** - Volumes: [P1](../volumes/P1-probability.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 3.
-- **J. L. Hodges** - Volumes: [P7](../volumes/P7-mathematical-statistics.md). Cited works: 2.
+- **Joseph L. Hodges** - Volumes: [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md), [C5](../volumes/C5-data-analysis.md). Cited works: 4.
 
 ## Recent results
 

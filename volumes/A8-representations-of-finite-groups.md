@@ -219,10 +219,12 @@ Key ideas: modular representation, p-regular element, Brauer character, reductio
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Georg Frobenius** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [G12](../volumes/G12-lie-groups.md), [T2](../volumes/T2-algebraic-number-theory.md), [D2](../volumes/D2-combinatorics.md). Cited works: 8.
+- **Georg Frobenius** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [N4](../volumes/N4-ordinary-differential-equations.md), [G4](../volumes/G4-manifolds.md) and 3 more. Cited works: 15.
 - **Issai Schur** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A10](../volumes/A10-homological-algebra.md), [N7](../volumes/N7-functional-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [G12](../volumes/G12-lie-groups.md) and 6 more. Cited works: 12.
 - **William Burnside** - Volumes: [A3](../volumes/A3-groups.md), [A8](../volumes/A8-representations-of-finite-groups.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md). Cited works: 3.
+- **Anatoly M. Vershik** - Volumes: [A8](../volumes/A8-representations-of-finite-groups.md), [D1](../volumes/D1-discrete-mathematics.md), [D4](../volumes/D4-probabilistic-method.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 2.
 - **Charles W. Curtis** - Volumes: [A8](../volumes/A8-representations-of-finite-groups.md). Cited works: 2.
+- **Gordon D. James** - Volumes: [A8](../volumes/A8-representations-of-finite-groups.md). Cited works: 2.
 - **Heinrich Maschke** - Volumes: [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A10](../volumes/A10-homological-algebra.md). Cited works: 2.
 - **Richard Brauer** - Volumes: [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A10](../volumes/A10-homological-algebra.md), [T2](../volumes/T2-algebraic-number-theory.md). Cited works: 5.
 

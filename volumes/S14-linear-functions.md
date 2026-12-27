@@ -183,7 +183,7 @@ Key ideas: half-plane, boundary line.
 The people whose works this volume cites most, and the people chosen for it.
 
 - **E. G. Glagoleva** - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S14](../volumes/S14-linear-functions.md), [S17](../volumes/S17-functions-and-graphs.md), [S23](../volumes/S23-vectors-and-complex-numbers.md), [S24](../volumes/S24-precalculus.md). Cited works: 2.
-- **I. M. Gelfand** - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S14](../volumes/S14-linear-functions.md), [S17](../volumes/S17-functions-and-graphs.md), [S19](../volumes/S19-trigonometry.md), [S23](../volumes/S23-vectors-and-complex-numbers.md), [S24](../volumes/S24-precalculus.md), [A9](../volumes/A9-lie-algebras.md). Cited works: 4.
+- **Israel M. Gelfand** - Volumes: [S11](../volumes/S11-expressions-and-equations.md), [S12](../volumes/S12-geometry-and-transformations.md), [S14](../volumes/S14-linear-functions.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S17](../volumes/S17-functions-and-graphs.md), [S19](../volumes/S19-trigonometry.md), [S20](../volumes/S20-sequences-and-series.md), [S23](../volumes/S23-vectors-and-complex-numbers.md) and 6 more. Cited works: 10.
 
 ## Formal mathematics
 

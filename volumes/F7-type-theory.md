@@ -269,14 +269,14 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Thierry Coquand** - Volumes: [F4](../volumes/F4-formal-mathematics.md), [F7](../volumes/F7-type-theory.md). Cited works: 6.
 - **Alonzo Church** - Volumes: [F2](../volumes/F2-logic.md), [F4](../volumes/F4-formal-mathematics.md), [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md). Cited works: 6.
+- **Haskell B. Curry** - Volumes: [F4](../volumes/F4-formal-mathematics.md), [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md). Cited works: 4.
+- **Helmut Schwichtenberg** - Volumes: [F7](../volumes/F7-type-theory.md). Cited works: 3.
+- **Henk Barendregt** - Volumes: [F4](../volumes/F4-formal-mathematics.md), [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md). Cited works: 4.
 - **Jean-Yves Girard** - Volumes: [F4](../volumes/F4-formal-mathematics.md), [F7](../volumes/F7-type-theory.md). Cited works: 3.
 - **John C. Reynolds** - Volumes: [F7](../volumes/F7-type-theory.md). Cited works: 3.
 - **Per Martin-Löf** - Volumes: [F4](../volumes/F4-formal-mathematics.md), [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md). Cited works: 4.
 - **Benjamin Werner** - Volumes: [F7](../volumes/F7-type-theory.md), [F9](../volumes/F9-forcing.md). Cited works: 2.
 - **Gerhard Gentzen** - Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [F3](../volumes/F3-set-theory.md), [F7](../volumes/F7-type-theory.md). Cited works: 3.
-- **H. B. Curry** - Volumes: [F4](../volumes/F4-formal-mathematics.md), [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md). Cited works: 3.
-- **Helmut Schwichtenberg** - Volumes: [F7](../volumes/F7-type-theory.md). Cited works: 2.
-- **Henk Barendregt** - Volumes: [F4](../volumes/F4-formal-mathematics.md), [F7](../volumes/F7-type-theory.md). Cited works: 3.
 - **J. Barkley Rosser** - Volumes: [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md). Cited works: 3.
 - **Krzysztof Kapulkin** - Volumes: [F7](../volumes/F7-type-theory.md). Cited works: 2.
 

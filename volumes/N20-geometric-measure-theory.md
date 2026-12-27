@@ -335,8 +335,8 @@ Key ideas: second variation of area, stable minimal hypersurface, Simons' identi
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- **Leon Simon** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 8.
 - **Camillo De Lellis** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 7.
-- **Leon Simon** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 7.
 - **Herbert Federer** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md), [G9](../volumes/G9-differential-topology.md). Cited works: 6.
 - **A. S. Besicovitch** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 7.
 - **Guido De Philippis** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 5.

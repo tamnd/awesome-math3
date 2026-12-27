@@ -303,16 +303,16 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Samuel Eilenberg** - Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md), [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [N20](../volumes/N20-geometric-measure-theory.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 10.
 - **Amnon Neeman** - Volumes: [A10](../volumes/A10-homological-algebra.md). Cited works: 3.
+- **Gerhard Hochschild** - Volumes: [A10](../volumes/A10-homological-algebra.md). Cited works: 3.
 - **Saunders Mac Lane** - Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md), [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 8.
 - **Alexei Bondal** - Volumes: [A10](../volumes/A10-homological-algebra.md). Cited works: 2.
 - **Bernhard Keller** - Volumes: [A10](../volumes/A10-homological-algebra.md). Cited works: 2.
 - **Charles A. Weibel** - Volumes: [A10](../volumes/A10-homological-algebra.md). Cited works: 2.
 - **David Hilbert** - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S16](../volumes/S16-euclidean-geometry.md), [S18](../volumes/S18-exponentials-and-logarithms.md), [F5](../volumes/F5-computability.md), [A1](../volumes/A1-linear-algebra.md), [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md) and 20 more. Cited works: 19.
 - **Dieter Happel** - Volumes: [A10](../volumes/A10-homological-algebra.md). Cited works: 2.
+- **Dmitri O. Orlov** - Volumes: [A10](../volumes/A10-homological-algebra.md). Cited works: 2.
 - **Emmy Noether** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md) and 2 more. Cited works: 8.
-- **Gerhard Hochschild** - Volumes: [A10](../volumes/A10-homological-algebra.md). Cited works: 2.
 - **Heinz Hopf** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [A10](../volumes/A10-homological-algebra.md), [N4](../volumes/N4-ordinary-differential-equations.md), [G3](../volumes/G3-curves-and-surfaces.md), [G4](../volumes/G4-manifolds.md), [G5](../volumes/G5-algebraic-topology.md), [G8](../volumes/G8-riemannian-geometry.md), [G9](../volumes/G9-differential-topology.md) and 2 more. Cited works: 14.
-- **Hermann Künneth** - Volumes: [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 2.
 
 ## Recent results
 

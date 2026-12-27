@@ -8,6 +8,11 @@ All important changes to this list and its tools are in this file. The format fo
 
 - 60 general resources in `data/resources.yaml`, in eight groups: search, reference works, questions, history, formal mathematics, software, open textbooks and open courses.
 - A Resources section on each shelf page, with the resources for that shelf.
+- `data/aliases.yaml` joins the different spellings of the name of one person. It has 237 people. It also lists the authors that are organizations.
+
+### Changed
+
+- The people page shows each person one time. The volumes and the cited works of all spellings of a name are added together. The page now has 736 people, not 689, because more authors now have the three cited works that put them on the page.
 
 ## [0.1.0] - 2026-12-27
 

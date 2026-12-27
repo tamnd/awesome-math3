@@ -310,9 +310,10 @@ Key ideas: time complexity, Cobham-Edmonds thesis, bounded halting problem.
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- **Stephen Cole Kleene** - Volumes: [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md), [D2](../volumes/D2-combinatorics.md). Cited works: 9.
 - **Emil L. Post** - Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md). Cited works: 7.
 - **Alonzo Church** - Volumes: [F2](../volumes/F2-logic.md), [F4](../volumes/F4-formal-mathematics.md), [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md). Cited works: 6.
-- **S. C. Kleene** - Volumes: [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md), [D2](../volumes/D2-combinatorics.md). Cited works: 6.
+- **Alan M. Turing** - Volumes: [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md), [D12](../volumes/D12-algorithms.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 4.
 - **David Hilbert** - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S16](../volumes/S16-euclidean-geometry.md), [S18](../volumes/S18-exponentials-and-logarithms.md), [F5](../volumes/F5-computability.md), [A1](../volumes/A1-linear-algebra.md), [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md) and 20 more. Cited works: 19.
 - **Gregory J. Chaitin** - Volumes: [F5](../volumes/F5-computability.md). Cited works: 3.
 - **Hilary Putnam** - Volumes: [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md), [D12](../volumes/D12-algorithms.md). Cited works: 4.
@@ -321,7 +322,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Julia Robinson** - Volumes: [F5](../volumes/F5-computability.md). Cited works: 3.
 - **Martin Davis** - Volumes: [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md), [D12](../volumes/D12-algorithms.md). Cited works: 5.
 - **Robert I. Soare** - Volumes: [F5](../volumes/F5-computability.md). Cited works: 3.
-- **Yuri Matiyasevich** - Volumes: [F5](../volumes/F5-computability.md). Cited works: 3.
 
 ## Recent results
 

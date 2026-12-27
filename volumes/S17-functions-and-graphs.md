@@ -187,6 +187,12 @@ Key ideas: sign chart, polynomial inequality, rational inequality, equivalent in
 - [Thomas Harriot](https://mathshistory.st-andrews.ac.uk/Biographies/Harriot/) - John J. O'Connor and Edmund F. Robertson, 2000, web page (free).
 - [Earliest Uses of Symbols of Relation](https://mathshistory.st-andrews.ac.uk/Miller/mathsym/relation/) - Jeff Miller, 2026, web page (free). The section on the inequality symbols says that < and > first appear in Artis Analyticae Praxis ad Aequationes Algebraicas Resolvendas (1631) by Thomas Harriot (1560-1621), published after his death, and quotes its definitions of the signum majoritatis and the signum minoritatis. It quotes Seltman and Mizzy: the signs are never found in Harriot's handwriting in the manuscripts. It says that John Wallis used signs with one bar above < and > in 1670, and that Pierre Bouguer used two bars under them in 1734. The year is the year of access; the pages are updated over time.
 
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Israel M. Gelfand** - Volumes: [S11](../volumes/S11-expressions-and-equations.md), [S12](../volumes/S12-geometry-and-transformations.md), [S14](../volumes/S14-linear-functions.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S17](../volumes/S17-functions-and-graphs.md), [S19](../volumes/S19-trigonometry.md), [S20](../volumes/S20-sequences-and-series.md), [S23](../volumes/S23-vectors-and-complex-numbers.md) and 6 more. Cited works: 10.
+
 ## Recent results
 
 Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.

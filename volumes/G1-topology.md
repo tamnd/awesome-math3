@@ -224,6 +224,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Felix Hausdorff** - Volumes: [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md) and 5 more. Cited works: 7.
 - **John L. Kelley** - Volumes: [G1](../volumes/G1-topology.md). Cited works: 2.
 - **Maurice Fréchet** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [G1](../volumes/G1-topology.md). Cited works: 6.
+- **Richard F. Arens** - Volumes: [G1](../volumes/G1-topology.md). Cited works: 2.
 - **Yu. M. Smirnov** - Volumes: [G1](../volumes/G1-topology.md). Cited works: 2.
 
 ## Recent results

@@ -1,0 +1,484 @@
+# Other spellings of the name of one person, for the authors that the handbook cites. The first name is the name on the pages.
+# Add a person here only when the works show that the names are one person. A person with a record in data/people/ keeps the aliases in the record.
+people:
+  - name: Miklós Ajtai
+    aliases: [M. Ajtai]
+  - name: David Aldous
+    aliases: [David J. Aldous]
+  - name: James W. Alexander
+    aliases: [J. W. Alexander]
+  - name: Frederick J. Almgren Jr.
+    aliases: ["F. J. Almgren, Jr.", Frederick J. Almgren]
+  - name: Richard F. Arens
+    aliases: [Richard Arens]
+  - name: Vladimir I. Arnold
+    aliases: [V. I. Arnold]
+  - name: Nachman Aronszajn
+    aliases: [N. Aronszajn]
+  - name: Henk Barendregt
+    aliases: [Henk P. Barendregt]
+  - name: Marcel Berger
+    aliases: [M. Berger]
+  - name: Elwyn R. Berlekamp
+    aliases: [E. R. Berlekamp]
+  - name: Sergei Bernstein
+    aliases: [Serge Bernstein]
+  - name: George D. Birkhoff
+    aliases: [George David Birkhoff]
+  - name: Béla Bollobás
+    aliases: [B. Bollobás]
+  - name: John Adrian Bondy
+    aliases: [J. A. Bondy]
+  - name: Ravi Boppana
+    aliases: [Ravi B. Boppana]
+  - name: Raj Chandra Bose
+    aliases: [R. C. Bose]
+  - name: Jean Bourgain
+    aliases: [J. Bourgain]
+  - name: Richard P. Brent
+    aliases: [R. P. Brent]
+  - name: Haim Brezis
+    aliases: [Haïm Brezis]
+  - name: Andries E. Brouwer
+    aliases: [A. E. Brouwer]
+  - name: Lawrence D. Brown
+    aliases: [L. D. Brown]
+  - name: Alfred M. Bruckstein
+    aliases: [Alfred Bruckstein]
+  - name: Nicolaas G. de Bruijn
+    aliases: [N. G. de Bruijn]
+  - name: Robert M. Burton
+    aliases: [R. Burton]
+  - name: Alberto P. Calderón
+    aliases: [A. P. Calderón]
+  - name: Emmanuel J. Candès
+    aliases: [Emmanuel Candès]
+  - name: Manfredo P. do Carmo
+    aliases: [Manfredo do Carmo]
+  - name: Hendrik B. G. Casimir
+    aliases: [H. B. G. Casimir]
+  - name: Pafnuty Chebyshev
+    aliases: [Pafnuty L. Chebyshev, Pafnuty Lvovich Chebyshev]
+  - name: Fan R. K. Chung
+    aliases: [F. Chung]
+  - name: Vašek Chvátal
+    aliases: [V. Chvátal, Václav Chvátal]
+  - name: Irvin S. Cohen
+    aliases: [I. S. Cohen]
+  - name: Ronald R. Coifman
+    aliases: [Ronald Coifman]
+  - name: John Horton Conway
+    aliases: [John H. Conway]
+  - name: Stephen A. Cook
+    aliases: [Stephen Cook]
+  - name: Johannes G. van der Corput
+    aliases: [J. G. van der Corput]
+  - name: Richard Courant
+    aliases: [R. Courant]
+  - name: David V. Cruz-Uribe
+    aliases: [David Cruz-Uribe]
+  - name: Haskell B. Curry
+    aliases: [H. B. Curry]
+  - name: Burgess Davis
+    aliases: [B. J. Davis]
+  - name: David E. Daykin
+    aliases: [D. E. Daykin]
+  - name: Robert L. Devaney
+    aliases: [Robert Devaney]
+  - name: Gabriel A. Dirac
+    aliases: [G. A. Dirac]
+  - name: Peter Gustav Lejeune Dirichlet
+    aliases: [Johann Peter Gustav Lejeune Dirichlet]
+  - name: Simon K. Donaldson
+    aliases: [Simon Donaldson]
+  - name: David L. Donoho
+    aliases: [David Donoho]
+  - name: Joseph L. Doob
+    aliases: [J. L. Doob]
+  - name: Lou van den Dries
+    aliases: [L. van den Dries]
+  - name: John C. Duchi
+    aliases: [John Duchi]
+  - name: Iain S. Duff
+    aliases: [I. S. Duff]
+  - name: Eugene B. Dynkin
+    aliases: [E. B. Dynkin]
+  - name: Peter Elias
+    aliases: [P. Elias]
+  - name: Paul Erdős
+    aliases: [P. Erdős]
+  - name: R. J. Faudree
+    aliases: [R. Faudree]
+  - name: Charles Fefferman
+    aliases: [C. Fefferman]
+  - name: Ronald A. Fisher
+    aliases: [R. A. Fisher, Sir Ronald Aylmer Fisher]
+  - name: Lester R. Ford
+    aliases: [L. R. Ford]
+  - name: Lance Fortnow
+    aliases: [L. Fortnow]
+  - name: Peter Frankl
+    aliases: [P. Frankl, Péter Frankl]
+  - name: David Freedman
+    aliases: [David A. Freedman]
+  - name: Kurt Friedrichs
+    aliases: [Kurt O. Friedrichs]
+  - name: Alan Frieze
+    aliases: [Alan M. Frieze]
+  - name: Georg Frobenius
+    aliases: [Ferdinand Georg Frobenius, G. Frobenius]
+  - name: Zoltán Füredi
+    aliases: [Z. Füredi]
+  - name: Tibor Gallai
+    aliases: [T. Gallai]
+  - name: Robin Gandy
+    aliases: [R. O. Gandy]
+  - name: Israel M. Gelfand
+    aliases: [I. M. Gelfand, Israel Gelfand]
+  - name: Sergei I. Gelfand
+    aliases: [S. I. Gelfand]
+  - name: Ira M. Gessel
+    aliases: [Ira Gessel]
+  - name: Solomon W. Golomb
+    aliases: [S. W. Golomb]
+  - name: Gene H. Golub
+    aliases: [G. Golub, G. H. Golub, Gene Golub]
+  - name: John C. Gower
+    aliases: [J. C. Gower]
+  - name: W. T. Gowers
+    aliases: [W. Timothy Gowers, William Timothy Gowers]
+  - name: Ronald L. Graham
+    aliases: [R. L. Graham]
+  - name: Jeremy J. Gray
+    aliases: [J. J. Gray, Jeremy Gray]
+  - name: Phillip Griffiths
+    aliases: [Phillip A. Griffiths]
+  - name: Rostislav I. Grigorchuk
+    aliases: [Rostislav Grigorchuk]
+  - name: Michael Gromov
+    aliases: [M. Gromov, M. L. Gromov, Mikhael Gromov]
+  - name: Leo J. Guibas
+    aliases: [L. J. Guibas]
+  - name: Alfred Haar
+    aliases: [Alfréd Haar]
+  - name: Marshall Hall Jr.
+    aliases: [Marshall Hall]
+  - name: Philip Hall
+    aliases: [P. Hall]
+  - name: Paul R. Halmos
+    aliases: [Paul Halmos]
+  - name: G. H. Hardy
+    aliases: [Godfrey H. Hardy, Godfrey Harold Hardy]
+  - name: Leo Harrington
+    aliases: [Leo A. Harrington]
+  - name: Juris Hartmanis
+    aliases: [J. Hartmanis]
+  - name: Hamed Hatami
+    aliases: [H. Hatami]
+  - name: Gerhard Hochschild
+    aliases: [G. Hochschild]
+  - name: Joseph L. Hodges
+    aliases: [J. L. Hodges]
+  - name: Alan J. Hoffman
+    aliases: [A. J. Hoffman]
+  - name: John E. Hopcroft
+    aliases: [John Hopcroft]
+  - name: Richard A. Hunt
+    aliases: [Richard Hunt]
+  - name: Carl Gustav Jacob Jacobi
+    aliases: [C. G. J. Jacobi]
+  - name: Gordon D. James
+    aliases: [Gordon James]
+  - name: Mark Jerrum
+    aliases: [Mark R. Jerrum]
+  - name: Iain M. Johnstone
+    aliases: [Iain Johnstone]
+  - name: André Joyal
+    aliases: [A. Joyal]
+  - name: Anatoli B. Juditsky
+    aliases: [Anatoli Juditsky]
+  - name: William Kahan
+    aliases: [W. Kahan, William M. Kahan]
+  - name: Steven Arthur Kalikow
+    aliases: [Steven Kalikow]
+  - name: Leonid V. Kantorovich
+    aliases: [L. V. Kantorovich]
+  - name: G. O. H. Katona
+    aliases: [G. Katona]
+  - name: Michael S. Keane
+    aliases: [Michael Keane]
+  - name: Peter Keevash
+    aliases: [P. Keevash]
+  - name: Harry Kesten
+    aliases: [H. Kesten]
+  - name: Aleksandr Khinchin
+    aliases: [A. Khintchine, A. Ya. Khinchin, Alexander Khintchine]
+  - name: Stephen Cole Kleene
+    aliases: [S. C. Kleene, Stephen C. Kleene]
+  - name: Andrey N. Kolmogorov
+    aliases: [Andrei N. Kolmogorov, Andrey Kolmogorov]
+  - name: Bernard O. Koopman
+    aliases: [B. O. Koopman]
+  - name: Mark Krein
+    aliases: [Mark G. Krein]
+  - name: Joachim Lambek
+    aliases: [J. Lambek]
+  - name: H. Blaine Lawson Jr.
+    aliases: [H. Blaine Lawson]
+  - name: Erich L. Lehmann
+    aliases: [E. L. Lehmann]
+  - name: Hendrik W. Lenstra Jr.
+    aliases: [Hendrik W. Lenstra, "Hendrik W. Lenstra, Jr."]
+  - name: Bernard Lidický
+    aliases: [B. Lidický]
+  - name: Richard J. Lipton
+    aliases: [Richard Lipton]
+  - name: Charles Van Loan
+    aliases: [Charles F. Van Loan]
+  - name: László Lovász
+    aliases: [L. Lovász]
+  - name: Édouard Lucas
+    aliases: [Edouard Lucas]
+  - name: Francis Sowerby Macaulay
+    aliases: [F. S. Macaulay]
+  - name: Stéphane G. Mallat
+    aliases: [Stéphane Mallat]
+  - name: Józef Marcinkiewicz
+    aliases: [J. Marcinkiewicz]
+  - name: Grigory A. Margulis
+    aliases: [G. A. Margulis]
+  - name: Harry M. Markowitz
+    aliases: [Harry Markowitz]
+  - name: John M. Marstrand
+    aliases: [J. M. Marstrand]
+  - name: Donald A. Martin
+    aliases: [D. A. Martin]
+  - name: Colin McDiarmid
+    aliases: [C. J. H. McDiarmid]
+  - name: Anderson G. McKendrick
+    aliases: [A. G. McKendrick]
+  - name: Geoffrey J. McLachlan
+    aliases: [Geoffrey McLachlan]
+  - name: Albert R. Meyer
+    aliases: [A. R. Meyer]
+  - name: Wolfgang T. Meyer
+    aliases: [Wolfgang Meyer]
+  - name: David Milman
+    aliases: [D. P. Milman]
+  - name: John Milnor
+    aliases: [John W. Milnor]
+  - name: Cleve Moler
+    aliases: [C. B. Moler, Cleve B. Moler]
+  - name: Leo Moser
+    aliases: [L. Moser]
+  - name: George D. Mostow
+    aliases: [G. D. Mostow]
+  - name: Theodore Motzkin
+    aliases: [T. S. Motzkin, Th. Motzkin, Theodore S. Motzkin]
+  - name: Sumner Byron Myers
+    aliases: [S. B. Myers]
+  - name: John Myhill
+    aliases: [J. Myhill]
+  - name: Yuri V. Nesterenko
+    aliases: [Yuri Nesterenko]
+  - name: Yurii Nesterov
+    aliases: [Yu. E. Nesterov, Yu. Nesterov]
+  - name: John von Neumann
+    aliases: [J. von Neumann]
+  - name: Vladimir Nikiforov
+    aliases: [V. Nikiforov]
+  - name: Joachim A. Nitsche
+    aliases: [Joachim Nitsche]
+  - name: Andrew Odlyzko
+    aliases: [A. M. Odlyzko]
+  - name: Dmitri O. Orlov
+    aliases: [Dmitri Orlov]
+  - name: Donald S. Ornstein
+    aliases: [Donald Ornstein]
+  - name: William Fogg Osgood
+    aliases: [William F. Osgood]
+  - name: Alexander M. Ostrowski
+    aliases: [A. Ostrowski, Alexander Ostrowski]
+  - name: Christopher C. Paige
+    aliases: [C. C. Paige]
+  - name: Raymond E. A. C. Paley
+    aliases: [R. E. A. C. Paley]
+  - name: Jacob Palis
+    aliases: [J. Palis]
+  - name: Christos H. Papadimitriou
+    aliases: [C. H. Papadimitriou]
+  - name: Beresford N. Parlett
+    aliases: [B. N. Parlett]
+  - name: Wolfgang J. Paul
+    aliases: [Wolfgang Paul]
+  - name: Egon S. Pearson
+    aliases: [E. S. Pearson]
+  - name: Huy Tuan Pham
+    aliases: [Huy Pham]
+  - name: Andrew Pollington
+    aliases: [A. D. Pollington]
+  - name: George Pólya
+    aliases: [G. Pólya, Georg Pólya, George Polya]
+  - name: Boris T. Polyak
+    aliases: [B. T. Polyak]
+  - name: Lev S. Pontryagin
+    aliases: [L. S. Pontryagin]
+  - name: Vaughan R. Pratt
+    aliases: [Vaughan Pratt]
+  - name: Michael O. Rabin
+    aliases: [M. O. Rabin]
+  - name: Richard Rado
+    aliases: [R. Rado]
+  - name: C. Radhakrishna Rao
+    aliases: [C. R. Rao]
+  - name: Alexander A. Razborov
+    aliases: [A. A. Razborov, A. Razborov]
+  - name: Alfréd Rényi
+    aliases: [A. Rényi]
+  - name: Kenneth A. Ribet
+    aliases: [K. A. Ribet]
+  - name: Jorma J. Rissanen
+    aliases: [Jorma Rissanen]
+  - name: Vojtěch Rödl
+    aliases: [V. Rödl]
+  - name: Vladimir A. Rokhlin
+    aliases: [V. A. Rokhlin]
+  - name: Klaus Friedrich Roth
+    aliases: [Klaus F. Roth]
+  - name: Donald B. Rubin
+    aliases: [D. B. Rubin]
+  - name: Youcef Saad
+    aliases: [Y. Saad, Yousef Saad]
+  - name: Norbert Sauer
+    aliases: [N. Sauer]
+  - name: Michael A. Saunders
+    aliases: [M. A. Saunders]
+  - name: Leonard J. Savage
+    aliases: [L. J. Savage]
+  - name: Juliusz Schauder
+    aliases: [Julius Schauder]
+  - name: Robert Schreiber
+    aliases: [Robert S. Schreiber]
+  - name: Helmut Schwichtenberg
+    aliases: [H. Schwichtenberg]
+  - name: Dana Scott
+    aliases: [D. Scott]
+  - name: Jean-Pierre Serre
+    aliases: [J.-P. Serre]
+  - name: Paul Seymour
+    aliases: [Paul D. Seymour]
+  - name: Claude E. Shannon
+    aliases: [C. E. Shannon]
+  - name: Micha Sharir
+    aliases: [M. Sharir]
+  - name: Saharon Shelah
+    aliases: [S. Shelah]
+  - name: John C. Shepherdson
+    aliases: [J. C. Shepherdson]
+  - name: Joseph R. Shoenfield
+    aliases: [J. R. Shoenfield]
+  - name: Carl Ludwig Siegel
+    aliases: [Carl Siegel]
+  - name: Jack Silver
+    aliases: [Jack H. Silver]
+  - name: Leon Simon
+    aliases: [L. M. Simon]
+  - name: Miklós Simonovits
+    aliases: [M. Simonovits]
+  - name: Daniel Dominic Sleator
+    aliases: [Daniel Sleator]
+  - name: Neil J. A. Sloane
+    aliases: [N. J. A. Sloane]
+  - name: Abraham van der Sluis
+    aliases: [A. van der Sluis]
+  - name: Stephen Smale
+    aliases: [S. Smale, Steve Smale]
+  - name: Kennan T. Smith
+    aliases: [K. T. Smith]
+  - name: Alexander J. Smola
+    aliases: [Alex J. Smola, Alexander Smola]
+  - name: Donald Solitar
+    aliases: [D. Solitar]
+  - name: Robert M. Solovay
+    aliases: [R. M. Solovay, R. Solovay, Robert Solovay]
+  - name: Vera T. Sós
+    aliases: [V. T. Sós]
+  - name: Joel Spencer
+    aliases: [J. H. Spencer, J. Spencer, Joel H. Spencer]
+  - name: Richard E. Stearns
+    aliases: [R. E. Stearns]
+  - name: Norman Steenrod
+    aliases: [N. E. Steenrod]
+  - name: Charles Stein
+    aliases: [Charles M. Stein]
+  - name: Elias M. Stein
+    aliases: [E. M. Stein]
+  - name: Larry J. Stockmeyer
+    aliases: [L. J. Stockmeyer, Larry Stockmeyer]
+  - name: George Gabriel Stokes
+    aliases: [George G. Stokes]
+  - name: Volker Strassen
+    aliases: [V. Strassen]
+  - name: James Joseph Sylvester
+    aliases: [J. J. Sylvester]
+  - name: Stanislaw J. Szarek
+    aliases: [S. Szarek]
+  - name: Endre Szemerédi
+    aliases: [E. Szemerédi]
+  - name: Robert E. Tarjan
+    aliases: [R. Endre Tarjan, Robert Endre Tarjan, Robert Tarjan]
+  - name: John Tate
+    aliases: [John T. Tate]
+  - name: Stanley Tennenbaum
+    aliases: [S. Tennenbaum]
+  - name: William T. Trotter
+    aliases: [W. T. Trotter]
+  - name: Paul Turán
+    aliases: [P. Turán]
+  - name: Alan M. Turing
+    aliases: [A. M. Turing]
+  - name: William Thomas Tutte
+    aliases: [W. T. Tutte, William T. Tutte]
+  - name: Stanislaw M. Ulam
+    aliases: [Stanislaw Ulam]
+  - name: Aad W. van der Vaart
+    aliases: [A. W. van der Vaart]
+  - name: Leslie G. Valiant
+    aliases: [Leslie Valiant]
+  - name: Vladimir N. Vapnik
+    aliases: [Vladimir Vapnik]
+  - name: Robert C. Vaughan
+    aliases: [R. C. Vaughan]
+  - name: Anatoly M. Vershik
+    aliases: [Anatoly Vershik]
+  - name: Henk A. van der Vorst
+    aliases: [H. A. van der Vorst]
+  - name: Helmut Wielandt
+    aliases: [Helmut W. Wielandt]
+  - name: Andrew Wiles
+    aliases: [A. Wiles]
+  - name: Herbert S. Wilf
+    aliases: [H. S. Wilf]
+  - name: James H. Wilkinson
+    aliases: [J. H. Wilkinson]
+  - name: R. Ryan Williams
+    aliases: [Ryan Williams]
+  - name: Richard M. Wilson
+    aliases: [R. M. Wilson]
+  - name: Robin J. Wilson
+    aliases: [Robin Wilson]
+  - name: Edward M. Wright
+    aliases: [E. M. Wright]
+  - name: Laurence Chisholm Young
+    aliases: [L. C. Young]
+  - name: Don Zagier
+    aliases: [Don B. Zagier]
+  - name: Antoni Zygmund
+    aliases: [A. Zygmund]
+
+# Names that the generator does not find as organizations by their words.
+organizations:
+  - OpenAI
+
+# Single names of people, which the generator would take as organizations because they have no space.
+not_organizations: []

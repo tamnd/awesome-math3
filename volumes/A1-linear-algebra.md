@@ -262,6 +262,8 @@ Key ideas: data matrix, centred data, sample covariance matrix, total variance, 
 The people whose works this volume cites most, and the people chosen for it.
 
 - **Gilbert Strang** - Volumes: [S23](../volumes/S23-vectors-and-complex-numbers.md), [A1](../volumes/A1-linear-algebra.md), [C5](../volumes/C5-data-analysis.md). Cited works: 4.
+- **Charles Van Loan** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N4](../volumes/N4-ordinary-differential-equations.md), [P2](../volumes/P2-statistics.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md), [C6](../volumes/C6-signal-processing.md). Cited works: 5.
+- **Gene H. Golub** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N12](../volumes/N12-spectral-theory.md), [P2](../volumes/P2-statistics.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md), [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md) and 1 more. Cited works: 15.
 - **Gustav Kirchhoff** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md). Cited works: 3.
 - **Ian T. Jolliffe** - Volumes: [A1](../volumes/A1-linear-algebra.md), [C5](../volumes/C5-data-analysis.md). Cited works: 2.
 - **Åke Björck** - Volumes: [A1](../volumes/A1-linear-algebra.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 4.

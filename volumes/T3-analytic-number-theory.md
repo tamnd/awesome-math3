@@ -226,13 +226,13 @@ Key ideas: Lindelöf hypothesis, zero density estimate, density hypothesis, Gram
 The people whose works this volume cites most, and the people chosen for it.
 
 - **Hugh L. Montgomery** - Volumes: [T1](../volumes/T1-elementary-number-theory.md), [T2](../volumes/T2-algebraic-number-theory.md), [T3](../volumes/T3-analytic-number-theory.md). Cited works: 7.
-- **Robert C. Vaughan** - Volumes: [T3](../volumes/T3-analytic-number-theory.md). Cited works: 4.
+- **Robert C. Vaughan** - Volumes: [T3](../volumes/T3-analytic-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 5.
 - [Carl Friedrich Gauss](https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/) - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S14](../volumes/S14-linear-functions.md), [S16](../volumes/S16-euclidean-geometry.md), [S20](../volumes/S20-sequences-and-series.md), [S22](../volumes/S22-statistics.md), [S23](../volumes/S23-vectors-and-complex-numbers.md), [S24](../volumes/S24-precalculus.md), [F1](../volumes/F1-proofs.md) and 23 more. Cited works: 14.
-- **Carl Ludwig Siegel** - Volumes: [G6](../volumes/G6-riemann-surfaces.md), [G12](../volumes/G12-lie-groups.md), [T2](../volumes/T2-algebraic-number-theory.md), [T3](../volumes/T3-analytic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 6.
+- **Carl Ludwig Siegel** - Volumes: [G6](../volumes/G6-riemann-surfaces.md), [G12](../volumes/G12-lie-groups.md), [T2](../volumes/T2-algebraic-number-theory.md), [T3](../volumes/T3-analytic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 7.
 - **Charles-Jean de la Vallée Poussin** - Volumes: [N5](../volumes/N5-complex-analysis.md), [T1](../volumes/T1-elementary-number-theory.md), [T2](../volumes/T2-algebraic-number-theory.md), [T3](../volumes/T3-analytic-number-theory.md), [P3](../volumes/P3-probability-theory.md). Cited works: 3.
 - **Ernst Lindelöf** - Volumes: [N1](../volumes/N1-calculus.md), [N3](../volumes/N3-real-analysis.md), [N4](../volumes/N4-ordinary-differential-equations.md), [G1](../volumes/G1-topology.md), [G3](../volumes/G3-curves-and-surfaces.md), [T3](../volumes/T3-analytic-number-theory.md), [C1](../volumes/C1-numerical-analysis.md). Cited works: 4.
 - **Harold Davenport** - Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T3](../volumes/T3-analytic-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 6.
-- **Johannes G. van der Corput** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [T3](../volumes/T3-analytic-number-theory.md). Cited works: 2.
+- **Johannes G. van der Corput** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [T3](../volumes/T3-analytic-number-theory.md). Cited works: 3.
 - **Kevin Ford** - Volumes: [T3](../volumes/T3-analytic-number-theory.md). Cited works: 2.
 
 ## Recent results

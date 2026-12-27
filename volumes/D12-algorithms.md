@@ -282,18 +282,18 @@ Key ideas: CNF-SAT, tableau, window, Cook-Levin theorem, 3-SAT, gadget, colourin
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- **Robert E. Tarjan** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D12](../volumes/D12-algorithms.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 14.
 - **Donald E. Knuth** - Volumes: [S17](../volumes/S17-functions-and-graphs.md), [S20](../volumes/S20-sequences-and-series.md), [S21](../volumes/S21-counting-and-probability.md), [S24](../volumes/S24-precalculus.md), [F1](../volumes/F1-proofs.md), [F5](../volumes/F5-computability.md), [A4](../volumes/A4-rings.md), [N1](../volumes/N1-calculus.md) and 11 more. Cited works: 10.
 - **Richard M. Karp** - Volumes: [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md), [C6](../volumes/C6-signal-processing.md) and 1 more. Cited works: 9.
-- **Robert Endre Tarjan** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 6.
 - **Richard Bellman** - Volumes: [D3](../volumes/D3-graph-theory.md), [D12](../volumes/D12-algorithms.md), [C5](../volumes/C5-data-analysis.md), [C7](../volumes/C7-combinatorial-optimization.md). Cited works: 5.
-- **Robert E. Tarjan** - Volumes: [D12](../volumes/D12-algorithms.md). Cited works: 4.
 - **C. A. R. Hoare** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md). Cited works: 3.
 - **Jack Edmonds** - Volumes: [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D12](../volumes/D12-algorithms.md), [C7](../volumes/C7-combinatorial-optimization.md). Cited works: 5.
-- **John E. Hopcroft** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md). Cited works: 3.
+- **John E. Hopcroft** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md), [C5](../volumes/C5-data-analysis.md). Cited works: 6.
+- **Lester R. Ford** - Volumes: [D12](../volumes/D12-algorithms.md), [C4](../volumes/C4-optimization.md). Cited works: 3.
 - **Robert W. Floyd** - Volumes: [D12](../volumes/D12-algorithms.md). Cited works: 3.
+- **Vaughan R. Pratt** - Volumes: [D2](../volumes/D2-combinatorics.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 3.
 - **Alexander Schrijver** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D12](../volumes/D12-algorithms.md), [C4](../volumes/C4-optimization.md), [C7](../volumes/C7-combinatorial-optimization.md). Cited works: 6.
-- **D. R. Fulkerson** - Volumes: [D12](../volumes/D12-algorithms.md), [C4](../volumes/C4-optimization.md). Cited works: 2.
-- **David S. Johnson** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md), [C7](../volumes/C7-combinatorial-optimization.md). Cited works: 3.
+- **Claude E. Shannon** - Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [N8](../volumes/N8-fourier-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [D3](../volumes/D3-graph-theory.md), [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md) and 4 more. Cited works: 8.
 
 ## Recent results
 

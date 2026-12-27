@@ -230,8 +230,8 @@ Key ideas: averaging principle, adiabatic invariant, small divisors, Diophantine
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Vladimir I. Arnold** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [G4](../volumes/G4-manifolds.md), [G16](../volumes/G16-symplectic-geometry.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 6.
-- **Carl Gustav Jacob Jacobi** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N5](../volumes/N5-complex-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [G4](../volumes/G4-manifolds.md), [G6](../volumes/G6-riemann-surfaces.md) and 6 more. Cited works: 8.
+- **Vladimir I. Arnold** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [G4](../volumes/G4-manifolds.md), [G16](../volumes/G16-symplectic-geometry.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 7.
+- **Carl Gustav Jacob Jacobi** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N5](../volumes/N5-complex-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [G4](../volumes/G4-manifolds.md), [G6](../volumes/G6-riemann-surfaces.md) and 6 more. Cited works: 10.
 - **Jürgen Moser** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [N11](../volumes/N11-elliptic-equations.md), [N20](../volumes/N20-geometric-measure-theory.md), [G16](../volumes/G16-symplectic-geometry.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 6.
 - **Henri Poincaré** - Volumes: [A9](../volumes/A9-lie-algebras.md), [N2](../volumes/N2-multivariable-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md), [G1](../volumes/G1-topology.md), [G2](../volumes/G2-classical-geometry.md), [G3](../volumes/G3-curves-and-surfaces.md) and 8 more. Cited works: 18.
 - **Herbert Goldstein** - Volumes: [C8](../volumes/C8-classical-mechanics.md). Cited works: 2.

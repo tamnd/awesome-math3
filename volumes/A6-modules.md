@@ -260,17 +260,17 @@ Key ideas: Morita equivalence, generator of a module category, progenerator, bas
 The people whose works this volume cites most, and the people chosen for it.
 
 - **Emmy Noether** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md) and 2 more. Cited works: 8.
+- **Georg Frobenius** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [N4](../volumes/N4-ordinary-differential-equations.md), [G4](../volumes/G4-manifolds.md) and 3 more. Cited works: 15.
 - **Reinhold Baer** - Volumes: [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 4.
-- **Ferdinand Georg Frobenius** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [G4](../volumes/G4-manifolds.md), [D2](../volumes/D2-combinatorics.md). Cited works: 6.
-- **Georg Frobenius** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [G12](../volumes/G12-lie-groups.md), [T2](../volumes/T2-algebraic-number-theory.md), [D2](../volumes/D2-combinatorics.md). Cited works: 8.
 - **Gorô Azumaya** - Volumes: [A6](../volumes/A6-modules.md), [T5](../volumes/T5-local-fields.md). Cited works: 2.
 - **Hans Fitting** - Volumes: [A6](../volumes/A6-modules.md). Cited works: 2.
 - **Heinrich Maschke** - Volumes: [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A10](../volumes/A10-homological-algebra.md). Cited works: 2.
 - **Hyman Bass** - Volumes: [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 5.
 - **Irving Kaplansky** - Volumes: [A4](../volumes/A4-rings.md), [A6](../volumes/A6-modules.md), [D1](../volumes/D1-discrete-mathematics.md). Cited works: 3.
-- **Jean-Pierre Serre** - Volumes: [F6](../volumes/F6-category-theory.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A9](../volumes/A9-lie-algebras.md), [A10](../volumes/A10-homological-algebra.md) and 11 more. Cited works: 13.
+- **Jean-Pierre Serre** - Volumes: [F6](../volumes/F6-category-theory.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A9](../volumes/A9-lie-algebras.md), [A10](../volumes/A10-homological-algebra.md) and 11 more. Cited works: 14.
 - **Peter Gabriel** - Volumes: [F6](../volumes/F6-category-theory.md), [A6](../volumes/A6-modules.md), [A9](../volumes/A9-lie-algebras.md). Cited works: 3.
 - **Richard Brauer** - Volumes: [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A10](../volumes/A10-homological-algebra.md), [T2](../volumes/T2-algebraic-number-theory.md). Cited works: 5.
+- **Samuel Eilenberg** - Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md), [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [N20](../volumes/N20-geometric-measure-theory.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 10.
 
 ## Recent results
 

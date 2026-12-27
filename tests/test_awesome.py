@@ -68,3 +68,14 @@ def test_generated_text_has_no_dashes():
     _, _, _, files = aw.generate(HANDBOOK)
     for path, text in files.items():
         assert "\u2014" not in text, path
+
+
+@needs_handbook
+def test_aliases_join_the_names_of_one_person():
+    _, _, m, _ = aw.generate(HANDBOOK)
+    assert m.pid("P. Erdős") == m.pid("Paul Erdős")
+    assert m.person_name[m.pid("P. Erdős")] == "Paul Erdős"
+    # two different people with the same family name stay apart
+    assert m.pid("Klaus Wagner") != m.pid("Klaus W. Wagner")
+    assert m.is_org(m.pid("OpenAI"))
+    assert not m.is_org(m.pid("Paul Erdős"))

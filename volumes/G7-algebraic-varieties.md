@@ -254,7 +254,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Steven L. Kleiman** - Volumes: [G7](../volumes/G7-algebraic-varieties.md), [G13](../volumes/G13-schemes.md). Cited works: 5.
 - **Emmy Noether** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md) and 2 more. Cited works: 8.
 - **Heisuke Hironaka** - Volumes: [S1](../volumes/S1-numbers-to-100.md), [S7](../volumes/S7-shapes-area-and-volume.md), [A7](../volumes/A7-commutative-algebra.md), [G7](../volumes/G7-algebraic-varieties.md), [G13](../volumes/G13-schemes.md). Cited works: 4.
-- **Jean-Pierre Serre** - Volumes: [F6](../volumes/F6-category-theory.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A9](../volumes/A9-lie-algebras.md), [A10](../volumes/A10-homological-algebra.md) and 11 more. Cited works: 13.
+- **Jean-Pierre Serre** - Volumes: [F6](../volumes/F6-category-theory.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A9](../volumes/A9-lie-algebras.md), [A10](../volumes/A10-homological-algebra.md) and 11 more. Cited works: 14.
 
 ## Recent results
 

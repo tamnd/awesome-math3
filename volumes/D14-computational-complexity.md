@@ -222,18 +222,18 @@ Key ideas: permanent of a matrix, class #P, parsimonious reduction, #P-complete,
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Leslie G. Valiant** - Volumes: [D14](../volumes/D14-computational-complexity.md). Cited works: 5.
+- **Leslie G. Valiant** - Volumes: [D14](../volumes/D14-computational-complexity.md). Cited works: 6.
+- **Larry J. Stockmeyer** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 7.
 - **Michael Sipser** - Volumes: [F5](../volumes/F5-computability.md), [D5](../volumes/D5-coding-theory.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 6.
-- **Richard J. Lipton** - Volumes: [D14](../volumes/D14-computational-complexity.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 5.
+- **Richard J. Lipton** - Volumes: [D14](../volumes/D14-computational-complexity.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 6.
+- **Christos H. Papadimitriou** - Volumes: [D14](../volumes/D14-computational-complexity.md). Cited works: 4.
+- **Juris Hartmanis** - Volumes: [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 4.
+- **Stephen A. Cook** - Volumes: [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 5.
+- **Albert R. Meyer** - Volumes: [F5](../volumes/F5-computability.md), [A7](../volumes/A7-commutative-algebra.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 5.
 - **Avi Wigderson** - Volumes: [G17](../volumes/G17-geometric-group-theory.md), [D5](../volumes/D5-coding-theory.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 5.
-- **Christos H. Papadimitriou** - Volumes: [D14](../volumes/D14-computational-complexity.md). Cited works: 3.
-- **Juris Hartmanis** - Volumes: [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 3.
-- **Richard M. Karp** - Volumes: [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md), [C6](../volumes/C6-signal-processing.md) and 1 more. Cited works: 9.
-- **Stephen A. Cook** - Volumes: [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 4.
-- **A. R. Meyer** - Volumes: [D14](../volumes/D14-computational-complexity.md). Cited works: 2.
-- **Alexander A. Razborov** - Volumes: [D14](../volumes/D14-computational-complexity.md). Cited works: 2.
-- **Allan Borodin** - Volumes: [D14](../volumes/D14-computational-complexity.md). Cited works: 2.
-- **David Lichtenstein** - Volumes: [D14](../volumes/D14-computational-complexity.md). Cited works: 2.
+- **Lance Fortnow** - Volumes: [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 4.
+- **R. Ryan Williams** - Volumes: [D14](../volumes/D14-computational-complexity.md). Cited works: 3.
+- **Richard E. Stearns** - Volumes: [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 3.
 
 ## Recent results
 

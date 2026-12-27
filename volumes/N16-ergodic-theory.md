@@ -345,17 +345,17 @@ Key ideas: measure-preserving action, Følner sequence, amenable group, invarian
 The people whose works this volume cites most, and the people chosen for it.
 
 - **Harry Furstenberg** - Volumes: [N16](../volumes/N16-ergodic-theory.md). Cited works: 8.
+- **Donald S. Ornstein** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 7.
 - **Benjamin Weiss** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 6.
+- **Aleksandr Khinchin** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [T8](../volumes/T8-diophantine-approximation.md), [P1](../volumes/P1-probability.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 10.
+- **John von Neumann** - Volumes: [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N10](../volumes/N10-dynamical-systems.md), [N12](../volumes/N12-spectral-theory.md) and 10 more. Cited works: 21.
 - **Norbert Wiener** - Volumes: [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N12](../volumes/N12-spectral-theory.md), [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [P3](../volumes/P3-probability-theory.md) and 3 more. Cited works: 11.
-- **Paul R. Halmos** - Volumes: [F1](../volumes/F1-proofs.md), [F3](../volumes/F3-set-theory.md), [F4](../volumes/F4-formal-mathematics.md), [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N16](../volumes/N16-ergodic-theory.md), [D1](../volumes/D1-discrete-mathematics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 9.
+- **Paul R. Halmos** - Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [F3](../volumes/F3-set-theory.md), [F4](../volumes/F4-formal-mathematics.md), [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N16](../volumes/N16-ergodic-theory.md), [D1](../volumes/D1-discrete-mathematics.md) and 1 more. Cited works: 10.
 - **Yakov G. Sinai** - Volumes: [N16](../volumes/N16-ergodic-theory.md). Cited works: 5.
-- **Donald S. Ornstein** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 4.
-- **John von Neumann** - Volumes: [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N10](../volumes/N10-dynamical-systems.md), [N12](../volumes/N12-spectral-theory.md) and 10 more. Cited works: 20.
-- **A. Khintchine** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [T8](../volumes/T8-diophantine-approximation.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 5.
-- **Donald Ornstein** - Volumes: [N16](../volumes/N16-ergodic-theory.md). Cited works: 3.
+- **Vladimir A. Rokhlin** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [G9](../volumes/G9-differential-topology.md). Cited works: 5.
 - **Roy L. Adler** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md). Cited works: 3.
 - **Thierry de la Rue** - Volumes: [N16](../volumes/N16-ergodic-theory.md). Cited works: 3.
-- **Vladimir A. Rokhlin** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [G9](../volumes/G9-differential-topology.md). Cited works: 4.
+- **Yitzhak Katznelson** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md). Cited works: 4.
 
 ## Recent results
 
