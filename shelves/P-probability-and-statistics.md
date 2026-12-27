@@ -54,6 +54,14 @@ The books that the chapters of this shelf cite most often.
 - [Theory of Point Estimation](https://doi.org/10.1007/b98854) - E. L. Lehmann and George Casella, 1998, book, Springer. The standard graduate text; sufficiency, completeness and exponential families in Chapter 1, unbiased estimation in Chapter 2. Cited in [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md).
 - [Introduction to Probability](https://math.dartmouth.edu/~prob/prob/prob.pdf) - Charles M. Grinstead and J. Laurie Snell, 1997, book (free), American Mathematical Society. A free first course with many simulations and historical remarks. Cited in [S13](../volumes/S13-data-and-chance.md), [S21](../volumes/S21-counting-and-probability.md), [D1](../volumes/D1-discrete-mathematics.md), [P1](../volumes/P1-probability.md).
 
+## Resources
+
+The general resources that are most useful for this shelf. All resources are on the [resources page](../topics/resources.md).
+
+- [OpenStax mathematics](https://openstax.org/subjects/math) - Free. Free textbooks from Rice University for algebra, precalculus, calculus and statistics, with exercises and answers.
+- [SciPy](https://scipy.org/) - Free. The Python library for scientific computing, with linear algebra, optimization, integration, statistics and signal processing.
+- [The R Project for Statistical Computing](https://www.r-project.org/) - Free. A language and environment for statistics and graphics, with thousands of packages for statistical methods.
+
 ## People
 
 The people of this shelf are on the [people page](../topics/people.md#probability-and-statistics).

@@ -59,6 +59,16 @@ The books that the chapters of this shelf cite most often.
 - **Japanese Grade 7 Mathematics** - Kunihiko Kodaira, 1992, book, University of Chicago School Mathematics Project. Kodaira is the editor; Hiromi Nagata translated the book and George Fowler edited the translation. Cited in [S10](../volumes/S10-integers-and-rational-numbers.md), [S11](../volumes/S11-expressions-and-equations.md), [S12](../volumes/S12-geometry-and-transformations.md), [S13](../volumes/S13-data-and-chance.md).
 - [Introduction to Algebra](https://artofproblemsolving.com/store/book/intro-algebra) - Richard Rusczyk, 2007, book, AoPS Incorporated. A second edition appeared in 2015 with the ISBN 978-1-934124-14-7. Cited in [S11](../volumes/S11-expressions-and-equations.md), [S14](../volumes/S14-linear-functions.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md).
 
+## Resources
+
+The general resources that are most useful for this shelf. All resources are on the [resources page](../topics/resources.md).
+
+- [Art of Problem Solving wiki](https://artofproblemsolving.com/wiki/) - Free. A wiki of problems and solutions from mathematics competitions, with articles on the methods they use.
+- [Desmos graphing calculator](https://www.desmos.com/calculator) - Free. A graphing calculator in the browser, with sliders to see how a graph changes with a parameter.
+- [GeoGebra](https://www.geogebra.org/) - Free. Dynamic software for geometry, graphs and algebra, to draw a construction and move its points.
+- [Khan Academy, mathematics](https://www.khanacademy.org/math) - Free. Lessons and practice for school mathematics, from arithmetic to calculus, with hints for each step.
+- [OpenStax mathematics](https://openstax.org/subjects/math) - Free. Free textbooks from Rice University for algebra, precalculus, calculus and statistics, with exercises and answers.
+
 ## People
 
 The people of this shelf are on the [people page](../topics/people.md#school).

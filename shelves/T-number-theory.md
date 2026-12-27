@@ -57,6 +57,15 @@ The books that the chapters of this shelf cite most often.
 - **An Introduction to the Theory of Numbers** - Ivan Niven, Herbert S. Zuckerman and others, 1991, book, Wiley. Chapter 2 treats congruences, the Chinese remainder theorem, polynomial congruences, Lagrange's theorem, Wilson's theorem and the lifting of roots to prime powers, with many exercises. Cited in [T1](../volumes/T1-elementary-number-theory.md).
 - [Local Fields](https://doi.org/10.1007/978-1-4757-5673-9) - Jean-Pierre Serre, 1979, book, Springer. Translated from the French by Marvin Jay Greenberg. Its third part treats group cohomology and Galois cohomology, and the fourth part uses them for local class field theory. Cited in [A10](../volumes/A10-homological-algebra.md), [T5](../volumes/T5-local-fields.md).
 
+## Resources
+
+The general resources that are most useful for this shelf. All resources are on the [resources page](../topics/resources.md).
+
+- [FLINT](https://flintlib.org/) - Free. A C library for fast arithmetic in number theory, with integers, polynomials, matrices and ball arithmetic for real and complex numbers.
+- [OSCAR](https://www.oscar-system.org/) - Free. A computer algebra system in Julia that joins GAP, Singular, polymake and Antic for algebra, geometry and number theory.
+- [The L-functions and modular forms database](https://www.lmfdb.org/) - Free. A database of L-functions, modular forms, elliptic curves, number fields and Galois groups, with the data computed and checked.
+- [The On-Line Encyclopedia of Integer Sequences](https://oeis.org/) - Free. A database of integer sequences, where you type the first terms of a sequence and get its formulas, references and programs.
+
 ## People
 
 The people of this shelf are on the [people page](../topics/people.md#number-theory).

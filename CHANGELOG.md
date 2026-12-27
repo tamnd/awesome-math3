@@ -4,6 +4,11 @@ All important changes to this list and its tools are in this file. The format fo
 
 ## [Unreleased]
 
+### Added
+
+- 60 general resources in `data/resources.yaml`, in eight groups: search, reference works, questions, history, formal mathematics, software, open textbooks and open courses.
+- A Resources section on each shelf page, with the resources for that shelf.
+
 ## [0.1.0] - 2026-12-27
 
 This release closes milestone M1, the generator and the first pages.

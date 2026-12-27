@@ -68,6 +68,18 @@ The books that the chapters of this shelf cite most often.
 - **Die lineale Ausdehnungslehre, ein neuer Zweig der Mathematik** - Hermann Grassmann, 1844, book (free), Otto Wigand, Leipzig. In German. The first theory of quantities of many dimensions built from sums and multiples. Lloyd C. Kannenberg translated it into English as A New Branch of Mathematics (Open Court, 1995). Cited in [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A6](../volumes/A6-modules.md), [N2](../volumes/N2-multivariable-calculus.md), [G4](../volumes/G4-manifolds.md).
 - [Numerical Linear Algebra](https://doi.org/10.1137/1.9780898719574) - Lloyd N. Trefethen and David Bau III, 1997, book, SIAM. Lecture 20 counts the operations of Gaussian elimination; Lectures 21 and 22 treat pivoting and its stability. Cited in [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [P2](../volumes/P2-statistics.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md).
 
+## Resources
+
+The general resources that are most useful for this shelf. All resources are on the [resources page](../topics/resources.md).
+
+- [3Blue1Brown](https://www.3blue1brown.com/) - Free. Animated lessons by Grant Sanderson that show the ideas of linear algebra, calculus and other topics as pictures.
+- [GAP](https://www.gap-system.org/) - Free. A system for computational discrete algebra, in particular group theory, with libraries of small groups and character tables.
+- [Groupprops](https://groupprops.subwiki.org/) - Free. A wiki on group theory, with pages for group properties, the implications between them and examples of small groups.
+- [Macaulay2](https://macaulay2.com/) - Free. A system for research in commutative algebra and algebraic geometry, with Gröbner bases and free resolutions.
+- [OSCAR](https://www.oscar-system.org/) - Free. A computer algebra system in Julia that joins GAP, Singular, polymake and Antic for algebra, geometry and number theory.
+- [Singular](https://www.singular.uni-kl.de/) - Free. A computer algebra system for polynomial computations, with a focus on commutative algebra, algebraic geometry and singularity theory.
+- [The Stacks Project](https://stacks.math.columbia.edu/) - Free. An open text on algebraic geometry and algebraic stacks, with a fixed tag for each result so that a reference never changes.
+
 ## People
 
 The people of this shelf are on the [people page](../topics/people.md#algebra).

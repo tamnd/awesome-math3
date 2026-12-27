@@ -77,6 +77,15 @@ The books that the chapters of this shelf cite most often.
 - [Numerical Methods for Least Squares Problems](https://doi.org/10.1137/1.9781611971484) - Åke Björck, 1996, book, SIAM. The standard reference on the computation of least squares solutions; Chapter 1 gives the sensitivity of the problem and Chapter 2 compares the normal equations with QR. Cited in [A1](../volumes/A1-linear-algebra.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md).
 - [Introduction to Modern Cryptography](https://doi.org/10.1201/9781351133036) - Jonathan Katz and Yehuda Lindell, 2020, book, Chapman and Hall/CRC. Definitions of security by games, proofs by reduction, one-way functions, pseudorandom functions, block ciphers, authentication codes, hash functions, public-key encryption, signatures and the random oracle model. Cited in [C9](../volumes/C9-cryptography.md).
 
+## Resources
+
+The general resources that are most useful for this shelf. All resources are on the [resources page](../topics/resources.md).
+
+- [FLINT](https://flintlib.org/) - Free. A C library for fast arithmetic in number theory, with integers, polynomials, matrices and ball arithmetic for real and complex numbers.
+- [Julia](https://julialang.org/) - Free. A fast programming language for numerical and scientific computing.
+- [NIST Digital Library of Mathematical Functions](https://dlmf.nist.gov/) - Free. The reference of the special functions, with formulas, graphs, methods of computation and a source for each formula.
+- [SciPy](https://scipy.org/) - Free. The Python library for scientific computing, with linear algebra, optimization, integration, statistics and signal processing.
+
 ## People
 
 The people of this shelf are on the [people page](../topics/people.md#computation-and-applications).

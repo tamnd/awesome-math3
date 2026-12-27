@@ -901,6 +901,10 @@ class Pages:
                     L += [f"### {LEVEL_NAMES[lv]}", ""]
                     L += [course_line(c, "../volumes/", m) for c in sorted(group, key=lambda c: (c.get("institution", ""), c["title"]))]
                     L.append("")
+        tools = sorted((r for r in m.resources if letter in (r.get("shelves") or [])), key=lambda r: label(r["title"]).lower())
+        if tools:
+            L += ["## Resources", "", "The general resources that are most useful for this shelf. All resources are on the [resources page](../topics/resources.md).", ""]
+            L += [resource_line(r) for r in tools] + [""]
         if any(m.person_shelves(p)[:1] == [letter] for p in m.people_on_page()):
             L += ["## People", "", f"The people of this shelf are on the [people page](../topics/people.md#{anchor(name)})."]
         L += self.footer()

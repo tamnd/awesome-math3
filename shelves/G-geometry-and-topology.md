@@ -82,6 +82,21 @@ The books that the chapters of this shelf cite most often.
 - [Elementary Differential Geometry](https://doi.org/10.1007/978-1-84882-891-9) - Andrew Pressley, 2010, book, Springer. A first text on curves and surfaces with many worked examples. Chapter 2 treats curvature and torsion, and the later chapters treat surfaces, geodesics and the Gauss-Bonnet theorem. Cited in [G3](../volumes/G3-curves-and-surfaces.md).
 - [The Rising Sea: Foundations of Algebraic Geometry](https://doi.org/10.1515/9780691268682) - Ravi Vakil, 2025, book, Princeton University Press. Foundations of algebraic geometry through exercises. Chapter 2 is about sheaves. Cited in [G13](../volumes/G13-schemes.md).
 
+## Resources
+
+The general resources that are most useful for this shelf. All resources are on the [resources page](../topics/resources.md).
+
+- [GeoGebra](https://www.geogebra.org/) - Free. Dynamic software for geometry, graphs and algebra, to draw a construction and move its points.
+- [Kerodon](https://kerodon.net/) - Free. An online text on categorical homotopy theory and higher categories by Jacob Lurie, with tags in the style of the Stacks Project.
+- [Macaulay2](https://macaulay2.com/) - Free. A system for research in commutative algebra and algebraic geometry, with Gröbner bases and free resolutions.
+- [nLab](https://ncatlab.org/nlab/show/HomePage) - Free. A wiki on mathematics, physics and philosophy from the point of view of category theory and higher category theory.
+- [OSCAR](https://www.oscar-system.org/) - Free. A computer algebra system in Julia that joins GAP, Singular, polymake and Antic for algebra, geometry and number theory.
+- [Singular](https://www.singular.uni-kl.de/) - Free. A computer algebra system for polynomial computations, with a focus on commutative algebra, algebraic geometry and singularity theory.
+- [SnapPy](https://snappy.computop.org/) - Free. A program for the study of the topology and geometry of 3-manifolds, with a focus on hyperbolic structures.
+- [The archive of Andrew Ranicki](https://www.maths.ed.ac.uk/~v1ranick/) - Free. Scans of books, lecture notes and papers in topology and algebra that are hard to find elsewhere, collected by Andrew Ranicki.
+- [The Stacks Project](https://stacks.math.columbia.edu/) - Free. An open text on algebraic geometry and algebraic stacks, with a fixed tag for each result so that a reference never changes.
+- [Topospaces](https://topospaces.subwiki.org/) - Free. A wiki on topology, with pages for the properties of spaces and the implications between them.
+
 ## People
 
 The people of this shelf are on the [people page](../topics/people.md#geometry-and-topology).
