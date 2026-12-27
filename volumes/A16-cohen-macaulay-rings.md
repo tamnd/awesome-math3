@@ -27,7 +27,7 @@ The books that most chapters of this volume cite.
 
 ## Chapters in the plan
 
-1 Regular sequences and depth; 2 Koszul complexes; 3 Projective dimension and the Auslander-Buchsbaum formula; 4 Regular local rings and Serre's theorem; 5 Cohen-Macaulay rings and modules; 6 Gorenstein rings and injective resolutions; 7 Canonical modules; 8 Local cohomology; 9 Local duality; 10 Hilbert functions and multiplicity; 11 Stanley-Reisner rings and the upper bound theorem; 12 Rings of invariants and the Hochster-Roberts theorem.
+1 Regular sequences and depth; 2 Koszul complexes; 3 Projective dimension and the Auslander-Buchsbaum formula; 4 Regular local rings: Serre's theorem, and the Auslander-Buchsbaum theorem that they are unique factorization domains; 5 Cohen-Macaulay rings and modules; 6 Gorenstein rings and injective resolutions; 7 Canonical modules; 8 Local cohomology; 9 Local duality; 10 Hilbert functions and multiplicity; 11 Stanley-Reisner rings and the upper bound theorem; 12 Rings of invariants and the Hochster-Roberts theorem.
 
 ## More works
 
@@ -54,4 +54,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

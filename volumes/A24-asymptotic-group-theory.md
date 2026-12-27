@@ -46,7 +46,7 @@ Lubotzky and Segal, Subgroup Growth (2003); Tao, Expansion in Finite Simple Grou
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- [Terence Tao](https://www.math.ucla.edu/~tao/) - Born 1975, Harmonic analysis, partial differential equations and combinatorics. Writes textbooks and lecture notes on real analysis, measure theory and harmonic analysis that the analysis volumes cite, and works on dispersive equations and additive combinatorics. Volumes: [S20](../volumes/S20-sequences-and-series.md), [F1](../volumes/F1-proofs.md), [F4](../volumes/F4-formal-mathematics.md), [F22](../volumes/F22-proof-mining.md), [F24](../volumes/F24-large-scale-formalization.md), [A24](../volumes/A24-asymptotic-group-theory.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md) and 18 more. Cited works: 28.
+- [Terence Tao](https://www.math.ucla.edu/~tao/) - Born 1975, Harmonic analysis, partial differential equations and combinatorics. Writes textbooks and lecture notes on real analysis, measure theory and harmonic analysis that the analysis volumes cite, and works on dispersive equations and additive combinatorics. Volumes: [S20](../volumes/S20-sequences-and-series.md), [F1](../volumes/F1-proofs.md), [F4](../volumes/F4-formal-mathematics.md), [F8](../volumes/F8-model-theory.md), [F22](../volumes/F22-proof-mining.md), [F24](../volumes/F24-large-scale-formalization.md), [A24](../volumes/A24-asymptotic-group-theory.md), [N3](../volumes/N3-real-analysis.md) and 19 more. Cited works: 28.
 
 ## Recent research in the plan
 
@@ -60,4 +60,4 @@ Little support: `Mathlib/Combinatorics/Additive` (`ApproximateSubgroup.lean`), `
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

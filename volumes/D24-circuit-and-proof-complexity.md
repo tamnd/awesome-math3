@@ -33,7 +33,6 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 - [Boolean Function Complexity: Advances and Frontiers](https://doi.org/10.1007/978-3-642-24508-4) - Stasys Jukna, 2012, book, Springer. A reference text on lower bounds for Boolean circuits, formulas, branching programs, communication protocols and proof systems.
 - [Proof Complexity](https://doi.org/10.1017/9781108242066) - Jan Krajíček, 2019, book, Cambridge University Press. A monograph on propositional proof systems, from resolution and Frege systems to bounded arithmetic, feasible interpolation and lower bound methods.
-- [Nonuniform ACC Circuit Lower Bounds](https://doi.org/10.1145/2559903) - Ryan Williams, 2014, article, Journal of the ACM. Proves that NEXP does not have polynomial-size ACC^0 circuits, from an algorithm for ACC^0 satisfiability that is faster than brute force.
 - [Automating Resolution is NP-Hard](https://doi.org/10.1145/3409472) - Albert Atserias and Moritz Müller, 2020, article, Journal of the ACM. Proves that it is NP-hard to find resolution refutations of a size polynomial in the size of the shortest one.
 - [Superpolynomial Lower Bounds Against Low-Depth Algebraic Circuits](https://doi.org/10.1145/3734215) - Nutan Limaye, Srikanth Srinivasan and others, 2025, article, Journal of the ACM. The journal version of the first superpolynomial lower bounds for constant-depth algebraic circuits over fields of characteristic zero.
 - [A survey of lower bounds in arithmetic circuit complexity](https://github.com/dasarpmar/lowerbounds-survey) - Ramprasad Saptharishi, 2021, lecture notes (free). A free survey, written with other contributors, of lower bounds for arithmetic circuits, from depth-three and depth-four circuits to the 2021 bound for constant-depth circuits of Limaye, Srinivasan and Tavenas.
@@ -62,4 +61,4 @@ Little support: `Mathlib/Computability` has Turing machines but no circuits or p
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

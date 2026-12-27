@@ -162,7 +162,7 @@ The mathematics of classical mechanics, quantum mechanics, statistical mechanics
 
 ## 4. Computer scientist
 
-For: Computer scientist. Goals: [D14 Computational Complexity](../volumes/D14-computational-complexity.md), [D15 Randomized Algorithms](../volumes/D15-randomized-algorithms.md), [F7 Type Theory](../volumes/F7-type-theory.md), [F5 Computability](../volumes/F5-computability.md), [C9 Cryptography](../volumes/C9-cryptography.md), [D4 Probabilistic Method](../volumes/D4-probabilistic-method.md), [C7 Combinatorial Optimization](../volumes/C7-combinatorial-optimization.md), [F6 Category Theory](../volumes/F6-category-theory.md), [D5 Coding Theory](../volumes/D5-coding-theory.md), [P5 Information Theory](../volumes/P5-information-theory.md). 35 volumes, about 14,985 pages.
+For: Computer scientist. Goals: [D14 Computational Complexity](../volumes/D14-computational-complexity.md), [D15 Randomized Algorithms](../volumes/D15-randomized-algorithms.md), [F7 Type Theory](../volumes/F7-type-theory.md), [F5 Computability](../volumes/F5-computability.md), [C9 Cryptography](../volumes/C9-cryptography.md), [D4 Probabilistic Method](../volumes/D4-probabilistic-method.md), [C7 Combinatorial Optimization](../volumes/C7-combinatorial-optimization.md), [F6 Category Theory](../volumes/F6-category-theory.md), [D5 Coding Theory](../volumes/D5-coding-theory.md), [P5 Information Theory](../volumes/P5-information-theory.md). 35 volumes, about 15,103 pages.
 
 Logic, Lean and type theory, discrete mathematics to the probabilistic method, algorithms to complexity and randomized algorithms, algebra and number theory to cryptography and coding theory, information theory and combinatorial optimization. F4 Formal Mathematics comes early: a computer scientist often meets Lean before abstract algebra.
 
@@ -196,7 +196,7 @@ Logic, Lean and type theory, discrete mathematics to the probabilistic method, a
 28. [C4 Optimization](../volumes/C4-optimization.md), released.
 29. [D5 Coding Theory](../volumes/D5-coding-theory.md), released.
 30. [P4 Stochastic Processes](../volumes/P4-stochastic-processes.md), released.
-31. [C9 Cryptography](../volumes/C9-cryptography.md), being written.
+31. [C9 Cryptography](../volumes/C9-cryptography.md), released.
 32. [D14 Computational Complexity](../volumes/D14-computational-complexity.md), being written.
 33. [D15 Randomized Algorithms](../volumes/D15-randomized-algorithms.md), planned.
 34. [P5 Information Theory](../volumes/P5-information-theory.md), being written.
@@ -237,7 +237,7 @@ Linear algebra, probability and statistics, numerical linear algebra, optimizati
 
 ## 6. Algebraic geometry
 
-For: Self-learner aiming at algebraic geometry. Goals: [G22 Birational Geometry](../volumes/G22-birational-geometry.md), [G23 Stacks and Moduli](../volumes/G23-stacks-and-moduli.md), [G19 Étale Cohomology](../volumes/G19-etale-cohomology.md), [G6 Riemann Surfaces](../volumes/G6-riemann-surfaces.md). 39 volumes, about 17,255 pages.
+For: Self-learner aiming at algebraic geometry. Goals: [G22 Birational Geometry](../volumes/G22-birational-geometry.md), [G23 Stacks and Moduli](../volumes/G23-stacks-and-moduli.md), [G19 Étale Cohomology](../volumes/G19-etale-cohomology.md), [G6 Riemann Surfaces](../volumes/G6-riemann-surfaces.md). 39 volumes, about 17,265 pages.
 
 The algebra line to schemes and their cohomology (A1 to A7, F6, A10, G7, G13, G14), the complex line to complex geometry (N5, G4, G5, G6, G8, G11, G15), then étale cohomology, birational geometry, and stacks and moduli. Stacks and moduli need A11 Algebraic Groups, which brings A8 and F14 Monoidal Categories. The shortest road to schemes, with nothing more, is the closure of G14: 17 volumes and 7,506 pages, with no analysis after N3.
 
@@ -313,7 +313,7 @@ Real, complex, measure, functional and Fourier analysis, then classical PDE, ell
 
 ## 8. The Langlands program
 
-For: Number theorist aiming at the Langlands program. Goals: [X3 The Langlands Program](../volumes/X3-langlands-program.md). 43 volumes, about 19,138 pages.
+For: Number theorist aiming at the Langlands program. Goals: [X3 The Langlands Program](../volumes/X3-langlands-program.md). 43 volumes, about 19,148 pages.
 
 It reaches X3 through both of its sides: automorphic forms (T7, G12, N12, A21, T11) and Galois representations (T5, T6, G19, T12), with A11 for the dual group; A11 brings A8 and F14. Adding X2 Derived Algebraic Geometry and A12 Geometric Representation Theory then gives X4 Geometric Langlands.
 
@@ -420,7 +420,7 @@ Logic, set theory, computability, type theory and proof theory, then model theor
 21. [D4 Probabilistic Method](../volumes/D4-probabilistic-method.md), released.
 22. [F8 Model Theory](../volumes/F8-model-theory.md), being written.
 23. [F9 Forcing](../volumes/F9-forcing.md), released.
-24. [F13 Proof Theory](../volumes/F13-proof-theory.md), planned.
+24. [F13 Proof Theory](../volumes/F13-proof-theory.md), being written.
 25. [D7 Extremal Combinatorics](../volumes/D7-extremal-combinatorics.md), released.
 26. [F16 Large Cardinals and Inner Models](../volumes/F16-large-cardinals.md), planned.
 27. [F19 Stability and Neostability](../volumes/F19-neostability.md), planned.
@@ -530,4 +530,4 @@ For a strong student at the end of high school: olympiad geometry, then proofs, 
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

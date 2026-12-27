@@ -47,7 +47,7 @@ Milne, Étale Cohomology (1980); Milne, Lectures on Étale Cohomology (online); 
 
 Những người có công trình được tập này trích dẫn nhiều nhất, và những người được chọn cho tập này.
 
-- **James S. Milne** - Các tập: [F14](../volumes/F14-monoidal-categories.md), [G19](../volumes/G19-etale-cohomology.md), [T6](../volumes/T6-class-field-theory.md), [T10](../volumes/T10-abelian-varieties.md). Số công trình được trích dẫn: 5.
+- **James S. Milne** - Các tập: [F14](../volumes/F14-monoidal-categories.md), [G19](../volumes/G19-etale-cohomology.md), [T6](../volumes/T6-class-field-theory.md), [T10](../volumes/T10-abelian-varieties.md). Số công trình được trích dẫn: 6.
 
 ## Nghiên cứu gần đây trong kế hoạch
 
@@ -61,4 +61,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `87d30a7`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.60. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

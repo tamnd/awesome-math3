@@ -25,7 +25,7 @@ Shelf D holds the mathematics of finite and discrete structures: counting, graph
 - [D8 Additive Combinatorics](../volumes/D8-additive-combinatorics.md) - Graduate, planned; needs D7, N8, N16, A3, P5. 5 works.
 - [D9 Boolean Functions](../volumes/D9-boolean-functions.md) - Graduate, planned; needs D4. 5 works.
 - [D13 Posets, Lattices and Matroids](../volumes/D13-posets-lattices-matroids.md) - Graduate, planned; needs D2, D3. 6 works.
-- [D14 Computational Complexity](../volumes/D14-computational-complexity.md) - Graduate, being written; needs F5, D4, D12. Read: [Read online](https://math3.tamnd.com/read/d14/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D14-computational-complexity.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D14-computational-complexity.epub). 138 works, 3 courses.
+- [D14 Computational Complexity](../volumes/D14-computational-complexity.md) - Graduate, being written; needs F5, D4, D12. Read: [Read online](https://math3.tamnd.com/read/d14/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/D14-computational-complexity.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/D14-computational-complexity.epub). 171 works, 3 courses.
 - [D15 Randomized Algorithms](../volumes/D15-randomized-algorithms.md) - Graduate, planned; needs D4, D12, P4. 6 works.
 - [D16 Pseudorandomness](../volumes/D16-pseudorandomness.md) - Graduate, planned; needs D5, D14. 4 works.
 
@@ -39,8 +39,8 @@ Shelf D holds the mathematics of finite and discrete structures: counting, graph
 - [D21 Higher-Order Fourier Analysis](../volumes/D21-higher-order-fourier-analysis.md) - Research, planned; needs D8. 6 works.
 - [D22 Spectral Graph Theory and Expanders](../volumes/D22-spectral-graph-theory.md) - Research, planned; needs D16. 6 works.
 - [D23 Incidence Geometry and the Polynomial Method](../volumes/D23-polynomial-method.md) - Research, planned; needs D7, G5. 6 works.
-- [D24 Circuit and Proof Complexity](../volumes/D24-circuit-and-proof-complexity.md) - Research, planned; needs D9, D14. 6 works.
-- [D25 Probabilistically Checkable Proofs](../volumes/D25-probabilistically-checkable-proofs.md) - Research, planned; needs D9, D16. 6 works.
+- [D24 Circuit and Proof Complexity](../volumes/D24-circuit-and-proof-complexity.md) - Research, planned; needs D9, D14. 5 works.
+- [D25 Probabilistically Checkable Proofs](../volumes/D25-probabilistically-checkable-proofs.md) - Research, planned; needs D9, D16. 5 works.
 - [D26 Fine-Grained Complexity](../volumes/D26-fine-grained-complexity.md) - Research, planned; needs D14, D15. 5 works.
 
 ## Most cited books
@@ -59,9 +59,9 @@ The books that the chapters of this shelf cite most often.
 - **The Art of Computer Programming, Volume 3: Sorting and Searching** - Donald E. Knuth, 1998, book, Addison-Wesley. Section 5.2.1 analyses insertion sort with inversions, Section 5.2.4 merge sort, Section 5.3.1 the minimum number of comparisons for sorting, with the method of Ford and Johnson, and Section 6.2.1 binary search. Cited in [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md), [D12](../volumes/D12-algorithms.md).
 - [Discrete Mathematics: Elementary and Beyond](https://doi.org/10.1007/b97469) - László Lovász, József Pelikán and others, 2003, book, Springer. A first course in discrete mathematics. Chapter 1, "Let's count!", counts subsets, sequences and permutations from small puzzles. Cited in [D1](../volumes/D1-discrete-mathematics.md).
 - **Catalan Numbers** - Richard P. Stanley, 2015, book, Cambridge University Press. A list of 214 kinds of objects that the Catalan numbers count, with proofs, exercises and a chapter on the history of the numbers. Cited in [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md).
+- [Computational Complexity: A Modern Approach](https://doi.org/10.1017/CBO9780511804090) - Sanjeev Arora and Boaz Barak, 2009, book, Cambridge University Press. A graduate textbook on complexity theory. Chapter 1 counts the steps of Turing machines and of their simulations, Chapter 2 proves the Cook-Levin theorem, and Chapter 3 proves the hierarchy theorems and the theorem of Baker, Gill and Solovay. Chapter 11 introduces the PCP theorem and the difficulty of approximation, and Chapter 22 gives proofs of PCP theorems with the Fourier transform. Cited in [F5](../volumes/F5-computability.md), [D14](../volumes/D14-computational-complexity.md).
 - [Problem-Solving Strategies](https://doi.org/10.1007/b97682) - Arthur Engel, 1998, book, Springer. A training book for olympiads, arranged by method: invariants, colourings, the extremal principle, the box principle, enumeration, games and more, with many problems from competitions and their solutions. Cited in [S21](../volumes/S21-counting-and-probability.md), [S24](../volumes/S24-precalculus.md), [T1](../volumes/T1-elementary-number-theory.md), [D11](../volumes/D11-olympiad-combinatorics.md).
 - [The Theory of Error-Correcting Codes](https://doi.org/10.1016/s0924-6509(08)x7030-8) - F. J. MacWilliams and N. J. A. Sloane, 1977, book, North-Holland. The standard reference on algebraic codes, with weight enumerators, designs from codes, Reed-Muller codes and tables of the best codes. Cited in [D5](../volumes/D5-coding-theory.md).
-- **The Art and Craft of Problem Solving** - Paul Zeitz, 2017, book, Wiley. Strategies and tactics for problems, from getting started and looking at small cases to writing up, with chapters on combinatorics, number theory and calculus for the olympiad reader. Cited in [S20](../volumes/S20-sequences-and-series.md), [S21](../volumes/S21-counting-and-probability.md), [D11](../volumes/D11-olympiad-combinatorics.md).
 
 ## Courses
 
@@ -99,4 +99,4 @@ The people of this shelf are on the [people page](../topics/people.md#discrete-m
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

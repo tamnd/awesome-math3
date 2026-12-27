@@ -25,7 +25,6 @@ A proof can be written so that a verifier who reads three random bits of it catc
 Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập này.
 
 - [Locally testable codes with constant rate, distance, and locality](https://doi.org/10.1145/3519935.3520024) - Irit Dinur, Shai Evra và cs., 2022, bài báo hội nghị (miễn phí), Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing (STOC 2022). Builds the first locally testable codes with constant rate, distance and locality, from a two-dimensional left-right Cayley complex.
-- [The PCP theorem by gap amplification](https://doi.org/10.1145/1236457.1236459) - Irit Dinur, 2007, bài báo, Journal of the ACM. A combinatorial proof of the PCP theorem that amplifies the gap of a constraint graph step by step with expander graphs and composition.
 - [On the Unique Games Conjecture (Invited Survey)](https://doi.org/10.1109/CCC.2010.19) - Subhash Khot, 2010, bài báo hội nghị, 2010 IEEE 25th Annual Conference on Computational Complexity. A survey of the Unique Games Conjecture, its consequences for the hardness of approximation and the attempts to prove or refute it.
 - [Subexponential Algorithms for Unique Games and Related Problems](https://doi.org/10.1145/2775105) - Sanjeev Arora, Boaz Barak và cs., 2015, bài báo, Journal of the ACM. Gives an algorithm for Unique Games and related problems such as small set expansion that runs in subexponential time.
 - [Pseudorandom sets in Grassmann graph have near-perfect expansion](https://doi.org/10.4007/annals.2023.198.1.1) - Subhash Khot, Dor Minzer và cs., 2023, bài báo, Annals of Mathematics. Proves that sets in the Grassmann graph with no local structure expand almost fully, which completes the proof of the 2-to-2 games theorem.
@@ -39,7 +38,6 @@ Arora and Barak, Computational Complexity (2009), chapters 11, 18 and 22; Dinur,
 
 Những người có công trình được tập này trích dẫn nhiều nhất, và những người được chọn cho tập này.
 
-- **Irit Dinur** - Các tập: [D16](../volumes/D16-pseudorandomness.md), [D25](../volumes/D25-probabilistically-checkable-proofs.md). Số công trình được trích dẫn: 2.
 - **Subhash Khot** - Các tập: [D9](../volumes/D9-boolean-functions.md), [D25](../volumes/D25-probabilistically-checkable-proofs.md). Số công trình được trích dẫn: 2.
 
 ## Kết quả gần đây
@@ -62,4 +60,4 @@ Little support.
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `87d30a7`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.60. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

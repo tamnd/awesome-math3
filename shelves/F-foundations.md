@@ -20,13 +20,13 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 
 ### Graduate
 
-- [F8 Model Theory](../volumes/F8-model-theory.md) - Graduate, being written; needs F2, F3, A5. Read: [Read online](https://math3.tamnd.com/read/f8/). 3 works, 1 course.
+- [F8 Model Theory](../volumes/F8-model-theory.md) - Graduate, being written; needs F2, F3, A5. Read: [Read online](https://math3.tamnd.com/read/f8/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/F8-model-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/F8-model-theory.epub). 60 works, 1 course.
 - [F9 Forcing](../volumes/F9-forcing.md) - Graduate, released; needs F2, G1. Read: [Read online](https://math3.tamnd.com/read/f9/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing.epub), [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing-vi.pdf), [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing-vi.epub). 114 works, 3 courses.
 - [F10 Topos Theory](../volumes/F10-topos-theory.md) - Graduate, planned; needs F2, F6. 4 works.
 - [F11 Homotopy Type Theory](../volumes/F11-homotopy-type-theory.md) - Graduate, planned; needs F7, G5. 5 works.
 - [F12 History of Mathematics](../volumes/F12-history-of-mathematics.md) - Graduate, planned; needs A5, N5, G2. 5 works.
-- [F13 Proof Theory](../volumes/F13-proof-theory.md) - Graduate, planned; needs F3, F5, F7. 3 works.
-- [F14 Monoidal Categories](../volumes/F14-monoidal-categories.md) - Graduate, being written; needs F6, A8. Read: [Read online](https://math3.tamnd.com/read/f14/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/F14-monoidal-categories.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/F14-monoidal-categories.epub). 54 works, 3 courses.
+- [F13 Proof Theory](../volumes/F13-proof-theory.md) - Graduate, being written; needs F3, F5, F7. Read: [Read online](https://math3.tamnd.com/read/f13/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/F13-proof-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/F13-proof-theory.epub). 26 works.
+- [F14 Monoidal Categories](../volumes/F14-monoidal-categories.md) - Graduate, being written; needs F6, A8. Read: [Read online](https://math3.tamnd.com/read/f14/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/F14-monoidal-categories.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/F14-monoidal-categories.epub). 67 works, 3 courses.
 
 ### Research
 
@@ -34,7 +34,7 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 - [F16 Large Cardinals and Inner Models](../volumes/F16-large-cardinals.md) - Research, planned; needs F9. 2 works.
 - [F17 Descriptive Set Theory and Borel Combinatorics](../volumes/F17-borel-combinatorics.md) - Research, planned; needs F9, D3, N16. 4 works.
 - [F18 O-Minimality and Diophantine Geometry](../volumes/F18-o-minimality.md) - Research, planned; needs F8, G7, T7. 3 works.
-- [F19 Stability and Neostability](../volumes/F19-neostability.md) - Research, planned; needs F8, D7. 4 works.
+- [F19 Stability and Neostability](../volumes/F19-neostability.md) - Research, planned; needs F8, D7. 2 works.
 - [F20 Reverse Mathematics](../volumes/F20-reverse-mathematics.md) - Research, planned; needs F13, G1. 3 works.
 - [F21 Algorithmic Randomness](../volumes/F21-algorithmic-randomness.md) - Research, planned; needs F5, P3. 3 works.
 - [F22 Proof Mining](../volumes/F22-proof-mining.md) - Research, planned; needs F13, N7. 3 works.
@@ -59,8 +59,8 @@ The books that the chapters of this shelf cite most often.
 - [Book of Proof](https://richardhammack.github.io/BookOfProof/) - Richard Hammack, 2018, book (free), Richard Hammack. Free PDF from the author's site under a Creative Commons license. Chapter 1 treats sets, Chapter 2 logic, Chapters 4 to 6 direct proof, contrapositive proof and proof by contradiction, Chapter 8 proofs about sets, Chapter 11 relations and Chapter 12 functions. Cited in [S20](../volumes/S20-sequences-and-series.md), [F1](../volumes/F1-proofs.md).
 - **How to Prove It: A Structured Approach** - Daniel J. Velleman, 2019, book, Cambridge University Press. A first course on proofs. Chapter 1 treats sentential logic with truth tables and sets, Chapter 2 quantifiers, Chapter 3 the strategies of proof, Chapter 4 relations and Chapter 5 functions. Cited in [F1](../volumes/F1-proofs.md).
 - **Introduction to Metamathematics** - S. C. Kleene, 1952, book, North-Holland. The standard text of recursive function theory for decades. It treats the partial recursive functions, the T predicate and the normal form, and introduces the names Church's thesis and Turing's thesis. Cited in [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md).
+- [A Decision Method for Elementary Algebra and Geometry](https://doi.org/10.1525/9780520348097) - Alfred Tarski, 1951, book, University of California Press. Second edition of a RAND report of 1948. Gives a procedure that decides every statement of elementary algebra and geometry over the real numbers. Cited in [S16](../volumes/S16-euclidean-geometry.md), [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md), [F8](../volumes/F8-model-theory.md).
 - [Begriffsschrift, eine der arithmetischen nachgebildete Formelsprache des reinen Denkens](https://archive.org/details/rcin.org.pl.WA35_20448_6464_Begriffsschrift_50430) - Gottlob Frege, 1879, book (free), Louis Nebert. In German. The first formal language for logic with implication, negation and quantifiers, and rules of proof for it. Cited in [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md).
-- **Combinatory Logic, Volume I** - Haskell B. Curry and Robert Feys, 1958, book, North-Holland. The treatise on combinatory logic and the λ-calculus. It gives the definition of substitution with renaming by cases that most later books use, and it states the standardization theorem. Cited in [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md).
 
 ## Courses
 
@@ -111,4 +111,4 @@ The people of this shelf are on the [people page](../topics/people.md#foundation
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

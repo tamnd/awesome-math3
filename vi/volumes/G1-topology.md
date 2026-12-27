@@ -33,7 +33,7 @@ Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 - **Topology** - James R. Munkres, 2000, sách, Prentice Hall. A first course in general topology, with a chapter on compact spaces, the finite intersection property and the theorem of Tychonoff, followed by an introduction to algebraic topology.
 - **General Topology** - Ryszard Engelking, 1989, sách, Heldermann Verlag. The revised and completed edition of a reference work on general topology, translated from the Polish by the author. Theorem 6.1.23 is the Šura-Bura lemma, that components and quasi-components agree in a compact Hausdorff space.
 - [Grundzüge der Mengenlehre](https://archive.org/details/grundzgedermen00hausuoft) - Felix Hausdorff, 1914, sách (miễn phí), Veit & Comp.. In German. The first book on set theory and general topology; it defines a topological space by the axioms of its neighbourhoods.
-- **Counterexamples in Topology** - Lynn Arthur Steen và J. Arthur Seebach, Jr., 1978, sách, Springer-Verlag. A catalogue of topological spaces, from finite spaces to the Stone-Čech compactification, each with the separation, countability, compactness and connectedness properties it has, and charts that compare them.
+- **Counterexamples in Topology** - Lynn Arthur Steen và J. Arthur Seebach Jr., 1978, sách, Springer-Verlag. A catalogue of topological spaces, from finite spaces to the Stone-Čech compactification, each with the separation, countability, compactness and connectedness properties it has, and charts that compare them.
 
 ## Các chương
 
@@ -110,7 +110,7 @@ Khái niệm chính: không gian compact, không gian Hausdorff, compact theo đ
 Khái niệm chính: không gian thỏa tiên đề đếm được thứ nhất, không gian thỏa tiên đề đếm được thứ hai, không gian Lindelöf, không gian T_0, không gian T_1, không gian chính quy, không gian chuẩn tắc, mặt phẳng Moore.
 
 - [Grundzüge der Mengenlehre](https://archive.org/details/grundzgedermen00hausuoft) - Felix Hausdorff, 1914, sách (miễn phí), Veit & Comp.. In German. The first book on set theory and general topology; it defines a topological space by the axioms of its neighbourhoods.
-- **Counterexamples in Topology** - Lynn Arthur Steen và J. Arthur Seebach, Jr., 1978, sách, Springer-Verlag. A catalogue of topological spaces, from finite spaces to the Stone-Čech compactification, each with the separation, countability, compactness and connectedness properties it has, and charts that compare them.
+- **Counterexamples in Topology** - Lynn Arthur Steen và J. Arthur Seebach Jr., 1978, sách, Springer-Verlag. A catalogue of topological spaces, from finite spaces to the Stone-Čech compactification, each with the separation, countability, compactness and connectedness properties it has, and charts that compare them.
 - **General Topology** - Ryszard Engelking, 1989, sách, Heldermann Verlag. The revised and completed edition of a reference work on general topology, translated from the Polish by the author. Theorem 6.1.23 is the Šura-Bura lemma, that components and quasi-components agree in a compact Hausdorff space.
 - **Topology** - James R. Munkres, 2000, sách, Prentice Hall. A first course in general topology, with a chapter on compact spaces, the finite intersection property and the theorem of Tychonoff, followed by an introduction to algebraic topology.
 - [Concerning normal and completely normal spaces](https://www.ams.org/journals/bull/1937-43-10/S0002-9904-1937-06622-5/) - F. Burton Jones, 1937, bài báo (miễn phí), Bulletin of the American Mathematical Society. [doi](https://doi.org/10.1090/S0002-9904-1937-06622-5). Proves that a separable normal space has no closed discrete subset as large as the continuum when 2 to the power aleph-one exceeds 2 to the power aleph-null, and from this that a separable normal Moore space is then metrizable. The counting argument is now called Jones's lemma.
@@ -124,7 +124,7 @@ Khái niệm chính: không gian thỏa tiên đề đếm được thứ nhất
 
 Khái niệm chính: không gian chính quy hoàn toàn, phân hoạch đơn vị, giá, đa tạp tôpô.
 
-- **Counterexamples in Topology** - Lynn Arthur Steen và J. Arthur Seebach, Jr., 1978, sách, Springer-Verlag. A catalogue of topological spaces, from finite spaces to the Stone-Čech compactification, each with the separation, countability, compactness and connectedness properties it has, and charts that compare them.
+- **Counterexamples in Topology** - Lynn Arthur Steen và J. Arthur Seebach Jr., 1978, sách, Springer-Verlag. A catalogue of topological spaces, from finite spaces to the Stone-Čech compactification, each with the separation, countability, compactness and connectedness properties it has, and charts that compare them.
 - **General Topology** - Ryszard Engelking, 1989, sách, Heldermann Verlag. The revised and completed edition of a reference work on general topology, translated from the Polish by the author. Theorem 6.1.23 is the Šura-Bura lemma, that components and quasi-components agree in a compact Hausdorff space.
 - **Topology** - James R. Munkres, 2000, sách, Prentice Hall. A first course in general topology, with a chapter on compact spaces, the finite intersection property and the theorem of Tychonoff, followed by an introduction to algebraic topology.
 - [Über die Mächtigkeit der zusammenhängenden Mengen](https://eudml.org/doc/159111) - Paul Urysohn, 1925, bài báo (miễn phí), Mathematische Annalen. [doi](https://doi.org/10.1007/BF01208659). In German. On the cardinality of connected sets. The paper proves the lemma on normal spaces that now carries Urysohn's name, and uses completely regular spaces without a name for them. It appeared after Urysohn's death in August 1924.
@@ -250,4 +250,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `87d30a7`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.60. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

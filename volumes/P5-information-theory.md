@@ -4,7 +4,7 @@ This page in Vietnamese: [Tiếng Việt](../vi/volumes/P5-information-theory.md
 
 [Awesome Math 3.0](../README.md) / [Probability and statistics](../shelves/P-probability-and-statistics.md) / P5
 
-Graduate. Status: being written. Size: 475 pages. 7 of 12 chapters written.
+Graduate. Status: being written. Size: 475 pages. 12 of 12 chapters written.
 
 ## Read it
 
@@ -181,6 +181,113 @@ Key ideas: discrete memoryless channel, channel capacity, Z-channel, symmetric c
 - [Strengthening Recursive Constructions for Zero-Error Shannon Capacity](https://arxiv.org/abs/2608.30273) - Ravi Tandon, 2026, preprint (free). Gives the lower bound 3.25883262 for the Shannon capacity of the cycle of length 7. Preprint of 31 August 2026.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
+### 8. Fano's inequality and the converse
+
+[Read the chapter online](https://math3.tamnd.com/read/p5/fano-converse/).
+
+Key ideas: Fano's inequality, channel code, maximal error of a code, achievable rate, weak converse, feedback code, strong converse, Fano's method.
+
+- [Elements of Information Theory](https://doi.org/10.1002/047174882X) - Thomas M. Cover and Joy A. Thomas, 2006, book, Wiley. The standard textbook of information theory, with entropy, typical sequences, data compression and channel capacity.
+- [Information Theory: Coding Theorems for Discrete Memoryless Systems](https://doi.org/10.1017/CBO9780511921889) - Imre Csiszár and János Körner, 2011, book, Cambridge University Press. The standard work on coding theorems for finite alphabets, with sharp exponents and the method of types.
+- [Information Theory: From Coding to Learning](https://doi.org/10.1017/9781108966351) - Yury Polyanskiy and Yihong Wu, 2025, book, Cambridge University Press. A graduate textbook that develops data compression, channel coding and rate-distortion theory with bounds for each block length, and applies information measures to statistics and learning.
+- [The coding of messages subject to chance errors](https://doi.org/10.1215/ijm/1255380682) - Jacob Wolfowitz, 1957, article (free), Illinois Journal of Mathematics. Proves the strong converse of the channel coding theorem, by which the error of long codes above capacity tends to 1.
+- [Information-theoretic determination of minimax rates of convergence](https://doi.org/10.1214/aos/1017939142) - Yuhong Yang and Andrew Barron, 1999, article (free), Annals of Statistics. Finds minimax rates for the estimation of densities from the metric entropy of the class, with lower bounds by Fano's inequality.
+- [Fano inequality](https://doi.org/10.4249/scholarpedia.6648) - Robert M. Fano, 2008, article (free), Scholarpedia. A short article of Fano on his inequality, with its proof and its first appearance in the lecture notes of 1953.
+- [The zero error capacity of a noisy channel](https://doi.org/10.1109/TIT.1956.1056798) - Claude E. Shannon, 1956, article, IRE Transactions on Information Theory. Defines the capacity of a channel if no error is allowed, and gives the code of five words of length 2 for the pentagon.
+- [On the converse to the coding theorem for discrete memoryless channels](https://doi.org/10.1109/TIT.1973.1055007) - Suguru Arimoto, 1973, article, IEEE Transactions on Information Theory. Gives an exponential bound for the chance of success of codes with a rate above capacity.
+- [Assouad, Fano, and Le Cam](https://doi.org/10.1007/978-1-4612-1880-7_29) - Bin Yu, 1997, chapter, Festschrift for Lucien Le Cam: Research Papers in Probability and Statistics. Three methods for lower bounds in statistics, one of them by Fano's inequality.
+- [Fifty years of Shannon theory](https://doi.org/10.1109/18.720531) - Sergio Verdú, 1998, article, IEEE Transactions on Information Theory. A survey of the theorems of information theory from 1948 to 1998, with the history of source codes and channel codes.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### 9. Shannon's channel coding theorem and source-channel separation
+
+[Read the chapter online](https://math3.tamnd.com/read/p5/channel-coding/).
+
+Key ideas: jointly typical sequences, random coding, expurgation of a code, information density, channel dispersion, random coding exponent, channel polarization, source-channel separation.
+
+- [Elements of Information Theory](https://doi.org/10.1002/047174882X) - Thomas M. Cover and Joy A. Thomas, 2006, book, Wiley. The standard textbook of information theory, with entropy, typical sequences, data compression and channel capacity.
+- [Information Theory: From Coding to Learning](https://doi.org/10.1017/9781108966351) - Yury Polyanskiy and Yihong Wu, 2025, book, Cambridge University Press. A graduate textbook that develops data compression, channel coding and rate-distortion theory with bounds for each block length, and applies information measures to statistics and learning.
+- [Distance distribution of binary codes and the error probability of decoding](https://doi.org/10.1109/tit.2005.858977) - Alexander Barg and Andrew McGregor, 2005, article (free), IEEE Transactions on Information Theory. Finds the exact error exponent of the binary symmetric channel in a range of rates below the critical rate, for the noise from 0.046 up to one half.
+- [Channel polarization: A method for constructing capacity-achieving codes for symmetric binary-input memoryless channels](https://doi.org/10.1109/tit.2009.2021379) - Erdal Arıkan, 2009, article (free), IEEE Transactions on Information Theory. Introduces polar codes and proves that they achieve the symmetric capacity of every binary-input discrete memoryless channel, with encoding and decoding in O(N log N) steps.
+- [On the rate of channel polarization](https://doi.org/10.1109/isit.2009.5205856) - Erdal Arıkan and Emre Telatar, 2009, article (free), 2009 IEEE International Symposium on Information Theory. Shows that the block error of a polar code of length N below capacity is smaller than 2^(-N^b) for each b below one half and N large.
+- [Information spectrum approach to second-order coding rate in channel coding](https://doi.org/10.1109/tit.2009.2030478) - Masahito Hayashi, 2009, article (free), IEEE Transactions on Information Theory. Gives the term of the order of the square root of the length, with Strassen's result for finite alphabets, and extends it to channels with a cost and to Gaussian noise.
+- [A proof that Reed-Muller codes achieve Shannon capacity on symmetric channels](https://doi.org/10.1109/focs57990.2023.00020) - Emmanuel Abbe and Colin Sandon, 2023, article (free), 2023 IEEE 64th Annual Symposium on Foundations of Computer Science (FOCS). Proves that Reed-Muller codes reach the capacity of symmetric channels with binary input, with a small block error.
+- [A mathematical theory of communication](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x) - Claude E. Shannon, 1948, article, Bell System Technical Journal. Defines the entropy of a source and proves that its messages can be coded with a mean length close to the entropy and no shorter. Part II is in the same volume, pages 623 to 656.
+- [A new basic theorem of information theory](https://doi.org/10.1109/tit.1954.1057459) - A. Feinstein, 1954, article, Transactions of the IRE Professional Group on Information Theory. The source of the greedy choice of codewords, one after the other, with a small error for each word.
+- [Certain results in coding theory for noisy channels](https://doi.org/10.1016/s0019-9958(57)90039-6) - Claude E. Shannon, 1957, article, Information and Control. Returns to the coding theorem for channels with noise, with a bound for the average error of a random code in terms of the information density.
+- [A simple derivation of the coding theorem and some applications](https://doi.org/10.1109/tit.1965.1053730) - Robert G. Gallager, 1965, article, IEEE Transactions on Information Theory. The bound for the mean error of a random code with a free parameter between 0 and 1, and the random coding exponent.
+- [Lower bounds to error probability for coding on discrete memoryless channels](https://doi.org/10.1016/s0019-9958(67)90052-6) - Claude E. Shannon, Robert G. Gallager and others, 1967, article, Information and Control. Two papers in numbers 1 and 5 of the volume. The second one has the DOI 10.1016/s0019-9958(67)91200-4.
+- [Multiple access channels with arbitrarily correlated sources](https://doi.org/10.1109/tit.1980.1056273) - Thomas M. Cover, Abbas El Gamal and others, 1980, article, IEEE Transactions on Information Theory. Shows with an example that for two senders with dependent sources compression and protection cannot be planned apart without a loss.
+- [Channel coding rate in the finite blocklength regime](https://doi.org/10.1109/tit.2010.2043769) - Yury Polyanskiy, H. Vincent Poor and others, 2010, article, IEEE Transactions on Information Theory. Studies the best rate of a channel code for a given length and error, with bounds for each length and a second term of the order of the square root of the length.
+- **List decoding for noisy channels** - Peter Elias, 1957, report (free), Research Laboratory of Electronics, Massachusetts Institute of Technology. One of the two reports that introduced list decoding, where the decoder returns a short list of codewords.
+- [5G; NR; Multiplexing and channel coding (3GPP TS 38.212 version 15.2.0 Release 15)](https://www.etsi.org/deliver/etsi_ts/138200_138299/138212/15.02.00_60/ts_138212v150200p.pdf) - ETSI, 2018, report (free), ETSI. The rules for the channel codes of the mobile networks of the fifth generation. Section 5.3.1 describes the polar codes.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### 10. Differential entropy and the Gaussian channel
+
+[Read the chapter online](https://math3.tamnd.com/read/p5/gaussian-channel/).
+
+Key ideas: differential entropy, Gaussian channel, power constraint, signal-to-noise ratio, entropy power inequality.
+
+- [Elements of Information Theory](https://doi.org/10.1002/047174882X) - Thomas M. Cover and Joy A. Thomas, 2006, book, Wiley. The standard textbook of information theory, with entropy, typical sequences, data compression and channel capacity.
+- [Information Theory: From Coding to Learning](https://doi.org/10.1017/9781108966351) - Yury Polyanskiy and Yihong Wu, 2025, book, Cambridge University Press. A graduate textbook that develops data compression, channel coding and rate-distortion theory with bounds for each block length, and applies information measures to statistics and learning.
+- [Information theoretic proofs of entropy power inequalities](https://doi.org/10.1109/tit.2010.2090193) - Olivier Rioul, 2011, article (free), IEEE Transactions on Information Theory. Compares the proofs of the entropy power inequality, names its equality case and its relation to the Brunn-Minkowski inequality, and gives a new proof.
+- [Transmission of information](https://doi.org/10.1002/j.1538-7305.1928.tb01236.x) - R. V. L. Hartley, 1928, article, Bell System Technical Journal. Measures the information of a message by a logarithm of the number of possible messages. Shannon names this paper as a basis of his theory.
+- [A mathematical theory of communication](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x) - Claude E. Shannon, 1948, article, Bell System Technical Journal. Defines the entropy of a source and proves that its messages can be coded with a mean length close to the entropy and no shorter. Part II is in the same volume, pages 623 to 656.
+- [Communication in the presence of noise](https://doi.org/10.1109/JRPROC.1949.232969) - Claude E. Shannon, 1949, article, Proceedings of the IRE. Theorem 1 is the sampling theorem, which Shannon calls common knowledge in the communication art. The paper names the Nyquist interval and derives the capacity of a channel with white noise.
+- [Some inequalities satisfied by the quantities of information of Fisher and Shannon](https://doi.org/10.1016/s0019-9958(59)90348-1) - A. J. Stam, 1959, article, Information and Control. The first complete proof of the entropy power inequality, by way of an inequality for Fisher information.
+- [The convolution inequality for entropy powers](https://doi.org/10.1109/tit.1965.1053768) - N. M. Blachman, 1965, article, IEEE Transactions on Information Theory. A version of Stam's proof of the entropy power inequality, for one variable.
+- [Channel coding rate in the finite blocklength regime](https://doi.org/10.1109/tit.2010.2043769) - Yury Polyanskiy, H. Vincent Poor and others, 2010, article, IEEE Transactions on Information Theory. Studies the best rate of a channel code for a given length and error, with bounds for each length and a second term of the order of the square root of the length.
+- [Channel coding: non-asymptotic fundamental limits](https://people.lids.mit.edu/yp/homepage/data/thesis.pdf) - Yury Polyanskiy, 2010, thesis (free), Princeton University. Treats channel codes of finite length. Theorem 77 finds the best rate of the Gaussian channel if only the mean power over the messages is limited.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### 11. Rate distortion theory
+
+[Read the chapter online](https://math3.tamnd.com/read/p5/rate-distortion/).
+
+Key ideas: distortion function, rate distortion function, test channel, distortion typical pair, scalar quantizer.
+
+- [Elements of Information Theory](https://doi.org/10.1002/047174882X) - Thomas M. Cover and Joy A. Thomas, 2006, book, Wiley. The standard textbook of information theory, with entropy, typical sequences, data compression and channel capacity.
+- [Information Theory: From Coding to Learning](https://doi.org/10.1017/9781108966351) - Yury Polyanskiy and Yihong Wu, 2025, book, Cambridge University Press. A graduate textbook that develops data compression, channel coding and rate-distortion theory with bounds for each block length, and applies information measures to statistics and learning.
+- [A mathematical theory of communication](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x) - Claude E. Shannon, 1948, article, Bell System Technical Journal. Defines the entropy of a source and proves that its messages can be coded with a mean length close to the entropy and no shorter. Part II is in the same volume, pages 623 to 656.
+- [Coding theorems for a discrete source with a fidelity criterion](https://doi.org/10.1109/9780470544242.ch21) - Claude E. Shannon, 1959, article, Institute of Radio Engineers, International Convention Record. The paper that began rate distortion theory, with the coding theorem for a discrete source. The DOI is that of the reprint in his Collected Papers of 1993 (IEEE Press).
+- [Asymptotically efficient quantizing](https://doi.org/10.1109/TIT.1968.1054193) - Herbert Gish and John Pierce, 1968, article, IEEE Transactions on Information Theory. On quantizers that are asymptotically efficient.
+- [Computation of channel capacity and rate-distortion functions](https://doi.org/10.1109/TIT.1972.1054855) - Richard E. Blahut, 1972, article, IEEE Transactions on Information Theory. Gives the algorithm for the capacity and a similar one for the rate distortion function.
+- [On the computation of rate-distortion functions (Corresp.)](https://doi.org/10.1109/TIT.1974.1055146) - Imre Csiszár, 1974, article, IEEE Transactions on Information Theory. A short paper on the computation of rate distortion functions, two years after the paper of Blahut.
+- [Least squares quantization in PCM](https://doi.org/10.1109/TIT.1982.1056489) - Stuart P. Lloyd, 1982, article, IEEE Transactions on Information Theory. The Bell Laboratories memorandum of 1957, published 25 years later. It finds the levels of a quantizer with the least mean squared error by alternating the nearest-level partition and the conditional means, the algorithm of Section 7.3.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### 12. Multiple access and broadcast channels
+
+[Read the chapter online](https://math3.tamnd.com/read/p5/multiuser-channels/).
+
+Key ideas: multiple access channel, capacity region, time sharing, successive decoding, broadcast channel, degraded broadcast channel, superposition code, Mrs. Gerber's lemma.
+
+- [Elements of Information Theory](https://doi.org/10.1002/047174882X) - Thomas M. Cover and Joy A. Thomas, 2006, book, Wiley. The standard textbook of information theory, with entropy, typical sequences, data compression and channel capacity.
+- [Network Information Theory](https://doi.org/10.1017/cbo9781139030687) - Abbas El Gamal and Young-Han Kim, 2011, book, Cambridge University Press. A book on channels and sources with many partners.
+- [Information Theory: From Coding to Learning](https://doi.org/10.1017/9781108966351) - Yury Polyanskiy and Yihong Wu, 2025, book, Cambridge University Press. A graduate textbook that develops data compression, channel coding and rate-distortion theory with bounds for each block length, and applies information measures to statistics and learning.
+- [Sub-optimality of Han-Kobayashi achievable region for interference channels](https://doi.org/10.1109/isit.2015.7282889) - Chandra Nair, Lingxiao Xia and others, 2015, paper (free), 2015 IEEE International Symposium on Information Theory (ISIT). Shows that for some channels the capacity region is strictly larger than the region of Han and Kobayashi.
+- [Three-terminal communication channels](https://doi.org/10.2307/1426331) - Edward C. van der Meulen, 1971, article, Advances in Applied Probability. Introduces channels with three partners, the relay channel among them.
+- [Broadcast channels](https://doi.org/10.1109/tit.1972.1054727) - Thomas M. Cover, 1972, article, IEEE Transactions on Information Theory. Introduces the broadcast channel and codes with clouds of words.
+- [Random coding theorem for broadcast channels with degraded components](https://doi.org/10.1109/tit.1973.1054980) - Patrick P. Bergmans, 1973, article, IEEE Transactions on Information Theory. Proves that superposition codes work for each degraded broadcast channel.
+- [Multiple access channels (Ph.D. Thesis abstr.)](https://doi.org/10.1109/tit.1973.1054960) - Henry Liao, 1973, article, IEEE Transactions on Information Theory. One page on the thesis of 1972 with the capacity region for two senders.
+- [Noiseless coding of correlated information sources](https://doi.org/10.1109/tit.1973.1055037) - David Slepian and Jack K. Wolf, 1973, article, IEEE Transactions on Information Theory. Finds the rates for two dependent sources that are compressed apart and decompressed together.
+- [A theorem on the entropy of certain binary sequences and applications: Part I](https://doi.org/10.1109/tit.1973.1055107) - Aaron D. Wyner and Jacob Ziv, 1973, article, IEEE Transactions on Information Theory. The source of Mrs. Gerber's lemma.
+- [The Capacity Region of a Channel with Two Senders and Two Receivers](https://doi.org/10.1214/aop/1176996549) - Rudolf Ahlswede, 1974, article, The Annals of Probability. The capacity region for two senders with two receivers.
+- [A simple converse for broadcast channels with additive white Gaussian noise (Corresp.)](https://doi.org/10.1109/tit.1974.1055184) - Patrick P. Bergmans, 1974, article, IEEE Transactions on Information Theory. Proves the converse for receivers with normal noise.
+- [The capacity region of a multiple-access discrete memoryless channel can increase with feedback (Corresp.)](https://doi.org/10.1109/tit.1975.1055312) - N. Thomas Gaarder and Jack K. Wolf, 1975, article, IEEE Transactions on Information Theory. Shows with an example that feedback can enlarge the region of two senders.
+- **Maximal error capacity regions are smaller than average error capacity regions for multi-user channels** - Gunter Dueck, 1978, article, Problems of Control and Information Theory. Shows that for two senders the region for the largest error can be smaller than the one for the average error. The lecture notes elgamalkim2010 cite it for this.
+- [Capacity theorems for the relay channel](https://doi.org/10.1109/tit.1979.1056084) - Thomas M. Cover and Abbas El Gamal, 1979, article, IEEE Transactions on Information Theory. Finds the capacity of the degraded relay channel and bounds for the general one.
+- [A coding theorem for the discrete memoryless broadcast channel](https://doi.org/10.1109/tit.1979.1056046) - Katalin Marton, 1979, article, IEEE Transactions on Information Theory. Gives an achievable region for a general broadcast channel with two receivers.
+- [Multiple access channels with arbitrarily correlated sources](https://doi.org/10.1109/tit.1980.1056273) - Thomas M. Cover, Abbas El Gamal and others, 1980, article, IEEE Transactions on Information Theory. Shows with an example that for two senders with dependent sources compression and protection cannot be planned apart without a loss.
+- [A new achievable rate region for the interference channel](https://doi.org/10.1109/tit.1981.1056307) - Te Sun Han and Kingo Kobayashi, 1981, article, IEEE Transactions on Information Theory. Gives an achievable region for two senders and two receivers, where each receiver wants one message.
+- [Lecture Notes on Network Information Theory](https://arxiv.org/abs/1001.3404) - Abbas El Gamal and Young-Han Kim, 2010, preprint (free). The free lecture notes that came before the book of 2011. The chapter uses version 4.
+- [On the Optimality of Gaussian Code-books for Signaling over a Two-Users Weak Gaussian Interference Channel](https://arxiv.org/abs/2501.14941) - Amir K. Khandani, 2025, preprint (free). Preprint of 24 January 2025, last version of 2 November 2026. Not refereed when this chapter was written.
+- [Sub-optimality of Marton's Inner Bound for the Two-Receiver Broadcast Channel](https://arxiv.org/abs/2608.19869) - Mian Huang, Yanxiao Liu and others, 2026, preprint (free). Preprint of 20 August 2026. Claims a channel whose region is larger than Marton's. Not refereed when this chapter was written.
+- [A Single-Letter Characterization of the Broadcast Channel Capacity Region](https://arxiv.org/abs/2612.20853) - Farzin Salek and Graeme Smith, 2026, preprint (free). Preprint of 13 December 2026. Claims the capacity region of the general broadcast channel. Not refereed when this chapter was written.
+- [Counterexample to a Proposed Capacity Characterization of the Relay Channel](https://arxiv.org/abs/2609.18727) - Chun Hei Michael Shiu, 2026, preprint (free). Preprint of 16 September 2026. Not refereed when this chapter was written.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
 ## Courses
 
 - [6.441 Information Theory](https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/) - MIT OpenCourseWare, Yury Polyanskiy, Spring 2016, notes, problems (free). Lecture notes and problem sets on entropy, lossless compression, binary hypothesis testing, channel coding and lossy compression.
@@ -191,18 +298,18 @@ Key ideas: discrete memoryless channel, channel capacity, Z-channel, symmetric c
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- [Claude E. Shannon](https://mathshistory.st-andrews.ac.uk/Biographies/Shannon/) - 1916 to 2001, Information theory and switching circuits. Founded information theory in 1948; D5 starts from his noisy channel, D3 proves his bound of 3d/2 colours for the edges of a multigraph, and D14 uses his count that most Boolean functions need large circuits. Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [N8](../volumes/N8-fourier-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [D3](../volumes/D3-graph-theory.md), [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md) and 4 more. Cited works: 9.
-- **Jacob Ziv** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 3.
+- [Claude E. Shannon](https://mathshistory.st-andrews.ac.uk/Biographies/Shannon/) - 1916 to 2001, Information theory and switching circuits. Founded information theory in 1948; D5 starts from his noisy channel, D3 proves his bound of 3d/2 colours for the edges of a multigraph, and D14 uses his count that most Boolean functions need large circuits. Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [N8](../volumes/N8-fourier-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [D3](../volumes/D3-graph-theory.md), [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md) and 4 more. Cited works: 12.
+- **Abbas El Gamal** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 4.
+- **Jacob Ziv** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 4.
+- [Thomas M. Cover](https://en.wikipedia.org/wiki/Thomas_M._Cover) - 1938 to 2012, Information theory and statistics. Wrote Elements of Information Theory with Joy Thomas, and worked on universal portfolios, nearest neighbour rules and the capacity of broadcast channels. Volumes: [N16](../volumes/N16-ergodic-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [P5](../volumes/P5-information-theory.md), [P8](../volumes/P8-high-dimensional-probability.md), [C5](../volumes/C5-data-analysis.md). Cited works: 6.
+- **Imre Csiszár** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 3.
 - **Jorma J. Rissanen** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 3.
-- **Sergio Verdú** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 3.
-- **Abraham Lempel** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 2.
-- **Brockway McMillan** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 2.
-- **Ian H. Witten** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 2.
-- **Imre Csiszár** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 2.
-- **Imre Z. Ruzsa** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 2.
-- **Jeff Kahn** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [P5](../volumes/P5-information-theory.md). Cited works: 7.
 - **Peter Elias** - Volumes: [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md), [P5](../volumes/P5-information-theory.md). Cited works: 4.
-- **Radford M. Neal** - Volumes: [P5](../volumes/P5-information-theory.md), [C5](../volumes/C5-data-analysis.md). Cited works: 3.
+- **Robert G. Gallager** - Volumes: [D5](../volumes/D5-coding-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 4.
+- **Sergio Verdú** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 3.
+- **Yury Polyanskiy** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 3.
+- **Aaron D. Wyner** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 2.
+- **Abraham Lempel** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 2.
 
 ## Recent results
 
@@ -210,14 +317,19 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 - [Lean-verified lower bounds for the Shannon capacity of odd cycles](https://arxiv.org/abs/2607.29681) - Pjotr Buys, Sven Polak and others, 2026, preprint (free). Gives the lower bound 3.258805 for the Shannon capacity of the cycle of length 7, with a proof in Lean. Preprint of 31 July 2026.
 - [A proof of the most informative Boolean function conjecture](https://arxiv.org/abs/2609.24931) - Zijie Chen, Amin Gohari and others, 2026, preprint (free). Preprint of September 21, 2026. Claims a proof of the Courtade-Kumar conjecture with the help of a computer, and says that Lean has checked the entire proof. We know of no refereed version.
+- [Sub-optimality of Marton's Inner Bound for the Two-Receiver Broadcast Channel](https://arxiv.org/abs/2608.19869) - Mian Huang, Yanxiao Liu and others, 2026, preprint (free). Preprint of 20 August 2026. Claims a channel whose region is larger than Marton's. Not refereed when this chapter was written.
 - [A proof of the asymmetric half-order noise stability conjecture on the Boolean cube](https://arxiv.org/abs/2612.22557) - Vu Khac Ky, 2026, preprint (free). Preprint of December 14, 2026. Claims two inequalities for noisy Boolean functions, and says that the Courtade-Kumar bound follows for every Boolean function. We know of no refereed version.
 - [Dictators are most informative](https://arxiv.org/abs/2609.24184) - Vu Khac Ky and Tuan Tran, 2026, preprint (free). Preprint of September 21, 2026. Claims a proof of the Courtade-Kumar conjecture. We know of no refereed version.
 - [The most informative bit and beyond: a proof of the Courtade-Kumar conjecture and multibit extensions](https://arxiv.org/abs/2609.26444) - Hessam Mahdavifar and Ahmad Beirami, 2026, preprint (free). Preprint of September 22, 2026. Claims a proof of the Courtade-Kumar conjecture, and studies functions with several bits. We know of no refereed version.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 - [Sharp binary-information contraction on the discrete cube](https://github.com/openai/math/blob/main/preprints/Sharp-binary-information-contraction-on-the-discrete-cube-September-24-2026/main.pdf) - OpenAI, 2026, report (free), OpenAI. Claims a bound for the information that a binary channel keeps after noise, which would prove the Courtade-Kumar conjecture. We know of no refereed version.
 - [Hellinger contraction with arbitrary Boolean output bias](https://github.com/openai/math/blob/main/preprints/Hellinger-contraction-with-arbitrary-Boolean-output-bias-September-24-2026/main.pdf) - OpenAI, 2026, report (free), OpenAI. Claims the Hellinger conjecture for Boolean functions with noise, which would also give the Courtade-Kumar bound. We know of no refereed version.
+- [A Single-Letter Characterization of the Broadcast Channel Capacity Region](https://arxiv.org/abs/2612.20853) - Farzin Salek and Graeme Smith, 2026, preprint (free). Preprint of 13 December 2026. Claims the capacity region of the general broadcast channel. Not refereed when this chapter was written.
+- [Counterexample to a Proposed Capacity Characterization of the Relay Channel](https://arxiv.org/abs/2609.18727) - Chun Hei Michael Shiu, 2026, preprint (free). Preprint of 16 September 2026. Not refereed when this chapter was written.
 - [Strengthening Recursive Constructions for Zero-Error Shannon Capacity](https://arxiv.org/abs/2608.30273) - Ravi Tandon, 2026, preprint (free). Gives the lower bound 3.25883262 for the Shannon capacity of the cycle of length 7. Preprint of 31 August 2026.
 - [On a conjecture of Marton](https://arxiv.org/abs/2311.05762) - W. T. Gowers, Ben Green and others, 2025, article (free), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2025.201.2.5). Proves the polynomial Freiman-Ruzsa conjecture in characteristic 2. The preprint appeared on 9 November 2023, and its second version thanks the Lean project that checked the proof in three weeks.
+- [On the Optimality of Gaussian Code-books for Signaling over a Two-Users Weak Gaussian Interference Channel](https://arxiv.org/abs/2501.14941) - Amir K. Khandani, 2025, preprint (free). Preprint of 24 January 2025, last version of 2 November 2026. Not refereed when this chapter was written.
+- [A proof that Reed-Muller codes achieve Shannon capacity on symmetric channels](https://doi.org/10.1109/focs57990.2023.00020) - Emmanuel Abbe and Colin Sandon, 2023, article (free), 2023 IEEE 64th Annual Symposium on Foundations of Computer Science (FOCS). Proves that Reed-Muller codes reach the capacity of symmetric channels with binary input, with a small block error.
 - [A constant lower bound for the union-closed sets conjecture](https://arxiv.org/abs/2211.09055) - Justin Gilmer, 2022, preprint (free). Preprint of 16 November 2022. The first constant lower bound, 0.01, by entropy.
 
 ## Recent research in the plan
@@ -232,4 +344,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

@@ -1,8 +1,8 @@
 # Written by `awesome.py sync`. The build reads the handbook at this commit.
 repo: tamnd/math3-handbook
-commit: 87d30a708664123bf9cf31537fb94d59f5d99bde
-date: '2026-12-27T01:27:57Z'
-release: v0.1.60
+commit: 185b47e3780c582b33a9ac35c247e1794b646653
+date: '2026-12-27T10:32:04Z'
+release: v0.1.62
 assets:
 - A1-linear-algebra-vi.epub
 - A1-linear-algebra-vi.pdf
@@ -110,6 +110,8 @@ assets:
 - F1-proofs-vi.pdf
 - F1-proofs.epub
 - F1-proofs.pdf
+- F13-proof-theory.epub
+- F13-proof-theory.pdf
 - F14-monoidal-categories.epub
 - F14-monoidal-categories.pdf
 - F2-logic-vi.epub
@@ -136,6 +138,8 @@ assets:
 - F7-type-theory-vi.pdf
 - F7-type-theory.epub
 - F7-type-theory.pdf
+- F8-model-theory.epub
+- F8-model-theory.pdf
 - F9-forcing-vi.epub
 - F9-forcing-vi.pdf
 - F9-forcing.epub
@@ -152,6 +156,8 @@ assets:
 - G13-schemes-vi.pdf
 - G13-schemes.epub
 - G13-schemes.pdf
+- G16-symplectic-geometry-vi.epub
+- G16-symplectic-geometry-vi.pdf
 - G16-symplectic-geometry.epub
 - G16-symplectic-geometry.pdf
 - G17-geometric-group-theory-vi.epub
@@ -222,10 +228,10 @@ assets:
 - N20-geometric-measure-theory-vi.pdf
 - N20-geometric-measure-theory.epub
 - N20-geometric-measure-theory.pdf
-- N23-special-functions-asymptotics-approximation-vi.epub
-- N23-special-functions-asymptotics-approximation-vi.pdf
 - N23-special-functions-asymptotics-approximation.epub
 - N23-special-functions-asymptotics-approximation.pdf
+- N24-integral-equations.epub
+- N24-integral-equations.pdf
 - N3-real-analysis-vi.epub
 - N3-real-analysis-vi.pdf
 - N3-real-analysis.epub

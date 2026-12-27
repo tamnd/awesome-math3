@@ -4,7 +4,7 @@ Trang này bằng tiếng Anh: [English](../README.md).
 
 > Khóa học, sách, bài báo, bài giảng và các nhà toán học cho người tự học toán, từ đếm số đến nghiên cứu, theo thứ tự của [bộ sách Math 3.0](https://math3.tamnd.com/vi/).
 
-Danh sách đi theo bản đồ của Math 3.0: mười kệ sách, sáu cấp độ và 302 tập, mỗi tập kèm các tập mà nó cần. Với 94 tập đã phát hành và các tập đang viết, danh sách nêu các nguồn của từng chương trong 1184 chương của chúng: 6685 sách, bài báo và bài giảng, trong đó 2277 tài liệu miễn phí, mỗi tài liệu có một câu cho biết nó mang lại gì cho bạn. Khóa học, các nhà toán học và tài nguyên chung được thêm bằng tay, và mọi liên kết đều được kiểm tra. Các ghi chú về tài liệu, khóa học và các nhà toán học vẫn bằng tiếng Anh.
+Danh sách đi theo bản đồ của Math 3.0: mười kệ sách, sáu cấp độ và 302 tập, mỗi tập kèm các tập mà nó cần. Với 95 tập đã phát hành và các tập đang viết, danh sách nêu các nguồn của từng chương trong 1222 chương của chúng: 7024 sách, bài báo và bài giảng, trong đó 2407 tài liệu miễn phí, mỗi tài liệu có một câu cho biết nó mang lại gì cho bạn. Khóa học, các nhà toán học và tài nguyên chung được thêm bằng tay, và mọi liên kết đều được kiểm tra. Các ghi chú về tài liệu, khóa học và các nhà toán học vẫn bằng tiếng Anh.
 
 ## Mục lục
 
@@ -39,11 +39,11 @@ Mỗi lộ trình là danh sách các tập mà một người đọc cần cho 
 - [Pure mathematics major, to the end of a first graduate year](topics/paths.md#1-pure-mathematics-major) - 33 tập, khoảng 14433 trang, kết thúc ở A10, G8, G6, G7, T2, N8, A8, A9, F3, P3, D3.
 - [Applied mathematics](topics/paths.md#2-applied-mathematics) - 34 tập, khoảng 14914 trang, kết thúc ở C10, C13, N17, P6, C3, N10, C6, C24, C5.
 - [Physicist](topics/paths.md#3-physicist) - 35 tập, khoảng 15456 trang, kết thúc ở C16, C15, G16, G11, G12, C19, N12, N14, C8.
-- [Computer scientist](topics/paths.md#4-computer-scientist) - 35 tập, khoảng 14985 trang, kết thúc ở D14, D15, F7, F5, C9, D4, C7, F6, D5, P5.
+- [Computer scientist](topics/paths.md#4-computer-scientist) - 35 tập, khoảng 15103 trang, kết thúc ở D14, D15, F7, F5, C9, D4, C7, F6, D5, P5.
 - [Data scientist](topics/paths.md#5-data-scientist) - 26 tập, khoảng 11483 trang, kết thúc ở C12, P7, P8, C13, C5, P5, C17.
-- [Self-learner aiming at algebraic geometry](topics/paths.md#6-algebraic-geometry) - 39 tập, khoảng 17255 trang, kết thúc ở G22, G23, G19, G6.
+- [Self-learner aiming at algebraic geometry](topics/paths.md#6-algebraic-geometry) - 39 tập, khoảng 17265 trang, kết thúc ở G22, G23, G19, G6.
 - [Self-learner aiming at the analysis of PDE](topics/paths.md#7-analysis-of-pde) - 23 tập, khoảng 10252 trang, kết thúc ở N18, N19, N22, N11, N13, N12, N17.
-- [Number theorist aiming at the Langlands program](topics/paths.md#8-the-langlands-program) - 43 tập, khoảng 19138 trang, kết thúc ở X3.
+- [Number theorist aiming at the Langlands program](topics/paths.md#8-the-langlands-program) - 43 tập, khoảng 19148 trang, kết thúc ở X3.
 - [Probabilist](topics/paths.md#9-probabilist) - 23 tập, khoảng 10008 trang, kết thúc ở P9, P10, P12, P13, P14.
 - [Logician](topics/paths.md#10-logician) - 28 tập, khoảng 12233 trang, kết thúc ở F16, F19, F20, F13, F8, F9.
 - [Topologist](topics/paths.md#11-topologist) - 34 tập, khoảng 15084 trang, kết thúc ở G34, X10, G18, G32.
@@ -103,13 +103,13 @@ Mỗi lộ trình là danh sách các tập mà một người đọc cần cho 
 
 ### Sau đại học (F)
 
-- [F8 Lý thuyết mô hình](volumes/F8-model-theory.md) - Sau đại học, đang viết; cần F2, F3, A5. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/f8/). 3 tài liệu, 1 khóa học.
+- [F8 Lý thuyết mô hình](volumes/F8-model-theory.md) - Sau đại học, đang viết; cần F2, F3, A5. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/f8/). 60 tài liệu, 1 khóa học.
 - [F9 Phương pháp forcing](volumes/F9-forcing.md) - Sau đại học, đã phát hành; cần F2, G1. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/f9/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing-vi.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing-vi.epub). 114 tài liệu, 3 khóa học.
 - [F10 Topos Theory](volumes/F10-topos-theory.md) - Sau đại học, đã lên kế hoạch; cần F2, F6. 4 tài liệu.
 - [F11 Homotopy Type Theory](volumes/F11-homotopy-type-theory.md) - Sau đại học, đã lên kế hoạch; cần F7, G5. 5 tài liệu.
 - [F12 History of Mathematics](volumes/F12-history-of-mathematics.md) - Sau đại học, đã lên kế hoạch; cần A5, N5, G2. 5 tài liệu.
-- [F13 Proof Theory](volumes/F13-proof-theory.md) - Sau đại học, đã lên kế hoạch; cần F3, F5, F7. 3 tài liệu.
-- [F14 Phạm trù monoidal](volumes/F14-monoidal-categories.md) - Sau đại học, đang viết; cần F6, A8. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/f14/). 54 tài liệu, 3 khóa học.
+- [F13 Lý thuyết chứng minh](volumes/F13-proof-theory.md) - Sau đại học, đang viết; cần F3, F5, F7. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/f13/). 26 tài liệu.
+- [F14 Phạm trù monoidal](volumes/F14-monoidal-categories.md) - Sau đại học, đang viết; cần F6, A8. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/f14/). 67 tài liệu, 3 khóa học.
 
 ### Nghiên cứu (F)
 
@@ -117,7 +117,7 @@ Mỗi lộ trình là danh sách các tập mà một người đọc cần cho 
 - [F16 Large Cardinals and Inner Models](volumes/F16-large-cardinals.md) - Nghiên cứu, đã lên kế hoạch; cần F9. 2 tài liệu.
 - [F17 Descriptive Set Theory and Borel Combinatorics](volumes/F17-borel-combinatorics.md) - Nghiên cứu, đã lên kế hoạch; cần F9, D3, N16. 4 tài liệu.
 - [F18 O-Minimality and Diophantine Geometry](volumes/F18-o-minimality.md) - Nghiên cứu, đã lên kế hoạch; cần F8, G7, T7. 3 tài liệu.
-- [F19 Stability and Neostability](volumes/F19-neostability.md) - Nghiên cứu, đã lên kế hoạch; cần F8, D7. 4 tài liệu.
+- [F19 Stability and Neostability](volumes/F19-neostability.md) - Nghiên cứu, đã lên kế hoạch; cần F8, D7. 2 tài liệu.
 - [F20 Reverse Mathematics](volumes/F20-reverse-mathematics.md) - Nghiên cứu, đã lên kế hoạch; cần F13, G1. 3 tài liệu.
 - [F21 Algorithmic Randomness](volumes/F21-algorithmic-randomness.md) - Nghiên cứu, đã lên kế hoạch; cần F5, P3. 3 tài liệu.
 - [F22 Proof Mining](volumes/F22-proof-mining.md) - Nghiên cứu, đã lên kế hoạch; cần F13, N7. 3 tài liệu.
@@ -200,8 +200,8 @@ Mỗi lộ trình là danh sách các tập mà một người đọc cần cho 
 - [N19 Microlocal Analysis](volumes/N19-microlocal-analysis.md) - Sau đại học, đã lên kế hoạch; cần N11, N13, G4. 4 tài liệu.
 - [N20 Lý thuyết độ đo hình học](volumes/N20-geometric-measure-theory.md) - Sau đại học, đã phát hành; cần N11, G4. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/n20/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/N20-geometric-measure-theory-vi.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/N20-geometric-measure-theory-vi.epub). 152 tài liệu, 2 khóa học.
 - [N22 Evolution Equations](volumes/N22-evolution-equations.md) - Sau đại học, đã lên kế hoạch; cần N11, N13. 3 tài liệu.
-- [N23 Hàm đặc biệt, tiệm cận và xấp xỉ](volumes/N23-special-functions-asymptotics-approximation.md) - Sau đại học, đang viết; cần N4, N8. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/n23/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/N23-special-functions-asymptotics-approximation-vi.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/N23-special-functions-asymptotics-approximation-vi.epub). 31 tài liệu, 2 khóa học.
-- [N24 Integral Equations](volumes/N24-integral-equations.md) - Sau đại học, đang viết; cần N8. Đọc: [trực tuyến (tiếng Anh)](https://math3.tamnd.com/read/n24/). 12 tài liệu, 1 khóa học.
+- [N23 Hàm đặc biệt, tiệm cận và xấp xỉ](volumes/N23-special-functions-asymptotics-approximation.md) - Sau đại học, đang viết; cần N4, N8. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/n23/). 86 tài liệu, 2 khóa học.
+- [N24 Phương trình tích phân](volumes/N24-integral-equations.md) - Sau đại học, đang viết; cần N8. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/n24/). 77 tài liệu, 1 khóa học.
 - [N25 Differential and Difference Equations in the Complex Domain](volumes/N25-differential-difference-equations-complex-domain.md) - Sau đại học, đã lên kế hoạch; cần N23, N24, G5. 3 tài liệu.
 - [N26 Abstract Harmonic Analysis](volumes/N26-abstract-harmonic-analysis.md) - Sau đại học, đã lên kế hoạch; cần N14, G12. 2 tài liệu.
 - [N27 Smooth Dynamical Systems](volumes/N27-smooth-dynamical-systems.md) - Sau đại học, đã lên kế hoạch; cần N16, G4. 4 tài liệu.
@@ -264,7 +264,7 @@ Mỗi lộ trình là danh sách các tập mà một người đọc cần cho 
 - [G13 Lược đồ](volumes/G13-schemes.md) - Sau đại học, đã phát hành; cần G7, F6. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/g13/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G13-schemes-vi.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G13-schemes-vi.epub). 55 tài liệu, 2 khóa học.
 - [G14 Cohomology of Schemes](volumes/G14-cohomology-of-schemes.md) - Sau đại học, đã lên kế hoạch; cần G13, A10. 3 tài liệu, 1 khóa học.
 - [G15 Complex Geometry](volumes/G15-complex-geometry.md) - Sau đại học, đã lên kế hoạch; cần G6, G11, N11. 3 tài liệu.
-- [G16 Hình học symplectic](volumes/G16-symplectic-geometry.md) - Sau đại học, đang viết; cần G5, C8. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/g16/). 18 tài liệu, 1 khóa học.
+- [G16 Hình học symplectic](volumes/G16-symplectic-geometry.md) - Sau đại học, đang viết; cần G5, C8. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/g16/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G16-symplectic-geometry-vi.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G16-symplectic-geometry-vi.epub). 44 tài liệu, 1 khóa học.
 - [G17 Lý thuyết nhóm hình học](volumes/G17-geometric-group-theory.md) - Sau đại học, đã phát hành; cần G3, G5, N7. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/g17/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/G17-geometric-group-theory-vi.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/G17-geometric-group-theory-vi.epub). 156 tài liệu, 1 khóa học.
 - [G18 Low-Dimensional Topology](volumes/G18-low-dimensional-topology.md) - Sau đại học, đã lên kế hoạch; cần G9, G17. 4 tài liệu.
 - [G19 Étale Cohomology](volumes/G19-etale-cohomology.md) - Sau đại học, đã lên kế hoạch; cần G14. 4 tài liệu.
@@ -352,7 +352,7 @@ Mỗi lộ trình là danh sách các tập mà một người đọc cần cho 
 - [D8 Additive Combinatorics](volumes/D8-additive-combinatorics.md) - Sau đại học, đã lên kế hoạch; cần D7, N8, N16, A3, P5. 5 tài liệu.
 - [D9 Boolean Functions](volumes/D9-boolean-functions.md) - Sau đại học, đã lên kế hoạch; cần D4. 5 tài liệu.
 - [D13 Posets, Lattices and Matroids](volumes/D13-posets-lattices-matroids.md) - Sau đại học, đã lên kế hoạch; cần D2, D3. 6 tài liệu.
-- [D14 Độ phức tạp tính toán](volumes/D14-computational-complexity.md) - Sau đại học, đang viết; cần F5, D4, D12. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/d14/). 138 tài liệu, 3 khóa học.
+- [D14 Độ phức tạp tính toán](volumes/D14-computational-complexity.md) - Sau đại học, đang viết; cần F5, D4, D12. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/d14/). 171 tài liệu, 3 khóa học.
 - [D15 Randomized Algorithms](volumes/D15-randomized-algorithms.md) - Sau đại học, đã lên kế hoạch; cần D4, D12, P4. 6 tài liệu.
 - [D16 Pseudorandomness](volumes/D16-pseudorandomness.md) - Sau đại học, đã lên kế hoạch; cần D5, D14. 4 tài liệu.
 
@@ -366,8 +366,8 @@ Mỗi lộ trình là danh sách các tập mà một người đọc cần cho 
 - [D21 Higher-Order Fourier Analysis](volumes/D21-higher-order-fourier-analysis.md) - Nghiên cứu, đã lên kế hoạch; cần D8. 6 tài liệu.
 - [D22 Spectral Graph Theory and Expanders](volumes/D22-spectral-graph-theory.md) - Nghiên cứu, đã lên kế hoạch; cần D16. 6 tài liệu.
 - [D23 Incidence Geometry and the Polynomial Method](volumes/D23-polynomial-method.md) - Nghiên cứu, đã lên kế hoạch; cần D7, G5. 6 tài liệu.
-- [D24 Circuit and Proof Complexity](volumes/D24-circuit-and-proof-complexity.md) - Nghiên cứu, đã lên kế hoạch; cần D9, D14. 6 tài liệu.
-- [D25 Probabilistically Checkable Proofs](volumes/D25-probabilistically-checkable-proofs.md) - Nghiên cứu, đã lên kế hoạch; cần D9, D16. 6 tài liệu.
+- [D24 Circuit and Proof Complexity](volumes/D24-circuit-and-proof-complexity.md) - Nghiên cứu, đã lên kế hoạch; cần D9, D14. 5 tài liệu.
+- [D25 Probabilistically Checkable Proofs](volumes/D25-probabilistically-checkable-proofs.md) - Nghiên cứu, đã lên kế hoạch; cần D9, D16. 5 tài liệu.
 - [D26 Fine-Grained Complexity](volumes/D26-fine-grained-complexity.md) - Nghiên cứu, đã lên kế hoạch; cần D14, D15. 5 tài liệu.
 
 ## Xác suất và thống kê
@@ -383,9 +383,9 @@ Mỗi lộ trình là danh sách các tập mà một người đọc cần cho 
 
 ### Sau đại học (P)
 
-- [P5 Lý thuyết thông tin](volumes/P5-information-theory.md) - Sau đại học, đang viết; cần P1, N3. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/p5/). 74 tài liệu, 3 khóa học.
-- [P6 Giải tích ngẫu nhiên](volumes/P6-stochastic-calculus.md) - Sau đại học, đang viết; cần P4, N7. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/p6/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/P6-stochastic-calculus-vi.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/P6-stochastic-calculus-vi.epub). 38 tài liệu, 3 khóa học.
-- [P7 Thống kê toán học](volumes/P7-mathematical-statistics.md) - Sau đại học, đang viết; cần P2, P8. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/p7/). 49 tài liệu, 3 khóa học.
+- [P5 Lý thuyết thông tin](volumes/P5-information-theory.md) - Sau đại học, đang viết; cần P1, N3. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/p5/). 120 tài liệu, 3 khóa học.
+- [P6 Giải tích ngẫu nhiên](volumes/P6-stochastic-calculus.md) - Sau đại học, đang viết; cần P4, N7. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/p6/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/P6-stochastic-calculus-vi.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/P6-stochastic-calculus-vi.epub). 54 tài liệu, 3 khóa học.
+- [P7 Thống kê toán học](volumes/P7-mathematical-statistics.md) - Sau đại học, đang viết; cần P2, P8. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/p7/). 105 tài liệu, 3 khóa học.
 - [P8 Xác suất nhiều chiều](volumes/P8-high-dimensional-probability.md) - Sau đại học, đã phát hành; cần P3, N7. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/p8/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/P8-high-dimensional-probability-vi.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/P8-high-dimensional-probability-vi.epub). 141 tài liệu, 2 khóa học.
 
 ### Nghiên cứu (P)
@@ -414,11 +414,11 @@ Mỗi lộ trình là danh sách các tập mà một người đọc cần cho 
 - [C5 Phân tích dữ liệu](volumes/C5-data-analysis.md) - Đại học, năm 3, đã phát hành; cần P2, C3, C4, D3. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/c5/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C5-data-analysis-vi.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C5-data-analysis-vi.epub). 143 tài liệu, 2 khóa học.
 - [C6 Xử lý tín hiệu](volumes/C6-signal-processing.md) - Đại học, năm 4, đã phát hành; cần N8, C3, P1, C4. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/c6/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C6-signal-processing-vi.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C6-signal-processing-vi.epub). 93 tài liệu, 3 khóa học.
 - [C8 Cơ học cổ điển](volumes/C8-classical-mechanics.md) - Đại học, năm 4, đã phát hành; cần N4, G4. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/c8/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/C8-classical-mechanics-vi.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/C8-classical-mechanics-vi.epub). 63 tài liệu, 2 khóa học.
-- [C9 Mật mã học](volumes/C9-cryptography.md) - Đại học, năm 4, đang viết; cần T4, P1. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/c9/). 127 tài liệu, 3 khóa học.
+- [C9 Mật mã học](volumes/C9-cryptography.md) - Đại học, năm 4, đã phát hành; cần T4, P1. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/c9/). 151 tài liệu, 3 khóa học.
 
 ### Sau đại học (C)
 
-- [C7 Tối ưu tổ hợp](volumes/C7-combinatorial-optimization.md) - Sau đại học, đang viết; cần C4, D3, D12. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/c7/). 38 tài liệu, 2 khóa học.
+- [C7 Tối ưu tổ hợp](volumes/C7-combinatorial-optimization.md) - Sau đại học, đang viết; cần C4, D3, D12. Đọc: [trực tuyến](https://math3.tamnd.com/vi/read/c7/). 83 tài liệu, 2 khóa học.
 - [C10 Numerical PDE](volumes/C10-numerical-pde.md) - Sau đại học, đã lên kế hoạch; cần N11, C3. 6 tài liệu.
 - [C12 Mathematics of Machine Learning](volumes/C12-mathematics-of-machine-learning.md) - Sau đại học, đã lên kế hoạch; cần P8, C5. 6 tài liệu.
 - [C13 Monte Carlo Methods](volumes/C13-monte-carlo-methods.md) - Sau đại học, đã lên kế hoạch; cần P4, C1. 6 tài liệu.
@@ -584,4 +584,4 @@ Danh sách và dữ liệu của nó theo giấy phép [CC0 1.0](../LICENSE). C�
 
 ---
 
-Được tạo từ math3-handbook tại commit `87d30a7`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.60. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ math3-handbook tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

@@ -179,7 +179,7 @@ Khái niệm chính: cạnh, đỉnh, hình lăng trụ, hình chóp, hình khai
 Những người có công trình được tập này trích dẫn nhiều nhất, và những người được chọn cho tập này.
 
 - [Euclid of Alexandria](https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/) - Geometry. Wrote the Elements, the Greek treatise on geometry from which the School volumes take definitions, constructions and proofs about shapes, area and proportion. Các tập: [S7](../volumes/S7-shapes-area-and-volume.md), [S11](../volumes/S11-expressions-and-equations.md), [S12](../volumes/S12-geometry-and-transformations.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S17](../volumes/S17-functions-and-graphs.md).
-- [Thomas L. Heath](https://mathshistory.st-andrews.ac.uk/Biographies/Heath/) - 1861 đến 1940, History of Greek mathematics. Heath translated and edited Euclid's Elements and the works of Archimedes and wrote a history of Greek mathematics in two volumes, which the reader of G2 and G3 meets as sources for classical geometry. Các tập: [S4](../volumes/S4-big-numbers.md), [S6](../volumes/S6-decimals-and-percent.md), [S7](../volumes/S7-shapes-area-and-volume.md), [S9](../volumes/S9-ratio-and-rate.md), [S12](../volumes/S12-geometry-and-transformations.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S16](../volumes/S16-euclidean-geometry.md), [S18](../volumes/S18-exponentials-and-logarithms.md) và 10 tập khác. Số công trình được trích dẫn: 4.
+- [Thomas L. Heath](https://mathshistory.st-andrews.ac.uk/Biographies/Heath/) - 1861 đến 1940, History of Greek mathematics. Heath translated and edited Euclid's Elements and the works of Archimedes and wrote a history of Greek mathematics in two volumes, which the reader of G2 and G3 meets as sources for classical geometry. Các tập: [S4](../volumes/S4-big-numbers.md), [S6](../volumes/S6-decimals-and-percent.md), [S7](../volumes/S7-shapes-area-and-volume.md), [S9](../volumes/S9-ratio-and-rate.md), [S12](../volumes/S12-geometry-and-transformations.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S16](../volumes/S16-euclidean-geometry.md), [S18](../volumes/S18-exponentials-and-logarithms.md) và 11 tập khác. Số công trình được trích dẫn: 4.
 
 ## Toán học hình thức
 
@@ -189,4 +189,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `87d30a7`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.60. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

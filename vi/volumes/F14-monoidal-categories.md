@@ -4,7 +4,7 @@ Trang này bằng tiếng Anh: [English](../../volumes/F14-monoidal-categories.m
 
 [Awesome Math 3.0](../README.md) / [Nền tảng](../shelves/F-foundations.md) / F14
 
-Sau đại học. Trạng thái: đang viết. Độ dài: 459 trang. Đã viết 8 trong số 12 chương.
+Sau đại học. Trạng thái: đang viết. Độ dài: 469 trang. Đã viết 11 trong số 12 chương.
 
 ## Đọc tập này
 
@@ -32,6 +32,7 @@ Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 - [Categories for Quantum Theory](https://doi.org/10.1093/oso/9780198739623.001.0001) - Chris Heunen và Jamie Vicary, 2019, sách, Oxford University Press. A course on monoidal categories in which string diagrams are the main tool, with dual objects, monoids and Frobenius algebras, and examples from quantum information.
 - [Categories for the Working Mathematician](https://doi.org/10.1007/978-1-4757-4721-8) - Saunders Mac Lane, 1998, sách, Springer. The classic text on category theory, by one of its two founders. The second edition adds chapters on symmetric monoidal categories, abelian categories and higher categories.
 - [Category Theory in Context](https://emilyriehl.github.io/files/context.pdf) - Emily Riehl, 2016, sách (miễn phí), Dover Publications. A first course in category theory with many examples from algebra and topology. The author gives the full text as a free PDF.
+- [Quantum Groups](https://doi.org/10.1007/978-1-4612-0783-2) - Christian Kassel, 1995, sách, Springer. Treats Hopf algebras, the quantum group of SL_2, braided and ribbon categories with their pictures, and invariants of links.
 
 ## Các chương
 
@@ -115,9 +116,9 @@ Khái niệm chính: phương trình Yang-Baxter, hàm tử monoidal bện, song
 - [Tortile Yang-Baxter operators in tensor categories](https://doi.org/10.1016/0022-4049(91)90039-5) - André Joyal và Ross Street, 1991, bài báo, Journal of Pure and Applied Algebra. One of the first papers with the center of a monoidal category.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, phần mềm (miễn phí). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
-### Chương 6. Closed, rigid and pivotal categories
+### Chương 6. Phạm trù đóng, cứng và pivotal
 
-[Đọc chương này trực tuyến bằng tiếng Anh](https://math3.tamnd.com/read/f14/rigid-categories/).
+[Đọc chương này trực tuyến](https://math3.tamnd.com/vi/read/f14/rigid-categories/).
 
 Khái niệm chính: vật đối ngẫu, phạm trù cứng, vật khả nghịch, phạm trù tensor, phạm trù đóng compact, phạm trù pivotal, vết phạm trù, số chiều phạm trù và 2 khái niệm khác.
 
@@ -165,6 +166,53 @@ Khái niệm chính: bổ đề đối Yoneda, tích tensor của các hàm tử
 - [A universal property of the convolution monoidal structure](https://doi.org/10.1016/0022-4049(86)90005-8) - Geun Bin Im và G. M. Kelly, 1986, bài báo, Journal of Pure and Applied Algebra. Shows that the presheaves with the convolution product are the free cocomplete monoidal category on a small monoidal category, with a product that keeps colimits in each variable.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, phần mềm (miễn phí). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
+### Chương 9. Phạm trù biểu diễn của nhóm và đại số Hopf
+
+[Đọc chương này trực tuyến](https://math3.tamnd.com/vi/read/f14/representation-categories/).
+
+Khái niệm chính: đối môđun, đối đại số con, định lý cơ bản về đối đại số, vành biểu diễn, môđun Hopf, tích phân trong đại số Hopf, đại số Hopf tựa tam giác, R-ma trận phổ dụng.
+
+- [Tensor Categories](https://math.mit.edu/~etingof/egnobookfinal.pdf) - Pavel Etingof, Shlomo Gelaki và cs., 2015, sách (miễn phí), American Mathematical Society. [doi](https://doi.org/10.1090/surv/205). The standard book on monoidal, rigid, braided and fusion categories over a field, with fibre functors and reconstruction. A PDF is on the page of the first author.
+- [Hopf Algebras and Their Actions on Rings](https://doi.org/10.1090/cbms/082) - Susan Montgomery, 1993, sách, American Mathematical Society. A standard book on Hopf algebras over a field. Chapter 1 has the definitions and Sweedler's algebra of dimension 4 (Example 1.5.6).
+- [Quantum Groups](https://doi.org/10.1007/978-1-4612-0783-2) - Christian Kassel, 1995, sách, Springer. Treats Hopf algebras, the quantum group of SL_2, braided and ribbon categories with their pictures, and invariants of links.
+- [Isocategorical groups](https://doi.org/10.1155/S1073792801000046) - Pavel Etingof và Shlomo Gelaki, 2001, bài báo (miễn phí), International Mathematics Research Notices. Finds the finite groups whose representation categories over the complex numbers are equivalent as monoidal categories, with pairs of groups that are not isomorphic.
+- [An associative orthogonal bilinear form for Hopf algebras](https://doi.org/10.2307/2373270) - Richard Gustavus Larson và Moss Eisenberg Sweedler, 1969, bài báo, American Journal of Mathematics. Proves that a finite-dimensional Hopf algebra has a nondegenerate associative bilinear form, so it is a Frobenius algebra.
+- [The order of the antipode of a finite dimensional Hopf algebra is finite](https://doi.org/10.2307/2373888) - David E. Radford, 1976, bài báo, American Journal of Mathematics. Proves that the antipode of a finite-dimensional Hopf algebra over a field has finite order.
+- [Semisimple cosemisimple Hopf algebras](https://doi.org/10.2307/2374545) - Richard Gustavus Larson và David E. Radford, 1988, bài báo, American Journal of Mathematics. Proves that the square of the antipode of a finite-dimensional Hopf algebra over a field of characteristic 0 is the identity if the algebra and its dual are semisimple.
+- [Finite dimensional cosemisimple Hopf algebras in characteristic 0 are semisimple](https://doi.org/10.1016/0021-8693(88)90107-X) - Richard Gustavus Larson và David E. Radford, 1988, bài báo, Journal of Algebra. Proves that a finite-dimensional Hopf algebra over a field of characteristic 0 is semisimple if its dual is.
+- [Tensor categories with fusion rules of self-duality for finite abelian groups](https://doi.org/10.1006/jabr.1998.7558) - Daisuke Tambara và Shigeru Yamagami, 1998, bài báo, Journal of Algebra. Classifies the semisimple tensor categories whose simple objects are a finite abelian group and one more object with the sum of the group as its square, and treats the group algebras of the two nonabelian groups of order 8.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, phần mềm (miễn phí). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### Chương 10. Phép dựng lại Tannaka cho nhóm hữu hạn
+
+[Đọc chương này trực tuyến](https://math3.tamnd.com/vi/read/f14/tannaka-finite-groups/).
+
+Khái niệm chính: phép dựng lại Tannaka, tự đẳng cấu tensor, hàm tử thớ.
+
+- [Tensor Categories](https://math.mit.edu/~etingof/egnobookfinal.pdf) - Pavel Etingof, Shlomo Gelaki và cs., 2015, sách (miễn phí), American Mathematical Society. [doi](https://doi.org/10.1090/surv/205). The standard book on monoidal, rigid, braided and fusion categories over a field, with fibre functors and reconstruction. A PDF is on the page of the first author.
+- [Über den Dualitätssatz der nichtkommutativen topologischen Gruppen](https://www.jstage.jst.go.jp/article/tmj1911/45/0/45_0_1/_article) - Tadao Tannaka, 1939, bài báo (miễn phí), Tohoku Mathematical Journal, First Series. In German. A duality theorem for noncommutative topological groups. The J-STAGE record has the title and the pages, and the scan is open.
+- [Tannakian Categories](https://www.jmilne.org/math/xnotes/tc2018.pdf) - Pierre Deligne và James S. Milne, 1982, chương sách (miễn phí), Hodge Cycles, Motives, and Shimura Varieties. [doi](https://doi.org/10.1007/978-3-540-38955-2_4). Theorem 2.11 recovers an affine group scheme over a field from its category of finite-dimensional representations with the tensor product and the forgetful functor. The second author has a corrected version of 2018 on his page.
+- [Isocategorical groups](https://doi.org/10.1155/S1073792801000046) - Pavel Etingof và Shlomo Gelaki, 2001, bài báo (miễn phí), International Mathematics Research Notices. Finds the finite groups whose representation categories over the complex numbers are equivalent as monoidal categories, with pairs of groups that are not isomorphic.
+- **Groupes algébriques et groupes formels** - Pierre Cartier, 1962, bài báo hội nghị, Colloque sur la théorie des groupes algébriques, Bruxelles, 1962. In French. Defines an algebraic group as a representable functor from commutative algebras to groups, and describes a duality between commutative algebraic groups and commutative formal groups (review Zbl 0173.49001).
+- [On Hopf algebras and rigid monoidal categories](https://doi.org/10.1007/bf02764622) - K.-H. Ulbrich, 1990, bài báo, Israel Journal of Mathematics. Shows that the reconstruction of a coalgebra from an exact faithful functor to finite-dimensional spaces gives a Hopf algebra for a rigid monoidal category, also without a symmetry (review Zbl 0727.16029).
+- [An introduction to Tannaka duality and quantum groups](https://doi.org/10.1007/BFb0084235) - André Joyal và Ross Street, 1991, chương sách, Category Theory (Como, 1990). Rebuilds a coalgebra or a Hopf algebra from its category of comodules, and treats braided categories.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, phần mềm (miễn phí). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
+### Chương 11. Tannakian categories and the reconstruction of affine group schemes
+
+[Đọc chương này trực tuyến bằng tiếng Anh](https://math3.tamnd.com/read/f14/tannakian-categories/).
+
+Khái niệm chính: lược đồ nhóm afin, lược đồ nhóm chéo hóa được, phạm trù Tannaka trung hòa, phạm trù Tannaka, vật sinh tensor.
+
+- [Tensor Categories](https://math.mit.edu/~etingof/egnobookfinal.pdf) - Pavel Etingof, Shlomo Gelaki và cs., 2015, sách (miễn phí), American Mathematical Society. [doi](https://doi.org/10.1090/surv/205). The standard book on monoidal, rigid, braided and fusion categories over a field, with fibre functors and reconstruction. A PDF is on the page of the first author.
+- [Algebraic Groups: The Theory of Group Schemes of Finite Type over a Field](https://www.jmilne.org/math/CourseNotes/iAG200.pdf) - James S. Milne, 2017, sách (miễn phí), Cambridge University Press. [doi](https://doi.org/10.1017/9781316711736). Affine group schemes, their Hopf algebras, comodules, quotient maps and unipotent groups. The address is an early version of the book on the page of the author.
+- [Catégories Tannakiennes](https://doi.org/10.1007/BFb0059108) - Neantro Saavedra Rivano, 1972, sách, Springer. The book that built the theory of Tannakian categories, in French. The notes of the chapter name it from the text of Deligne and Milne, and no proof depends on it.
+- [Introduction to Affine Group Schemes](https://doi.org/10.1007/978-1-4612-6217-6) - William C. Waterhouse, 1979, sách, Springer. Treats affine group schemes as representable functors and as commutative Hopf algebras, with their representations as comodules.
+- [Tannakian Categories](https://www.jmilne.org/math/xnotes/tc2018.pdf) - Pierre Deligne và James S. Milne, 1982, chương sách (miễn phí), Hodge Cycles, Motives, and Shimura Varieties. [doi](https://doi.org/10.1007/978-3-540-38955-2_4). Theorem 2.11 recovers an affine group scheme over a field from its category of finite-dimensional representations with the tensor product and the forgetful functor. The second author has a corrected version of 2018 on his page.
+- [Catégories tannakiennes](https://publications.ias.edu/sites/default/files/60_categoriestanna.pdf) - Pierre Deligne, 1990, chương sách (miễn phí), The Grothendieck Festschrift, Volume II. [doi](https://doi.org/10.1007/978-0-8176-4575-5_3). In French. Tannakian categories over a field are the representations of affine gerbes, and Theorem 7.1 gives the criterion with exterior powers in characteristic 0. The identifiers are those of the reprint in Modern Birkhäuser Classics.
+- [A correspondence between Hopf ideals and sub-Hopf algebras](https://doi.org/10.1007/bf01579722) - Mitsuhiro Takeuchi, 1972, bài báo, Manuscripta Mathematica. Later papers quote its Theorem 3.1, that a commutative Hopf algebra over a field is faithfully flat over each Hopf subalgebra. No proof depends on it.
+- [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, phần mềm (miễn phí). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
+
 ## Khóa học
 
 - [18.S097 Applied Category Theory](https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/) - MIT OpenCourseWare, David I. Spivak và Brendan Fong, January IAP 2019, sách, bài tập, video (miễn phí). Lecture videos, the Seven Sketches textbook and three problem sets on orders and adjunctions, monoidal preorders and enrichment, functors and limits, profunctors, monoidal categories, props, operads and sheaves.
@@ -182,11 +230,11 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 - **André Joyal** - Các tập: [F14](../volumes/F14-monoidal-categories.md), [D2](../volumes/D2-combinatorics.md). Số công trình được trích dẫn: 6.
 - **G. M. Kelly** - Các tập: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md). Số công trình được trích dẫn: 6.
 - **Ross Street** - Các tập: [F14](../volumes/F14-monoidal-categories.md). Số công trình được trích dẫn: 5.
+- **David E. Radford** - Các tập: [F14](../volumes/F14-monoidal-categories.md). Số công trình được trích dẫn: 3.
+- **Richard Gustavus Larson** - Các tập: [F14](../volumes/F14-monoidal-categories.md). Số công trình được trích dẫn: 3.
 - **Bob Coecke** - Các tập: [F14](../volumes/F14-monoidal-categories.md). Số công trình được trích dẫn: 2.
 - **Christian Kassel** - Các tập: [F14](../volumes/F14-monoidal-categories.md). Số công trình được trích dẫn: 2.
-- **Jamie Vicary** - Các tập: [F14](../volumes/F14-monoidal-categories.md). Số công trình được trích dẫn: 2.
-- **Samson Abramsky** - Các tập: [F14](../volumes/F14-monoidal-categories.md). Số công trình được trích dẫn: 2.
-- **Vaughan F. R. Jones** - Các tập: [F14](../volumes/F14-monoidal-categories.md). Số công trình được trích dẫn: 2.
+- **James S. Milne** - Các tập: [F14](../volumes/F14-monoidal-categories.md), [G19](../volumes/G19-etale-cohomology.md), [T6](../volumes/T6-class-field-theory.md), [T10](../volumes/T10-abelian-varieties.md). Số công trình được trích dẫn: 6.
 
 ## Kết quả gần đây
 
@@ -208,4 +256,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `87d30a7`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.60. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
