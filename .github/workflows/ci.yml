@@ -26,7 +26,8 @@ jobs:
 
       - name: Read the handbook commit from the lock
         id: lock
-        run: echo "commit=$(sed -n 's/^commit: //p' data/handbook.lock)" >> "$GITHUB_OUTPUT"
+        run: |
+          echo "commit=$(sed -n 's/^commit: //p' data/handbook.lock)" >> "$GITHUB_OUTPUT"
 
       - name: Check out the handbook at the locked commit
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
