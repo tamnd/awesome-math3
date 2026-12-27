@@ -303,6 +303,11 @@ Key ideas: elliptic system, linear elasticity, Legendre condition, Legendre-Hada
 - [Some singular minimizers in low dimensions in the calculus of variations](https://doi.org/10.1007/s00205-015-0955-x) - Connor Mooney and Ovidiu Savin, 2016, article, Archive for Rational Mechanics and Analysis. Has singular minimizers of smooth uniformly convex integrals of the gradient in low dimensions.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
+## Courses
+
+- [18.156 Differential Analysis](https://ocw.mit.edu/courses/18-156-differential-analysis-spring-2004/) - MIT OpenCourseWare, Jeff Viaclovsky, Spring 2004, notes, problems (free). Lecture notes and assignments on elliptic equations cover maximum principles, Harnack inequalities, interior and global Schauder estimates, Sobolev embedding, Morrey and Kondrachov theorems.
+- [18.156 Differential Analysis II: Partial Differential Equations and Fourier Analysis](https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/) - MIT OpenCourseWare, Lawrence D. Guth, Spring 2016, notes, problems (free). Lecture notes and problem sets take you from Schauder and Sobolev estimates to De Giorgi-Nash-Moser, then to Calderon-Zygmund theory, Littlewood-Paley theory and Strichartz estimates.
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.
@@ -310,15 +315,15 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Louis Nirenberg** - Volumes: [N9](../volumes/N9-partial-differential-equations.md), [N11](../volumes/N11-elliptic-equations.md), [N13](../volumes/N13-harmonic-analysis.md). Cited works: 9.
 - **Ennio De Giorgi** - Volumes: [N11](../volumes/N11-elliptic-equations.md), [N20](../volumes/N20-geometric-measure-theory.md), [G3](../volumes/G3-curves-and-surfaces.md). Cited works: 7.
 - **James Serrin** - Volumes: [N11](../volumes/N11-elliptic-equations.md). Cited works: 4.
-- **Richard Courant** - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [S24](../volumes/S24-precalculus.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N7](../volumes/N7-functional-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N11](../volumes/N11-elliptic-equations.md) and 3 more. Cited works: 7.
+- [Richard Courant](https://mathshistory.st-andrews.ac.uk/Biographies/Courant/) - 1888 to 1972, Partial differential equations and applied analysis. Wrote Methods of Mathematical Physics with Hilbert and textbooks of calculus, and gave the min-max principle for eigenvalues and the Courant-Friedrichs-Lewy condition. Volumes: [S16](../volumes/S16-euclidean-geometry.md), [S24](../volumes/S24-precalculus.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N7](../volumes/N7-functional-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N11](../volumes/N11-elliptic-equations.md) and 3 more. Cited works: 7.
 - **Sergei Bernstein** - Volumes: [N3](../volumes/N3-real-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N11](../volumes/N11-elliptic-equations.md), [N20](../volumes/N20-geometric-measure-theory.md), [G3](../volumes/G3-curves-and-surfaces.md), [P1](../volumes/P1-probability.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 7.
-- **Enrico Giusti** - Volumes: [N11](../volumes/N11-elliptic-equations.md), [N20](../volumes/N20-geometric-measure-theory.md), [G3](../volumes/G3-curves-and-surfaces.md). Cited works: 4.
+- **Enrico Giusti** - Volumes: [N11](../volumes/N11-elliptic-equations.md), [N17](../volumes/N17-calculus-of-variations.md), [N20](../volumes/N20-geometric-measure-theory.md), [G3](../volumes/G3-curves-and-surfaces.md). Cited works: 5.
 - **Guido Stampacchia** - Volumes: [N11](../volumes/N11-elliptic-equations.md). Cited works: 3.
 - **Jürgen Moser** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [N11](../volumes/N11-elliptic-equations.md), [N20](../volumes/N20-geometric-measure-theory.md), [G16](../volumes/G16-symplectic-geometry.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 6.
 - **Mario Miranda** - Volumes: [N11](../volumes/N11-elliptic-equations.md), [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 5.
 - **Nikolai V. Krylov** - Volumes: [N11](../volumes/N11-elliptic-equations.md). Cited works: 3.
 - **Xavier Cabré** - Volumes: [N11](../volumes/N11-elliptic-equations.md). Cited works: 3.
-- **David Hilbert** - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S16](../volumes/S16-euclidean-geometry.md), [S18](../volumes/S18-exponentials-and-logarithms.md), [F5](../volumes/F5-computability.md), [A1](../volumes/A1-linear-algebra.md), [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md) and 20 more. Cited works: 19.
+- [David Hilbert](https://mathshistory.st-andrews.ac.uk/Biographies/Hilbert/) - 1862 to 1943, Integral equations, invariant theory and foundations. Studied integral equations and quadratic forms in infinitely many variables, which led to the Hilbert spaces and the spectral theory of the functional analysis volumes. Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S16](../volumes/S16-euclidean-geometry.md), [S18](../volumes/S18-exponentials-and-logarithms.md), [F5](../volumes/F5-computability.md), [A1](../volumes/A1-linear-algebra.md), [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md) and 20 more. Cited works: 19.
 
 ## Recent results
 

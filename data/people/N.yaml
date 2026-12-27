@@ -1,0 +1,306 @@
+- id: euler-leonhard
+  name: Leonhard Euler
+  born: 1707
+  died: 1783
+  shelves: [N, T, G, D]
+  field: Analysis, number theory and mechanics
+  note: Wrote the first textbooks of analysis built on functions, and found the series, the exponential and the special functions that the calculus and complex analysis volumes use.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Euler/'}
+  checked: 2026-12-27
+- id: gauss-carl-friedrich
+  name: Carl Friedrich Gauss
+  born: 1777
+  died: 1855
+  shelves: [N, G, T, A]
+  field: Number theory, analysis and geometry
+  note: Proved the fundamental theorem of algebra, studied the hypergeometric series and the potential, and gave the method of least squares with the normal law of errors.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/'}
+  checked: 2026-12-27
+- id: hilbert-david
+  name: David Hilbert
+  born: 1862
+  died: 1943
+  shelves: [N, A, T, G]
+  field: Integral equations, invariant theory and foundations
+  note: Studied integral equations and quadratic forms in infinitely many variables, which led to the Hilbert spaces and the spectral theory of the functional analysis volumes.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Hilbert/'}
+  checked: 2026-12-27
+- id: weyl-hermann
+  name: Hermann Weyl
+  born: 1885
+  died: 1955
+  shelves: [N, G, C, A]
+  field: Analysis, Lie groups and mathematical physics
+  note: Proved the law of the asymptotic distribution of eigenvalues, the equidistribution theorem and Weyl's lemma on harmonic functions, which the spectral, ergodic and elliptic volumes use.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Weyl/'}
+  checked: 2026-12-27
+- id: von-neumann-john
+  name: John von Neumann
+  aliases: [J. von Neumann]
+  born: 1903
+  died: 1957
+  shelves: [N, G, C, F]
+  field: Functional analysis, operator theory and ergodic theory
+  note: Gave the spectral theorem for unbounded self-adjoint operators, proved the mean ergodic theorem and founded the theory of operator algebras.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Von_Neumann/'}
+  checked: 2026-12-27
+- id: tao-terence
+  name: Terence Tao
+  born: 1975
+  shelves: [N, G, P, C]
+  field: Harmonic analysis, partial differential equations and combinatorics
+  note: Writes textbooks and lecture notes on real analysis, measure theory and harmonic analysis that the analysis volumes cite, and works on dispersive equations and additive combinatorics.
+  links: {homepage: 'https://www.math.ucla.edu/~tao/', mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Tao/', blog: 'https://terrytao.wordpress.com/'}
+  checked: 2026-12-27
+- id: hardy-godfrey-harold
+  name: G. H. Hardy
+  aliases: [Godfrey H. Hardy, Godfrey Harold Hardy]
+  born: 1877
+  died: 1947
+  shelves: [N, D, T, F]
+  field: Analysis and analytic number theory
+  note: Wrote A Course of Pure Mathematics, the maximal theorem with Littlewood, and books on inequalities and divergent series that the real and harmonic analysis volumes use.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Hardy/'}
+  checked: 2026-12-27
+- id: gelfand-israel
+  name: Israel M. Gelfand
+  aliases: [I. M. Gelfand, Israel Gelfand]
+  born: 1913
+  died: 2009
+  shelves: [N, A, G, C]
+  field: Functional analysis, representation theory and school mathematics
+  note: Made the theory of commutative Banach algebras with the Gelfand transform, and wrote short books for school students on functions, algebra and coordinates.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Gelfand/'}
+  checked: 2026-12-27
+- id: jacobi-carl-gustav-jacob
+  name: Carl Gustav Jacob Jacobi
+  aliases: [C. G. J. Jacobi]
+  born: 1804
+  died: 1851
+  shelves: [N, G, C, T]
+  field: Elliptic functions, determinants and mechanics
+  note: Built the theory of elliptic functions and theta functions, and studied the functional determinant that carries his name in the change of variables formula.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Jacobi/'}
+  checked: 2026-12-27
+- id: jordan-camille
+  name: Camille Jordan
+  born: 1838
+  died: 1922
+  shelves: [N, A, G, C]
+  field: Group theory, linear algebra and analysis
+  note: Wrote the Cours d'analyse with Jordan content and functions of bounded variation, stated the Jordan curve theorem and gave the Jordan normal form of a matrix.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Jordan/'}
+  checked: 2026-12-27
+- id: riemann-bernhard
+  name: Bernhard Riemann
+  born: 1826
+  died: 1866
+  shelves: [N, G, T, S]
+  field: Analysis, geometry and number theory
+  note: Defined the Riemann integral, made Riemann surfaces and conformal maps central to complex analysis, and studied trigonometric series and the zeta function.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Riemann/'}
+  checked: 2026-12-27
+- id: hausdorff-felix
+  name: Felix Hausdorff
+  born: 1868
+  died: 1942
+  shelves: [N, F, G, A]
+  field: Set theory, topology and measure theory
+  note: Defined topological and metric spaces in the Grundzüge der Mengenlehre, and introduced the Hausdorff measure and dimension that the measure and geometric measure volumes use.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Hausdorff/'}
+  checked: 2026-12-27
+- id: hurwitz-adolf
+  name: Adolf Hurwitz
+  born: 1859
+  died: 1919
+  shelves: [N, G, T, A]
+  field: Complex analysis, Riemann surfaces and number theory
+  note: Proved Hurwitz's theorem on the zeros of limits of holomorphic functions and gave a proof of the isoperimetric inequality with Fourier series.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Hurwitz/'}
+  checked: 2026-12-27
+- id: lagrange-joseph-louis
+  name: Joseph-Louis Lagrange
+  born: 1736
+  died: 1813
+  shelves: [N, T, C, D]
+  field: Analysis, mechanics and number theory
+  note: Founded the calculus of variations with Euler, gave the method of multipliers for constrained extrema and the remainder of the Taylor series.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Lagrange/'}
+  checked: 2026-12-27
+- id: wiener-norbert
+  name: Norbert Wiener
+  born: 1894
+  died: 1964
+  shelves: [N, P, C]
+  field: Harmonic analysis, Brownian motion and cybernetics
+  note: Built Brownian motion as a measure on paths, proved the Tauberian theorems and the Paley-Wiener theorems, and used Fourier analysis in the theory of signals.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Wiener_Norbert/'}
+  checked: 2026-12-27
+- id: courant-richard
+  name: Richard Courant
+  aliases: [R. Courant]
+  born: 1888
+  died: 1972
+  shelves: [N, A, G, C]
+  field: Partial differential equations and applied analysis
+  note: Wrote Methods of Mathematical Physics with Hilbert and textbooks of calculus, and gave the min-max principle for eigenvalues and the Courant-Friedrichs-Lewy condition.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Courant/'}
+  checked: 2026-12-27
+- id: hadamard-jacques
+  name: Jacques Hadamard
+  born: 1865
+  died: 1963
+  shelves: [N, T, G, D]
+  field: Complex analysis, number theory and partial differential equations
+  note: Proved the prime number theorem, gave the factorization of entire functions and the three circles theorem, and defined a well posed problem for a partial differential equation.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Hadamard/'}
+  checked: 2026-12-27
+- id: lebesgue-henri
+  name: Henri Lebesgue
+  born: 1875
+  died: 1941
+  shelves: [N, P, F]
+  field: Measure and integration
+  note: Built the theory of measure and the Lebesgue integral, with the dominated convergence theorem and the differentiation of integrals that the measure volume teaches.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Lebesgue/'}
+  checked: 2026-12-27
+- id: perron-oskar
+  name: Oskar Perron
+  born: 1880
+  died: 1975
+  shelves: [N, A, G, T]
+  field: Analysis, differential equations and continued fractions
+  note: Proved the Perron theorem on positive matrices, gave the Perron method for the Dirichlet problem and wrote on continued fractions and stability of differential equations.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Perron/'}
+  checked: 2026-12-27
+- id: halmos-paul
+  name: Paul R. Halmos
+  aliases: [Paul Halmos]
+  born: 1916
+  died: 2006
+  shelves: [N, F, A, D]
+  field: Measure theory, operator theory and ergodic theory
+  note: Wrote short textbooks on measure theory, Hilbert space, ergodic theory, naive set theory and finite-dimensional vector spaces that many volumes of the handbook cite.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Halmos/'}
+  checked: 2026-12-27
+- id: weierstrass-karl
+  name: Karl Weierstrass
+  born: 1815
+  died: 1897
+  shelves: [N, A, G, T]
+  field: Analysis and complex function theory
+  note: Gave the epsilon and delta form of limits, a continuous function with no derivative, the approximation theorem by polynomials and power series as the basis of complex analysis.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Weierstrass/'}
+  checked: 2026-12-27
+- id: cauchy-augustin-louis
+  name: Augustin-Louis Cauchy
+  born: 1789
+  died: 1857
+  shelves: [N, F, D, C]
+  field: Analysis and complex function theory
+  note: Wrote the Cours d'analyse with limits and convergence, defined the integral of a continuous function and proved the integral theorem and formula of complex analysis.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Cauchy/'}
+  checked: 2026-12-27
+- id: banach-stefan
+  name: Stefan Banach
+  born: 1892
+  died: 1945
+  shelves: [N, G, F]
+  field: Functional analysis
+  note: Founded the theory of complete normed spaces, with the Hahn-Banach, open mapping and uniform boundedness theorems, and the contraction principle for fixed points.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Banach/'}
+  checked: 2026-12-27
+- id: paley-raymond
+  name: Raymond E. A. C. Paley
+  aliases: [R. E. A. C. Paley]
+  born: 1907
+  died: 1933
+  shelves: [N, D, P]
+  field: Fourier series, random series and Walsh functions
+  note: Proved the Paley-Wiener theorem on Fourier transforms, worked with Zygmund on random Fourier series and with Littlewood on Littlewood-Paley theory.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Paley/'}
+  checked: 2026-12-27
+- id: borel-emile
+  name: Émile Borel
+  born: 1871
+  died: 1956
+  shelves: [N, P, T]
+  field: Measure theory, probability and divergent series
+  note: Made the first theory of the measure of sets of points, proved the Heine-Borel covering theorem and the strong law for normal numbers.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Borel/'}
+  checked: 2026-12-27
+- id: newton-isaac
+  name: Isaac Newton
+  born: 1643
+  died: 1727
+  shelves: [N, C, A, G]
+  field: Calculus, mechanics and optics
+  note: Invented the calculus of fluxions, the binomial series and the method of root finding that carries his name, and wrote the laws of motion as differential equations.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Newton/'}
+  checked: 2026-12-27
+- id: kac-mark
+  name: Mark Kac
+  born: 1914
+  died: 1984
+  shelves: [N, P, D]
+  field: Probability and mathematical physics
+  note: Proved the Feynman-Kac formula and the Kac return time lemma, and asked whether one can hear the shape of a drum.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Kac/'}
+  checked: 2026-12-27
+- id: huygens-christiaan
+  name: Christiaan Huygens
+  born: 1629
+  died: 1695
+  shelves: [N, P, C, S]
+  field: Mechanics, optics and probability
+  note: Studied the pendulum clock with the cycloid and evolutes, gave the wave principle of light and wrote the first book on the calculus of chances.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Huygens/'}
+  checked: 2026-12-27
+- id: fermat-pierre
+  name: Pierre de Fermat
+  born: 1601
+  died: 1665
+  shelves: [N, T, S]
+  field: Number theory, analytic geometry and early calculus
+  note: Found maxima, minima and tangents by a method that comes before the derivative, and computed areas under curves of the form y equal to x to a power.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Fermat/'}
+  checked: 2026-12-27
+- id: khinchin-aleksandr
+  name: Aleksandr Khinchin
+  aliases: [A. Khintchine, A. Ya. Khinchin, Alexander Khintchine]
+  born: 1894
+  died: 1959
+  shelves: [N, P, T]
+  field: Probability, metric number theory and continued fractions
+  note: Proved the Khinchin inequality and the law of the iterated logarithm, and wrote short books on continued fractions and on the mathematical basis of statistical mechanics.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Khinchin/'}
+  checked: 2026-12-27
+- id: stein-elias
+  name: Elias M. Stein
+  aliases: [E. M. Stein]
+  born: 1931
+  died: 2018
+  shelves: [N]
+  field: Harmonic analysis
+  note: Wrote the books on singular integrals and harmonic analysis, and with Shakarchi the four Princeton Lectures in Analysis that the undergraduate analysis volumes follow.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Stein/'}
+  checked: 2026-12-27
+- id: zygmund-antoni
+  name: Antoni Zygmund
+  aliases: [A. Zygmund]
+  born: 1900
+  died: 1992
+  shelves: [N, P, D]
+  field: Harmonic analysis and trigonometric series
+  note: Wrote Trigonometric Series and built with Calderón the theory of singular integrals, the Calderón-Zygmund decomposition that the harmonic analysis volume teaches.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Zygmund/'}
+  checked: 2026-12-27
+- id: riesz-frigyes
+  name: Frigyes Riesz
+  born: 1880
+  died: 1956
+  shelves: [N, A]
+  field: Functional analysis
+  note: Proved the Riesz representation theorem, the Riesz-Fischer theorem on L2 and the theory of compact operators, and wrote Functional Analysis with Szőkefalvi-Nagy.
+  links: {mactutor: 'https://mathshistory.st-andrews.ac.uk/Biographies/Riesz/'}
+  checked: 2026-12-27

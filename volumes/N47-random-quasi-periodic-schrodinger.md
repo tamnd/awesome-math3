@@ -14,9 +14,25 @@ An electron in a disordered crystal can be trapped: Anderson predicted in 1958 t
 
 **Milestone.** The theorem of Avila and Jitomirskaya (Annals of Mathematics, 2009) on the Ten Martini problem: the spectrum of the almost Mathieu operator is a Cantor set for all irrational frequencies and all nonzero couplings.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [One-Dimensional Ergodic Schrödinger Operators](https://doi.org/10.1090/gsm/221) - David Damanik and Jake Fillman, 2022, book, American Mathematical Society. Volume I gives the general theory of ergodic Schrödinger operators on the line, with the Lyapunov exponent, the density of states, Kotani theory and random and quasi-periodic examples.
+- [Random Operators](https://doi.org/10.1090/gsm/168) - Michael Aizenman and Simone Warzel, 2015, book, American Mathematical Society. Teaches Anderson localization through the fractional moment method and multiscale analysis, with spectral statistics and resonant delocalization on tree graphs.
+- [Schrödinger Operators](https://doi.org/10.1007/978-3-540-77522-5) - Hans L. Cycon, Richard G. Froese and others, 1987, book, Springer. A survey text on self-adjointness, Mourre theory, magnetic fields, random and almost periodic operators and the Witten proof of the Morse inequalities.
+
 ## Chapters in the plan
 
 1 Ergodic Schrödinger operators and the integrated density of states; 2 Transfer matrices and Lyapunov exponents; 3 Kotani theory; 4 Anderson localization in one dimension; 5 Multiscale analysis; 6 The fractional moment method; 7 The Bernoulli Anderson model; 8 The almost Mathieu operator and Aubry duality; 9 Avila's global theory of one-frequency operators; 10 The Ten Martini problem; 11 Sharp phase transitions; 12 Delocalization on trees and the problem in dimension 3.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Schrödinger Operators](https://doi.org/10.1007/978-3-540-77522-5) - Hans L. Cycon, Richard G. Froese and others, 1987, book, Springer. A survey text on self-adjointness, Mourre theory, magnetic fields, random and almost periodic operators and the Witten proof of the Morse inequalities.
+- [Random Operators](https://doi.org/10.1090/gsm/168) - Michael Aizenman and Simone Warzel, 2015, book, American Mathematical Society. Teaches Anderson localization through the fractional moment method and multiscale analysis, with spectral statistics and resonant delocalization on tree graphs.
+- [One-Dimensional Ergodic Schrödinger Operators](https://doi.org/10.1090/gsm/221) - David Damanik and Jake Fillman, 2022, book, American Mathematical Society. Volume I gives the general theory of ergodic Schrödinger operators on the line, with the Lyapunov exponent, the density of states, Kotani theory and random and quasi-periodic examples.
 
 ## Sources in the plan
 

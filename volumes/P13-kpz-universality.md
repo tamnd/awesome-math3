@@ -14,9 +14,24 @@ Growing interfaces, traffic and random polymers share one law of fluctuations, w
 
 **Milestone.** The KPZ fixed point (Matetski, Quastel and Remenik, 2021) and the directed landscape (Dauvergne, Ortmann and Virág, 2022): the universal scaling limits of models in the KPZ class, with the convergence of TASEP to the KPZ fixed point.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [The Surprising Mathematics of Longest Increasing Subsequences](https://doi.org/10.1017/cbo9781139872003) - Dan Romik, 2014, book, Cambridge University Press. A text that starts with the Ulam problem for random permutations and proves the Baik, Deift and Johansson theorem, with Young tableaux, the RSK algorithm, limit shapes and the Tracy and Widom law.
+- [Interacting Particle Systems](https://doi.org/10.1007/978-1-4613-8542-4) - Thomas M. Liggett, 1985, book, Springer. The standard monograph that constructs interacting particle systems as Markov processes and studies the contact process, the voter model and the exclusion process with coupling and duality.
+
 ## Chapters in the plan
 
 1 Interacting particle systems and their graphical construction; 2 The exclusion process and its invariant measures; 3 Hydrodynamic limits and the Burgers equation; 4 The contact process; 5 Last passage percolation and exact formulas; 6 Johansson's theorem: Tracy-Widom fluctuations in TASEP; 7 Determinantal point processes and the Airy kernel; 8 The KPZ equation and the 1:2:3 scaling; 9 Integrable models: q-TASEP and the stochastic six-vertex model; 10 Airy processes; 11 The directed landscape; 12 The KPZ fixed point.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Interacting Particle Systems](https://doi.org/10.1007/978-1-4613-8542-4) - Thomas M. Liggett, 1985, book, Springer. The standard monograph that constructs interacting particle systems as Markov processes and studies the contact process, the voter model and the exclusion process with coupling and duality.
+- [The Surprising Mathematics of Longest Increasing Subsequences](https://doi.org/10.1017/cbo9781139872003) - Dan Romik, 2014, book, Cambridge University Press. A text that starts with the Ulam problem for random permutations and proves the Baik, Deift and Johansson theorem, with Young tableaux, the RSK algorithm, limit shapes and the Tracy and Widom law.
+- [The Kardar-Parisi-Zhang equation and universality class](https://arxiv.org/abs/1106.1596) - Ivan Corwin, 2012, article (free), Random Matrices: Theory and Applications. [doi](https://doi.org/10.1142/s2010326311300014). A survey of the KPZ equation and the models in its universality class, with exact formulas for the exclusion process and directed polymers and the Tracy and Widom limits of their fluctuations.
 
 ## Sources in the plan
 

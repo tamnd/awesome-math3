@@ -14,13 +14,38 @@ In high dimension, convex bodies and normed spaces become regular: most sections
 
 **Milestone.** Klartag's central limit theorem for convex bodies (2007): most one-dimensional marginals of the uniform measure on an isotropic convex body in high dimension are close to Gaussian.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Asymptotic Geometric Analysis, Part II](https://doi.org/10.1090/surv/261) - Shiri Artstein-Avidan, Apostolos Giannopoulos and others, 2021, book, American Mathematical Society. Continues Part I with functional inequalities, log-concave measures, the slicing and thin shell problems, and the duality and transport methods that the recent research of the volume uses.
+- [Asymptotic Geometric Analysis, Part I](https://doi.org/10.1090/surv/202) - Shiri Artstein-Avidan, Apostolos Giannopoulos and others, 2015, book, American Mathematical Society. Builds the core of the subject from convex bodies, the Brunn-Minkowski inequality and concentration of measure to the Dvoretzky theorem and the reverse Santalo and Brunn-Minkowski inequalities.
+- [Geometry of Isotropic Convex Bodies](https://doi.org/10.1090/surv/196) - Silouanos Brazitikos, Apostolos Giannopoulos and others, 2014, book, American Mathematical Society. Gives the isotropic position, the slicing problem, the thin shell estimate and the central limit theorem for convex bodies, with complete proofs of the bounds known up to 2014.
+
 ## Chapters in the plan
 
 1 Convex bodies and the Brunn-Minkowski inequality; 2 Concentration of measure; 3 Dvoretzky's theorem; 4 The Banach-Mazur distance and John's ellipsoid; 5 Log-concave measures; 6 Brascamp-Lieb inequalities; 7 The central limit theorem for convex bodies; 8 The KLS conjecture and stochastic localization; 9 The slicing problem; 10 The Mahler conjecture; 11 Stability of geometric and functional inequalities; 12 Functional equations: Cauchy's equation and characterizations of the Legendre and Fourier transforms; 13 Isoperimetric and Sobolev inequalities by transport.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Geometry of Isotropic Convex Bodies](https://doi.org/10.1090/surv/196) - Silouanos Brazitikos, Apostolos Giannopoulos and others, 2014, book, American Mathematical Society. Gives the isotropic position, the slicing problem, the thin shell estimate and the central limit theorem for convex bodies, with complete proofs of the bounds known up to 2014.
+- [Asymptotic Geometric Analysis, Part I](https://doi.org/10.1090/surv/202) - Shiri Artstein-Avidan, Apostolos Giannopoulos and others, 2015, book, American Mathematical Society. Builds the core of the subject from convex bodies, the Brunn-Minkowski inequality and concentration of measure to the Dvoretzky theorem and the reverse Santalo and Brunn-Minkowski inequalities.
+- [Asymptotic Geometric Analysis, Part II](https://doi.org/10.1090/surv/261) - Shiri Artstein-Avidan, Apostolos Giannopoulos and others, 2021, book, American Mathematical Society. Continues Part I with functional inequalities, log-concave measures, the slicing and thin shell problems, and the duality and transport methods that the recent research of the volume uses.
+- [A central limit theorem for convex sets](https://arxiv.org/abs/math/0605014) - B. Klartag, 2007, article (free), Inventiones mathematicae. [doi](https://doi.org/10.1007/s00222-006-0028-8). Proves that most one-dimensional marginals of the uniform measure on a high-dimensional convex body are close to Gaussian, and shows how convexity can replace independence.
+
 ## Sources in the plan
 
 Artstein-Avidan, Giannopoulos and Milman, *Asymptotic Geometric Analysis*, Part I (2015) and Part II (2021); Ledoux, *The Concentration of Measure Phenomenon* (2001); Brazitikos, Giannopoulos, Valettas and Vritsiou, *Geometry of Isotropic Convex Bodies* (2014).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Apostolos Giannopoulos** - Volumes: [N46](../volumes/N46-asymptotic-geometric-analysis.md). Cited works: 3.
+- **Shiri Artstein-Avidan** - Volumes: [N46](../volumes/N46-asymptotic-geometric-analysis.md). Cited works: 2.
+- **Vitali Milman** - Volumes: [N46](../volumes/N46-asymptotic-geometric-analysis.md). Cited works: 2.
 
 ### Recent research in the plan
 

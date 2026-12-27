@@ -16,13 +16,40 @@ Algebras of operators on Hilbert space are the noncommutative form of spaces of 
 
 **Milestone.** The Tomita-Takesaki theorem: for a von Neumann algebra M with a cyclic and separating vector, the modular operator Δ and the conjugation J satisfy Δ^{it} M Δ^{-it} = M and J M J = M′.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [C*-Algebras and Finite-Dimensional Approximations](https://doi.org/10.1090/gsm/088) - Nathanial P. Brown and Narutaka Ozawa, 2008, book, American Mathematical Society. Treats nuclear and exact C*-algebras, amenable groups and their group algebras, and quasidiagonality, with the approximation methods that the recent work on classification uses.
+- [Fundamentals of the Theory of Operator Algebras. Volume I: Elementary Theory](https://doi.org/10.1090/gsm/015) - Richard V. Kadison and John R. Ringrose, 1997, book, American Mathematical Society. A slow and complete start from Banach spaces to C*-algebras, states, the GNS construction and von Neumann algebras, with many exercises; this edition reprints the 1983 text.
+- [Fundamentals of the Theory of Operator Algebras. Volume II: Advanced Theory](https://doi.org/10.1090/gsm/016) - Richard V. Kadison and John R. Ringrose, 1997, book, American Mathematical Society. The second volume treats the comparison of projections, the type classification, traces, crossed products and the modular theory of Tomita and Takesaki; this edition reprints the 1986 text.
+- [C*-Algebras and Operator Theory](https://doi.org/10.1016/C2009-0-22289-6) - Gerard J. Murphy, 1990, book, Elsevier. A first course on C*-algebras, from spectral theory and the Gelfand representation to the GNS construction, von Neumann algebras and K-theory, with exercises at the end of each chapter.
+- [Theory of Operator Algebras I](https://doi.org/10.1007/978-1-4612-6188-9) - Masamichi Takesaki, 1979, book, Springer. The first volume of the reference text, on Banach and C*-algebras, the density theorems, normal states, tensor products and the type classification of von Neumann algebras.
+
 ## Chapters in the plan
 
 1 C*-algebras and the commutative Gelfand-Naimark theorem; 2 Positivity, states and the GNS construction; 3 The continuous functional calculus; 4 Von Neumann algebras and the bicommutant theorem; 5 The Kaplansky density theorem and normal states; 6 Projections and the type classification; 7 Traces, factors and the hyperfinite II_1 factor; 8 Group algebras and crossed products; 9 Tensor products and nuclearity; 10 Completely positive maps and the Stinespring theorem; 11 K-theory of C*-algebras; 12 Tomita-Takesaki theory; 13 Injectivity and Connes' classification of injective factors.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Theory of Operator Algebras I](https://doi.org/10.1007/978-1-4612-6188-9) - Masamichi Takesaki, 1979, book, Springer. The first volume of the reference text, on Banach and C*-algebras, the density theorems, normal states, tensor products and the type classification of von Neumann algebras.
+- [C*-Algebras and Operator Theory](https://doi.org/10.1016/C2009-0-22289-6) - Gerard J. Murphy, 1990, book, Elsevier. A first course on C*-algebras, from spectral theory and the Gelfand representation to the GNS construction, von Neumann algebras and K-theory, with exercises at the end of each chapter.
+- [Fundamentals of the Theory of Operator Algebras. Volume I: Elementary Theory](https://doi.org/10.1090/gsm/015) - Richard V. Kadison and John R. Ringrose, 1997, book, American Mathematical Society. A slow and complete start from Banach spaces to C*-algebras, states, the GNS construction and von Neumann algebras, with many exercises; this edition reprints the 1983 text.
+- [Fundamentals of the Theory of Operator Algebras. Volume II: Advanced Theory](https://doi.org/10.1090/gsm/016) - Richard V. Kadison and John R. Ringrose, 1997, book, American Mathematical Society. The second volume treats the comparison of projections, the type classification, traces, crossed products and the modular theory of Tomita and Takesaki; this edition reprints the 1986 text.
+- [C*-Algebras and Finite-Dimensional Approximations](https://doi.org/10.1090/gsm/088) - Nathanial P. Brown and Narutaka Ozawa, 2008, book, American Mathematical Society. Treats nuclear and exact C*-algebras, amenable groups and their group algebras, and quasidiagonality, with the approximation methods that the recent work on classification uses.
+
 ## Sources in the plan
 
 Murphy, *C*-Algebras and Operator Theory* (1990); Takesaki, *Theory of Operator Algebras I* (1979); Kadison and Ringrose, *Fundamentals of the Theory of Operator Algebras* (1983, 1986); Brown and Ozawa, *C*-Algebras and Finite-Dimensional Approximations* (2008).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **John R. Ringrose** - Volumes: [N14](../volumes/N14-operator-algebras.md). Cited works: 2.
+- **Richard V. Kadison** - Volumes: [N14](../volumes/N14-operator-algebras.md). Cited works: 2.
 
 ### Recent research in the plan
 

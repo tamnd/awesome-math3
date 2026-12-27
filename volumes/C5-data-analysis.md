@@ -317,7 +317,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Robert Tibshirani** - Volumes: [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md), [C6](../volumes/C6-signal-processing.md). Cited works: 8.
 - **Trevor Hastie** - Volumes: [P2](../volumes/P2-statistics.md), [C5](../volumes/C5-data-analysis.md). Cited works: 8.
 - **Bradley Efron** - Volumes: [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md), [P8](../volumes/P8-high-dimensional-probability.md), [C5](../volumes/C5-data-analysis.md). Cited works: 10.
-- **Emmanuel J. Candès** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md), [C6](../volumes/C6-signal-processing.md). Cited works: 9.
+- **Emmanuel J. Candès** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [P18](../volumes/P18-distribution-free-inference.md), [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md), [C6](../volumes/C6-signal-processing.md). Cited works: 10.
 - **Alexander J. Smola** - Volumes: [C5](../volumes/C5-data-analysis.md). Cited works: 3.
 - **Benjamin Recht** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md). Cited works: 6.
 - **Bernhard Schölkopf** - Volumes: [C5](../volumes/C5-data-analysis.md). Cited works: 3.

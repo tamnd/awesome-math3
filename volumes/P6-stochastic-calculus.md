@@ -134,16 +134,22 @@ Key ideas: stochastic differential equation, strong solution, pathwise uniquenes
 - [A theory of the term structure of interest rates](https://doi.org/10.2307/1911242) - John C. Cox, Jonathan E. Ingersoll and others, 1985, article, Econometrica. Derives the term structure of interest rates from an equilibrium model; the short rate follows the equation dr = k(theta - r) dt + sigma sqrt(r) dB, now named after the three authors.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
+## Courses
+
+- [15.070J Advanced Stochastic Processes](https://ocw.mit.edu/courses/15-070j-advanced-stochastic-processes-fall-2013/) - MIT OpenCourseWare, David Gamarnik, Fall 2013, exams, notes, problems, solutions (free). Lecture notes, problem sets and exams with solutions on martingales, large deviations, Brownian motion, the Ito integral and Ito formula, and functional limit theorems.
+- [18.S096 Topics in Mathematics with Applications in Finance](https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/) - MIT OpenCourseWare, Peter Kempthorne, Choongbum Lee and others, Fall 2013, notes, problems, video (free). Video lectures and notes that include Ito calculus, stochastic differential equations and the Black-Scholes formula with risk-neutral valuation, with problem sets.
+- [Part III Stochastic Calculus](https://www.statslab.cam.ac.uk/~jpm205/teaching/lent2016/) - University of Cambridge, Jason Miller, Lent 2016, notes, problems (free). Lecture notes and four example sheets on the stochastic integral, Ito calculus, stochastic differential equations and diffusion processes.
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Kiyosi Itô** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 5.
+- [Kiyosi Itô](https://mathshistory.st-andrews.ac.uk/Biographies/Ito/) - 1915 to 2008, Stochastic analysis. Built the stochastic integral and stochastic differential equations, and proved the change of variables formula that the stochastic calculus volume calls Itô's formula. Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 5.
 - **Shinzo Watanabe** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 4.
 - **Burgess Davis** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 2.
 - **D. L. Burkholder** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 2.
 - **Hiroshi Kunita** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 2.
-- **Norbert Wiener** - Volumes: [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N12](../volumes/N12-spectral-theory.md), [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [N24](../volumes/N24-integral-equations.md) and 4 more. Cited works: 12.
+- [Norbert Wiener](https://mathshistory.st-andrews.ac.uk/Biographies/Wiener_Norbert/) - 1894 to 1964, Harmonic analysis, Brownian motion and cybernetics. Built Brownian motion as a measure on paths, proved the Tauberian theorems and the Paley-Wiener theorems, and used Fourier analysis in the theory of signals. Volumes: [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N12](../volumes/N12-spectral-theory.md), [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [N24](../volumes/N24-integral-equations.md) and 4 more. Cited works: 12.
 - **Paul-André Meyer** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 2.
 
 ## Recent results

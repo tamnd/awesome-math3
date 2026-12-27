@@ -14,13 +14,42 @@ When many small players each optimize against the crowd, the Nash equilibria of 
 
 **Milestone.** The convergence theorem of Cardaliaguet, Delarue, Lasry and Lions (2019): under monotonicity, Nash equilibria of the N-player game converge to the mean field game, through the master equation.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [The Master Equation and the Convergence Problem in Mean Field Games](https://arxiv.org/abs/1509.02505) - Pierre Cardaliaguet, François Delarue and others, 2019, book (free), Princeton University Press. [doi](https://doi.org/10.23943/princeton/9780691190716.001.0001). Proves that the master equation has a classical solution under monotonicity and uses it to show that Nash equilibria of games with N players converge to the mean field game.
+- [Mean Field Games](https://doi.org/10.1007/978-3-030-59837-2) - Yves Achdou, Pierre Cardaliaguet and others, 2020, book, Springer. Lecture notes from a summer school that cover the PDE system, the probabilistic view, the master equation, numerical methods and the link with optimal transport.
+- [Probabilistic Theory of Mean Field Games with Applications I](https://doi.org/10.1007/978-3-319-58920-6) - René Carmona and François Delarue, 2018, book, Springer. The first volume treats mean field games and the control of McKean-Vlasov dynamics with forward-backward stochastic differential equations, and gives applications in economics and finance.
+- [Probabilistic Theory of Mean Field Games with Applications II](https://doi.org/10.1007/978-3-319-56436-4) - René Carmona and François Delarue, 2018, book, Springer. The second volume adds common noise, the master equation and the convergence of games with many players to the mean field limit.
+
 ## Chapters in the plan
 
 1 Games with many players and the mean field limit; 2 The MFG system: Hamilton-Jacobi-Bellman with Fokker-Planck; 3 Existence by fixed point; 4 Uniqueness under the Lasry-Lions monotonicity condition; 5 Potential games and the variational approach; 6 The probabilistic approach: McKean-Vlasov forward-backward equations; 7 Calculus on the Wasserstein space; 8 The master equation; 9 Convergence of N-player equilibria; 10 Common noise; 11 Displacement monotonicity; 12 Numerical methods; 13 Applications in economics, crowd motion and machine learning.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [The Master Equation and the Convergence Problem in Mean Field Games](https://arxiv.org/abs/1509.02505) - Pierre Cardaliaguet, François Delarue and others, 2019, book (free), Princeton University Press. [doi](https://doi.org/10.23943/princeton/9780691190716.001.0001). Proves that the master equation has a classical solution under monotonicity and uses it to show that Nash equilibria of games with N players converge to the mean field game.
+- [Probabilistic Theory of Mean Field Games with Applications I](https://doi.org/10.1007/978-3-319-58920-6) - René Carmona and François Delarue, 2018, book, Springer. The first volume treats mean field games and the control of McKean-Vlasov dynamics with forward-backward stochastic differential equations, and gives applications in economics and finance.
+- [Probabilistic Theory of Mean Field Games with Applications II](https://doi.org/10.1007/978-3-319-56436-4) - René Carmona and François Delarue, 2018, book, Springer. The second volume adds common noise, the master equation and the convergence of games with many players to the mean field limit.
+- [Mean Field Games](https://doi.org/10.1007/978-3-030-59837-2) - Yves Achdou, Pierre Cardaliaguet and others, 2020, book, Springer. Lecture notes from a summer school that cover the PDE system, the probabilistic view, the master equation, numerical methods and the link with optimal transport.
+- [Mean field games](https://doi.org/10.1007/s11537-007-0657-8) - Jean-Michel Lasry and Pierre-Louis Lions, 2007, article, Japanese Journal of Mathematics. The founding paper that couples a Hamilton-Jacobi-Bellman equation with a Fokker-Planck equation and proves existence and uniqueness under a monotonicity condition.
+
 ## Sources in the plan
 
 Carmona and Delarue, *Probabilistic Theory of Mean Field Games with Applications* I and II (2018); Cardaliaguet, Delarue, Lasry and Lions, *The Master Equation and the Convergence Problem in Mean Field Games* (2019); Achdou, Cardaliaguet, Delarue, Porretta and Santambrogio, *Mean Field Games* (2020).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **François Delarue** - Volumes: [N35](../volumes/N35-mean-field-games.md). Cited works: 4.
+- **Jean-Michel Lasry** - Volumes: [N35](../volumes/N35-mean-field-games.md). Cited works: 2.
+- **Pierre Cardaliaguet** - Volumes: [N35](../volumes/N35-mean-field-games.md). Cited works: 2.
+- **Pierre-Louis Lions** - Volumes: [N9](../volumes/N9-partial-differential-equations.md), [N13](../volumes/N13-harmonic-analysis.md), [N35](../volumes/N35-mean-field-games.md), [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md). Cited works: 6.
+- **René Carmona** - Volumes: [N35](../volumes/N35-mean-field-games.md). Cited works: 2.
 
 ### Recent research in the plan
 

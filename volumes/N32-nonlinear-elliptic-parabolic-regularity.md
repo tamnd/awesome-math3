@@ -16,9 +16,25 @@ N11 proves regularity for linear equations. Nonlinear equations, such as the Mon
 
 **Milestone.** The Evans-Krylov theorem: viscosity solutions of concave uniformly elliptic fully nonlinear equations are C^{2,α}.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Regularity Theory for Elliptic PDE](https://arxiv.org/abs/2301.01564) - Xavier Fernández-Real and Xavier Ros-Oton, 2022, book (free), EMS Press. [doi](https://doi.org/10.4171/zlam/28). A graduate text that goes from Schauder and De Giorgi estimates to fully nonlinear equations and the obstacle problem, with a free copy on arXiv.
+- [The Monge–Ampère Equation and Its Applications](https://doi.org/10.4171/170) - Alessio Figalli, 2017, book, EMS Press. Lecture notes on the Monge-Ampère equation, from Alexandrov solutions and Caffarelli regularity to applications in optimal transport and geometry.
+
 ## Chapters in the plan
 
 1 Viscosity solutions of fully nonlinear equations; 2 The Krylov-Safonov Harnack inequality; 3 The Evans-Krylov theorem; 4 Singular solutions of Nadirashvili and Vlăduţ; 5 The Monge-Ampère equation and Caffarelli's regularity theory; 6 Nonlocal equations and the fractional Laplacian; 7 The Caffarelli-Silvestre extension; 8 Regularity for nonlocal equations; 9 The p-Laplacian and the infinity-Laplacian; 10 Stable solutions of semilinear equations; 11 The Allen-Cahn equation and De Giorgi's conjecture; 12 Quantitative stochastic homogenization; 13 Parabolic Harnack inequalities.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Regularity Theory for Elliptic PDE](https://arxiv.org/abs/2301.01564) - Xavier Fernández-Real and Xavier Ros-Oton, 2022, book (free), EMS Press. [doi](https://doi.org/10.4171/zlam/28). A graduate text that goes from Schauder and De Giorgi estimates to fully nonlinear equations and the obstacle problem, with a free copy on arXiv.
+- [The Monge–Ampère Equation and Its Applications](https://doi.org/10.4171/170) - Alessio Figalli, 2017, book, EMS Press. Lecture notes on the Monge-Ampère equation, from Alexandrov solutions and Caffarelli regularity to applications in optimal transport and geometry.
+- [An Extension Problem Related to the Fractional Laplacian](https://arxiv.org/abs/math/0608640) - Luis Caffarelli and Luis Silvestre, 2007, article (free), Communications in Partial Differential Equations. [doi](https://doi.org/10.1080/03605300600987306). Shows that the fractional Laplacian is the boundary operator of a local degenerate elliptic equation in one more variable, so local methods apply to nonlocal problems.
+- [Everywhere differentiability of infinity harmonic functions](https://doi.org/10.1007/s00526-010-0388-1) - Lawrence C. Evans and Charles K. Smart, 2011, article, Calculus of Variations and Partial Differential Equations. Proves that infinity harmonic functions are differentiable at every point in all dimensions, with a short argument that uses blow-ups and the comparison principle.
 
 ## Sources in the plan
 

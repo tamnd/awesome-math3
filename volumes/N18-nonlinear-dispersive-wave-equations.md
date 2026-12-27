@@ -16,9 +16,25 @@ Waves spread out, and nonlinear effects focus them. The nonlinear Schrödinger, 
 
 **Milestone.** Global well-posedness and scattering for the defocusing energy-critical nonlinear Schrödinger equation on ℝ^3, proved by Colliander, Keel, Staffilani, Takaoka and Tao (Annals of Mathematics, 2008).
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Dispersive Equations and Nonlinear Waves: Generalized Korteweg-de Vries, Nonlinear Schrödinger, Wave and Schrödinger Maps](https://doi.org/10.1007/978-3-0348-0736-4) - Herbert Koch, Daniel Tataru and others, 2014, book, Birkhäuser. Lecture notes in three parts on the function spaces of the low regularity theory, on concentration compactness for the critical Schrödinger equation, and on wave and Schrödinger maps.
+- [Nonlinear Dispersive Equations](https://doi.org/10.1090/cbms/106) - Terence Tao, 2006, book, American Mathematical Society. Treats Strichartz estimates, local and global well-posedness, conservation laws and scattering for nonlinear Schrödinger, wave and KdV equations, with many exercises.
+- [Semilinear Schrödinger Equations](https://doi.org/10.1090/cln/010) - Thierry Cazenave, 2003, book, American Mathematical Society. Gives the Cauchy problem for the nonlinear Schrödinger equation in energy and L2 spaces, blow-up, scattering theory and the stability of standing waves.
+
 ## Chapters in the plan
 
 1 Model equations: NLS, nonlinear wave, KdV and wave maps; 2 Conservation laws, virial identities and Morawetz estimates; 3 Bourgain spaces X^{s,b}; 4 Low regularity and the I-method; 5 Profile decompositions; 6 Concentration compactness and rigidity; 7 The energy-critical NLS; 8 The mass-critical NLS; 9 Solitons and their stability; 10 Blow-up dynamics: log-log and type II blow-up; 11 Soliton resolution; 12 Wave maps; 13 Global stability of Minkowski space; 14 Random data and probabilistic well-posedness.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Semilinear Schrödinger Equations](https://doi.org/10.1090/cln/010) - Thierry Cazenave, 2003, book, American Mathematical Society. Gives the Cauchy problem for the nonlinear Schrödinger equation in energy and L2 spaces, blow-up, scattering theory and the stability of standing waves.
+- [Nonlinear Dispersive Equations](https://doi.org/10.1090/cbms/106) - Terence Tao, 2006, book, American Mathematical Society. Treats Strichartz estimates, local and global well-posedness, conservation laws and scattering for nonlinear Schrödinger, wave and KdV equations, with many exercises.
+- [Dispersive Equations and Nonlinear Waves: Generalized Korteweg-de Vries, Nonlinear Schrödinger, Wave and Schrödinger Maps](https://doi.org/10.1007/978-3-0348-0736-4) - Herbert Koch, Daniel Tataru and others, 2014, book, Birkhäuser. Lecture notes in three parts on the function spaces of the low regularity theory, on concentration compactness for the critical Schrödinger equation, and on wave and Schrödinger maps.
 
 ## Sources in the plan
 

@@ -16,9 +16,25 @@ A linear differential equation in the complex plane is known by its singular poi
 
 **Milestone.** The Riemann-Hilbert correspondence: each representation of the fundamental group of the punctured sphere is the monodromy of a linear system with regular singular points (Plemelj), with Bolibruch's counterexample (1989) to the Fuchsian form of Hilbert's 21st problem.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Lectures on Analytic Differential Equations](https://doi.org/10.1090/gsm/086) - Yulij Ilyashenko and Sergei Yakovenko, 2008, book, American Mathematical Society. A graduate text on analytic differential equations in the complex domain, from normal forms and singular points of planar vector fields to linear systems, Stokes phenomena and polynomial foliations.
+- [Painlevé Transcendents: The Riemann-Hilbert Approach](https://doi.org/10.1090/surv/128) - Athanassios S. Fokas, Alexander R. Its and others, 2006, book, American Mathematical Society. Treats the Painlevé equations as isomonodromy deformations and finds the asymptotics of their solutions with the Riemann-Hilbert method and Bäcklund transformations.
+- [An Introduction to Difference Equations](https://doi.org/10.1007/0-387-27602-5) - Saber Elaydi, 2005, book, Springer. An introduction to difference equations, with linear systems, stability, the Z-transform, oscillation and the asymptotic behavior of solutions.
+
 ## Chapters in the plan
 
 1 Linear equations in the complex domain and analytic continuation; 2 Regular singular points and the Frobenius method; 3 Fuchsian equations and the Riemann scheme; 4 Monodromy and the hypergeometric equation; 5 The Riemann-Hilbert correspondence and Hilbert's 21st problem; 6 Irregular singular points and formal solutions; 7 The Stokes phenomenon; 8 Borel summation and resurgence; 9 WKB approximation and turning points; 10 Linear difference equations and Birkhoff's theory; 11 q-difference equations; 12 Painlevé equations and isomonodromic deformation; 13 Discrete Painlevé equations.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [An Introduction to Difference Equations](https://doi.org/10.1007/0-387-27602-5) - Saber Elaydi, 2005, book, Springer. An introduction to difference equations, with linear systems, stability, the Z-transform, oscillation and the asymptotic behavior of solutions.
+- [Painlevé Transcendents: The Riemann-Hilbert Approach](https://doi.org/10.1090/surv/128) - Athanassios S. Fokas, Alexander R. Its and others, 2006, book, American Mathematical Society. Treats the Painlevé equations as isomonodromy deformations and finds the asymptotics of their solutions with the Riemann-Hilbert method and Bäcklund transformations.
+- [Lectures on Analytic Differential Equations](https://doi.org/10.1090/gsm/086) - Yulij Ilyashenko and Sergei Yakovenko, 2008, book, American Mathematical Society. A graduate text on analytic differential equations in the complex domain, from normal forms and singular points of planar vector fields to linear systems, Stokes phenomena and polynomial foliations.
 
 ## Sources in the plan
 

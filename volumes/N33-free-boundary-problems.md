@@ -14,9 +14,27 @@ In a free boundary problem the domain is part of the unknown: the edge of meltin
 
 **Milestone.** Caffarelli's theorem on the obstacle problem: the free boundary is smooth near regular points, and the singular points lie on C^1 manifolds.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Regularity of the One-phase Free Boundaries](https://doi.org/10.1007/978-3-031-13238-4) - Bozhidar Velichkov, 2023, book (free), Springer. An open access course on the one-phase Bernoulli problem, with existence, Lipschitz bounds, improvement of flatness, the Weiss formula and the dimension of the singular set.
+- [Regularity Theory for Elliptic PDE](https://arxiv.org/abs/2301.01564) - Xavier Fernández-Real and Xavier Ros-Oton, 2022, book (free), EMS Press. [doi](https://doi.org/10.4171/zlam/28). A graduate text that goes from Schauder and De Giorgi estimates to fully nonlinear equations and the obstacle problem, with a free copy on arXiv.
+- [Regularity of Free Boundaries in Obstacle-Type Problems](https://doi.org/10.1090/gsm/136) - Arshak Petrosyan, Henrik Shahgholian and others, 2012, book, American Mathematical Society. A graduate text on the obstacle problem and its relatives, with optimal regularity, blow-ups, monotonicity formulas and the structure of the free boundary.
+- [A Geometric Approach to Free Boundary Problems](https://doi.org/10.1090/gsm/068) - Luis Caffarelli and Sandro Salsa, 2005, book, American Mathematical Society. Treats the two-phase problem with Harnack inequalities and flatness arguments, and shows how Lipschitz free boundaries become smooth.
+
 ## Chapters in the plan
 
 1 Examples: obstacle, Stefan, one-phase and Hele-Shaw problems; 2 The obstacle problem: existence and optimal regularity; 3 Blow-ups and monotonicity formulas; 4 Regularity of the free boundary at regular points; 5 The singular set; 6 Generic regularity; 7 The thin obstacle problem; 8 The one-phase problem of Alt and Caffarelli; 9 The viscosity approach and De Silva's method; 10 Stable cones and the critical dimension; 11 Two-phase problems; 12 The Stefan problem.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Regularity Theory for Elliptic PDE](https://arxiv.org/abs/2301.01564) - Xavier Fernández-Real and Xavier Ros-Oton, 2022, book (free), EMS Press. [doi](https://doi.org/10.4171/zlam/28). A graduate text that goes from Schauder and De Giorgi estimates to fully nonlinear equations and the obstacle problem, with a free copy on arXiv.
+- [Regularity of the One-phase Free Boundaries](https://doi.org/10.1007/978-3-031-13238-4) - Bozhidar Velichkov, 2023, book (free), Springer. An open access course on the one-phase Bernoulli problem, with existence, Lipschitz bounds, improvement of flatness, the Weiss formula and the dimension of the singular set.
+- [A Geometric Approach to Free Boundary Problems](https://doi.org/10.1090/gsm/068) - Luis Caffarelli and Sandro Salsa, 2005, book, American Mathematical Society. Treats the two-phase problem with Harnack inequalities and flatness arguments, and shows how Lipschitz free boundaries become smooth.
+- [Regularity of Free Boundaries in Obstacle-Type Problems](https://doi.org/10.1090/gsm/136) - Arshak Petrosyan, Henrik Shahgholian and others, 2012, book, American Mathematical Society. A graduate text on the obstacle problem and its relatives, with optimal regularity, blow-ups, monotonicity formulas and the structure of the free boundary.
 
 ## Sources in the plan
 

@@ -1,0 +1,1607 @@
+- key: murphy1990
+  type: book
+  authors: [Gerard J. Murphy]
+  title: C*-Algebras and Operator Theory
+  publisher: Elsevier
+  year: 1990
+  doi: 10.1016/C2009-0-22289-6
+  open: false
+  volumes: [N14]
+  note: A first course on C*-algebras, from spectral theory and the Gelfand representation to the GNS construction, von Neumann algebras and K-theory, with exercises at the end of each chapter.
+  checked: 2026-12-27
+- key: takesaki1979
+  type: book
+  authors: [Masamichi Takesaki]
+  title: Theory of Operator Algebras I
+  publisher: Springer
+  year: 1979
+  doi: 10.1007/978-1-4612-6188-9
+  open: false
+  volumes: [N14]
+  note: The first volume of the reference text, on Banach and C*-algebras, the density theorems, normal states, tensor products and the type classification of von Neumann algebras.
+  checked: 2026-12-27
+- key: kadisonringrose1997
+  type: book
+  authors: [Richard V. Kadison, John R. Ringrose]
+  title: 'Fundamentals of the Theory of Operator Algebras. Volume I: Elementary Theory'
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 15
+  year: 1997
+  doi: 10.1090/gsm/015
+  open: false
+  volumes: [N14]
+  note: A slow and complete start from Banach spaces to C*-algebras, states, the GNS construction and von Neumann algebras, with many exercises; this edition reprints the 1983 text.
+  checked: 2026-12-27
+- key: kadisonringrose1997a
+  type: book
+  authors: [Richard V. Kadison, John R. Ringrose]
+  title: 'Fundamentals of the Theory of Operator Algebras. Volume II: Advanced Theory'
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 16
+  year: 1997
+  doi: 10.1090/gsm/016
+  open: false
+  volumes: [N14]
+  note: The second volume treats the comparison of projections, the type classification, traces, crossed products and the modular theory of Tomita and Takesaki; this edition reprints the 1986 text.
+  checked: 2026-12-27
+- key: brownozawa2008
+  type: book
+  authors: [Nathanial P. Brown, Narutaka Ozawa]
+  title: C*-Algebras and Finite-Dimensional Approximations
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 88
+  year: 2008
+  doi: 10.1090/gsm/088
+  open: false
+  volumes: [N14, N44, N51]
+  note: Treats nuclear and exact C*-algebras, amenable groups and their group algebras, and quasidiagonality, with the approximation methods that the recent work on classification uses.
+  checked: 2026-12-27
+- key: hormander1990
+  type: book
+  authors: [Lars Hörmander]
+  title: An Introduction to Complex Analysis in Several Variables
+  edition: 3
+  publisher: North-Holland
+  series: North-Holland Mathematical Library 7
+  year: 1990
+  isbn: 0-444-88446-7
+  open: false
+  volumes: [N15]
+  note: Builds the theory of several complex variables on L2 estimates for the d-bar operator, with domains of holomorphy, pseudoconvexity, Stein manifolds and coherent analytic sheaves.
+  checked: 2026-12-27
+- key: krantz2001
+  type: book
+  authors: [Steven G. Krantz]
+  title: Function Theory of Several Complex Variables
+  edition: 2
+  publisher: AMS Chelsea Publishing
+  year: 2001
+  doi: 10.1090/chel/340
+  open: false
+  volumes: [N15]
+  note: A long text with integral formulas, the d-bar problem, the d-bar Neumann problem, the boundary behaviour of holomorphic functions and biholomorphic maps; this edition reprints the 1992 second edition with corrections.
+  checked: 2026-12-27
+- key: range1986
+  type: book
+  authors: [R. Michael Range]
+  title: Holomorphic Functions and Integral Representations in Several Complex Variables
+  publisher: Springer
+  series: Graduate Texts in Mathematics 108
+  year: 1986
+  doi: 10.1007/978-1-4757-1918-5
+  open: false
+  volumes: [N15]
+  note: Solves the Levi problem and the d-bar equation with explicit integral formulas of Cauchy-Fantappiè type, and gives history and many exercises.
+  checked: 2026-12-27
+- key: dacorogna2008
+  type: book
+  authors: [Bernard Dacorogna]
+  title: Direct Methods in the Calculus of Variations
+  edition: 2
+  publisher: Springer
+  series: Applied Mathematical Sciences 78
+  year: 2008
+  doi: 10.1007/978-0-387-55249-1
+  open: false
+  volumes: [N17]
+  note: Proves existence of minimizers by lower semicontinuity and compactness, and treats the vectorial case with convexity, polyconvexity, quasiconvexity and rank one convexity, and relaxation.
+  checked: 2026-12-27
+- key: giusti2003
+  type: book
+  authors: [Enrico Giusti]
+  title: Direct Methods in the Calculus of Variations
+  publisher: World Scientific
+  year: 2003
+  doi: 10.1142/5002
+  open: false
+  volumes: [N17]
+  note: Gives the regularity of minimizers of integral functionals, with De Giorgi classes, Hölder continuity of minima, partial regularity for systems and higher integrability.
+  checked: 2026-12-27
+- key: struwe2008
+  type: book
+  authors: [Michael Struwe]
+  title: 'Variational Methods: Applications to Nonlinear Partial Differential Equations and Hamiltonian Systems'
+  edition: 4
+  publisher: Springer
+  series: Ergebnisse der Mathematik und ihrer Grenzgebiete, 3. Folge 34
+  year: 2008
+  doi: 10.1007/978-3-540-74013-1
+  open: false
+  volumes: [N17]
+  note: Treats the direct method, minimax methods with the mountain pass lemma and Palais-Smale condition, and the loss of compactness at the critical Sobolev exponent.
+  checked: 2026-12-27
+- key: bardicapuzzodolcetta1997
+  type: book
+  authors: [Martino Bardi, Italo Capuzzo-Dolcetta]
+  title: Optimal Control and Viscosity Solutions of Hamilton-Jacobi-Bellman Equations
+  publisher: Birkhäuser
+  series: Systems and Control, Foundations and Applications
+  year: 1997
+  doi: 10.1007/978-0-8176-4755-1
+  open: false
+  volumes: [N17]
+  note: Introduces viscosity solutions of first-order Hamilton-Jacobi equations and shows that the value function of an optimal control problem solves the Bellman equation.
+  checked: 2026-12-27
+- key: tao2006
+  type: book
+  authors: [Terence Tao]
+  title: Nonlinear Dispersive Equations
+  publisher: American Mathematical Society
+  series: CBMS Regional Conference Series in Mathematics 106
+  year: 2006
+  doi: 10.1090/cbms/106
+  open: false
+  volumes: [N18, N22]
+  note: Treats Strichartz estimates, local and global well-posedness, conservation laws and scattering for nonlinear Schrödinger, wave and KdV equations, with many exercises.
+  checked: 2026-12-27
+- key: cazenave2003
+  type: book
+  authors: [Thierry Cazenave]
+  title: Semilinear Schrödinger Equations
+  publisher: American Mathematical Society
+  series: Courant Lecture Notes in Mathematics 10
+  year: 2003
+  doi: 10.1090/cln/010
+  open: false
+  volumes: [N18]
+  note: Gives the Cauchy problem for the nonlinear Schrödinger equation in energy and L2 spaces, blow-up, scattering theory and the stability of standing waves.
+  checked: 2026-12-27
+- key: kochtataruvisan2014
+  type: book
+  authors: [Herbert Koch, Daniel Tataru, Monica Vişan]
+  title: 'Dispersive Equations and Nonlinear Waves: Generalized Korteweg-de Vries, Nonlinear Schrödinger, Wave and Schrödinger Maps'
+  publisher: Birkhäuser
+  series: Oberwolfach Seminars 45
+  year: 2014
+  doi: 10.1007/978-3-0348-0736-4
+  open: false
+  volumes: [N18]
+  note: Lecture notes in three parts on the function spaces of the low regularity theory, on concentration compactness for the critical Schrödinger equation, and on wave and Schrödinger maps.
+  checked: 2026-12-27
+- key: hormander2007
+  type: book
+  authors: [Lars Hörmander]
+  title: 'The Analysis of Linear Partial Differential Operators III: Pseudo-Differential Operators'
+  publisher: Springer
+  series: Classics in Mathematics
+  year: 2007
+  doi: 10.1007/978-3-540-49938-1
+  open: false
+  volumes: [N19]
+  note: The third volume of the reference text, on the calculus of pseudodifferential operators, elliptic boundary problems, symplectic geometry and the propagation of singularities; this edition reprints the 1985 text.
+  checked: 2026-12-27
+- key: hormander2009
+  type: book
+  authors: [Lars Hörmander]
+  title: 'The Analysis of Linear Partial Differential Operators IV: Fourier Integral Operators'
+  publisher: Springer
+  series: Classics in Mathematics
+  year: 2009
+  doi: 10.1007/978-3-642-00136-9
+  open: false
+  volumes: [N19]
+  note: The fourth volume treats Lagrangian distributions, Fourier integral operators, the spectral asymptotics of elliptic operators and the solvability of operators of principal type; this edition reprints the 1985 text.
+  checked: 2026-12-27
+- key: zworski2012
+  type: book
+  authors: [Maciej Zworski]
+  title: Semiclassical Analysis
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 138
+  year: 2012
+  doi: 10.1090/gsm/138
+  open: false
+  volumes: [N19, N48]
+  note: A graduate text on semiclassical quantization, with the stationary phase method, the symbol calculus, Egorov's theorem, quantum ergodicity and the Weyl law for the number of eigenvalues.
+  checked: 2026-12-27
+- key: grigissjostrand1994
+  type: book
+  authors: [Alain Grigis, Johannes Sjöstrand]
+  title: 'Microlocal Analysis for Differential Operators: An Introduction'
+  publisher: Cambridge University Press
+  series: London Mathematical Society Lecture Note Series 196
+  year: 1994
+  doi: 10.1017/CBO9780511721441
+  open: false
+  volumes: [N19]
+  note: A short introduction to pseudodifferential operators with a small parameter, the wave front set, the propagation of singularities and the WKB method for eigenvalues.
+  checked: 2026-12-27
+- key: villani2003
+  type: book
+  authors: [Cédric Villani]
+  title: Topics in Optimal Transportation
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 58
+  year: 2003
+  doi: 10.1090/gsm/058
+  open: false
+  volumes: [N21]
+  note: A first graduate text on the Monge and Kantorovich problems, Kantorovich duality, the theorem of Brenier, displacement convexity and the uses of transport in functional inequalities.
+  checked: 2026-12-27
+- key: villani2009
+  type: book
+  authors: [Cédric Villani]
+  title: 'Optimal Transport: Old and New'
+  publisher: Springer
+  series: Grundlehren der mathematischen Wissenschaften 338
+  year: 2009
+  doi: 10.1007/978-3-540-71050-9
+  open: false
+  volumes: [N21]
+  note: A long reference text on optimal transport, from existence and regularity of optimal maps to transport on Riemannian manifolds and the synthetic treatment of Ricci curvature bounds.
+  checked: 2026-12-27
+- key: santambrogio2015
+  type: book
+  authors: [Filippo Santambrogio]
+  title: 'Optimal Transport for Applied Mathematicians: Calculus of Variations, PDEs, and Modeling'
+  publisher: Birkhäuser
+  series: Progress in Nonlinear Differential Equations and Their Applications 87
+  year: 2015
+  doi: 10.1007/978-3-319-20828-2
+  open: false
+  volumes: [N21]
+  note: Treats the Monge and Kantorovich problems, the one-dimensional case, Wasserstein distances, numerical methods and gradient flows in the Wasserstein space, with exercises.
+  checked: 2026-12-27
+- key: ambrosiogiglisavare2008
+  type: book
+  authors: [Luigi Ambrosio, Nicola Gigli, Giuseppe Savaré]
+  title: Gradient Flows in Metric Spaces and in the Space of Probability Measures
+  edition: 2
+  publisher: Birkhäuser
+  series: Lectures in Mathematics ETH Zürich
+  year: 2008
+  doi: 10.1007/978-3-7643-8722-8
+  open: false
+  volumes: [N21]
+  note: Builds gradient flows in metric spaces by minimizing movements and applies the theory to the Wasserstein space, where the heat and Fokker-Planck equations become gradient flows of entropy.
+  checked: 2026-12-27
+- key: peyrecuturi2019
+  type: article
+  authors: [Gabriel Peyré, Marco Cuturi]
+  title: Computational Optimal Transport with Applications to Data Sciences
+  journal: Foundations and Trends in Machine Learning
+  volume: 11
+  number: 5-6
+  pages: 355-607
+  year: 2019
+  doi: 10.1561/2200000073
+  arxiv: '1803.00567'
+  url: https://arxiv.org/abs/1803.00567
+  open: true
+  volumes: [N21]
+  note: A free survey of the numerical methods of optimal transport, with linear programming, entropic regularization and the Sinkhorn algorithm, and their uses in data science.
+  checked: 2026-12-27
+- key: pazy1983
+  type: book
+  authors: [A. Pazy]
+  title: Semigroups of Linear Operators and Applications to Partial Differential Equations
+  publisher: Springer
+  series: Applied Mathematical Sciences 44
+  year: 1983
+  doi: 10.1007/978-1-4612-5561-1
+  open: false
+  volumes: [N22]
+  note: Proves the Hille-Yosida and Lumer-Phillips theorems, treats analytic semigroups and nonautonomous evolution equations, and applies them to parabolic, wave and Schrödinger equations.
+  checked: 2026-12-27
+- key: robinsonrodrigosadowski2016
+  type: book
+  authors: [James C. Robinson, José L. Rodrigo, Witold Sadowski]
+  title: 'The Three-Dimensional Navier-Stokes Equations: Classical Theory'
+  publisher: Cambridge University Press
+  series: Cambridge Studies in Advanced Mathematics 157
+  year: 2016
+  doi: 10.1017/CBO9781139095143
+  open: false
+  volumes: [N22, N30]
+  note: A graduate text on weak and strong solutions of the Navier-Stokes equations, with Leray-Hopf solutions, conditions for regularity and the partial regularity theorem of Caffarelli, Kohn and Nirenberg.
+  checked: 2026-12-27
+- key: ilyashenkoyakovenko2008
+  type: book
+  authors: [Yulij Ilyashenko, Sergei Yakovenko]
+  title: Lectures on Analytic Differential Equations
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 86
+  year: 2008
+  doi: 10.1090/gsm/086
+  open: false
+  volumes: [N25]
+  note: A graduate text on analytic differential equations in the complex domain, from normal forms and singular points of planar vector fields to linear systems, Stokes phenomena and polynomial foliations.
+  checked: 2026-12-27
+- key: elaydi2005
+  type: book
+  authors: [Saber Elaydi]
+  title: An Introduction to Difference Equations
+  edition: 3
+  publisher: Springer
+  series: Undergraduate Texts in Mathematics
+  year: 2005
+  doi: 10.1007/0-387-27602-5
+  open: false
+  volumes: [N25]
+  note: An introduction to difference equations, with linear systems, stability, the Z-transform, oscillation and the asymptotic behavior of solutions.
+  checked: 2026-12-27
+- key: fokasitskapaevnovokshenov2006
+  type: book
+  authors: [Athanassios S. Fokas, Alexander R. Its, Andrei A. Kapaev, Victor Yu. Novokshenov]
+  title: 'Painlevé Transcendents: The Riemann-Hilbert Approach'
+  publisher: American Mathematical Society
+  series: Mathematical Surveys and Monographs 128
+  year: 2006
+  doi: 10.1090/surv/128
+  open: false
+  volumes: [N25, N38]
+  note: Treats the Painlevé equations as isomonodromy deformations and finds the asymptotics of their solutions with the Riemann-Hilbert method and Bäcklund transformations.
+  checked: 2026-12-27
+- key: knapp1986
+  type: book
+  authors: [Anthony W. Knapp]
+  title: 'Representation Theory of Semisimple Groups: An Overview Based on Examples'
+  publisher: Princeton University Press
+  year: 1986
+  doi: 10.1515/9781400883974
+  open: false
+  volumes: [N26]
+  note: Builds the representation theory of real semisimple Lie groups from the examples SU(2) and SL(2,R), with induced representations, the Plancherel formula and discrete series.
+  checked: 2026-12-27
+- key: lafforguedelasalle2011
+  type: article
+  authors: [Vincent Lafforgue, Mikael de la Salle]
+  title: Noncommutative L^p-spaces without the completely bounded approximation property
+  journal: Duke Mathematical Journal
+  volume: 160
+  pages: 71-116
+  year: 2011
+  doi: 10.1215/00127094-1443478
+  arxiv: '1004.2327'
+  url: https://arxiv.org/abs/1004.2327
+  open: true
+  volumes: [N26]
+  note: Uses a strong form of property (T) for lattices in SL(3,R) to find noncommutative L^p spaces without the completely bounded approximation property.
+  checked: 2026-12-27
+- key: bowen1975b
+  type: book
+  authors: [Rufus Bowen]
+  title: Equilibrium States and the Ergodic Theory of Anosov Diffeomorphisms
+  publisher: Springer
+  series: Lecture Notes in Mathematics 470
+  year: 1975
+  doi: 10.1007/BFb0081279
+  open: false
+  volumes: [N27]
+  note: A short text that builds Gibbs measures and equilibrium states for Axiom A diffeomorphisms with Markov partitions and symbolic dynamics.
+  checked: 2026-12-27
+- key: sarig2013
+  type: article
+  authors: [Omri Sarig]
+  title: Symbolic dynamics for surface diffeomorphisms with positive entropy
+  journal: Journal of the American Mathematical Society
+  volume: 26
+  pages: 341-426
+  year: 2013
+  doi: 10.1090/S0894-0347-2012-00758-9
+  arxiv: '1105.1650'
+  url: https://arxiv.org/abs/1105.1650
+  open: true
+  volumes: [N27, N42]
+  note: Builds countable Markov partitions for surface diffeomorphisms with positive topological entropy and uses them to count periodic points and measures of maximal entropy.
+  checked: 2026-12-27
+- key: buzzicrovisiersarig2022
+  type: article
+  authors: [Jérôme Buzzi, Sylvain Crovisier, Omri Sarig]
+  title: Measures of maximal entropy for surface diffeomorphisms
+  journal: Annals of Mathematics
+  volume: 195
+  pages: 421-508
+  year: 2022
+  doi: 10.4007/annals.2022.195.2.2
+  arxiv: '1811.02240'
+  url: https://arxiv.org/abs/1811.02240
+  open: true
+  volumes: [N27]
+  note: Proves that a smooth surface diffeomorphism with positive entropy has finitely many ergodic measures of maximal entropy, and only one in the topologically transitive case.
+  checked: 2026-12-27
+- key: tsujiizhang2023
+  type: article
+  authors: [Masato Tsujii, Zhiyuan Zhang]
+  title: Smooth mixing Anosov flows in dimension three are exponentially mixing
+  journal: Annals of Mathematics
+  volume: 197
+  pages: 65-158
+  year: 2023
+  doi: 10.4007/annals.2023.197.1.2
+  arxiv: '2006.04293'
+  url: https://arxiv.org/abs/2006.04293
+  open: true
+  volumes: [N27]
+  note: Proves that a smooth topologically mixing Anosov flow on a 3-manifold mixes at an exponential rate, with transfer operators on anisotropic spaces.
+  checked: 2026-12-27
+- key: lawsonmichelsohn1989
+  type: book
+  authors: [H. Blaine Lawson, Marie-Louise Michelsohn]
+  title: Spin Geometry
+  publisher: Princeton University Press
+  series: Princeton Mathematical Series 38
+  year: 1989
+  doi: 10.1515/9781400883912
+  open: false
+  volumes: [N28]
+  note: Builds Clifford algebras, spin structures and Dirac operators, proves the Atiyah-Singer index theorem, and applies it to positive scalar curvature.
+  checked: 2026-12-27
+- key: berlinegetzlervergne1992
+  type: book
+  authors: [Nicole Berline, Ezra Getzler, Michèle Vergne]
+  title: Heat Kernels and Dirac Operators
+  publisher: Springer
+  series: Grundlehren der mathematischen Wissenschaften 298
+  year: 1992
+  doi: 10.1007/978-3-642-58088-8
+  open: false
+  volumes: [N28]
+  note: Proves the local index theorem for Dirac operators with the heat kernel and Getzler rescaling, and extends it to equivariant and family index theorems.
+  checked: 2026-12-27
+- key: roe1998
+  type: book
+  authors: [John Roe]
+  title: Elliptic Operators, Topology and Asymptotic Methods
+  edition: 2
+  publisher: Chapman and Hall/CRC
+  year: 1998
+  doi: 10.1201/b16418
+  open: false
+  volumes: [N28]
+  note: A short course that proves the index theorem for Dirac operators with the heat equation, from Hodge theory and Clifford bundles to the Lefschetz formula.
+  checked: 2026-12-27
+- key: chodoshli2024b
+  type: article
+  authors: [Otis Chodosh, Chao Li]
+  title: Generalized soap bubbles and the topology of manifolds with positive scalar curvature
+  journal: Annals of Mathematics
+  volume: 199
+  pages: 707-740
+  year: 2024
+  doi: 10.4007/annals.2024.199.2.3
+  arxiv: '2008.11888'
+  url: https://arxiv.org/abs/2008.11888
+  open: true
+  volumes: [N28]
+  note: Uses generalized soap bubbles, a weighted form of minimal hypersurfaces, to show that some manifolds carry no metric of positive scalar curvature, in cases that the Dirac method does not reach.
+  checked: 2026-12-27
+- key: gromov2023
+  type: incollection
+  authors: [Misha Gromov]
+  title: Four Lectures on Scalar Curvature
+  booktitle: Perspectives in Scalar Curvature, Volume 1
+  publisher: World Scientific
+  pages: 1-514
+  year: 2023
+  doi: 10.1142/9789811273223_0001
+  arxiv: '1908.10612'
+  url: https://arxiv.org/abs/1908.10612
+  open: true
+  volumes: [N28]
+  note: Long lectures that collect the methods for scalar curvature, with Dirac operators and index theory next to minimal hypersurfaces and mu-bubbles.
+  checked: 2026-12-27
+- key: garnettmarshall2005
+  type: book
+  authors: [John B. Garnett, Donald E. Marshall]
+  title: Harmonic Measure
+  publisher: Cambridge University Press
+  series: New Mathematical Monographs 2
+  year: 2005
+  doi: 10.1017/CBO9780511546617
+  open: false
+  volumes: [N29, N52]
+  note: A graduate text on harmonic measure in plane domains, with extremal distance, the theorems of Makarov and Jones and Wolff, and many exercises.
+  checked: 2026-12-27
+- key: pommerenke1992
+  type: book
+  authors: [Christian Pommerenke]
+  title: Boundary Behaviour of Conformal Maps
+  publisher: Springer
+  series: Grundlehren der mathematischen Wissenschaften 299
+  year: 1992
+  doi: 10.1007/978-3-662-02770-7
+  open: false
+  volumes: [N29]
+  note: Studies how a conformal map of the disk behaves at the boundary, with quasidisks, John domains, harmonic measure and the integral means spectrum.
+  checked: 2026-12-27
+- key: ahlfors2006
+  type: book
+  authors: [Lars V. Ahlfors]
+  title: Lectures on Quasiconformal Mappings
+  edition: 2
+  publisher: American Mathematical Society
+  series: University Lecture Series 38
+  year: 2006
+  doi: 10.1090/ulect/038
+  open: false
+  volumes: [N29]
+  note: The short classic course on quasiconformal maps, with the measurable Riemann mapping theorem and Teichmüller spaces, and new chapters on their later uses in dynamics.
+  checked: 2026-12-27
+- key: ransford1995
+  type: book
+  authors: [Thomas Ransford]
+  title: Potential Theory in the Complex Plane
+  publisher: Cambridge University Press
+  series: London Mathematical Society Student Texts 28
+  year: 1995
+  doi: 10.1017/CBO9780511623776
+  open: false
+  volumes: [N29]
+  note: A first text on potential theory in the plane, with subharmonic functions, the Dirichlet problem, capacity and harmonic measure, and their uses in complex analysis.
+  checked: 2026-12-27
+- key: majdabertozzi2001
+  type: book
+  authors: [Andrew J. Majda, Andrea L. Bertozzi]
+  title: Vorticity and Incompressible Flow
+  publisher: Cambridge University Press
+  series: Cambridge Texts in Applied Mathematics 27
+  year: 2001
+  doi: 10.1017/CBO9780511613203
+  open: false
+  volumes: [N30]
+  note: A graduate text on the Euler and Navier-Stokes equations from the point of view of vorticity, with the Beale-Kato-Majda criterion, vortex patches and weak solutions.
+  checked: 2026-12-27
+- key: buckmastervicol2021
+  type: article
+  authors: [Tristan Buckmaster, Vlad Vicol]
+  title: Convex integration constructions in hydrodynamics
+  journal: Bulletin of the American Mathematical Society
+  volume: 58
+  pages: 1-44
+  year: 2021
+  doi: 10.1090/bull/1713
+  volumes: [N30]
+  note: A survey of convex integration for the Euler and Navier-Stokes equations, from the h-principle to the Onsager conjecture and weak solutions that are not unique.
+  checked: 2026-12-27
+- key: lemarierieusset2016
+  type: book
+  authors: [Pierre Gilles Lemarié-Rieusset]
+  title: The Navier-Stokes Problem in the 21st Century
+  publisher: Chapman and Hall/CRC
+  year: 2016
+  doi: 10.1201/b19556
+  open: false
+  volumes: [N30]
+  note: Surveys the regularity problem for the Navier-Stokes equations, with mild solutions in critical spaces, blow-up criteria and the methods of harmonic analysis.
+  checked: 2026-12-27
+- key: villani2002
+  type: incollection
+  authors: [Cédric Villani]
+  title: A review of mathematical topics in collisional kinetic theory
+  booktitle: Handbook of Mathematical Fluid Dynamics, Volume 1
+  publisher: Elsevier
+  year: 2002
+  doi: 10.1016/S1874-5792(02)80004-0
+  open: false
+  volumes: [N31]
+  note: A long survey of the Boltzmann and Landau equations, with the Cauchy problem, entropy and entropy production, regularity, and convergence to equilibrium.
+  checked: 2026-12-27
+- key: saintraymond2009
+  type: book
+  authors: [Laure Saint-Raymond]
+  title: Hydrodynamic Limits of the Boltzmann Equation
+  publisher: Springer
+  series: Lecture Notes in Mathematics 1971
+  year: 2009
+  doi: 10.1007/978-3-540-92847-8
+  open: false
+  volumes: [N31]
+  note: Derives the equations of fluid mechanics from the Boltzmann equation, with the formal limits, the tools of the proofs, and the incompressible Navier-Stokes and Euler limits.
+  checked: 2026-12-27
+- key: gallaghersaintraymondtexier2013
+  type: book
+  authors: [Isabelle Gallagher, Laure Saint-Raymond, Benjamin Texier]
+  title: 'From Newton to Boltzmann: Hard Spheres and Short-range Potentials'
+  publisher: European Mathematical Society
+  series: Zurich Lectures in Advanced Mathematics
+  year: 2013
+  doi: 10.4171/129
+  arxiv: '1208.5753'
+  url: https://arxiv.org/abs/1208.5753
+  open: true
+  volumes: [N31]
+  note: Gives a full proof of the theorem of Lanford, which derives the Boltzmann equation for short times from a system of hard spheres or short-range particles.
+  checked: 2026-12-27
+- key: glassey1996
+  type: book
+  authors: [Robert T. Glassey]
+  title: The Cauchy Problem in Kinetic Theory
+  publisher: Society for Industrial and Applied Mathematics
+  year: 1996
+  doi: 10.1137/1.9781611971477
+  open: false
+  volumes: [N31]
+  note: Proves existence theorems for the Boltzmann, Vlasov-Poisson and Vlasov-Maxwell equations, with the DiPerna-Lions renormalized solutions.
+  checked: 2026-12-27
+- key: fernandezrealrosoton2022
+  type: book
+  authors: [Xavier Fernández-Real, Xavier Ros-Oton]
+  title: Regularity Theory for Elliptic PDE
+  publisher: EMS Press
+  series: Zurich Lectures in Advanced Mathematics
+  year: 2022
+  doi: 10.4171/zlam/28
+  arxiv: '2301.01564'
+  url: https://arxiv.org/abs/2301.01564
+  open: true
+  volumes: [N32, N33]
+  note: A graduate text that goes from Schauder and De Giorgi estimates to fully nonlinear equations and the obstacle problem, with a free copy on arXiv.
+  checked: 2026-12-27
+- key: figalli2017
+  type: book
+  authors: [Alessio Figalli]
+  title: The Monge–Ampère Equation and Its Applications
+  publisher: EMS Press
+  series: Zurich Lectures in Advanced Mathematics
+  year: 2017
+  doi: 10.4171/170
+  open: false
+  volumes: [N32]
+  note: Lecture notes on the Monge-Ampère equation, from Alexandrov solutions and Caffarelli regularity to applications in optimal transport and geometry.
+  checked: 2026-12-27
+- key: caffarellisilvestre2007
+  type: article
+  authors: [Luis Caffarelli, Luis Silvestre]
+  title: An Extension Problem Related to the Fractional Laplacian
+  journal: Communications in Partial Differential Equations
+  volume: 32
+  pages: 1245-1260
+  year: 2007
+  doi: 10.1080/03605300600987306
+  arxiv: math/0608640
+  url: https://arxiv.org/abs/math/0608640
+  open: true
+  volumes: [N32]
+  note: Shows that the fractional Laplacian is the boundary operator of a local degenerate elliptic equation in one more variable, so local methods apply to nonlocal problems.
+  checked: 2026-12-27
+- key: evanssmart2011
+  type: article
+  authors: [Lawrence C. Evans, Charles K. Smart]
+  title: Everywhere differentiability of infinity harmonic functions
+  journal: Calculus of Variations and Partial Differential Equations
+  volume: 42
+  pages: 289-299
+  year: 2011
+  doi: 10.1007/s00526-010-0388-1
+  open: false
+  volumes: [N32]
+  note: Proves that infinity harmonic functions are differentiable at every point in all dimensions, with a short argument that uses blow-ups and the comparison principle.
+  checked: 2026-12-27
+- key: petrosyanshahgholianuraltseva2012
+  type: book
+  authors: [Arshak Petrosyan, Henrik Shahgholian, Nina Uraltseva]
+  title: Regularity of Free Boundaries in Obstacle-Type Problems
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 136
+  year: 2012
+  doi: 10.1090/gsm/136
+  open: false
+  volumes: [N33]
+  note: A graduate text on the obstacle problem and its relatives, with optimal regularity, blow-ups, monotonicity formulas and the structure of the free boundary.
+  checked: 2026-12-27
+- key: caffarellisalsa2005
+  type: book
+  authors: [Luis Caffarelli, Sandro Salsa]
+  title: A Geometric Approach to Free Boundary Problems
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 68
+  year: 2005
+  doi: 10.1090/gsm/068
+  open: false
+  volumes: [N33]
+  note: Treats the two-phase problem with Harnack inequalities and flatness arguments, and shows how Lipschitz free boundaries become smooth.
+  checked: 2026-12-27
+- key: velichkov2023
+  type: book
+  authors: [Bozhidar Velichkov]
+  title: Regularity of the One-phase Free Boundaries
+  publisher: Springer
+  series: Lecture Notes of the Unione Matematica Italiana
+  year: 2023
+  doi: 10.1007/978-3-031-13238-4
+  open: true
+  volumes: [N33]
+  note: An open access course on the one-phase Bernoulli problem, with existence, Lipschitz bounds, improvement of flatness, the Weiss formula and the dimension of the singular set.
+  checked: 2026-12-27
+- key: pitts1981
+  type: book
+  authors: [Jon T. Pitts]
+  title: Existence and Regularity of Minimal Surfaces on Riemannian Manifolds
+  publisher: Princeton University Press
+  series: Mathematical Notes 27
+  year: 1981
+  doi: 10.1515/9781400856459
+  open: false
+  volumes: [N34]
+  note: The original monograph of Almgren-Pitts min-max theory, which builds a closed embedded minimal hypersurface in every closed manifold of dimension 3 to 6.
+  checked: 2026-12-27
+- key: marquesneves2014
+  type: article
+  authors: [Fernando C. Marques, André Neves]
+  title: Min-max theory and the Willmore conjecture
+  journal: Annals of Mathematics
+  volume: 179
+  pages: 683-782
+  year: 2014
+  doi: 10.4007/annals.2014.179.2.6
+  arxiv: '1202.6036'
+  url: https://arxiv.org/abs/1202.6036
+  open: true
+  volumes: [N34]
+  note: Proves the Willmore conjecture with a five-parameter min-max family of surfaces in the 3-sphere and an index bound for the min-max surface.
+  checked: 2026-12-27
+- key: iriemarquesneves2018
+  type: article
+  authors: [Kei Irie, Fernando C. Marques, André Neves]
+  title: Density of minimal hypersurfaces for generic metrics
+  journal: Annals of Mathematics
+  volume: 187
+  pages: 963-972
+  year: 2018
+  doi: 10.4007/annals.2018.187.3.8
+  arxiv: '1710.10752'
+  url: https://arxiv.org/abs/1710.10752
+  open: true
+  volumes: [N34]
+  note: A short paper that uses the Weyl law for the volume spectrum to show that, for a generic metric, closed minimal hypersurfaces are dense in the manifold.
+  checked: 2026-12-27
+- key: zhou2020
+  type: article
+  authors: [Xin Zhou]
+  title: On the multiplicity one conjecture in min-max theory
+  journal: Annals of Mathematics
+  volume: 192
+  pages: 767-820
+  year: 2020
+  doi: 10.4007/annals.2020.192.3.3
+  arxiv: '1901.01173'
+  url: https://arxiv.org/abs/1901.01173
+  open: true
+  volumes: [N34]
+  note: Proves the multiplicity one conjecture of Marques and Neves for generic metrics, with a prescribed mean curvature version of min-max theory.
+  checked: 2026-12-27
+- key: carmonadelarue2018a
+  type: book
+  authors: [René Carmona, François Delarue]
+  title: Probabilistic Theory of Mean Field Games with Applications I
+  publisher: Springer
+  series: Probability Theory and Stochastic Modelling
+  year: 2018
+  doi: 10.1007/978-3-319-58920-6
+  open: false
+  volumes: [N35]
+  note: The first volume treats mean field games and the control of McKean-Vlasov dynamics with forward-backward stochastic differential equations, and gives applications in economics and finance.
+  checked: 2026-12-27
+- key: carmonadelarue2018b
+  type: book
+  authors: [René Carmona, François Delarue]
+  title: Probabilistic Theory of Mean Field Games with Applications II
+  publisher: Springer
+  series: Probability Theory and Stochastic Modelling
+  year: 2018
+  doi: 10.1007/978-3-319-56436-4
+  open: false
+  volumes: [N35]
+  note: The second volume adds common noise, the master equation and the convergence of games with many players to the mean field limit.
+  checked: 2026-12-27
+- key: cardaliaguetdelaruelasrylions2019
+  type: book
+  authors: [Pierre Cardaliaguet, François Delarue, Jean-Michel Lasry, Pierre-Louis Lions]
+  title: The Master Equation and the Convergence Problem in Mean Field Games
+  publisher: Princeton University Press
+  year: 2019
+  doi: 10.23943/princeton/9780691190716.001.0001
+  arxiv: '1509.02505'
+  url: https://arxiv.org/abs/1509.02505
+  open: true
+  volumes: [N35]
+  note: Proves that the master equation has a classical solution under monotonicity and uses it to show that Nash equilibria of games with N players converge to the mean field game.
+  checked: 2026-12-27
+- key: achdou2020
+  type: book
+  authors: [Yves Achdou, Pierre Cardaliaguet, François Delarue, Alessio Porretta, Filippo Santambrogio]
+  title: Mean Field Games
+  publisher: Springer
+  series: Lecture Notes in Mathematics
+  year: 2020
+  doi: 10.1007/978-3-030-59837-2
+  open: false
+  volumes: [N35]
+  note: Lecture notes from a summer school that cover the PDE system, the probabilistic view, the master equation, numerical methods and the link with optimal transport.
+  checked: 2026-12-27
+- key: lasrylions2007
+  type: article
+  authors: [Jean-Michel Lasry, Pierre-Louis Lions]
+  title: Mean field games
+  journal: Japanese Journal of Mathematics
+  volume: 2
+  pages: 229-260
+  year: 2007
+  doi: 10.1007/s11537-007-0657-8
+  open: false
+  volumes: [N35]
+  note: The founding paper that couples a Hamilton-Jacobi-Bellman equation with a Fokker-Planck equation and proves existence and uniqueness under a monotonicity condition.
+  checked: 2026-12-27
+- key: guth2016a
+  type: book
+  authors: [Larry Guth]
+  title: Polynomial Methods in Combinatorics
+  publisher: American Mathematical Society
+  series: University Lecture Series 64
+  year: 2016
+  doi: 10.1090/ulect/064
+  open: false
+  volumes: [N36]
+  note: Teaches the polynomial method from the finite field Kakeya problem to polynomial partitioning and the distinct distances problem, with exercises.
+  checked: 2026-12-27
+- key: guthkatz2015
+  type: article
+  authors: [Larry Guth, Nets Hawk Katz]
+  title: On the Erdős distinct distances problem in the plane
+  journal: Annals of Mathematics
+  volume: 181
+  pages: 155-190
+  year: 2015
+  doi: 10.4007/annals.2015.181.1.2
+  arxiv: '1011.4105'
+  url: https://arxiv.org/abs/1011.4105
+  open: true
+  volumes: [N36]
+  note: Proves that N points in the plane give at least cN/log N distinct distances, with polynomial partitioning and a count of lines in three dimensions.
+  checked: 2026-12-27
+- key: duzhang2019
+  type: article
+  authors: [Xiumin Du, Ruixiang Zhang]
+  title: Sharp L^2 estimates of the Schrödinger maximal function in higher dimensions
+  journal: Annals of Mathematics
+  volume: 189
+  pages: 837-861
+  year: 2019
+  doi: 10.4007/annals.2019.189.3.4
+  arxiv: '1805.02775'
+  url: https://arxiv.org/abs/1805.02775
+  open: true
+  volumes: [N36]
+  note: Finds the sharp Sobolev exponent for pointwise convergence of solutions of the Schrödinger equation in all dimensions, with broad-narrow analysis and multilinear refined Strichartz estimates.
+  checked: 2026-12-27
+- key: guthwangzhang2020
+  type: article
+  authors: [Larry Guth, Hong Wang, Ruixiang Zhang]
+  title: A sharp square function estimate for the cone in R^3
+  journal: Annals of Mathematics
+  volume: 192
+  pages: 551-581
+  year: 2020
+  doi: 10.4007/annals.2020.192.2.6
+  arxiv: '1909.10693'
+  url: https://arxiv.org/abs/1909.10693
+  open: true
+  volumes: [N36]
+  note: Proves the sharp square function estimate for the cone in three dimensions and gets from it the local smoothing conjecture for the wave equation in 2+1 dimensions.
+  checked: 2026-12-27
+- key: thiele2006
+  type: book
+  authors: [Christoph Thiele]
+  title: Wave Packet Analysis
+  publisher: American Mathematical Society
+  series: CBMS Regional Conference Series in Mathematics 105
+  year: 2006
+  doi: 10.1090/cbms/105
+  open: false
+  volumes: [N37]
+  note: Short lectures on time-frequency analysis that prove the boundedness of the bilinear Hilbert transform and Carleson's theorem with wave packets and tree selection.
+  checked: 2026-12-27
+- key: muscaluschlag2013a
+  type: book
+  authors: [Camil Muscalu, Wilhelm Schlag]
+  title: Classical and Multilinear Harmonic Analysis
+  publisher: Cambridge University Press
+  series: Cambridge Studies in Advanced Mathematics 137
+  year: 2013
+  doi: 10.1017/cbo9781139047081
+  open: false
+  volumes: [N37]
+  note: Volume I covers Fourier series, Calderón-Zygmund theory, Littlewood-Paley theory, BMO and Hardy spaces, oscillatory integrals and restriction, with many exercises.
+  checked: 2026-12-27
+- key: muscaluschlag2013b
+  type: book
+  authors: [Camil Muscalu, Wilhelm Schlag]
+  title: Classical and Multilinear Harmonic Analysis
+  publisher: Cambridge University Press
+  series: Cambridge Studies in Advanced Mathematics 138
+  year: 2013
+  doi: 10.1017/cbo9781139410397
+  open: false
+  volumes: [N37]
+  note: Volume II treats multilinear operators, the bilinear Hilbert transform, Carleson's theorem by time-frequency analysis, and the Calderón commutators.
+  checked: 2026-12-27
+- key: lie2020
+  type: article
+  authors: [Victor Lie]
+  title: The Polynomial Carleson operator
+  journal: Annals of Mathematics
+  volume: 192
+  pages: 47-163
+  year: 2020
+  doi: 10.4007/annals.2020.192.1.2
+  arxiv: '1105.4504'
+  url: https://arxiv.org/abs/1105.4504
+  open: true
+  volumes: [N37]
+  note: Proves that the Carleson operator with polynomial phases of any degree is bounded on L^p for 1 < p < infinity, which answers a question of Stein.
+  checked: 2026-12-27
+- key: krausemirektao2022
+  type: article
+  authors: [Ben Krause, Mariusz Mirek, Terence Tao]
+  title: Pointwise ergodic theorems for non-conventional bilinear polynomial averages
+  journal: Annals of Mathematics
+  volume: 195
+  pages: 997-1109
+  year: 2022
+  doi: 10.4007/annals.2022.195.3.4
+  arxiv: '2008.00857'
+  url: https://arxiv.org/abs/2008.00857
+  open: true
+  volumes: [N37]
+  note: Proves pointwise convergence of the bilinear averages along x and a polynomial of degree at least 2, with time-frequency methods and inverse theorems.
+  checked: 2026-12-27
+- key: deift2000
+  type: book
+  authors: [Percy Deift]
+  title: 'Orthogonal Polynomials and Random Matrices: A Riemann-Hilbert Approach'
+  publisher: American Mathematical Society
+  series: Courant Lecture Notes 3
+  year: 2000
+  doi: 10.1090/cln/003
+  open: false
+  volumes: [N38]
+  note: Lecture notes that go from orthogonal polynomials and random matrix ensembles to the Riemann-Hilbert problem and the steepest descent method for universality.
+  checked: 2026-12-27
+- key: baikdeiftsuidan2016
+  type: book
+  authors: [Jinho Baik, Percy Deift, Toufic Suidan]
+  title: Combinatorics and Random Matrix Theory
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 172
+  year: 2016
+  doi: 10.1090/gsm/172
+  open: false
+  volumes: [N38]
+  note: Works through the longest increasing subsequence problem and its Tracy-Widom limit, and teaches the Riemann-Hilbert and steepest descent tools on the way.
+  checked: 2026-12-27
+- key: deiftitskrasovsky2011
+  type: article
+  authors: [Percy Deift, Alexander Its, Igor Krasovsky]
+  title: Asymptotics of Toeplitz, Hankel, and Toeplitz+Hankel determinants with Fisher-Hartwig singularities
+  journal: Annals of Mathematics
+  volume: 174
+  pages: 1243-1299
+  year: 2011
+  doi: 10.4007/annals.2011.174.2.12
+  arxiv: '0905.0443'
+  url: https://arxiv.org/abs/0905.0443
+  open: true
+  volumes: [N38]
+  note: Proves the Fisher-Hartwig asymptotics for Toeplitz and Hankel determinants with general singularities by a Riemann-Hilbert analysis of orthogonal polynomials on the circle.
+  checked: 2026-12-27
+- key: safftotik1997
+  type: book
+  authors: [Edward B. Saff, Vilmos Totik]
+  title: Logarithmic Potentials with External Fields
+  publisher: Springer
+  series: Grundlehren der mathematischen Wissenschaften
+  year: 1997
+  doi: 10.1007/978-3-662-03329-6
+  open: false
+  volumes: [N39]
+  note: The weighted potential theory behind rational and polynomial approximation, with equilibrium measures in an external field, weighted polynomials and orthogonal polynomials.
+  checked: 2026-12-27
+- key: bakergravesmorris1996
+  type: book
+  authors: [George A. Baker, Peter Graves-Morris]
+  title: Padé Approximants
+  edition: 2
+  publisher: Cambridge University Press
+  year: 1996
+  doi: 10.1017/CBO9780511530074
+  open: false
+  volumes: [N39]
+  note: The standard reference on Padé approximants, with the Padé table, continued fractions, convergence theorems and applications in physics.
+  checked: 2026-12-27
+- key: petrushevpopov1988
+  type: book
+  authors: [P. P. Petrushev, Vasil Atanasov Popov]
+  title: Rational Approximation of Real Functions
+  publisher: Cambridge University Press
+  year: 1988
+  doi: 10.1017/cbo9781107340756
+  open: false
+  volumes: [N39]
+  note: The rates of best rational approximation of real functions, with the Newman theorem for the absolute value, direct and inverse theorems and the relation to spline approximation.
+  checked: 2026-12-27
+- key: nakatsukasasetetrefethen2018
+  type: article
+  authors: [Yuji Nakatsukasa, Olivier Sète, Lloyd N. Trefethen]
+  title: The AAA Algorithm for Rational Approximation
+  journal: SIAM Journal on Scientific Computing
+  volume: 40
+  pages: A1494-A1522
+  year: 2018
+  doi: 10.1137/16m1106122
+  arxiv: '1612.00337'
+  url: https://arxiv.org/abs/1612.00337
+  open: true
+  volumes: [N39]
+  note: The AAA algorithm, which finds a rational approximation in barycentric form from sample data by greedy choice of support points and a least squares step.
+  checked: 2026-12-27
+- key: stahl2003
+  type: article
+  authors: [Herbert R. Stahl]
+  title: Best uniform rational approximation of x^α on [0, 1]
+  journal: Acta Mathematica
+  volume: 190
+  pages: 241-306
+  year: 2003
+  doi: 10.1007/bf02392691
+  open: false
+  volumes: [N39]
+  note: The exact strong asymptotics of the error of best uniform rational approximation of x^α on [0, 1], which includes the case of the absolute value on [-1, 1].
+  checked: 2026-12-27
+- key: paternainsalouhlmann2023
+  type: book
+  authors: [Gabriel P. Paternain, Mikko Salo, Gunther Uhlmann]
+  title: Geometric Inverse Problems
+  publisher: Cambridge University Press
+  year: 2023
+  doi: 10.1017/9781009039901
+  open: false
+  volumes: [N40]
+  note: The X-ray transform and tensor tomography on simple surfaces, with the transport equation, Fourier analysis on the circle bundle and boundary rigidity.
+  checked: 2026-12-27
+- key: astalapaivarinta2006
+  type: article
+  authors: [Kari Astala, Lassi Päivärinta]
+  title: Calderón's inverse conductivity problem in the plane
+  journal: Annals of Mathematics
+  volume: 163
+  pages: 265-299
+  year: 2006
+  doi: 10.4007/annals.2006.163.265
+  open: false
+  volumes: [N40]
+  note: The proof that the Dirichlet to Neumann map fixes any bounded measurable conductivity in a plane domain, with quasiconformal maps and complex geometric optics solutions.
+  checked: 2026-12-27
+- key: habermantataru2013
+  type: article
+  authors: [Boaz Haberman, Daniel Tataru]
+  title: Uniqueness in Calderón's problem with Lipschitz conductivities
+  journal: Duke Mathematical Journal
+  volume: 162
+  pages: 497-516
+  year: 2013
+  doi: 10.1215/00127094-2019591
+  arxiv: '1108.6068'
+  url: https://arxiv.org/abs/1108.6068
+  open: true
+  volumes: [N40]
+  note: The proof of uniqueness in the Calderón problem for Lipschitz conductivities close to constant in dimension three and higher, with Bourgain type spaces for complex geometric optics.
+  checked: 2026-12-27
+- key: uhlmannvasy2016
+  type: article
+  authors: [Gunther Uhlmann, András Vasy]
+  title: The inverse problem for the local geodesic ray transform
+  journal: Inventiones Mathematicae
+  volume: 205
+  pages: 83-120
+  year: 2016
+  doi: 10.1007/s00222-015-0631-7
+  arxiv: '1210.2084'
+  url: https://arxiv.org/abs/1210.2084
+  open: true
+  volumes: [N40]
+  note: The proof that the geodesic ray transform is locally invertible near a strictly convex boundary point, with the scattering calculus of Melrose and an artificial boundary.
+  checked: 2026-12-27
+- key: mcmullen1994
+  type: book
+  authors: [Curtis T. McMullen]
+  title: Complex Dynamics and Renormalization
+  publisher: Princeton University Press
+  series: Annals of Mathematics Studies 135
+  year: 1994
+  isbn: 0-691-02981-4
+  url: https://people.math.harvard.edu/~ctm/papers/home/text/papers/real/real.pdf
+  open: true
+  volumes: [N41]
+  note: The renormalization of quadratic polynomials and the rigidity of their Julia sets, with quasiconformal maps, polynomial-like maps and the Sullivan dictionary to Kleinian groups.
+  checked: 2026-12-27
+- key: brannerfagella2014
+  type: book
+  authors: [Bodil Branner, Núria Fagella]
+  title: Quasiconformal Surgery in Holomorphic Dynamics
+  publisher: Cambridge University Press
+  year: 2014
+  doi: 10.1017/CBO9781107337602
+  open: false
+  volumes: [N41]
+  note: The method of quasiconformal surgery, with the measurable Riemann mapping theorem and many worked surgeries that build new holomorphic maps from old ones.
+  checked: 2026-12-27
+- key: buffcheritat2012
+  type: article
+  authors: [Xavier Buff, Arnaud Chéritat]
+  title: Quadratic Julia sets with positive area
+  journal: Annals of Mathematics
+  volume: 176
+  pages: 673-746
+  year: 2012
+  doi: 10.4007/annals.2012.176.2.1
+  arxiv: math/0605514
+  url: https://arxiv.org/abs/math/0605514
+  open: true
+  volumes: [N41]
+  note: The proof that some quadratic polynomials have Julia sets of positive Lebesgue measure, with Siegel disks, Cremer points and parabolic implosion.
+  checked: 2026-12-27
+- key: barreirapesin2007
+  type: book
+  authors: [Luis Barreira, Yakov Pesin]
+  title: Nonuniform Hyperbolicity
+  publisher: Cambridge University Press
+  year: 2007
+  doi: 10.1017/CBO9781107326026
+  open: false
+  volumes: [N42]
+  note: The theory of nonuniformly hyperbolic systems, with Lyapunov exponents, the Oseledets theorem, stable manifolds, absolute continuity and the Pesin entropy formula.
+  checked: 2026-12-27
+- key: viana2014
+  type: book
+  authors: [Marcelo Viana]
+  title: Lectures on Lyapunov Exponents
+  publisher: Cambridge University Press
+  year: 2014
+  doi: 10.1017/CBO9781139976602
+  open: false
+  volumes: [N42]
+  note: A short course on Lyapunov exponents of linear cocycles, with the Furstenberg and Oseledets theorems, the invariance principle and simple spectrum.
+  checked: 2026-12-27
+- key: avilaviana2007
+  type: article
+  authors: [Artur Avila, Marcelo Viana]
+  title: 'Simplicity of Lyapunov spectra: proof of the Zorich-Kontsevich conjecture'
+  journal: Acta Mathematica
+  volume: 198
+  pages: 1-56
+  year: 2007
+  doi: 10.1007/s11511-007-0012-1
+  arxiv: math/0508508
+  url: https://arxiv.org/abs/math/0508508
+  open: true
+  volumes: [N42]
+  note: The proof that the Lyapunov spectrum of the Teichmüller flow on strata of abelian differentials is simple, with a general criterion for cocycles over Markov maps.
+  checked: 2026-12-27
+- key: hostkra2018
+  type: book
+  authors: [Bernard Host, Bryna Kra]
+  title: Nilpotent Structures in Ergodic Theory
+  publisher: American Mathematical Society
+  series: Mathematical Surveys and Monographs 236
+  year: 2018
+  doi: 10.1090/surv/236
+  open: false
+  volumes: [N43]
+  note: The structure theory of multiple ergodic averages, with characteristic factors, nilsystems, cubic measures and the relation to Gowers norms in combinatorics.
+  checked: 2026-12-27
+- key: tao2012
+  type: book
+  authors: [Terence Tao]
+  title: Higher Order Fourier Analysis
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 142
+  year: 2012
+  doi: 10.1090/gsm/142
+  isbn: 978-0-8218-8986-2
+  url: https://terrytao.wordpress.com/wp-content/uploads/2012/12/gsm-142-tao7-higher-book-05june2012.pdf
+  open: true
+  volumes: [N43]
+  note: An introduction to Gowers uniformity norms, equidistribution on nilmanifolds and the inverse conjecture, with the ergodic theory parallels in each chapter.
+  checked: 2026-12-27
+- key: ziegler2007
+  type: article
+  authors: [Tamar Ziegler]
+  title: Universal characteristic factors and Furstenberg averages
+  journal: Journal of the American Mathematical Society
+  volume: 20
+  pages: 53-97
+  year: 2007
+  doi: 10.1090/s0894-0347-06-00532-7
+  arxiv: math/0403212
+  url: https://arxiv.org/abs/math/0403212
+  open: true
+  volumes: [N43]
+  note: The proof that nilsystems are characteristic factors for multiple ergodic averages, found independently of Host and Kra, with the convergence of Furstenberg averages in L^2.
+  checked: 2026-12-27
+- key: greentaoziegler2012
+  type: article
+  authors: [Ben Green, Terence Tao, Tamar Ziegler]
+  title: An inverse theorem for the Gowers U^(s+1)[N]-norm
+  journal: Annals of Mathematics
+  volume: 176
+  pages: 1231-1372
+  year: 2012
+  doi: 10.4007/annals.2012.176.2.11
+  arxiv: '1009.3998'
+  url: https://arxiv.org/abs/1009.3998
+  open: true
+  volumes: [N43]
+  note: The proof that a bounded function with large Gowers norm correlates with a nilsequence, which completes the count of linear patterns in the primes.
+  checked: 2026-12-27
+- key: rordamstormer2002
+  type: book
+  authors: [Mikael Rørdam, Erling Størmer]
+  title: Classification of Nuclear C*-Algebras. Entropy in Operator Algebras
+  publisher: Springer
+  series: Encyclopaedia of Mathematical Sciences
+  year: 2002
+  doi: 10.1007/978-3-662-04825-2
+  open: false
+  volumes: [N44]
+  note: The first part, by Rørdam, sets out the Elliott classification program, with AF and AT algebras, Kirchberg algebras, the Jiang-Su algebra and the first counterexamples.
+  checked: 2026-12-27
+- key: blackadar1998
+  type: book
+  authors: [Bruce Blackadar]
+  title: K-Theory for Operator Algebras
+  edition: 2
+  publisher: Cambridge University Press
+  year: 1998
+  doi: 10.1017/9781009701907
+  open: false
+  volumes: [N44]
+  note: The K-theory and KK-theory of C*-algebras, with Bott periodicity, the six term exact sequence, the Kasparov product and the universal coefficient theorem.
+  checked: 2026-12-27
+- key: winter2012
+  type: article
+  authors: [Wilhelm Winter]
+  title: Nuclear dimension and Z-stability of pure C*-algebras
+  journal: Inventiones Mathematicae
+  volume: 187
+  pages: 259-342
+  year: 2012
+  doi: 10.1007/s00222-011-0334-7
+  arxiv: '1006.2731'
+  url: https://arxiv.org/abs/1006.2731
+  open: true
+  volumes: [N44]
+  note: The proof that finite nuclear dimension gives absorption of the Jiang-Su algebra for simple unital C*-algebras, a main step of the Elliott classification program.
+  checked: 2026-12-27
+- key: tikuisiswhitewinter2017
+  type: article
+  authors: [Aaron Tikuisis, Stuart White, Wilhelm Winter]
+  title: Quasidiagonality of nuclear C*-algebras
+  journal: Annals of Mathematics
+  volume: 185
+  pages: 229-284
+  year: 2017
+  doi: 10.4007/annals.2017.185.1.4
+  arxiv: '1509.08318'
+  url: https://arxiv.org/abs/1509.08318
+  open: true
+  volumes: [N44]
+  note: The proof that faithful traces on separable nuclear C*-algebras in the UCT class are quasidiagonal, which completes the classification of simple C*-algebras of finite nuclear dimension.
+  checked: 2026-12-27
+- key: anantharamanpopa2026
+  type: notes
+  authors: [Claire Anantharaman, Sorin Popa]
+  title: An introduction to II_1 factors
+  year: 2026
+  url: https://www.math.ucla.edu/~popa/Books/IIun2026.pdf
+  open: true
+  volumes: [N45]
+  note: A book draft on II_1 factors, from von Neumann algebras and group measure space factors to amenability, property (T), Cartan subalgebras and the deformation and rigidity method.
+  checked: 2026-12-27
+- key: takesaki2003a
+  type: book
+  authors: [Masamichi Takesaki]
+  title: Theory of Operator Algebras II
+  publisher: Springer
+  series: Encyclopaedia of Mathematical Sciences
+  year: 2003
+  doi: 10.1007/978-3-662-10451-4
+  open: false
+  volumes: [N45]
+  note: The second volume of the reference text, on left Hilbert algebras, Tomita-Takesaki theory, weights, crossed products and the structure of type III factors.
+  checked: 2026-12-27
+- key: takesaki2003b
+  type: book
+  authors: [Masamichi Takesaki]
+  title: Theory of Operator Algebras III
+  publisher: Springer
+  series: Encyclopaedia of Mathematical Sciences
+  year: 2003
+  doi: 10.1007/978-3-662-10453-8
+  open: false
+  volumes: [N45]
+  note: The third volume of the reference text, on approximately finite dimensional algebras, the Connes classification of injective factors and automorphisms of factors.
+  checked: 2026-12-27
+- key: voiculescudykemanica1992
+  type: book
+  authors: [Dan Voiculescu, Kenneth Dykema, Alexandru Nica]
+  title: Free Random Variables
+  publisher: American Mathematical Society
+  series: CRM Monograph Series 1
+  year: 1992
+  doi: 10.1090/crmm/001
+  open: false
+  volumes: [N45]
+  note: The first book on free probability, with free independence, the R-transform, free central limit theorems and random matrix models for free group factors.
+  checked: 2026-12-27
+- key: artsteinavidangiannopoulosmilman2015
+  type: book
+  authors: [Shiri Artstein-Avidan, Apostolos Giannopoulos, Vitali Milman]
+  title: Asymptotic Geometric Analysis, Part I
+  publisher: American Mathematical Society
+  series: Mathematical Surveys and Monographs 202
+  year: 2015
+  doi: 10.1090/surv/202
+  open: false
+  volumes: [N46]
+  note: Builds the core of the subject from convex bodies, the Brunn-Minkowski inequality and concentration of measure to the Dvoretzky theorem and the reverse Santalo and Brunn-Minkowski inequalities.
+  checked: 2026-12-27
+- key: artsteinavidangiannopoulosmilman2021
+  type: book
+  authors: [Shiri Artstein-Avidan, Apostolos Giannopoulos, Vitali Milman]
+  title: Asymptotic Geometric Analysis, Part II
+  publisher: American Mathematical Society
+  series: Mathematical Surveys and Monographs 261
+  year: 2021
+  doi: 10.1090/surv/261
+  open: false
+  volumes: [N46]
+  note: Continues Part I with functional inequalities, log-concave measures, the slicing and thin shell problems, and the duality and transport methods that the recent research of the volume uses.
+  checked: 2026-12-27
+- key: brazitikosgiannopoulosvalettasvritsiou2014
+  type: book
+  authors: [Silouanos Brazitikos, Apostolos Giannopoulos, Petros Valettas, Beatrice-Helen Vritsiou]
+  title: Geometry of Isotropic Convex Bodies
+  publisher: American Mathematical Society
+  series: Mathematical Surveys and Monographs 196
+  year: 2014
+  doi: 10.1090/surv/196
+  open: false
+  volumes: [N46]
+  note: Gives the isotropic position, the slicing problem, the thin shell estimate and the central limit theorem for convex bodies, with complete proofs of the bounds known up to 2014.
+  checked: 2026-12-27
+- key: klartag2007
+  type: article
+  authors: [B. Klartag]
+  title: A central limit theorem for convex sets
+  journal: Inventiones mathematicae
+  volume: 168
+  pages: 91-131
+  year: 2007
+  doi: 10.1007/s00222-006-0028-8
+  arxiv: math/0605014
+  url: https://arxiv.org/abs/math/0605014
+  open: true
+  volumes: [N46]
+  note: Proves that most one-dimensional marginals of the uniform measure on a high-dimensional convex body are close to Gaussian, and shows how convexity can replace independence.
+  checked: 2026-12-27
+- key: aizenmanwarzel2015
+  type: book
+  authors: [Michael Aizenman, Simone Warzel]
+  title: Random Operators
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 168
+  year: 2015
+  doi: 10.1090/gsm/168
+  open: false
+  volumes: [N47]
+  note: Teaches Anderson localization through the fractional moment method and multiscale analysis, with spectral statistics and resonant delocalization on tree graphs.
+  checked: 2026-12-27
+- key: damanikfillman2022
+  type: book
+  authors: [David Damanik, Jake Fillman]
+  title: One-Dimensional Ergodic Schrödinger Operators
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 221
+  year: 2022
+  doi: 10.1090/gsm/221
+  open: false
+  volumes: [N47]
+  note: Volume I gives the general theory of ergodic Schrödinger operators on the line, with the Lyapunov exponent, the density of states, Kotani theory and random and quasi-periodic examples.
+  checked: 2026-12-27
+- key: cyconfroesekirschsimon1987
+  type: book
+  authors: [Hans L. Cycon, Richard G. Froese, Werner Kirsch, Barry Simon]
+  title: Schrödinger Operators
+  publisher: Springer
+  year: 1987
+  doi: 10.1007/978-3-540-77522-5
+  open: false
+  volumes: [N47]
+  note: A survey text on self-adjointness, Mourre theory, magnetic fields, random and almost periodic operators and the Witten proof of the Morse inequalities.
+  checked: 2026-12-27
+- key: zelditch2017
+  type: book
+  authors: [Steve Zelditch]
+  title: Eigenfunctions of the Laplacian on a Riemannian Manifold
+  publisher: American Mathematical Society
+  series: CBMS Regional Conference Series in Mathematics 125
+  year: 2017
+  doi: 10.1090/cbms/125
+  open: false
+  volumes: [N48]
+  note: Surveys local and global properties of Laplace eigenfunctions, with sup norm bounds, nodal sets, quantum ergodicity and the link between the geodesic flow and the spectrum.
+  checked: 2026-12-27
+- key: borthwick2016
+  type: book
+  authors: [David Borthwick]
+  title: Spectral Theory of Infinite-Area Hyperbolic Surfaces
+  edition: 2
+  publisher: Birkhäuser
+  series: Progress in Mathematics
+  year: 2016
+  doi: 10.1007/978-3-319-33877-4
+  open: false
+  volumes: [N48]
+  note: Develops the resolvent, scattering resonances, the Selberg zeta function and resonance counting for convex cocompact hyperbolic surfaces, a main model of the volume.
+  checked: 2026-12-27
+- key: connes1994
+  type: book
+  authors: [Alain Connes]
+  title: Noncommutative Geometry
+  publisher: Academic Press
+  year: 1994
+  isbn: 0-12-185860-X
+  url: https://alainconnes.org/wp-content/uploads/book94bigpdf.pdf
+  open: true
+  volumes: [N49]
+  note: The founding text, free from the author, on noncommutative spaces, cyclic cohomology, K-theory, the index theorem, foliations and Fredholm modules.
+  checked: 2026-12-27
+- key: graciabondiavarillyfigueroa2001
+  type: book
+  authors: [José M. Gracia-Bondía, Joseph C. Várilly, Héctor Figueroa]
+  title: Elements of Noncommutative Geometry
+  publisher: Birkhäuser
+  year: 2001
+  doi: 10.1007/978-1-4612-0005-5
+  open: false
+  volumes: [N49]
+  note: A detailed text that proves the main results on spectral triples, with Dirac operators, the Dixmier trace, Hochschild homology and the reconstruction of manifolds from their spectral data.
+  checked: 2026-12-27
+- key: connesmarcolli2007
+  type: book
+  authors: [Alain Connes, Matilde Marcolli]
+  title: Noncommutative Geometry, Quantum Fields and Motives
+  publisher: American Mathematical Society
+  series: Colloquium Publications 55
+  year: 2007
+  doi: 10.1090/coll/055
+  url: https://alainconnes.org/wp-content/uploads/bookwebfinal-2.pdf
+  open: true
+  volumes: [N49]
+  note: Free from the author, it applies noncommutative geometry to renormalization, the spectral action for the standard model, the Riemann zeta function and quantum statistical mechanics.
+  checked: 2026-12-27
+- key: guedjzeriahi2017
+  type: book
+  authors: [Vincent Guedj, Ahmed Zeriahi]
+  title: Degenerate Complex Monge-Ampère Equations
+  publisher: European Mathematical Society
+  series: EMS Tracts in Mathematics
+  year: 2017
+  doi: 10.4171/167
+  open: false
+  volumes: [N50]
+  note: Starts from plurisubharmonic functions and capacities and goes to weak solutions of complex Monge-Ampère equations and singular Kähler-Einstein metrics.
+  checked: 2026-12-27
+- key: szekelyhidi2014
+  type: book
+  authors: [Gábor Székelyhidi]
+  title: An Introduction to Extremal Kähler Metrics
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 152
+  year: 2014
+  doi: 10.1090/gsm/152
+  open: false
+  volumes: [N50]
+  note: Gives the Calabi-Yau theorem, Kähler-Einstein metrics, K-stability and the Bergman kernel expansion, the background for the Yau-Tian-Donaldson problems of the volume.
+  checked: 2026-12-27
+- key: klimek1991
+  type: book
+  authors: [Maciej Klimek]
+  title: Pluripotential Theory
+  publisher: Oxford University Press
+  year: 1991
+  doi: 10.1093/oso/9780198535683.001.0001
+  open: false
+  volumes: [N50]
+  note: A standard introduction to plurisubharmonic functions, the Monge-Ampère operator of Bedford and Taylor, capacities and the Siciak extremal function.
+  checked: 2026-12-27
+- key: juschenko2022
+  type: book
+  authors: [Kate Juschenko]
+  title: Amenability of Discrete Groups by Examples
+  publisher: American Mathematical Society
+  series: Mathematical Surveys and Monographs 266
+  year: 2022
+  doi: 10.1090/surv/266
+  open: false
+  volumes: [N51]
+  note: Teaches amenability through examples, from paradoxical decompositions and Følner sets to elementary amenable groups, groups of interval exchanges and a criterion of amenability through actions.
+  checked: 2026-12-27
+- key: juschenkomonod2013
+  type: article
+  authors: [Kate Juschenko, Nicolas Monod]
+  title: Cantor systems, piecewise translations and simple amenable groups
+  journal: Annals of Mathematics
+  volume: 178
+  pages: 775-787
+  year: 2013
+  doi: 10.4007/annals.2013.178.2.7
+  arxiv: '1204.2132'
+  url: https://arxiv.org/abs/1204.2132
+  open: true
+  volumes: [N51]
+  note: Gives the first finitely generated infinite simple amenable groups, through invariant states for piecewise translations of the integers.
+  checked: 2026-12-27
+- key: tolsa2014
+  type: book
+  authors: [Xavier Tolsa]
+  title: Analytic Capacity, the Cauchy Transform, and Non-homogeneous Calderón-Zygmund Theory
+  publisher: Birkhäuser
+  series: Progress in Mathematics
+  year: 2014
+  doi: 10.1007/978-3-319-00596-6
+  open: false
+  volumes: [N52]
+  note: Gives the solution of the Painlevé problem, with curvature of measures, the T(b) theorem for non-doubling measures and the semiadditivity of analytic capacity.
+  checked: 2026-12-27
+- key: nazarovtolsavolberg2014
+  type: article
+  authors: [Fedor Nazarov, Xavier Tolsa, Alexander Volberg]
+  title: 'On the uniform rectifiability of AD-regular measures with bounded Riesz transform operator: the case of codimension 1'
+  journal: Acta Mathematica
+  volume: 213
+  pages: 237-321
+  year: 2014
+  doi: 10.1007/s11511-014-0120-7
+  arxiv: '1212.5229'
+  url: https://arxiv.org/abs/1212.5229
+  open: true
+  volumes: [N52]
+  note: Proves that an AD-regular measure of codimension 1 with a bounded Riesz transform is uniformly rectifiable, the codimension 1 case of the David-Semmes problem.
+  checked: 2026-12-27
+- key: azzamhofmannmartellmayborodamourgogloutolsavolberg2016
+  type: article
+  authors: [Jonas Azzam, Steve Hofmann, José María Martell, Svitlana Mayboroda, Mihalis Mourgoglou, Xavier Tolsa, Alexander Volberg]
+  title: Rectifiability of harmonic measure
+  journal: Geometric and Functional Analysis
+  volume: 26
+  pages: 703-728
+  year: 2016
+  doi: 10.1007/s00039-016-0371-x
+  arxiv: '1509.06294'
+  url: https://arxiv.org/abs/1509.06294
+  open: true
+  volumes: [N52]
+  note: Proves that harmonic measure is rectifiable on any boundary set where it is absolutely continuous with respect to Hausdorff measure, in all dimensions.
+  checked: 2026-12-27

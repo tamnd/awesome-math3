@@ -275,9 +275,9 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Neil J. A. Sloane** - Volumes: [D2](../volumes/D2-combinatorics.md), [D5](../volumes/D5-coding-theory.md). Cited works: 6.
 - **Alexander Vardy** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 3.
 - **Elwyn R. Berlekamp** - Volumes: [A4](../volumes/A4-rings.md), [D5](../volumes/D5-coding-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 6.
-- **Madhu Sudan** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 3.
+- **Madhu Sudan** - Volumes: [D5](../volumes/D5-coding-theory.md), [P19](../volumes/P19-modern-coding-theory.md). Cited works: 4.
 - **Robert J. McEliece** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 3.
-- **Venkatesan Guruswami** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 3.
+- **Venkatesan Guruswami** - Volumes: [D5](../volumes/D5-coding-theory.md), [P19](../volumes/P19-modern-coding-theory.md). Cited works: 4.
 - **Vera Pless** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 3.
 - **W. Wesley Peterson** - Volumes: [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md). Cited works: 4.
 - **Alexander Barg** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 2.

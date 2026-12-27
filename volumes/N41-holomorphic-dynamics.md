@@ -14,9 +14,24 @@ Iterating z ↦ z² + c gives the Mandelbrot set, one of the most studied object
 
 **Milestone.** Density of hyperbolicity in the real quadratic family, proved by Lyubich and by Graczyk and Świątek (1997).
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Complex Dynamics and Renormalization](https://people.math.harvard.edu/~ctm/papers/home/text/papers/real/real.pdf) - Curtis T. McMullen, 1994, book (free), Princeton University Press. The renormalization of quadratic polynomials and the rigidity of their Julia sets, with quasiconformal maps, polynomial-like maps and the Sullivan dictionary to Kleinian groups.
+- [Quasiconformal Surgery in Holomorphic Dynamics](https://doi.org/10.1017/CBO9781107337602) - Bodil Branner and Núria Fagella, 2014, book, Cambridge University Press. The method of quasiconformal surgery, with the measurable Riemann mapping theorem and many worked surgeries that build new holomorphic maps from old ones.
+
 ## Chapters in the plan
 
 1 Fatou and Julia sets; 2 Fixed points and local linearization: Koenigs, Böttcher and Siegel; 3 Sullivan's theorem on wandering domains; 4 Classification of Fatou components; 5 The Mandelbrot set: connectedness and external rays; 6 Yoccoz puzzles and local connectivity; 7 Quasiconformal surgery; 8 Renormalization and Feigenbaum universality; 9 Density of hyperbolicity in the real quadratic family; 10 Thurston's characterization of rational maps; 11 Julia sets of positive area; 12 Transcendental dynamics; 13 Holomorphic dynamics in several variables.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Complex Dynamics and Renormalization](https://people.math.harvard.edu/~ctm/papers/home/text/papers/real/real.pdf) - Curtis T. McMullen, 1994, book (free), Princeton University Press. The renormalization of quadratic polynomials and the rigidity of their Julia sets, with quasiconformal maps, polynomial-like maps and the Sullivan dictionary to Kleinian groups.
+- [Quasiconformal Surgery in Holomorphic Dynamics](https://doi.org/10.1017/CBO9781107337602) - Bodil Branner and Núria Fagella, 2014, book, Cambridge University Press. The method of quasiconformal surgery, with the measurable Riemann mapping theorem and many worked surgeries that build new holomorphic maps from old ones.
+- [Quadratic Julia sets with positive area](https://arxiv.org/abs/math/0605514) - Xavier Buff and Arnaud Chéritat, 2012, article (free), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2012.176.2.1). The proof that some quadratic polynomials have Julia sets of positive Lebesgue measure, with Siegel disks, Cremer points and parabolic implosion.
 
 ## Sources in the plan
 

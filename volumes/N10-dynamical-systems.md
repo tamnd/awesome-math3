@@ -291,6 +291,12 @@ Key ideas: quadratic family, escape radius, filled Julia set, Julia set, complet
 - **Étude dynamique des polynômes complexes** - Adrien Douady and John H. Hubbard, 1984, report, Publications Mathématiques d'Orsay, Université de Paris-Sud. Two parts, 84-2 (1984) and 85-4 (1985). The Orsay notes, with full proofs of the connectedness of the Mandelbrot set, external rays and the combinatorics of its parts.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
+## Courses
+
+- [Nonlinear Dynamics and Chaos](https://www.youtube.com/playlist?list=PLbN57C5Zdl6j_qJA-pARJnKsmROzPnO9V) - Cornell University, Steven Strogatz, Spring 2014, video (free). The 25 video lectures by Strogatz that follow his book, from flows on the line and bifurcations to the phase plane, limit cycles, the Lorenz equations, one-dimensional maps and fractals.
+- [18.353J Nonlinear Dynamics I: Chaos](https://ocw.mit.edu/courses/18-353j-nonlinear-dynamics-i-chaos-fall-2012/) - MIT OpenCourseWare, Lyubov Chumakova, Fall 2012, code, exams, problems (free). Problem sets and MATLAB code on phase portraits, limit cycles, bifurcations, Poincaré maps, the Lorenz attractor, Lyapunov exponents and period doubling, with readings in the book of Strogatz.
+- [18.385J Nonlinear Dynamics and Chaos](https://ocw.mit.edu/courses/18-385j-nonlinear-dynamics-and-chaos-fall-2004/) - MIT OpenCourseWare, Rodolfo Rosales, Fall 2004, exams, notes, problems (free). A graduate course by Rosales on phase plane analysis, limit cycles, bifurcations, maps and chaos, with lecture notes, problem sets and exams.
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.
@@ -301,7 +307,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Vladimir I. Arnold** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [G4](../volumes/G4-manifolds.md), [G16](../volumes/G16-symplectic-geometry.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 7.
 - **George D. Birkhoff** - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S16](../volumes/S16-euclidean-geometry.md), [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md), [D3](../volumes/D3-graph-theory.md). Cited works: 6.
 - **Robert L. Devaney** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md). Cited works: 3.
-- **Rufus Bowen** - Volumes: [N10](../volumes/N10-dynamical-systems.md). Cited works: 3.
+- **Rufus Bowen** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [N27](../volumes/N27-smooth-dynamical-systems.md). Cited works: 4.
 - **A. A. Andronov** - Volumes: [N10](../volumes/N10-dynamical-systems.md). Cited works: 2.
 - **Adrien Douady** - Volumes: [N10](../volumes/N10-dynamical-systems.md). Cited works: 2.
 - **Charles C. Pugh** - Volumes: [N3](../volumes/N3-real-analysis.md), [N10](../volumes/N10-dynamical-systems.md). Cited works: 3.

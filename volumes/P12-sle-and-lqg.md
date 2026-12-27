@@ -14,9 +14,24 @@ The scaling limits of critical planar models are random curves and random surfac
 
 **Milestone.** The equivalence of Liouville quantum gravity with gamma = sqrt(8/3) and the Brownian map (Miller and Sheffield, 2020 and 2021), with the LQG metric of Gwynne and Miller for all gamma in (0, 2).
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Gaussian Free Field and Liouville Quantum Gravity](https://arxiv.org/abs/2404.16642) - Nathanaël Berestycki and Ellen Powell, 2025, book (free), Cambridge University Press. [doi](https://doi.org/10.1017/9781009405492). A graduate text, with a free preprint, that builds the Gaussian free field, Gaussian multiplicative chaos and the Liouville measure, and then explains the KPZ relation, quantum surfaces and the link to SLE.
+- [Conformally Invariant Processes in the Plane](https://doi.org/10.1090/surv/114) - Gregory F. Lawler, 2005, book, American Mathematical Society. A graduate text that builds the Schramm Loewner evolution from Loewner chains and complex Brownian motion, and proves its locality and restriction properties and the link to intersection exponents.
+
 ## Chapters in the plan
 
 1 Conformal maps and the Loewner equation; 2 SLE_kappa: definition and phases; 3 Locality and restriction; 4 SLE_6 and the interfaces of percolation; 5 Loop-erased random walk, uniform spanning trees and SLE_2 and SLE_8; 6 The Gaussian free field; 7 Level lines of the free field and imaginary geometry; 8 Liouville quantum gravity measures; 9 Random planar maps and the Brownian map; 10 Mating of trees; 11 The LQG metric; 12 LQG with gamma = sqrt(8/3) is the Brownian map.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Gaussian Free Field and Liouville Quantum Gravity](https://arxiv.org/abs/2404.16642) - Nathanaël Berestycki and Ellen Powell, 2025, book (free), Cambridge University Press. [doi](https://doi.org/10.1017/9781009405492). A graduate text, with a free preprint, that builds the Gaussian free field, Gaussian multiplicative chaos and the Liouville measure, and then explains the KPZ relation, quantum surfaces and the link to SLE.
+- [Conformally Invariant Processes in the Plane](https://doi.org/10.1090/surv/114) - Gregory F. Lawler, 2005, book, American Mathematical Society. A graduate text that builds the Schramm Loewner evolution from Loewner chains and complex Brownian motion, and proves its locality and restriction properties and the link to intersection exponents.
+- [Scaling limits of random trees and planar maps](https://arxiv.org/abs/1101.4856) - Jean-François Le Gall and Grégory Miermont, 2012, chapter (free). Lecture notes that go from discrete trees and the Brownian continuum random tree to the bijections for planar quadrangulations and the proof that random planar maps converge to the Brownian map.
 
 ## Sources in the plan
 

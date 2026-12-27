@@ -1,0 +1,434 @@
+- id: mit-18-01-2006
+  title: Single Variable Calculus
+  number: '18.01'
+  institution: MIT OpenCourseWare
+  instructors: [David Jerison]
+  term: Fall 2006
+  url: https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/
+  materials: [video, notes, problems, exams, solutions]
+  free: true
+  level: undergraduate
+  volumes: [N1]
+  note: Video lectures by Jerison on derivatives, integrals, Taylor series and infinite series, with problem sets and exams with solutions.
+  checked: 2026-12-27
+- id: mit-18-01sc-2010
+  title: Single Variable Calculus
+  number: 18.01SC
+  institution: MIT OpenCourseWare
+  instructors: [David Jerison]
+  term: Fall 2010
+  url: https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/
+  materials: [video, notes, problems, solutions, exams]
+  free: true
+  level: undergraduate
+  volumes: [N1]
+  note: A self-study version of 18.01 in short sessions, with lecture videos, problem-solving videos, and problem sets and exams with solutions.
+  checked: 2026-12-27
+- id: mit-18-02-2007
+  title: Multivariable Calculus
+  number: '18.02'
+  institution: MIT OpenCourseWare
+  instructors: [Denis Auroux]
+  term: Fall 2007
+  url: https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/
+  materials: [video, notes, problems, exams, solutions]
+  free: true
+  level: undergraduate
+  volumes: [N2]
+  note: Video lectures by Auroux on partial derivatives, Lagrange multipliers, multiple integrals, line integrals and the theorems of Green, Stokes and Gauss, with problem sets and exams.
+  checked: 2026-12-27
+- id: mit-18-02sc-2010
+  title: Multivariable Calculus
+  number: 18.02SC
+  institution: MIT OpenCourseWare
+  instructors: [Denis Auroux]
+  term: Fall 2010
+  url: https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/
+  materials: [video, notes, problems, solutions, exams]
+  free: true
+  level: undergraduate
+  volumes: [N2]
+  note: A self-study version of 18.02 in short sessions, with lecture videos, problem sets with solutions and exams with solutions.
+  checked: 2026-12-27
+- id: mit-18-100a-2020
+  title: Real Analysis
+  number: 18.100A
+  institution: MIT OpenCourseWare
+  instructors: [Casey Rodriguez]
+  term: Fall 2020
+  url: https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/
+  materials: [video, notes, problems, exams]
+  free: true
+  level: undergraduate
+  volumes: [N1, N3]
+  note: Video lectures by Rodriguez that prove the theorems of calculus, from the real numbers and sequences to continuity, the derivative, the Riemann integral and series of functions.
+  checked: 2026-12-27
+- id: mit-18-100b-2025
+  title: Real Analysis
+  number: 18.100B
+  institution: MIT OpenCourseWare
+  instructors: [Tobias Holck Colding]
+  term: Spring 2025
+  url: https://ocw.mit.edu/courses/18-100b-real-analysis-spring-2025/
+  materials: [video, notes, problems, exams]
+  free: true
+  level: undergraduate
+  volumes: [N3]
+  note: Video lectures by Colding on the real numbers, metric spaces, compactness, the Riemann integral, uniform convergence and the theorem of Picard and Lindelöf, with problem sets and exams.
+  checked: 2026-12-27
+- id: hmc-su-real-analysis-2010
+  title: Real Analysis
+  institution: Harvey Mudd College
+  instructors: [Francis Su]
+  term: Spring 2010
+  url: https://math.hmc.edu/su/real-analysis-youtube/
+  materials: [video, notes]
+  free: true
+  level: undergraduate
+  volumes: [N3]
+  note: The 26 video lectures by Su that follow the book of Rudin, from the construction of the real numbers to metric spaces, compactness, continuity and uniform convergence.
+  checked: 2026-12-27
+- id: mit-18-03-2010
+  title: Differential Equations
+  number: '18.03'
+  institution: MIT OpenCourseWare
+  instructors: [Haynes Miller, Arthur Mattuck]
+  term: Spring 2010
+  url: https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/
+  materials: [video, notes, problems, solutions]
+  free: true
+  level: undergraduate
+  volumes: [N4]
+  note: Video lectures by Mattuck on first-order equations, linear equations with constant coefficients, the Laplace transform, linear systems and the phase plane, with problem sets and solutions.
+  checked: 2026-12-27
+- id: mit-18-03sc-2011
+  title: Differential Equations
+  number: 18.03SC
+  institution: MIT OpenCourseWare
+  instructors: [Arthur Mattuck, Haynes Miller, Jeremy Orloff, John Lewis]
+  term: Fall 2011
+  url: https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/
+  materials: [video, notes, problems, solutions, exams]
+  free: true
+  level: undergraduate
+  volumes: [N4]
+  note: A self-study version of 18.03 in short sessions, with lecture videos, problem-solving videos, and problem sets and exams with solutions.
+  checked: 2026-12-27
+- id: mit-18-04-2018
+  title: Complex Variables with Applications
+  number: '18.04'
+  institution: MIT OpenCourseWare
+  instructors: [Jeremy Orloff]
+  term: Spring 2018
+  url: https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/
+  materials: [notes, problems, solutions, exams]
+  free: true
+  level: undergraduate
+  volumes: [N5]
+  note: Lecture notes by Orloff on analytic functions, the theorem and formula of Cauchy, Laurent series, residues, harmonic functions and conformal maps, with problem sets and exams with solutions.
+  checked: 2026-12-27
+- id: mit-18-112-2008
+  title: Functions of a Complex Variable
+  number: '18.112'
+  institution: MIT OpenCourseWare
+  instructors: [Sigurdur Helgason]
+  term: Fall 2008
+  url: https://ocw.mit.edu/courses/18-112-functions-of-a-complex-variable-fall-2008/
+  materials: [notes, problems, solutions, exams]
+  free: true
+  level: undergraduate
+  volumes: [N5]
+  note: A proof-based course by Helgason that follows the book of Ahlfors and ends with a proof of the prime number theorem, with lecture notes, problem sets and exams with solutions.
+  checked: 2026-12-27
+- id: mit-18-103-2013
+  title: Fourier Analysis
+  number: '18.103'
+  institution: MIT OpenCourseWare
+  instructors: [David Jerison]
+  term: Fall 2013
+  url: https://ocw.mit.edu/courses/18-103-fourier-analysis-fall-2013/
+  materials: [notes, problems, exams]
+  free: true
+  level: undergraduate
+  volumes: [N6, N8]
+  note: The first half builds the Lebesgue integral, the convergence theorems, Fubini's theorem and the L^p spaces; the second half treats Fourier series and Fourier integrals, with lecture notes and problem sets.
+  checked: 2026-12-27
+- id: mit-18-125-2003
+  title: Measure and Integration
+  number: '18.125'
+  institution: MIT OpenCourseWare
+  instructors: [Jeff Viaclovsky]
+  term: Fall 2003
+  url: https://ocw.mit.edu/courses/18-125-measure-and-integration-fall-2003/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [N6]
+  note: A graduate course by Viaclovsky on the Lebesgue integral, the convergence theorems, L^p spaces, the Radon-Nikodym and Fubini theorems, differentiation and Hausdorff measure, with lecture notes and problem sets.
+  checked: 2026-12-27
+- id: mit-18-102-2021
+  title: Introduction to Functional Analysis
+  number: '18.102'
+  institution: MIT OpenCourseWare
+  instructors: [Casey Rodriguez]
+  term: Spring 2021
+  url: https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/
+  materials: [video, notes, problems, exams]
+  free: true
+  level: undergraduate
+  volumes: [N7]
+  note: Video lectures by Rodriguez on Banach spaces, the Lebesgue integral, Hilbert spaces, compact operators and the spectral theorem for compact self-adjoint operators, with problem sets.
+  checked: 2026-12-27
+- id: mit-18-102-2009
+  title: Introduction to Functional Analysis
+  number: '18.102'
+  institution: MIT OpenCourseWare
+  instructors: [Richard Melrose]
+  term: Spring 2009
+  url: https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2009/
+  materials: [notes, problems, solutions, exams]
+  free: true
+  level: undergraduate
+  volumes: [N7]
+  note: Lecture notes by Melrose on normed spaces, the Lebesgue integral, Hilbert space and operators on it, with problem sets with solutions and exams.
+  checked: 2026-12-27
+- id: stanford-ee261
+  title: The Fourier Transform and its Applications
+  number: EE261
+  institution: Stanford Engineering Everywhere
+  instructors: [Brad G. Osgood]
+  url: https://see.stanford.edu/Course/EE261
+  materials: [video, notes, problems, solutions, exams]
+  free: true
+  level: undergraduate
+  volumes: [N8]
+  note: Thirty video lectures by Osgood on Fourier series, the Fourier transform, distributions, sampling and the discrete Fourier transform, with a course reader and problem sets and exams with solutions.
+  checked: 2026-12-27
+- id: mit-18-152-2011
+  title: Introduction to Partial Differential Equations
+  number: '18.152'
+  institution: MIT OpenCourseWare
+  instructors: [Jared Speck]
+  term: Fall 2011
+  url: https://ocw.mit.edu/courses/18-152-introduction-to-partial-differential-equations-fall-2011/
+  materials: [notes, problems, exams, solutions]
+  free: true
+  level: undergraduate
+  volumes: [N9]
+  note: Lecture notes by Speck on the heat, Poisson and wave equations, with the maximum principle, Green functions, energy estimates and the Fourier transform, and problem sets and exams with solutions.
+  checked: 2026-12-27
+- id: mit-18-303-2006
+  title: Linear Partial Differential Equations
+  number: '18.303'
+  institution: MIT OpenCourseWare
+  instructors: [Matthew Hancock]
+  term: Fall 2006
+  url: https://ocw.mit.edu/courses/18-303-linear-partial-differential-equations-fall-2006/
+  materials: [notes, problems, solutions, exams]
+  free: true
+  level: undergraduate
+  volumes: [N9]
+  note: Lecture notes by Hancock on the heat and wave equations in one, two and three dimensions, quasilinear equations, the Fourier transform and Green functions, with problem sets and exams with solutions.
+  checked: 2026-12-27
+- id: mit-18-353j-2012
+  title: 'Nonlinear Dynamics I: Chaos'
+  number: 18.353J
+  institution: MIT OpenCourseWare
+  instructors: [Lyubov Chumakova]
+  term: Fall 2012
+  url: https://ocw.mit.edu/courses/18-353j-nonlinear-dynamics-i-chaos-fall-2012/
+  materials: [problems, exams, code]
+  free: true
+  level: undergraduate
+  volumes: [N10]
+  note: Problem sets and MATLAB code on phase portraits, limit cycles, bifurcations, Poincaré maps, the Lorenz attractor, Lyapunov exponents and period doubling, with readings in the book of Strogatz.
+  checked: 2026-12-27
+- id: mit-18-385j-2004
+  title: Nonlinear Dynamics and Chaos
+  number: 18.385J
+  institution: MIT OpenCourseWare
+  instructors: [Rodolfo Rosales]
+  term: Fall 2004
+  url: https://ocw.mit.edu/courses/18-385j-nonlinear-dynamics-and-chaos-fall-2004/
+  materials: [notes, problems, exams]
+  free: true
+  level: graduate
+  volumes: [N4, N10]
+  note: A graduate course by Rosales on phase plane analysis, limit cycles, bifurcations, maps and chaos, with lecture notes, problem sets and exams.
+  checked: 2026-12-27
+- id: cornell-strogatz-2014
+  title: Nonlinear Dynamics and Chaos
+  institution: Cornell University
+  instructors: [Steven Strogatz]
+  term: Spring 2014
+  url: https://www.youtube.com/playlist?list=PLbN57C5Zdl6j_qJA-pARJnKsmROzPnO9V
+  materials: [video]
+  free: true
+  level: undergraduate
+  volumes: [N10]
+  note: The 25 video lectures by Strogatz that follow his book, from flows on the line and bifurcations to the phase plane, limit cycles, the Lorenz equations, one-dimensional maps and fractals.
+  checked: 2026-12-27
+- id: mit-18-156-2016
+  title: 'Differential Analysis II: Partial Differential Equations and Fourier Analysis'
+  number: '18.156'
+  institution: MIT OpenCourseWare
+  instructors: [Lawrence D. Guth]
+  term: Spring 2016
+  url: https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [N11, N13]
+  note: Lecture notes and problem sets take you from Schauder and Sobolev estimates to De Giorgi-Nash-Moser, then to Calderon-Zygmund theory, Littlewood-Paley theory and Strichartz estimates.
+  checked: 2026-12-27
+- id: mit-18-156-2004
+  title: Differential Analysis
+  number: '18.156'
+  institution: MIT OpenCourseWare
+  instructors: [Jeff Viaclovsky]
+  term: Spring 2004
+  url: https://ocw.mit.edu/courses/18-156-differential-analysis-spring-2004/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [N11]
+  note: Lecture notes and assignments on elliptic equations cover maximum principles, Harnack inequalities, interior and global Schauder estimates, Sobolev embedding, Morrey and Kondrachov theorems.
+  checked: 2026-12-27
+- id: mit-18-155-2004
+  title: Differential Analysis
+  number: '18.155'
+  institution: MIT OpenCourseWare
+  instructors: [Richard Melrose]
+  term: Fall 2004
+  url: https://ocw.mit.edu/courses/18-155-differential-analysis-fall-2004/
+  materials: [notes, problems, solutions]
+  free: true
+  level: graduate
+  volumes: [N12]
+  note: Lecture notes with problems and solutions go from Hilbert space and distributions through Sobolev spaces and differential operators to the spectral theorem.
+  checked: 2026-12-27
+- id: lmu-fa2-2017
+  title: Functional Analysis II
+  institution: Ludwig-Maximilians-Universität München
+  instructors: [Phan Thanh Nam, Dinh-Thi Nguyen]
+  term: Winter 2017-2018
+  url: https://www.math.lmu.de/~nam/FA1718.html
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [N12]
+  note: Typed lecture notes and homework sheets cover unbounded and self-adjoint operators, the Friedrichs extension, the spectral theorem, Schrodinger operators, Lieb-Thirring inequalities and the Weyl law.
+  checked: 2026-12-27
+- id: ucla-247a-2006
+  title: Fourier Analysis
+  number: 247A
+  institution: University of California, Los Angeles
+  instructors: [Terence Tao]
+  term: Fall 2006
+  url: https://www.math.ucla.edu/~tao/247a.1.06f/
+  materials: [notes, problems, exams]
+  free: true
+  level: graduate
+  volumes: [N13]
+  note: Lecture notes, homework and a take-home final cover interpolation, the Hardy-Littlewood maximal inequality, Calderon-Zygmund theory, Fefferman-Stein theory and Sobolev inequalities.
+  checked: 2026-12-27
+- id: ucla-247b-2020
+  title: Classical Fourier Analysis
+  number: 247B
+  institution: University of California, Los Angeles
+  instructors: [Terence Tao]
+  term: Spring 2020
+  url: https://terrytao.wordpress.com/category/teaching/247b-classical-fourier-analysis/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [N13]
+  note: Blog lecture notes with exercises on Fourier restriction theory, decoupling, pseudodifferential operators and the almost everywhere convergence of Fourier series.
+  checked: 2026-12-27
+- id: ucla-254a-2008
+  title: Ergodic Theory
+  number: 254A
+  institution: University of California, Los Angeles
+  instructors: [Terence Tao]
+  term: Winter 2008
+  url: https://terrytao.wordpress.com/category/teaching/254a-ergodic-theory/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [N16]
+  note: Blog lecture notes with exercises go from the mean ergodic theorem and mixing to the Furstenberg correspondence principle and the Furstenberg-Zimmer structure theorem for multiple recurrence.
+  checked: 2026-12-27
+- id: impa-ergodic-2025
+  title: Teoria Ergódica
+  institution: IMPA
+  instructors: [Alejandro Kocsard]
+  term: '2025.2'
+  url: https://w3.impa.br/~alejandro/teaching.html
+  materials: [notes]
+  free: true
+  level: graduate
+  volumes: [N16]
+  note: Lecture notes in English for a doctoral course cover invariant measures, recurrence, standard examples, the Birkhoff ergodic theorem and ergodic decomposition, with exercises taken from Viana and Oliveira.
+  checked: 2026-12-27
+- id: slmath-2024-sgsa
+  title: Special Geometric Structures and Analysis
+  institution: SLMath
+  instructors: [Alessandro Pigati, Xuwen Zhu]
+  term: Summer 2024
+  url: https://legacy.slmath.org/summer_schools/1066
+  materials: [video, notes, problems]
+  free: true
+  level: graduate
+  volumes: [N20]
+  note: Summer school videos, lecture notes and problem sessions include a geometric measure theory course on rectifiable sets, currents and varifolds.
+  checked: 2026-12-27
+- id: freiburg-gmt-2017
+  title: Geometrische Maßtheorie
+  institution: Universität Freiburg
+  instructors: [Andrea Marchese]
+  term: WS 2017-2018
+  url: https://home.mathematik.uni-freiburg.de/analysis/GMT%20WS2017-2018/GMT%20im%20WS_2017-2018,%20Mathematisches%20Institut,%20Freiburg%20im%20Breisgau.html
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [N20]
+  note: The course page is in German, but the lecture notes are in English and cover measure theory, rectifiable sets and currents, with exercises.
+  checked: 2026-12-27
+- id: mit-18-305-2004
+  title: Advanced Analytic Methods in Science and Engineering
+  number: '18.305'
+  institution: MIT OpenCourseWare
+  instructors: [Hung Cheng]
+  term: Fall 2004
+  url: https://ocw.mit.edu/courses/18-305-advanced-analytic-methods-in-science-and-engineering-fall-2004/
+  materials: [notes, problems, solutions, exams]
+  free: true
+  level: graduate
+  volumes: [N23]
+  note: Lecture notes, problem sets with solutions and exams cover asymptotic expansions of integrals, Laplace and saddle point methods, stationary phase, WKB and turning points.
+  checked: 2026-12-27
+- id: nyu-atap-2015
+  title: Approximation Theory and Approximation Practice
+  institution: New York University
+  instructors: [Nick Trefethen]
+  term: Fall 2015
+  url: https://people.maths.ox.ac.uk/trefethen/atapvideos.html
+  materials: [video]
+  free: true
+  level: graduate
+  volumes: [N23]
+  note: Twelve recorded lectures follow the book chapter by chapter, from Chebyshev interpolation to best and rational approximation, with Chebfun demonstrations.
+  checked: 2026-12-27
+- id: mit-18-307-2006
+  title: Integral Equations
+  number: '18.307'
+  institution: MIT OpenCourseWare
+  instructors: [Dionisios Margetis]
+  term: Spring 2006
+  url: https://ocw.mit.edu/courses/18-307-integral-equations-spring-2006/
+  materials: [problems, solutions, exams]
+  free: true
+  level: graduate
+  volumes: [N24]
+  note: Problem sets, practice sets and a practice exam, all with solutions, cover Volterra and Fredholm equations, Hilbert-Schmidt kernels, the Wiener-Hopf method and singular integral equations of Cauchy type.
+  checked: 2026-12-27

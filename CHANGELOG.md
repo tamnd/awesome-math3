@@ -8,6 +8,7 @@ All important changes to this list and its tools are in this file. The format fo
 
 - Curated data for shelves S and F: 64 courses (47 for S, 17 for F), 64 people (32 for each shelf) and 52 more works for the planned volumes of F.
 - Curated data for shelves A and T: 18 courses (11 for A, 7 for T), 65 people (34 for A, 31 for T) and 172 more works for the planned volumes of A and T.
+- Curated data for shelves N and P: 53 courses (34 for N, 19 for P), 65 people (33 for N, 32 for P) and 167 more works for the planned volumes of N and P.
 
 ## [0.2.1] - 2026-12-27
 
