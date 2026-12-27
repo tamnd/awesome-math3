@@ -235,7 +235,7 @@ Linear algebra, probability and statistics, numerical linear algebra, optimizati
 
 ## 6. Algebraic geometry
 
-For: Self-learner aiming at algebraic geometry. Goals: [G22 Birational Geometry](../volumes/G22-birational-geometry.md), [G23 Stacks and Moduli](../volumes/G23-stacks-and-moduli.md), [G19 Étale Cohomology](../volumes/G19-etale-cohomology.md), [G6 Riemann Surfaces](../volumes/G6-riemann-surfaces.md). 39 volumes, about 17,247 pages.
+For: Self-learner aiming at algebraic geometry. Goals: [G22 Birational Geometry](../volumes/G22-birational-geometry.md), [G23 Stacks and Moduli](../volumes/G23-stacks-and-moduli.md), [G19 Étale Cohomology](../volumes/G19-etale-cohomology.md), [G6 Riemann Surfaces](../volumes/G6-riemann-surfaces.md). 39 volumes, about 17,255 pages.
 
 The algebra line to schemes and their cohomology (A1 to A7, F6, A10, G7, G13, G14), the complex line to complex geometry (N5, G4, G5, G6, G8, G11, G15), then étale cohomology, birational geometry, and stacks and moduli. Stacks and moduli need A11 Algebraic Groups, which brings A8 and F14 Monoidal Categories. The shortest road to schemes, with nothing more, is the closure of G14: 17 volumes and 7,506 pages, with no analysis after N3.
 
@@ -311,7 +311,7 @@ Real, complex, measure, functional and Fourier analysis, then classical PDE, ell
 
 ## 8. The Langlands program
 
-For: Number theorist aiming at the Langlands program. Goals: [X3 The Langlands Program](../volumes/X3-langlands-program.md). 43 volumes, about 19,130 pages.
+For: Number theorist aiming at the Langlands program. Goals: [X3 The Langlands Program](../volumes/X3-langlands-program.md). 43 volumes, about 19,138 pages.
 
 It reaches X3 through both of its sides: automorphic forms (T7, G12, N12, A21, T11) and Galois representations (T5, T6, G19, T12), with A11 for the dual group; A11 brings A8 and F14. Adding X2 Derived Algebraic Geometry and A12 Geometric Representation Theory then gives X4 Geometric Langlands.
 
@@ -416,7 +416,7 @@ Logic, set theory, computability, type theory and proof theory, then model theor
 19. [N6 Measure](../volumes/N6-measure.md), released.
 20. [P3 Probability Theory](../volumes/P3-probability-theory.md), released.
 21. [D4 Probabilistic Method](../volumes/D4-probabilistic-method.md), released.
-22. [F8 Model Theory](../volumes/F8-model-theory.md), planned.
+22. [F8 Model Theory](../volumes/F8-model-theory.md), being written.
 23. [F9 Forcing](../volumes/F9-forcing.md), released.
 24. [F13 Proof Theory](../volumes/F13-proof-theory.md), planned.
 25. [D7 Extremal Combinatorics](../volumes/D7-extremal-combinatorics.md), released.
@@ -528,4 +528,4 @@ For a strong student at the end of high school: olympiad geometry, then proofs, 
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

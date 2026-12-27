@@ -296,7 +296,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Jeff Kahn** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [P5](../volumes/P5-information-theory.md). Cited works: 7.
 - **Endre Szemerédi** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 9.
 - **Jinyoung Park** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 3.
-- **László Lovász** - Volumes: [T5](../volumes/T5-local-fields.md), [T8](../volumes/T8-diophantine-approximation.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md), [D14](../volumes/D14-computational-complexity.md) and 3 more. Cited works: 22.
+- **László Lovász** - Volumes: [T5](../volumes/T5-local-fields.md), [T8](../volumes/T8-diophantine-approximation.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md), [D14](../volumes/D14-computational-complexity.md) and 4 more. Cited works: 23.
 - **Michel Talagrand** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 13.
 - **Svante Janson** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 4.
 
@@ -324,4 +324,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

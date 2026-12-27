@@ -224,7 +224,7 @@ Key ideas: Fuchsian group, elliptic point of the Fuchsian group, Dirichlet domai
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Carl Gustav Jacob Jacobi** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N5](../volumes/N5-complex-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [G4](../volumes/G4-manifolds.md), [G6](../volumes/G6-riemann-surfaces.md) and 6 more. Cited works: 10.
+- **Carl Gustav Jacob Jacobi** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N5](../volumes/N5-complex-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [G4](../volumes/G4-manifolds.md), [G6](../volumes/G6-riemann-surfaces.md) and 7 more. Cited works: 10.
 - **Felix Klein** - Volumes: [A3](../volumes/A3-groups.md), [A5](../volumes/A5-galois-theory.md), [G2](../volumes/G2-classical-geometry.md), [G6](../volumes/G6-riemann-surfaces.md). Cited works: 6.
 - **Henri Poincaré** - Volumes: [A9](../volumes/A9-lie-algebras.md), [N2](../volumes/N2-multivariable-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md), [G1](../volumes/G1-topology.md), [G2](../volumes/G2-classical-geometry.md), [G3](../volumes/G3-curves-and-surfaces.md) and 8 more. Cited works: 18.
 - **Jean-Pierre Serre** - Volumes: [F6](../volumes/F6-category-theory.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A9](../volumes/A9-lie-algebras.md), [A10](../volumes/A10-homological-algebra.md) and 11 more. Cited works: 14.
@@ -250,4 +250,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

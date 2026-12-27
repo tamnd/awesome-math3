@@ -287,7 +287,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Felix Hausdorff** - Volumes: [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md) and 5 more. Cited works: 7.
 - **Stefan Banach** - Volumes: [F3](../volumes/F3-set-theory.md), [N1](../volumes/N1-calculus.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 8.
 - **Wacław Sierpiński** - Volumes: [F9](../volumes/F9-forcing.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [N10](../volumes/N10-dynamical-systems.md), [N13](../volumes/N13-harmonic-analysis.md). Cited works: 6.
-- [Émile Borel](https://mathshistory.st-andrews.ac.uk/Biographies/Borel/) - Volumes: [N1](../volumes/N1-calculus.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N16](../volumes/N16-ergodic-theory.md), [T8](../volumes/T8-diophantine-approximation.md), [P1](../volumes/P1-probability.md), [P3](../volumes/P3-probability-theory.md). Cited works: 5.
+- [Émile Borel](https://mathshistory.st-andrews.ac.uk/Biographies/Borel/) - Volumes: [N1](../volumes/N1-calculus.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N16](../volumes/N16-ergodic-theory.md), [N23](../volumes/N23-special-functions-asymptotics-approximation.md), [T8](../volumes/T8-diophantine-approximation.md), [P1](../volumes/P1-probability.md) and 1 more. Cited works: 6.
 
 ## Recent results
 
@@ -303,4 +303,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

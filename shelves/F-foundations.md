@@ -18,13 +18,13 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 
 ### Graduate
 
-- [F8 Model Theory](../volumes/F8-model-theory.md) - Graduate, planned; needs F2, F3, A5.
+- [F8 Model Theory](../volumes/F8-model-theory.md) - Graduate, being written; needs F2, F3, A5. Read: [Read online](https://math3.tamnd.com/read/f8/).
 - [F9 Forcing](../volumes/F9-forcing.md) - Graduate, released; needs F2, G1. Read: [Read online](https://math3.tamnd.com/read/f9/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing.epub), [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing-vi.pdf), [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/F9-forcing-vi.epub). 114 works.
 - [F10 Topos Theory](../volumes/F10-topos-theory.md) - Graduate, planned; needs F2, F6.
 - [F11 Homotopy Type Theory](../volumes/F11-homotopy-type-theory.md) - Graduate, planned; needs F7, G5.
 - [F12 History of Mathematics](../volumes/F12-history-of-mathematics.md) - Graduate, planned; needs A5, N5, G2.
 - [F13 Proof Theory](../volumes/F13-proof-theory.md) - Graduate, planned; needs F3, F5, F7.
-- [F14 Monoidal Categories](../volumes/F14-monoidal-categories.md) - Graduate, being written; needs F6, A8. Read: [Read online](https://math3.tamnd.com/read/f14/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/F14-monoidal-categories.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/F14-monoidal-categories.epub). 42 works.
+- [F14 Monoidal Categories](../volumes/F14-monoidal-categories.md) - Graduate, being written; needs F6, A8. Read: [Read online](https://math3.tamnd.com/read/f14/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/F14-monoidal-categories.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/F14-monoidal-categories.epub). 54 works.
 
 ### Research
 
@@ -83,4 +83,4 @@ The people of this shelf are on the [people page](../topics/people.md#foundation
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

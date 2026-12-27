@@ -2,7 +2,11 @@
 
 [Awesome Math 3.0](../README.md) / [Foundations](../shelves/F-foundations.md) / F8
 
-Graduate. Status: planned. Size: 450 pages.
+Graduate. Status: being written. Size: 450 pages. 0 of 13 chapters written.
+
+## Read it
+
+- [Read online](https://math3.tamnd.com/read/f8/) - The handbook volume on the website, chapter by chapter.
 
 ## Before and after
 
@@ -36,4 +40,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `87d30a7`, 27 December 2026, release v0.1.60. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
