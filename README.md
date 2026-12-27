@@ -2,7 +2,7 @@
 
 > Courses, books, papers, notes and people for learning mathematics alone, from counting to research, in the order of the [Math 3.0 handbook](https://math3.tamnd.com).
 
-The list follows the map of Math 3.0: ten shelves, six levels and 302 volumes, each with the volumes it needs. For the 94 released volumes and the volumes being written, it lists the sources of each of their 1184 chapters: 5,973 books, papers and notes, 2,001 of them free, each with one sentence that says what it gives you. Courses, people and general resources are added by hand, and every link is checked.
+The list follows the map of Math 3.0: ten shelves, six levels and 302 volumes, each with the volumes it needs. For the 94 released volumes and the volumes being written, it lists the sources of each of their 1184 chapters: 6,145 books, papers and notes, 2,054 of them free, each with one sentence that says what it gives you. Courses, people and general resources are added by hand, and every link is checked.
 
 ## Contents
 
@@ -129,45 +129,45 @@ Shelf A holds linear algebra, groups, rings, fields, modules, Lie algebras, repr
 
 ### Undergraduate (A)
 
-- [A1 Linear Algebra](https://github.com/tamnd/awesome-math3/blob/main/volumes/A1-linear-algebra.md) - Undergraduate, year 1, released; needs S24. Read: [online](https://math3.tamnd.com/read/a1/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A1-linear-algebra.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A1-linear-algebra.epub). 77 works.
-- [A2 Advanced Linear Algebra](https://github.com/tamnd/awesome-math3/blob/main/volumes/A2-advanced-linear-algebra.md) - Undergraduate, year 1, released; needs A1, N1. Read: [online](https://math3.tamnd.com/read/a2/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A2-advanced-linear-algebra.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A2-advanced-linear-algebra.epub). 97 works.
-- [A3 Groups](https://github.com/tamnd/awesome-math3/blob/main/volumes/A3-groups.md) - Undergraduate, year 2, released; needs F1, A1. Read: [online](https://math3.tamnd.com/read/a3/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A3-groups.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A3-groups.epub). 47 works.
-- [A4 Rings](https://github.com/tamnd/awesome-math3/blob/main/volumes/A4-rings.md) - Undergraduate, year 2, released; needs A2, A3. Read: [online](https://math3.tamnd.com/read/a4/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A4-rings.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A4-rings.epub). 40 works.
-- [A5 Galois Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/A5-galois-theory.md) - Undergraduate, year 3, released; needs A4. Read: [online](https://math3.tamnd.com/read/a5/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A5-galois-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A5-galois-theory.epub). 50 works.
-- [A6 Modules](https://github.com/tamnd/awesome-math3/blob/main/volumes/A6-modules.md) - Undergraduate, year 3, released; needs A2, A4. Read: [online](https://math3.tamnd.com/read/a6/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A6-modules.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A6-modules.epub). 74 works.
-- [A7 Commutative Algebra](https://github.com/tamnd/awesome-math3/blob/main/volumes/A7-commutative-algebra.md) - Undergraduate, year 4, released; needs A5, A6. Read: [online](https://math3.tamnd.com/read/a7/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A7-commutative-algebra.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A7-commutative-algebra.epub). 65 works.
-- [A8 Representations of Finite Groups](https://github.com/tamnd/awesome-math3/blob/main/volumes/A8-representations-of-finite-groups.md) - Undergraduate, year 3, released; needs A6. Read: [online](https://math3.tamnd.com/read/a8/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A8-representations-of-finite-groups.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A8-representations-of-finite-groups.epub). 53 works.
-- [A9 Lie Algebras](https://github.com/tamnd/awesome-math3/blob/main/volumes/A9-lie-algebras.md) - Undergraduate, year 4, released; needs A6. Read: [online](https://math3.tamnd.com/read/a9/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A9-lie-algebras.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A9-lie-algebras.epub). 45 works.
+- [A1 Linear Algebra](https://github.com/tamnd/awesome-math3/blob/main/volumes/A1-linear-algebra.md) - Undergraduate, year 1, released; needs S24. Read: [online](https://math3.tamnd.com/read/a1/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A1-linear-algebra.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A1-linear-algebra.epub). 77 works, 3 courses.
+- [A2 Advanced Linear Algebra](https://github.com/tamnd/awesome-math3/blob/main/volumes/A2-advanced-linear-algebra.md) - Undergraduate, year 1, released; needs A1, N1. Read: [online](https://math3.tamnd.com/read/a2/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A2-advanced-linear-algebra.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A2-advanced-linear-algebra.epub). 97 works, 3 courses.
+- [A3 Groups](https://github.com/tamnd/awesome-math3/blob/main/volumes/A3-groups.md) - Undergraduate, year 2, released; needs F1, A1. Read: [online](https://math3.tamnd.com/read/a3/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A3-groups.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A3-groups.epub). 47 works, 1 course.
+- [A4 Rings](https://github.com/tamnd/awesome-math3/blob/main/volumes/A4-rings.md) - Undergraduate, year 2, released; needs A2, A3. Read: [online](https://math3.tamnd.com/read/a4/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A4-rings.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A4-rings.epub). 40 works, 1 course.
+- [A5 Galois Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/A5-galois-theory.md) - Undergraduate, year 3, released; needs A4. Read: [online](https://math3.tamnd.com/read/a5/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A5-galois-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A5-galois-theory.epub). 50 works, 1 course.
+- [A6 Modules](https://github.com/tamnd/awesome-math3/blob/main/volumes/A6-modules.md) - Undergraduate, year 3, released; needs A2, A4. Read: [online](https://math3.tamnd.com/read/a6/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A6-modules.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A6-modules.epub). 74 works, 2 courses.
+- [A7 Commutative Algebra](https://github.com/tamnd/awesome-math3/blob/main/volumes/A7-commutative-algebra.md) - Undergraduate, year 4, released; needs A5, A6. Read: [online](https://math3.tamnd.com/read/a7/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A7-commutative-algebra.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A7-commutative-algebra.epub). 65 works, 1 course.
+- [A8 Representations of Finite Groups](https://github.com/tamnd/awesome-math3/blob/main/volumes/A8-representations-of-finite-groups.md) - Undergraduate, year 3, released; needs A6. Read: [online](https://math3.tamnd.com/read/a8/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A8-representations-of-finite-groups.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A8-representations-of-finite-groups.epub). 53 works, 2 courses.
+- [A9 Lie Algebras](https://github.com/tamnd/awesome-math3/blob/main/volumes/A9-lie-algebras.md) - Undergraduate, year 4, released; needs A6. Read: [online](https://math3.tamnd.com/read/a9/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A9-lie-algebras.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A9-lie-algebras.epub). 45 works, 2 courses.
 
 ### Graduate (A)
 
-- [A10 Homological Algebra](https://github.com/tamnd/awesome-math3/blob/main/volumes/A10-homological-algebra.md) - Graduate, released; needs A6, F6. Read: [online](https://math3.tamnd.com/read/a10/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A10-homological-algebra.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A10-homological-algebra.epub). 104 works.
-- [A11 Algebraic Groups](https://github.com/tamnd/awesome-math3/blob/main/volumes/A11-algebraic-groups.md) - Graduate, planned; needs A9, A10, G7, F14.
-- [A13 Algebraic K-Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/A13-algebraic-k-theory.md) - Graduate, planned; needs A7, G10.
-- [A14 Lattices and Universal Algebra](https://github.com/tamnd/awesome-math3/blob/main/volumes/A14-lattices-universal-algebra.md) - Graduate, planned; needs A4, F2, G1.
-- [A15 Finite Group Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/A15-finite-group-theory.md) - Graduate, planned; needs A8.
-- [A16 Cohen-Macaulay Rings](https://github.com/tamnd/awesome-math3/blob/main/volumes/A16-cohen-macaulay-rings.md) - Graduate, planned; needs A7, A10.
-- [A17 Matrix Analysis](https://github.com/tamnd/awesome-math3/blob/main/volumes/A17-matrix-analysis.md) - Graduate, planned; needs A2, N3.
-- [A18 Noncommutative Rings](https://github.com/tamnd/awesome-math3/blob/main/volumes/A18-noncommutative-rings.md) - Graduate, planned; needs A6.
-- [A19 Quiver Representations](https://github.com/tamnd/awesome-math3/blob/main/volumes/A19-quiver-representations.md) - Graduate, planned; needs A9, A10.
-- [A20 Kac-Moody Algebras](https://github.com/tamnd/awesome-math3/blob/main/volumes/A20-kac-moody-algebras.md) - Graduate, planned; needs A9.
-- [A21 Representations of p-adic Groups](https://github.com/tamnd/awesome-math3/blob/main/volumes/A21-representations-of-p-adic-groups.md) - Graduate, planned; needs A11, T5.
+- [A10 Homological Algebra](https://github.com/tamnd/awesome-math3/blob/main/volumes/A10-homological-algebra.md) - Graduate, released; needs A6, F6. Read: [online](https://math3.tamnd.com/read/a10/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/A10-homological-algebra.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/A10-homological-algebra.epub). 104 works, 2 courses.
+- [A11 Algebraic Groups](https://github.com/tamnd/awesome-math3/blob/main/volumes/A11-algebraic-groups.md) - Graduate, planned; needs A9, A10, G7, F14. 5 works.
+- [A13 Algebraic K-Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/A13-algebraic-k-theory.md) - Graduate, planned; needs A7, G10. 3 works.
+- [A14 Lattices and Universal Algebra](https://github.com/tamnd/awesome-math3/blob/main/volumes/A14-lattices-universal-algebra.md) - Graduate, planned; needs A4, F2, G1. 4 works.
+- [A15 Finite Group Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/A15-finite-group-theory.md) - Graduate, planned; needs A8. 4 works.
+- [A16 Cohen-Macaulay Rings](https://github.com/tamnd/awesome-math3/blob/main/volumes/A16-cohen-macaulay-rings.md) - Graduate, planned; needs A7, A10. 4 works.
+- [A17 Matrix Analysis](https://github.com/tamnd/awesome-math3/blob/main/volumes/A17-matrix-analysis.md) - Graduate, planned; needs A2, N3. 3 works.
+- [A18 Noncommutative Rings](https://github.com/tamnd/awesome-math3/blob/main/volumes/A18-noncommutative-rings.md) - Graduate, planned; needs A6. 4 works.
+- [A19 Quiver Representations](https://github.com/tamnd/awesome-math3/blob/main/volumes/A19-quiver-representations.md) - Graduate, planned; needs A9, A10. 6 works.
+- [A20 Kac-Moody Algebras](https://github.com/tamnd/awesome-math3/blob/main/volumes/A20-kac-moody-algebras.md) - Graduate, planned; needs A9. 3 works.
+- [A21 Representations of p-adic Groups](https://github.com/tamnd/awesome-math3/blob/main/volumes/A21-representations-of-p-adic-groups.md) - Graduate, planned; needs A11, T5. 7 works.
 
 ### Research (A)
 
-- [A12 Geometric Representation Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/A12-geometric-representation-theory.md) - Research, planned; needs A11, G14.
-- [A22 Constraint Satisfaction](https://github.com/tamnd/awesome-math3/blob/main/volumes/A22-constraint-satisfaction.md) - Research, planned; needs A14, D14.
-- [A23 Orderable Groups](https://github.com/tamnd/awesome-math3/blob/main/volumes/A23-orderable-groups.md) - Research, planned; needs G18, N10.
-- [A24 Asymptotic Group Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/A24-asymptotic-group-theory.md) - Research, planned; needs A15, D8.
-- [A25 Hyperbolic and Cubulated Groups](https://github.com/tamnd/awesome-math3/blob/main/volumes/A25-hyperbolic-cubulated-groups.md) - Research, planned; needs G17.
-- [A26 Representations of Finite Groups of Lie Type](https://github.com/tamnd/awesome-math3/blob/main/volumes/A26-finite-groups-of-lie-type.md) - Research, planned; needs A11, A15, G19.
-- [A27 The Homological Conjectures](https://github.com/tamnd/awesome-math3/blob/main/volumes/A27-homological-conjectures.md) - Research, planned; needs A16, T14.
-- [A28 Tensor Rank](https://github.com/tamnd/awesome-math3/blob/main/volumes/A28-tensor-rank.md) - Research, planned; needs A9, G7, D14.
-- [A29 Noncommutative Projective Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/A29-noncommutative-projective-geometry.md) - Research, planned; needs A18, G14.
-- [A30 Cluster Algebras](https://github.com/tamnd/awesome-math3/blob/main/volumes/A30-cluster-algebras.md) - Research, planned; needs A19, G7.
-- [A31 Quantum Groups](https://github.com/tamnd/awesome-math3/blob/main/volumes/A31-quantum-groups.md) - Research, planned; needs A11, A20.
-- [A32 Derived Categories](https://github.com/tamnd/awesome-math3/blob/main/volumes/A32-derived-categories.md) - Research, planned; needs G14.
-- [A33 Trace Methods](https://github.com/tamnd/awesome-math3/blob/main/volumes/A33-trace-methods.md) - Research, planned; needs A13, X1.
+- [A12 Geometric Representation Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/A12-geometric-representation-theory.md) - Research, planned; needs A11, G14. 6 works.
+- [A22 Constraint Satisfaction](https://github.com/tamnd/awesome-math3/blob/main/volumes/A22-constraint-satisfaction.md) - Research, planned; needs A14, D14. 6 works.
+- [A23 Orderable Groups](https://github.com/tamnd/awesome-math3/blob/main/volumes/A23-orderable-groups.md) - Research, planned; needs G18, N10. 4 works.
+- [A24 Asymptotic Group Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/A24-asymptotic-group-theory.md) - Research, planned; needs A15, D8. 5 works.
+- [A25 Hyperbolic and Cubulated Groups](https://github.com/tamnd/awesome-math3/blob/main/volumes/A25-hyperbolic-cubulated-groups.md) - Research, planned; needs G17. 4 works.
+- [A26 Representations of Finite Groups of Lie Type](https://github.com/tamnd/awesome-math3/blob/main/volumes/A26-finite-groups-of-lie-type.md) - Research, planned; needs A11, A15, G19. 5 works.
+- [A27 The Homological Conjectures](https://github.com/tamnd/awesome-math3/blob/main/volumes/A27-homological-conjectures.md) - Research, planned; needs A16, T14. 3 works.
+- [A28 Tensor Rank](https://github.com/tamnd/awesome-math3/blob/main/volumes/A28-tensor-rank.md) - Research, planned; needs A9, G7, D14. 4 works.
+- [A29 Noncommutative Projective Geometry](https://github.com/tamnd/awesome-math3/blob/main/volumes/A29-noncommutative-projective-geometry.md) - Research, planned; needs A18, G14. 4 works.
+- [A30 Cluster Algebras](https://github.com/tamnd/awesome-math3/blob/main/volumes/A30-cluster-algebras.md) - Research, planned; needs A19, G7. 6 works.
+- [A31 Quantum Groups](https://github.com/tamnd/awesome-math3/blob/main/volumes/A31-quantum-groups.md) - Research, planned; needs A11, A20. 5 works.
+- [A32 Derived Categories](https://github.com/tamnd/awesome-math3/blob/main/volumes/A32-derived-categories.md) - Research, planned; needs G14. 5 works.
+- [A33 Trace Methods](https://github.com/tamnd/awesome-math3/blob/main/volumes/A33-trace-methods.md) - Research, planned; needs A13, X1. 4 works.
 
 ## Analysis
 
@@ -300,34 +300,34 @@ Shelf T holds number theory: elementary, algebraic, analytic and arithmetic, and
 
 ### Undergraduate (T)
 
-- [T1 Elementary Number Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/T1-elementary-number-theory.md) - Undergraduate, year 2, released; needs F1. Read: [online](https://math3.tamnd.com/read/t1/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T1-elementary-number-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T1-elementary-number-theory.epub). 114 works.
-- [T2 Algebraic Number Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/T2-algebraic-number-theory.md) - Undergraduate, year 4, released; needs T1, A7, N5. Read: [online](https://math3.tamnd.com/read/t2/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T2-algebraic-number-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T2-algebraic-number-theory.epub). 111 works.
-- [T4 Elliptic Curves](https://github.com/tamnd/awesome-math3/blob/main/volumes/T4-elliptic-curves.md) - Undergraduate, year 3, released; needs T1, A5, N5. Read: [online](https://math3.tamnd.com/read/t4/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T4-elliptic-curves.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T4-elliptic-curves.epub). 84 works.
+- [T1 Elementary Number Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/T1-elementary-number-theory.md) - Undergraduate, year 2, released; needs F1. Read: [online](https://math3.tamnd.com/read/t1/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T1-elementary-number-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T1-elementary-number-theory.epub). 114 works, 1 course.
+- [T2 Algebraic Number Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/T2-algebraic-number-theory.md) - Undergraduate, year 4, released; needs T1, A7, N5. Read: [online](https://math3.tamnd.com/read/t2/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T2-algebraic-number-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T2-algebraic-number-theory.epub). 111 works, 1 course.
+- [T4 Elliptic Curves](https://github.com/tamnd/awesome-math3/blob/main/volumes/T4-elliptic-curves.md) - Undergraduate, year 3, released; needs T1, A5, N5. Read: [online](https://math3.tamnd.com/read/t4/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T4-elliptic-curves.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T4-elliptic-curves.epub). 84 works, 1 course.
 
 ### Graduate (T)
 
-- [T3 Analytic Number Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/T3-analytic-number-theory.md) - Graduate, released; needs T1, N5. Read: [online](https://math3.tamnd.com/read/t3/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T3-analytic-number-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T3-analytic-number-theory.epub). 58 works.
-- [T5 Local Fields](https://github.com/tamnd/awesome-math3/blob/main/volumes/T5-local-fields.md) - Graduate, released; needs T2, G1. Read: [online](https://math3.tamnd.com/read/t5/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T5-local-fields.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T5-local-fields.epub). 88 works.
-- [T6 Class Field Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/T6-class-field-theory.md) - Graduate, planned; needs T5, A10.
-- [T7 Modular Forms](https://github.com/tamnd/awesome-math3/blob/main/volumes/T7-modular-forms.md) - Graduate, planned; needs T3, G6.
-- [T8 Diophantine Approximation](https://github.com/tamnd/awesome-math3/blob/main/volumes/T8-diophantine-approximation.md) - Graduate, released; needs T2, N6. Read: [online](https://math3.tamnd.com/read/t8/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T8-diophantine-approximation.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T8-diophantine-approximation.epub). 160 works.
-- [T10 Abelian Varieties](https://github.com/tamnd/awesome-math3/blob/main/volumes/T10-abelian-varieties.md) - Graduate, planned; needs T4, G14.
-- [T11 Automorphic Forms](https://github.com/tamnd/awesome-math3/blob/main/volumes/T11-automorphic-forms.md) - Graduate, planned; needs T6, T7, G12, N12, A21.
-- [T16 Arithmetic of Elliptic Curves](https://github.com/tamnd/awesome-math3/blob/main/volumes/T16-arithmetic-of-elliptic-curves.md) - Graduate, planned; needs T4, T6.
+- [T3 Analytic Number Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/T3-analytic-number-theory.md) - Graduate, released; needs T1, N5. Read: [online](https://math3.tamnd.com/read/t3/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T3-analytic-number-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T3-analytic-number-theory.epub). 58 works, 3 courses.
+- [T5 Local Fields](https://github.com/tamnd/awesome-math3/blob/main/volumes/T5-local-fields.md) - Graduate, released; needs T2, G1. Read: [online](https://math3.tamnd.com/read/t5/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T5-local-fields.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T5-local-fields.epub). 88 works, 2 courses.
+- [T6 Class Field Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/T6-class-field-theory.md) - Graduate, planned; needs T5, A10. 5 works.
+- [T7 Modular Forms](https://github.com/tamnd/awesome-math3/blob/main/volumes/T7-modular-forms.md) - Graduate, planned; needs T3, G6. 5 works.
+- [T8 Diophantine Approximation](https://github.com/tamnd/awesome-math3/blob/main/volumes/T8-diophantine-approximation.md) - Graduate, released; needs T2, N6. Read: [online](https://math3.tamnd.com/read/t8/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T8-diophantine-approximation.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T8-diophantine-approximation.epub). 160 works, 1 course.
+- [T10 Abelian Varieties](https://github.com/tamnd/awesome-math3/blob/main/volumes/T10-abelian-varieties.md) - Graduate, planned; needs T4, G14. 5 works.
+- [T11 Automorphic Forms](https://github.com/tamnd/awesome-math3/blob/main/volumes/T11-automorphic-forms.md) - Graduate, planned; needs T6, T7, G12, N12, A21. 7 works.
+- [T16 Arithmetic of Elliptic Curves](https://github.com/tamnd/awesome-math3/blob/main/volumes/T16-arithmetic-of-elliptic-curves.md) - Graduate, planned; needs T4, T6. 3 works.
 
 ### Research (T)
 
-- [T9 Sieve Methods](https://github.com/tamnd/awesome-math3/blob/main/volumes/T9-sieve-methods.md) - Research, planned; needs T3.
-- [T12 Galois Representations](https://github.com/tamnd/awesome-math3/blob/main/volumes/T12-galois-representations.md) - Research, planned; needs T4, T6, T7, G19.
-- [T13 Rational Points](https://github.com/tamnd/awesome-math3/blob/main/volumes/T13-rational-points.md) - Research, planned; needs T10, T12.
-- [T14 p-adic Hodge Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/T14-p-adic-hodge-theory.md) - Research, planned; needs T12.
-- [T15 Iwasawa Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/T15-iwasawa-theory.md) - Research, planned; needs T12, T16.
-- [T17 Automorphic L-Functions](https://github.com/tamnd/awesome-math3/blob/main/volumes/T17-automorphic-l-functions.md) - Research, planned; needs T11.
-- [T18 The Riemann Zeta Function](https://github.com/tamnd/awesome-math3/blob/main/volumes/T18-riemann-zeta-function.md) - Research, planned; needs T3, P9.
-- [T19 The Circle Method](https://github.com/tamnd/awesome-math3/blob/main/volumes/T19-circle-method.md) - Research, planned; needs T3, N13.
-- [T20 Arithmetic Statistics](https://github.com/tamnd/awesome-math3/blob/main/volumes/T20-arithmetic-statistics.md) - Research, planned; needs T16, P1.
-- [T21 Heights and Unlikely Intersections](https://github.com/tamnd/awesome-math3/blob/main/volumes/T21-heights-unlikely-intersections.md) - Research, planned; needs T8, T10.
-- [T22 Transcendence and Periods](https://github.com/tamnd/awesome-math3/blob/main/volumes/T22-transcendence-and-periods.md) - Research, planned; needs T8, G14.
+- [T9 Sieve Methods](https://github.com/tamnd/awesome-math3/blob/main/volumes/T9-sieve-methods.md) - Research, planned; needs T3. 5 works.
+- [T12 Galois Representations](https://github.com/tamnd/awesome-math3/blob/main/volumes/T12-galois-representations.md) - Research, planned; needs T4, T6, T7, G19. 5 works.
+- [T13 Rational Points](https://github.com/tamnd/awesome-math3/blob/main/volumes/T13-rational-points.md) - Research, planned; needs T10, T12. 6 works.
+- [T14 p-adic Hodge Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/T14-p-adic-hodge-theory.md) - Research, planned; needs T12. 4 works.
+- [T15 Iwasawa Theory](https://github.com/tamnd/awesome-math3/blob/main/volumes/T15-iwasawa-theory.md) - Research, planned; needs T12, T16. 5 works.
+- [T17 Automorphic L-Functions](https://github.com/tamnd/awesome-math3/blob/main/volumes/T17-automorphic-l-functions.md) - Research, planned; needs T11. 6 works.
+- [T18 The Riemann Zeta Function](https://github.com/tamnd/awesome-math3/blob/main/volumes/T18-riemann-zeta-function.md) - Research, planned; needs T3, P9. 3 works.
+- [T19 The Circle Method](https://github.com/tamnd/awesome-math3/blob/main/volumes/T19-circle-method.md) - Research, planned; needs T3, N13. 5 works.
+- [T20 Arithmetic Statistics](https://github.com/tamnd/awesome-math3/blob/main/volumes/T20-arithmetic-statistics.md) - Research, planned; needs T16, P1. 7 works.
+- [T21 Heights and Unlikely Intersections](https://github.com/tamnd/awesome-math3/blob/main/volumes/T21-heights-unlikely-intersections.md) - Research, planned; needs T8, T10. 6 works.
+- [T22 Transcendence and Periods](https://github.com/tamnd/awesome-math3/blob/main/volumes/T22-transcendence-and-periods.md) - Research, planned; needs T8, G14. 5 works.
 
 ## Discrete mathematics
 

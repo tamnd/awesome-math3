@@ -335,6 +335,7 @@ Key ideas: second variation of area, stable minimal hypersurface, Simons' identi
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Samuel Eilenberg](https://mathshistory.st-andrews.ac.uk/Biographies/Eilenberg/) - 1913 to 1998, Algebraic topology, homological algebra and category theory. Founded category theory with Mac Lane, wrote Homological Algebra with Cartan, and gave the axioms of homology with Steenrod. Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md), [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [N20](../volumes/N20-geometric-measure-theory.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 10.
 - **Leon Simon** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 8.
 - **Camillo De Lellis** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 7.
 - **Herbert Federer** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md), [G9](../volumes/G9-differential-topology.md). Cited works: 6.
@@ -346,7 +347,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Chao Li** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 3.
 - **Emanuele Spadaro** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 3.
 - **Ennio De Giorgi** - Volumes: [N11](../volumes/N11-elliptic-equations.md), [N20](../volumes/N20-geometric-measure-theory.md), [G3](../volumes/G3-curves-and-surfaces.md). Cited works: 7.
-- **Felix Schulze** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 3.
 
 ## Recent results
 

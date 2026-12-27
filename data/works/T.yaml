@@ -1,0 +1,917 @@
+# Extra works for the planned volumes of shelf T (Number theory).
+# Each DOI was checked on Crossref, each URL and arXiv identifier was opened.
+
+# T6 Class Field Theory
+- key: milne2020cft
+  type: notes
+  authors: [James S. Milne]
+  title: Class Field Theory
+  publisher: Course notes, version 4.03
+  year: 2020
+  url: https://www.jmilne.org/math/CourseNotes/cft.html
+  open: true
+  volumes: [T6]
+  note: Free notes that prove local and global class field theory with group cohomology, from Lubin-Tate theory to the reciprocity law and the Chebotarev density theorem.
+  checked: 2026-12-27
+- key: casselsfrohlich2010
+  type: book
+  editors: [J. W. S. Cassels, A. Fröhlich]
+  title: Algebraic Number Theory
+  publisher: London Mathematical Society
+  year: 2010
+  isbn: 978-0-9502734-2-6
+  open: false
+  volumes: [T6]
+  note: The lectures of the Brighton conference of 1965, edited by Cassels and Fröhlich, with the chapters of Serre and Tate on local and global class field theory and Tate's thesis.
+  checked: 2026-12-27
+- key: artintate2008
+  type: book
+  authors: [Emil Artin, John Tate]
+  title: Class Field Theory
+  publisher: American Mathematical Society
+  series: AMS Chelsea Publishing 366
+  year: 2008
+  doi: 10.1090/chel/366
+  open: false
+  volumes: [T6]
+  note: The notes of the Artin-Tate seminar of 1951 and 1952, which give the cohomological proof of global class field theory through class formations.
+  checked: 2026-12-27
+- key: dasguptakakde2023
+  type: article
+  authors: [Samit Dasgupta, Mahesh Kakde]
+  title: On the Brumer-Stark conjecture
+  journal: Annals of Mathematics
+  volume: 197
+  year: 2023
+  pages: 289-388
+  doi: 10.4007/annals.2023.197.1.5
+  open: false
+  volumes: [T6]
+  note: The proof of the Brumer-Stark conjecture away from 2, the base of the explicit class field theory for totally real fields in the research chapter.
+  checked: 2026-12-27
+- key: dasguptakakdeventullo2018
+  type: article
+  authors: [Samit Dasgupta, Mahesh Kakde, Kevin Ventullo]
+  title: On the Gross-Stark conjecture
+  journal: Annals of Mathematics
+  volume: 188
+  year: 2018
+  pages: 833-870
+  doi: 10.4007/annals.2018.188.3.3
+  open: false
+  volumes: [T6, T15]
+  note: Proves the Gross-Stark conjecture on the leading term of p-adic L-functions of totally real fields at s = 0.
+  checked: 2026-12-27
+
+# T7 Modular Forms
+- key: miyake1989
+  type: book
+  authors: [Toshitsune Miyake]
+  title: Modular Forms
+  publisher: Springer
+  series: Springer Monographs in Mathematics
+  year: 1989
+  doi: 10.1007/3-540-29593-3
+  open: false
+  volumes: [T7]
+  note: Treats modular groups, Hecke operators, Eisenstein series and the theory of newforms on congruence subgroups, with the proofs written out in full.
+  checked: 2026-12-27
+- key: iwaniec1997
+  type: book
+  authors: [Henryk Iwaniec]
+  title: Topics in Classical Automorphic Forms
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 17
+  year: 1997
+  doi: 10.1090/gsm/017
+  open: false
+  volumes: [T7]
+  note: Modular forms from the side of analytic number theory, with Poincaré series, Kloosterman sums, theta functions and bounds for Fourier coefficients.
+  checked: 2026-12-27
+- key: atkinlehner1970
+  type: article
+  authors: [A. O. L. Atkin, J. Lehner]
+  title: Hecke operators on Γ0(m)
+  journal: Mathematische Annalen
+  volume: 185
+  year: 1970
+  pages: 134-160
+  doi: 10.1007/BF01359701
+  open: false
+  volumes: [T7]
+  note: The paper that founds the theory of newforms, the milestone of the volume.
+  checked: 2026-12-27
+- key: viazovska2017
+  type: article
+  authors: [Maryna Viazovska]
+  title: The sphere packing problem in dimension 8
+  journal: Annals of Mathematics
+  volume: 185
+  year: 2017
+  pages: 991-1015
+  doi: 10.4007/annals.2017.185.3.7
+  open: false
+  volumes: [T7]
+  note: Builds a function from modular forms and quasimodular forms that proves the E8 lattice gives the densest sphere packing in dimension 8.
+  checked: 2026-12-27
+- key: calegaridimitrovtang2025
+  type: article
+  authors: [Frank Calegari, Vesselin Dimitrov, Yunqing Tang]
+  title: The unbounded denominators conjecture
+  journal: Journal of the American Mathematical Society
+  volume: 38
+  year: 2025
+  pages: 627-702
+  doi: 10.1090/jams/1053
+  open: false
+  volumes: [T7, T22]
+  note: Proves that a modular form for a noncongruence subgroup has Fourier coefficients with unbounded denominators, by arithmetic holonomy bounds.
+  checked: 2026-12-27
+
+# T10 Abelian Varieties
+- key: milne2008av
+  type: notes
+  authors: [James S. Milne]
+  title: Abelian Varieties
+  publisher: Course notes, version 2.00
+  year: 2008
+  url: https://www.jmilne.org/math/CourseNotes/av.html
+  open: true
+  volumes: [T10]
+  note: Free notes on abelian varieties over any field, with the dual variety, the Rosati involution, the Tate module and the Néron-Ogg-Shafarevich criterion.
+  checked: 2026-12-27
+- key: mumford2008
+  type: book
+  authors: [David Mumford]
+  title: Abelian Varieties
+  publisher: Hindustan Book Agency
+  series: Tata Institute of Fundamental Research Studies in Mathematics 5
+  year: 2008
+  isbn: 978-81-85931-86-9
+  open: false
+  volumes: [T10]
+  note: The reprint of the second edition of 1974, which treats abelian varieties over the complex numbers and then over any field by the methods of schemes.
+  checked: 2026-12-27
+- key: birkenhakelange2004
+  type: book
+  authors: [Christina Birkenhake, Herbert Lange]
+  title: Complex Abelian Varieties
+  publisher: Springer
+  series: Grundlehren der mathematischen Wissenschaften
+  year: 2004
+  doi: 10.1007/978-3-662-06307-1
+  open: false
+  volumes: [T10]
+  note: Abelian varieties over the complex numbers as complex tori, with line bundles, theta functions, polarizations and the moduli of abelian varieties.
+  checked: 2026-12-27
+- key: tsimerman2018
+  type: article
+  authors: [Jacob Tsimerman]
+  title: The André-Oort conjecture for A_g
+  journal: Annals of Mathematics
+  volume: 187
+  year: 2018
+  pages: 379-390
+  doi: 10.4007/annals.2018.187.2.2
+  open: false
+  volumes: [T10, T21]
+  note: Completes the proof of the André-Oort conjecture for the moduli space of principally polarized abelian varieties, with the averaged Colmez conjecture as input.
+  checked: 2026-12-27
+- key: boxercalegarigeepilloni2021
+  type: article
+  authors: [George Boxer, Frank Calegari, Toby Gee, Vincent Pilloni]
+  title: Abelian surfaces over totally real fields are potentially modular
+  journal: Publications Mathématiques de l'IHÉS
+  volume: 134
+  year: 2021
+  pages: 153-501
+  doi: 10.1007/s10240-021-00128-2
+  open: false
+  volumes: [T10, T12]
+  note: Proves that abelian surfaces over totally real fields are potentially modular, and deduces the meromorphic continuation of their L-functions.
+  checked: 2026-12-27
+
+# T11 Automorphic Forms
+- key: bump1997
+  type: book
+  authors: [Daniel Bump]
+  title: Automorphic Forms and Representations
+  publisher: Cambridge University Press
+  year: 1997
+  doi: 10.1017/CBO9780511609572
+  open: false
+  volumes: [A21, T11]
+  note: The first text on automorphic forms on GL(2) that goes from classical modular forms to the representations of the adele group, with the local theory at each place.
+  checked: 2026-12-27
+- key: gelbart1975
+  type: book
+  authors: [Stephen S. Gelbart]
+  title: Automorphic Forms on Adele Groups
+  publisher: Princeton University Press
+  year: 1975
+  doi: 10.1515/9781400881611
+  open: false
+  volumes: [T11]
+  note: A short account of the theory of Jacquet and Langlands for GL(2), with the passage from modular forms to adelic functions and the forms on a quaternion algebra.
+  checked: 2026-12-27
+- key: goldfeldhundley2011
+  type: book
+  authors: [Dorian Goldfeld, Joseph Hundley]
+  title: Automorphic Representations and L-Functions for the General Linear Group
+  publisher: Cambridge University Press
+  year: 2011
+  doi: 10.1017/CBO9780511973628
+  open: false
+  volumes: [T11, T17]
+  note: A graduate text that builds automorphic representations of the general linear group over the adeles, starting from GL(1), and their L-functions.
+  checked: 2026-12-27
+- key: getzhahn2024
+  type: book
+  authors: [Jayce R. Getz, Heekyoung Hahn]
+  title: An Introduction to Automorphic Representations
+  publisher: Springer
+  series: Graduate Texts in Mathematics
+  year: 2024
+  doi: 10.1007/978-3-031-41153-3
+  open: false
+  volumes: [T11]
+  note: A graduate text on automorphic representations of reductive groups, with unramified representations, the trace formula and Langlands functoriality.
+  checked: 2026-12-27
+- key: jacquetlanglands1970
+  type: book
+  authors: [H. Jacquet, R. P. Langlands]
+  title: Automorphic Forms on GL(2)
+  publisher: Springer
+  series: Lecture Notes in Mathematics
+  year: 1970
+  doi: 10.1007/BFb0058988
+  open: false
+  volumes: [T11]
+  note: The source of the local and global theory of GL(2) and of the correspondence with quaternion algebras that is the milestone of the volume.
+  checked: 2026-12-27
+- key: ngo2010
+  type: article
+  authors: [Bao Châu Ngô]
+  title: Le lemme fondamental pour les algèbres de Lie
+  journal: Publications Mathématiques de l'IHÉS
+  volume: 111
+  year: 2010
+  pages: 1-169
+  doi: 10.1007/s10240-010-0026-7
+  open: false
+  volumes: [T11]
+  note: In French. The proof of the fundamental lemma of Langlands and Shelstad through the Hitchin fibration.
+  checked: 2026-12-27
+
+# T16 Arithmetic of Elliptic Curves
+- key: silverman1994
+  type: book
+  authors: [Joseph H. Silverman]
+  title: Advanced Topics in the Arithmetic of Elliptic Curves
+  publisher: Springer
+  series: Graduate Texts in Mathematics
+  year: 1994
+  doi: 10.1007/978-1-4612-0851-8
+  open: false
+  volumes: [T16]
+  note: The second volume of Silverman, with elliptic and modular functions, complex multiplication, elliptic surfaces, Néron models and the Tate curve.
+  checked: 2026-12-27
+- key: poonenrains2012
+  type: article
+  authors: [Bjorn Poonen, Eric Rains]
+  title: Random maximal isotropic subspaces and Selmer groups
+  journal: Journal of the American Mathematical Society
+  volume: 25
+  year: 2012
+  pages: 245-269
+  doi: 10.1090/S0894-0347-2011-00710-8
+  open: false
+  volumes: [T16, T20]
+  note: Models the p-Selmer group of an elliptic curve as the intersection of two random maximal isotropic subspaces, and predicts its distribution.
+  checked: 2026-12-27
+- key: bhargavaskinnerzhang2014
+  type: preprint
+  authors: [Manjul Bhargava, Christopher Skinner, Wei Zhang]
+  title: A majority of elliptic curves over Q satisfy the Birch and Swinnerton-Dyer conjecture
+  year: 2014
+  arxiv: "1407.1826"
+  open: true
+  volumes: [T16, T20]
+  note: Joins the average size of Selmer groups with Iwasawa main conjectures to prove the rank part of the Birch and Swinnerton-Dyer conjecture for most elliptic curves.
+  checked: 2026-12-27
+
+# T9 Sieve Methods
+- key: friedlanderiwaniec2010
+  type: book
+  authors: [John Friedlander, Henryk Iwaniec]
+  title: Opera de Cribro
+  publisher: American Mathematical Society
+  series: Colloquium Publications 57
+  year: 2010
+  doi: 10.1090/coll/057
+  open: false
+  volumes: [T9]
+  note: A full treatment of sieve methods, from the combinatorial and Selberg sieves to the parity problem and primes of the form x^2 + y^4.
+  checked: 2026-12-27
+- key: halberstamrichert1974
+  type: book
+  authors: [H. Halberstam, H.-E. Richert]
+  title: Sieve Methods
+  publisher: Academic Press
+  year: 1974
+  isbn: 0-12-318250-6
+  open: false
+  volumes: [T9]
+  note: The classical text on the sieves of Brun and Selberg and on the weighted sieve, with the proof of Chen's theorem.
+  checked: 2026-12-27
+- key: granville2015
+  type: article
+  authors: [Andrew Granville]
+  title: Primes in intervals of bounded length
+  journal: Bulletin of the American Mathematical Society
+  volume: 52
+  year: 2015
+  pages: 171-222
+  doi: 10.1090/S0273-0979-2015-01480-1
+  open: true
+  volumes: [T9]
+  note: A survey that explains the proofs of Zhang and of Maynard on bounded gaps between primes, step by step and with the sieve weights written out.
+  checked: 2026-12-27
+- key: polymath2014
+  type: article
+  authors: [D. H. J. Polymath]
+  title: Variants of the Selberg sieve, and bounded intervals containing many primes
+  journal: Research in the Mathematical Sciences
+  volume: 1
+  year: 2014
+  doi: 10.1186/s40687-014-0012-7
+  open: true
+  volumes: [T9]
+  note: The Polymath8b paper, which brings the bound on gaps between primes down to 246 with the multidimensional sieve.
+  checked: 2026-12-27
+- key: fordgreenkonyaginmaynardtao2018
+  type: article
+  authors: [Kevin Ford, Ben Green, Sergei Konyagin, James Maynard, Terence Tao]
+  title: Long gaps between primes
+  journal: Journal of the American Mathematical Society
+  volume: 31
+  year: 2018
+  pages: 65-105
+  doi: 10.1090/jams/876
+  open: false
+  volumes: [T9]
+  note: Proves the lower bound for large gaps between consecutive primes that Erdős asked for, with sieve weights of Maynard type.
+  checked: 2026-12-27
+
+# T12 Galois Representations
+- key: cornellsilvermanstevens1997
+  type: book
+  editors: [Gary Cornell, Joseph H. Silverman, Glenn Stevens]
+  title: Modular Forms and Fermat's Last Theorem
+  publisher: Springer
+  year: 1997
+  doi: 10.1007/978-1-4612-1974-3
+  open: false
+  volumes: [T12]
+  note: The lectures of the Boston conference of 1995, edited by Cornell, Silverman and Stevens, which explain each step of the proof of Fermat's Last Theorem.
+  checked: 2026-12-27
+- key: darmondiamondtaylor1995
+  type: article
+  authors: [Henri Darmon, Fred Diamond, Richard Taylor]
+  title: Fermat's Last Theorem
+  journal: Current Developments in Mathematics
+  volume: 1995
+  year: 1995
+  pages: 1-154
+  doi: 10.4310/CDM.1995.v1995.n1.a1
+  open: false
+  volumes: [T12]
+  note: A long exposition of the proof of the modularity of semistable elliptic curves, with deformation rings, Hecke algebras and the Taylor-Wiles method.
+  checked: 2026-12-27
+- key: gee2022
+  type: article
+  authors: [Toby Gee]
+  title: Modularity lifting theorems
+  journal: Essential Number Theory
+  volume: 1
+  year: 2022
+  pages: 73-126
+  doi: 10.2140/ent.2022.1.73
+  open: false
+  volumes: [T12]
+  note: Lecture notes on modularity lifting theorems for two-dimensional Galois representations, with the Taylor-Wiles-Kisin patching method in full.
+  checked: 2026-12-27
+- key: kharewintenberger2009
+  type: article
+  authors: [Chandrashekhar Khare, Jean-Pierre Wintenberger]
+  title: Serre's modularity conjecture (I)
+  journal: Inventiones Mathematicae
+  volume: 178
+  year: 2009
+  doi: 10.1007/s00222-009-0205-7
+  open: false
+  volumes: [T12]
+  note: The first of the two papers that prove Serre's conjecture that odd irreducible mod p Galois representations of dimension two come from modular forms.
+  checked: 2026-12-27
+
+# T13 Rational Points
+- key: hindrysilverman2000
+  type: book
+  authors: [Marc Hindry, Joseph H. Silverman]
+  title: "Diophantine Geometry: An Introduction"
+  publisher: Springer
+  series: Graduate Texts in Mathematics
+  year: 2000
+  doi: 10.1007/978-1-4612-1210-2
+  open: false
+  volumes: [T13]
+  note: A graduate text that proves the Mordell-Weil theorem, Roth's theorem, Siegel's theorem on integral points and Faltings's theorem in the form of Vojta.
+  checked: 2026-12-27
+- key: poonen2017
+  type: book
+  authors: [Bjorn Poonen]
+  title: Rational Points on Varieties
+  publisher: American Mathematical Society
+  series: Graduate Studies in Mathematics 186
+  year: 2017
+  doi: 10.1090/gsm/186
+  open: false
+  volumes: [T13]
+  note: Rational points from the side of schemes, with descent, the Brauer-Manin obstruction and its limits, and the arithmetic of surfaces.
+  checked: 2026-12-27
+- key: faltings1983
+  type: article
+  authors: [Gerd Faltings]
+  title: Endlichkeitssätze für abelsche Varietäten über Zahlkörpern
+  journal: Inventiones Mathematicae
+  volume: 73
+  year: 1983
+  pages: 349-366
+  doi: 10.1007/BF01388432
+  open: false
+  volumes: [T13]
+  note: In German. The proof of the Mordell conjecture, the milestone of the volume, together with the Tate conjecture and the Shafarevich conjecture for abelian varieties.
+  checked: 2026-12-27
+- key: lawrencevenkatesh2020
+  type: article
+  authors: [Brian Lawrence, Akshay Venkatesh]
+  title: Diophantine problems and p-adic period mappings
+  journal: Inventiones Mathematicae
+  volume: 221
+  year: 2020
+  pages: 893-999
+  doi: 10.1007/s00222-020-00966-7
+  open: false
+  volumes: [T13]
+  note: A second proof of the Mordell conjecture through the variation of p-adic Galois representations in families.
+  checked: 2026-12-27
+- key: balakrishnan2019
+  type: article
+  authors: [Jennifer Balakrishnan, Netan Dogra, J. Steffen Müller, Jan Tuitman, Jan Vonk]
+  title: Explicit Chabauty-Kim for the split Cartan modular curve of level 13
+  journal: Annals of Mathematics
+  volume: 189
+  year: 2019
+  pages: 885-944
+  doi: 10.4007/annals.2019.189.3.6
+  open: false
+  volumes: [T13]
+  note: Finds all rational points on the cursed curve X_s(13) by the quadratic Chabauty method.
+  checked: 2026-12-27
+
+# T14 p-adic Hodge Theory
+- key: brinonconrad2009
+  type: notes
+  authors: [Olivier Brinon, Brian Conrad]
+  title: CMI Summer School notes on p-adic Hodge theory
+  publisher: Clay Mathematics Institute Summer School 2009, preliminary version
+  year: 2009
+  url: https://math.stanford.edu/~conrad/papers/notes.pdf
+  open: true
+  volumes: [T14]
+  note: Free notes that build the period rings, Hodge-Tate, de Rham and crystalline representations and filtered phi-modules from the start, with many examples from Tate modules.
+  checked: 2026-12-27
+- key: scholzeweinstein2020
+  type: book
+  authors: [Peter Scholze, Jared Weinstein]
+  title: Berkeley Lectures on p-adic Geometry
+  publisher: Princeton University Press
+  year: 2020
+  doi: 10.1515/9780691202150
+  open: false
+  volumes: [T14]
+  note: The lectures of Scholze at Berkeley in 2014 on perfectoid spaces, diamonds and the Fargues-Fontaine curve, written up with Weinstein.
+  checked: 2026-12-27
+- key: colmezfontaine2000
+  type: article
+  authors: [Pierre Colmez, Jean-Marc Fontaine]
+  title: Construction des représentations p-adiques semi-stables
+  journal: Inventiones Mathematicae
+  volume: 140
+  year: 2000
+  pages: 1-43
+  doi: 10.1007/s002220000042
+  open: false
+  volumes: [T14]
+  note: In French. The proof that weakly admissible filtered modules are admissible, the milestone of the volume.
+  checked: 2026-12-27
+- key: bhattscholze2022
+  type: article
+  authors: [Bhargav Bhatt, Peter Scholze]
+  title: Prisms and prismatic cohomology
+  journal: Annals of Mathematics
+  volume: 196
+  year: 2022
+  pages: 1135-1275
+  doi: 10.4007/annals.2022.196.3.5
+  open: false
+  volumes: [T14]
+  note: Defines prisms and prismatic cohomology, a p-adic cohomology that specializes to the crystalline, de Rham and étale theories.
+  checked: 2026-12-27
+
+# T15 Iwasawa Theory
+- key: coatessujatha2006
+  type: book
+  authors: [John Coates, R. Sujatha]
+  title: Cyclotomic Fields and Zeta Values
+  publisher: Springer
+  series: Springer Monographs in Mathematics
+  year: 2006
+  doi: 10.1007/978-3-540-33069-1
+  open: false
+  volumes: [T15]
+  note: A short text that proves the main conjecture for the cyclotomic field of p-th roots of unity, with the Euler system of cyclotomic units.
+  checked: 2026-12-27
+- key: rubin2000
+  type: book
+  authors: [Karl Rubin]
+  title: Euler Systems
+  publisher: Princeton University Press
+  year: 2000
+  doi: 10.1515/9781400865208
+  open: false
+  volumes: [T15]
+  note: The general theory of Euler systems and how they bound Selmer groups, with the cyclotomic units, Stickelberger elements and Heegner points as examples.
+  checked: 2026-12-27
+- key: mazurwiles1984
+  type: article
+  authors: [B. Mazur, A. Wiles]
+  title: Class fields of abelian extensions of Q
+  journal: Inventiones Mathematicae
+  volume: 76
+  year: 1984
+  pages: 179-330
+  doi: 10.1007/BF01388599
+  open: false
+  volumes: [T15]
+  note: The proof of the main conjecture of Iwasawa theory for Q, the milestone of the volume, by the geometry of modular curves.
+  checked: 2026-12-27
+- key: skinnerurban2014
+  type: article
+  authors: [Christopher Skinner, Eric Urban]
+  title: The Iwasawa Main Conjectures for GL2
+  journal: Inventiones Mathematicae
+  volume: 195
+  year: 2014
+  pages: 1-277
+  doi: 10.1007/s00222-013-0448-1
+  open: false
+  volumes: [T15]
+  note: Proves the main conjecture for modular forms of good ordinary reduction through Eisenstein congruences on the unitary group U(2,2).
+  checked: 2026-12-27
+
+# T17 Automorphic L-Functions
+- key: cogdellkimmurty2009
+  type: book
+  authors: [James W. Cogdell, Henry H. Kim, M. Ram Murty]
+  title: Lectures on Automorphic L-functions
+  publisher: American Mathematical Society
+  series: Fields Institute Monographs 20
+  year: 2009
+  doi: 10.1090/fim/020
+  open: false
+  volumes: [T17]
+  note: Three sets of lectures on L-functions of GL(n), on the Langlands-Shahidi method and on the analytic use of automorphic L-functions.
+  checked: 2026-12-27
+- key: shahidi2010
+  type: book
+  authors: [Freydoon Shahidi]
+  title: Eisenstein Series and Automorphic L-Functions
+  publisher: American Mathematical Society
+  series: Colloquium Publications 58
+  year: 2010
+  doi: 10.1090/coll/058
+  open: false
+  volumes: [T17]
+  note: The Langlands-Shahidi method, which gets the analytic properties of automorphic L-functions from the constant terms of Eisenstein series.
+  checked: 2026-12-27
+- key: michelvenkatesh2010
+  type: article
+  authors: [Philippe Michel, Akshay Venkatesh]
+  title: The subconvexity problem for GL2
+  journal: Publications Mathématiques de l'IHÉS
+  volume: 111
+  year: 2010
+  pages: 171-271
+  doi: 10.1007/s10240-010-0025-8
+  open: false
+  volumes: [T17]
+  note: The subconvexity bound for L-functions of GL(2) over any number field, uniform in all aspects, which is the milestone of the volume.
+  checked: 2026-12-27
+- key: holowinskysoundararajan2010
+  type: article
+  authors: [Roman Holowinsky, Kannan Soundararajan]
+  title: Mass equidistribution for Hecke eigenforms
+  journal: Annals of Mathematics
+  volume: 172
+  year: 2010
+  doi: 10.4007/annals.2010.172.1517
+  open: false
+  volumes: [T17]
+  note: Proves quantum unique ergodicity for holomorphic Hecke eigenforms by two methods that cover each other's failures.
+  checked: 2026-12-27
+- key: newtonthorne2021
+  type: article
+  authors: [James Newton, Jack A. Thorne]
+  title: Symmetric power functoriality for holomorphic modular forms
+  journal: Publications Mathématiques de l'IHÉS
+  volume: 134
+  year: 2021
+  doi: 10.1007/s10240-021-00127-3
+  open: false
+  volumes: [T11, T17]
+  note: Proves that each symmetric power of a level one holomorphic newform is automorphic.
+  checked: 2026-12-27
+
+# T18 The Riemann Zeta Function
+- key: ivic2003
+  type: book
+  authors: [Aleksandar Ivić]
+  title: "The Riemann Zeta-Function: Theory and Applications"
+  publisher: Dover Publications
+  year: 2003
+  isbn: 978-0-486-42813-0
+  open: false
+  volumes: [T18]
+  note: The Dover reprint of the book of 1985, which treats the zeros, mean values, power moments and the divisor problem with the methods of exponential sums.
+  checked: 2026-12-27
+- key: soundararajan2009
+  type: article
+  authors: [Kannan Soundararajan]
+  title: Moments of the Riemann zeta function
+  journal: Annals of Mathematics
+  volume: 170
+  year: 2009
+  pages: 981-993
+  doi: 10.4007/annals.2009.170.981
+  open: false
+  volumes: [T18]
+  note: Assumes the Riemann hypothesis and gets upper bounds for all moments of the zeta function on the critical line that miss the conjectured order by a small power of log T.
+  checked: 2026-12-27
+- key: harper2013
+  type: preprint
+  authors: [Adam J. Harper]
+  title: Sharp conditional bounds for moments of the Riemann zeta function
+  year: 2013
+  arxiv: "1305.4618"
+  open: true
+  volumes: [T18]
+  note: Assumes the Riemann hypothesis and gets upper bounds for the moments of the zeta function of the conjectured order of magnitude.
+  checked: 2026-12-27
+
+# T19 The Circle Method
+- key: vaughan1997
+  type: book
+  authors: [R. C. Vaughan]
+  title: The Hardy-Littlewood Method
+  publisher: Cambridge University Press
+  year: 1997
+  doi: 10.1017/CBO9780511470929
+  open: false
+  volumes: [T19]
+  note: The second edition of the text on the circle method, with Waring's problem, the ternary Goldbach problem and Vinogradov's mean value theorem.
+  checked: 2026-12-27
+- key: davenport2005
+  type: book
+  authors: [H. Davenport, T. D. Browning]
+  title: Analytic Methods for Diophantine Equations and Diophantine Inequalities
+  publisher: Cambridge University Press
+  year: 2005
+  doi: 10.1017/CBO9780511542893
+  open: false
+  volumes: [T19]
+  note: The lectures of Davenport on the circle method for forms in many variables, edited by Browning with notes on later work.
+  checked: 2026-12-27
+- key: browning2009
+  type: book
+  authors: [Timothy D. Browning]
+  title: Quantitative Arithmetic of Projective Varieties
+  publisher: Birkhäuser
+  year: 2009
+  doi: 10.1007/978-3-0346-0129-0
+  open: false
+  volumes: [T19]
+  note: Counts rational points of bounded height on projective varieties, with the dimension growth conjecture and the determinant method next to the circle method.
+  checked: 2026-12-27
+- key: heathbrown2007
+  type: article
+  authors: [D. R. Heath-Brown]
+  title: Cubic forms in 14 variables
+  journal: Inventiones Mathematicae
+  volume: 170
+  year: 2007
+  pages: 199-230
+  doi: 10.1007/s00222-007-0062-1
+  open: false
+  volumes: [T19]
+  note: Proves that every cubic form with rational coefficients in 14 variables has a nontrivial rational zero, by the circle method.
+  checked: 2026-12-27
+- key: helfgott2013
+  type: preprint
+  authors: [H. A. Helfgott]
+  title: The ternary Goldbach conjecture is true
+  year: 2013
+  arxiv: "1312.7748"
+  open: true
+  volumes: [T19]
+  note: The proof that every odd number greater than 5 is the sum of three primes, by the circle method with explicit estimates and a computer check.
+  checked: 2026-12-27
+
+# T20 Arithmetic Statistics
+- key: bhargava2004hcl1
+  type: article
+  authors: [Manjul Bhargava]
+  title: "Higher composition laws I: A new view on Gauss composition, and quadratic generalizations"
+  journal: Annals of Mathematics
+  volume: 159
+  year: 2004
+  pages: 217-250
+  doi: 10.4007/annals.2004.159.217
+  open: false
+  volumes: [T20]
+  note: Recovers Gauss composition of binary quadratic forms from 2 x 2 x 2 cubes of integers and finds new composition laws of the same kind.
+  checked: 2026-12-27
+- key: bhargava2004hcl2
+  type: article
+  authors: [Manjul Bhargava]
+  title: "Higher composition laws II: On cubic analogues of Gauss composition"
+  journal: Annals of Mathematics
+  volume: 159
+  year: 2004
+  pages: 865-886
+  doi: 10.4007/annals.2004.159.865
+  open: false
+  volumes: [T20]
+  note: Gives composition laws for binary cubic forms and pairs of forms, and links them to the class groups of cubic rings.
+  checked: 2026-12-27
+- key: bhargava2004hcl3
+  type: article
+  authors: [Manjul Bhargava]
+  title: "Higher composition laws III: The parametrization of quartic rings"
+  journal: Annals of Mathematics
+  volume: 159
+  year: 2004
+  pages: 1329-1360
+  doi: 10.4007/annals.2004.159.1329
+  open: false
+  volumes: [T20]
+  note: Parametrizes quartic rings and their cubic resolvent rings by pairs of ternary quadratic forms, the input for counting quartic fields.
+  checked: 2026-12-27
+- key: bhargava2008hcl4
+  type: article
+  authors: [Manjul Bhargava]
+  title: "Higher composition laws IV: The parametrization of quintic rings"
+  journal: Annals of Mathematics
+  volume: 167
+  year: 2008
+  pages: 53-94
+  doi: 10.4007/annals.2008.167.53
+  open: false
+  volumes: [T20]
+  note: Parametrizes quintic rings by quadruples of alternating forms, the input for counting quintic fields by discriminant.
+  checked: 2026-12-27
+- key: ellenbergvenkateshwesterland2016
+  type: article
+  authors: [Jordan Ellenberg, Akshay Venkatesh, Craig Westerland]
+  title: Homological stability for Hurwitz spaces and the Cohen-Lenstra conjecture over function fields
+  journal: Annals of Mathematics
+  volume: 183
+  year: 2016
+  pages: 729-786
+  doi: 10.4007/annals.2016.183.3.1
+  open: false
+  volumes: [T20]
+  note: Proves a form of the Cohen-Lenstra heuristics over function fields from the homological stability of Hurwitz spaces.
+  checked: 2026-12-27
+
+# T21 Heights and Unlikely Intersections
+- key: silverman2007
+  type: book
+  authors: [Joseph H. Silverman]
+  title: The Arithmetic of Dynamical Systems
+  publisher: Springer
+  series: Graduate Texts in Mathematics
+  year: 2007
+  doi: 10.1007/978-0-387-69904-2
+  open: false
+  volumes: [T21]
+  note: Arithmetic dynamics on the projective line, with canonical heights, preperiodic points, dynamical moduli spaces and the analogy with elliptic curves.
+  checked: 2026-12-27
+- key: dimitrovgaohabegger2021
+  type: article
+  authors: [Vesselin Dimitrov, Ziyang Gao, Philipp Habegger]
+  title: Uniformity in Mordell-Lang for curves
+  journal: Annals of Mathematics
+  volume: 194
+  year: 2021
+  pages: 237-298
+  doi: 10.4007/annals.2021.194.1.4
+  open: false
+  volumes: [T13, T21]
+  note: Bounds the number of rational points of a curve of genus at least 2 by a constant that depends on the genus and the Mordell-Weil rank.
+  checked: 2026-12-27
+- key: kuhne2021
+  type: preprint
+  authors: [Lars Kühne]
+  title: Equidistribution in families of abelian varieties and uniformity
+  year: 2021
+  arxiv: "2101.10272"
+  open: true
+  volumes: [T21]
+  note: Proves an equidistribution theorem for small points in families of abelian varieties, which removes the last condition from the uniform bound of Dimitrov, Gao and Habegger.
+  checked: 2026-12-27
+- key: zhang1998
+  type: article
+  authors: [Shou-Wu Zhang]
+  title: Equidistribution of small points on abelian varieties
+  journal: Annals of Mathematics
+  volume: 147
+  year: 1998
+  doi: 10.2307/120986
+  open: false
+  volumes: [T21]
+  note: Proves the equidistribution of small points on abelian varieties and the Bogomolov conjecture, the milestone of the volume.
+  checked: 2026-12-27
+- key: ullmo1998
+  type: article
+  authors: [Emmanuel Ullmo]
+  title: Positivité et discrétion des points algébriques des courbes
+  journal: Annals of Mathematics
+  volume: 147
+  year: 1998
+  doi: 10.2307/120987
+  open: false
+  volumes: [T21]
+  note: In French. The proof of the Bogomolov conjecture for curves in their Jacobians.
+  checked: 2026-12-27
+
+# T22 Transcendence and Periods
+- key: hubermullerstach2017
+  type: book
+  authors: [Annette Huber, Stefan Müller-Stach]
+  title: Periods and Nori Motives
+  publisher: Springer
+  year: 2017
+  doi: 10.1007/978-3-319-50926-6
+  open: false
+  volumes: [T22]
+  note: Builds Nori motives and the period isomorphism, and states the period conjecture of Kontsevich and Zagier in this setting.
+  checked: 2026-12-27
+- key: kontsevichzagier2001
+  type: incollection
+  authors: [Maxim Kontsevich, Don Zagier]
+  title: Periods
+  booktitle: Mathematics Unlimited, 2001 and Beyond
+  publisher: Springer
+  year: 2001
+  doi: 10.1007/978-3-642-56478-9_39
+  open: false
+  volumes: [T22]
+  note: Defines periods as integrals of algebraic functions over algebraic domains, and states the conjecture that all relations between them come from the rules of calculus.
+  checked: 2026-12-27
+- key: ballrivoal2001
+  type: article
+  authors: [Keith Ball, Tanguy Rivoal]
+  title: Irrationalité d'une infinité de valeurs de la fonction zêta aux entiers impairs
+  journal: Inventiones Mathematicae
+  volume: 146
+  year: 2001
+  pages: 193-207
+  doi: 10.1007/s002220100168
+  open: false
+  volumes: [T22]
+  note: In French. The proof that infinitely many values of the zeta function at odd integers are irrational, the milestone of the volume.
+  checked: 2026-12-27
+- key: brown2012
+  type: article
+  authors: [Francis Brown]
+  title: Mixed Tate motives over Z
+  journal: Annals of Mathematics
+  volume: 175
+  year: 2012
+  pages: 949-976
+  doi: 10.4007/annals.2012.175.2.10
+  open: false
+  volumes: [T22]
+  note: Proves that the periods of mixed Tate motives over the integers are multiple zeta values, and that the motivic ones with arguments 2 and 3 form a basis.
+  checked: 2026-12-27

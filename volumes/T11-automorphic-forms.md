@@ -16,13 +16,41 @@ A modular form becomes, on the adeles, a representation of $\mathrm{GL}_2(\mathb
 
 **Milestone.** The Jacquet-Langlands correspondence: automorphic representations of the multiplicative group of a quaternion algebra correspond to those cuspidal automorphic representations of $\mathrm{GL}_2$ that are discrete series at the places where the algebra ramifies.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [An Introduction to Automorphic Representations](https://doi.org/10.1007/978-3-031-41153-3) - Jayce R. Getz and Heekyoung Hahn, 2024, book, Springer. A graduate text on automorphic representations of reductive groups, with unramified representations, the trace formula and Langlands functoriality.
+- [Automorphic Representations and L-Functions for the General Linear Group](https://doi.org/10.1017/CBO9780511973628) - Dorian Goldfeld and Joseph Hundley, 2011, book, Cambridge University Press. A graduate text that builds automorphic representations of the general linear group over the adeles, starting from GL(1), and their L-functions.
+- [Automorphic Forms and Representations](https://doi.org/10.1017/CBO9780511609572) - Daniel Bump, 1997, book, Cambridge University Press. The first text on automorphic forms on GL(2) that goes from classical modular forms to the representations of the adele group, with the local theory at each place.
+- [Automorphic Forms on Adele Groups](https://doi.org/10.1515/9781400881611) - Stephen S. Gelbart, 1975, book, Princeton University Press. A short account of the theory of Jacquet and Langlands for GL(2), with the passage from modular forms to adelic functions and the forms on a quaternion algebra.
+- [Automorphic Forms on GL(2)](https://doi.org/10.1007/BFb0058988) - H. Jacquet and R. P. Langlands, 1970, book, Springer. The source of the local and global theory of GL(2) and of the correspondence with quaternion algebras that is the milestone of the volume.
+
 ## Chapters in the plan
 
 1 Tate's thesis; 2 Adelic groups and automorphic forms on $\mathrm{GL}_2$; 3 From modular forms to automorphic representations; 4 Local components and the tensor product theorem (recalled from A21); 5 Whittaker models and multiplicity one; 6 L-functions of $\mathrm{GL}_2$ and converse theorems; 7 Eisenstein series and the spectral decomposition; 8 The Selberg trace formula; 9 The Jacquet-Langlands correspondence; 10 Automorphic forms on $\mathrm{GL}_n$ and Godement-Jacquet L-functions; 11 Base change and automorphic induction, as statements; 12 The Arthur-Selberg trace formula: a first look.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Automorphic Forms on GL(2)](https://doi.org/10.1007/BFb0058988) - H. Jacquet and R. P. Langlands, 1970, book, Springer. The source of the local and global theory of GL(2) and of the correspondence with quaternion algebras that is the milestone of the volume.
+- [Automorphic Forms on Adele Groups](https://doi.org/10.1515/9781400881611) - Stephen S. Gelbart, 1975, book, Princeton University Press. A short account of the theory of Jacquet and Langlands for GL(2), with the passage from modular forms to adelic functions and the forms on a quaternion algebra.
+- [Automorphic Forms and Representations](https://doi.org/10.1017/CBO9780511609572) - Daniel Bump, 1997, book, Cambridge University Press. The first text on automorphic forms on GL(2) that goes from classical modular forms to the representations of the adele group, with the local theory at each place.
+- [Automorphic Representations and L-Functions for the General Linear Group](https://doi.org/10.1017/CBO9780511973628) - Dorian Goldfeld and Joseph Hundley, 2011, book, Cambridge University Press. A graduate text that builds automorphic representations of the general linear group over the adeles, starting from GL(1), and their L-functions.
+- [An Introduction to Automorphic Representations](https://doi.org/10.1007/978-3-031-41153-3) - Jayce R. Getz and Heekyoung Hahn, 2024, book, Springer. A graduate text on automorphic representations of reductive groups, with unramified representations, the trace formula and Langlands functoriality.
+- [Le lemme fondamental pour les algèbres de Lie](https://doi.org/10.1007/s10240-010-0026-7) - Bao Châu Ngô, 2010, article, Publications Mathématiques de l'IHÉS. In French. The proof of the fundamental lemma of Langlands and Shelstad through the Hitchin fibration.
+- [Symmetric power functoriality for holomorphic modular forms](https://doi.org/10.1007/s10240-021-00127-3) - James Newton and Jack A. Thorne, 2021, article, Publications Mathématiques de l'IHÉS. Proves that each symmetric power of a level one holomorphic newform is automorphic.
+
 ## Sources in the plan
 
 Bump, Automorphic Forms and Representations (1997); Gelbart, Automorphic Forms on Adele Groups (1975); Goldfeld and Hundley, Automorphic Representations and L-Functions for the General Linear Group (2011); Getz and Hahn, An Introduction to Automorphic Representations (2024).
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [Symmetric power functoriality for holomorphic modular forms](https://doi.org/10.1007/s10240-021-00127-3) - James Newton and Jack A. Thorne, 2021, article, Publications Mathématiques de l'IHÉS. Proves that each symmetric power of a level one holomorphic newform is automorphic.
 
 ### Recent research in the plan
 

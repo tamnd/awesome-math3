@@ -1,0 +1,340 @@
+- id: dedekind-richard
+  name: Richard Dedekind
+  born: 1831
+  died: 1916
+  shelves: [T, F, A, G, N, S]
+  volumes: [S12, S16, S18, F1, F2, F3, F5, A4, A5, A7, N1, N3, G6, G7, G13, T2, T5]
+  field: Algebraic number theory and the foundations of the numbers
+  note: Defined ideals, the ring of integers of a number field and the different, and built the real numbers from cuts of the rationals.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Dedekind/
+  checked: 2026-12-27
+- id: legendre-adrien-marie
+  name: Adrien-Marie Legendre
+  born: 1752
+  died: 1833
+  shelves: [T, G, A, N, D, P, C, S]
+  volumes: [S14, S16, S22, S24, A1, N2, G2, G3, T1, T2, T5, D2, P2, C5]
+  field: Number theory, geometry and least squares
+  note: Introduced the symbol for quadratic residues, stated the law of quadratic reciprocity, gave a formula for the number of primes, and printed the first account of least squares.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Legendre/
+  checked: 2026-12-27
+- id: minkowski-hermann
+  name: Hermann Minkowski
+  born: 1864
+  died: 1909
+  shelves: [T, G, C, N, D]
+  volumes: [N2, N6, G2, G12, G13, T2, T5, T8, D11, C4, C7, C9]
+  field: Geometry of numbers and quadratic forms
+  note: Founded the geometry of numbers with lattices and convex bodies, used it to bound the ideals of a number field, and gave the invariants of rational quadratic forms.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Minkowski/
+  checked: 2026-12-27
+- id: dirichlet-peter
+  name: Peter Gustav Lejeune Dirichlet
+  aliases: [G. Lejeune Dirichlet]
+  born: 1805
+  died: 1859
+  shelves: [T, A, N, S]
+  volumes: [S20, A5, A7, N1, N8, T1, T2, T3, T8]
+  field: Number theory and analysis
+  note: Proved that each arithmetic progression with coprime terms has infinitely many primes, found the structure of the units of a number field, and gave the box principle for approximation.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Dirichlet/
+  checked: 2026-12-27
+- id: chebyshev-pafnuty
+  name: Pafnuty Chebyshev
+  born: 1821
+  died: 1894
+  shelves: [T, C, N, G, D, P, S]
+  volumes: [S22, N3, G3, T1, T8, D1, P1, C1, C3]
+  field: Number theory, probability and approximation
+  note: Bounded the number of primes up to x between two multiples of x over log x, proved Bertrand's postulate, and found the polynomials of least deviation that carry his name.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Chebyshev/
+  checked: 2026-12-27
+- id: lenstra-hendrik
+  name: Hendrik W. Lenstra Jr.
+  born: 1949
+  shelves: [T, A, C]
+  volumes: [A4, T1, T2, T4, T5, T8, C9]
+  field: Algebraic number theory and algorithms
+  note: Gave the elliptic curve method of factoring, the lattice reduction algorithm with A. K. Lenstra and Lovász, and the heuristics of Cohen and Lenstra for class groups.
+  links:
+    institution: https://math.berkeley.edu/people/faculty/hendrik-w-lenstra-jr
+    wikipedia: https://en.wikipedia.org/wiki/Hendrik_Lenstra
+  checked: 2026-12-27
+- id: catalan-eugene
+  name: Eugène Catalan
+  born: 1814
+  died: 1894
+  shelves: [T, D, G]
+  volumes: [G3, T1, T2, T8, D1, D2, D11]
+  field: Number theory, combinatorics and geometry
+  note: Stated that 8 and 9 are the only consecutive powers, counted the bracketings of a product with the Catalan numbers, and found the ruled minimal surfaces.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Catalan/
+  checked: 2026-12-27
+- id: ostrowski-alexander
+  name: Alexander M. Ostrowski
+  born: 1893
+  died: 1986
+  shelves: [T, C, N]
+  volumes: [N2, N3, T2, T5, C1, C3]
+  field: Valuation theory and numerical analysis
+  note: Proved that each absolute value on the rationals is trivial, real or p-adic, built the general theory of valuations, and studied iterative methods for matrices.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Ostrowski/
+  checked: 2026-12-27
+- id: siegel-carl-ludwig
+  name: Carl Ludwig Siegel
+  born: 1896
+  died: 1981
+  shelves: [T, G]
+  volumes: [G6, G12, T2, T3, T4, T8]
+  field: Number theory and analysis
+  note: Proved that a curve of genus at least 1 has finitely many integer points, bounded the class numbers of quadratic fields, and wrote an account of the notes of Riemann on the zeta function.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Siegel/
+  checked: 2026-12-27
+- id: kummer-ernst
+  name: Ernst Eduard Kummer
+  born: 1810
+  died: 1893
+  shelves: [T, A, N]
+  volumes: [A4, A5, A7, N23, T1, T2]
+  field: Algebraic number theory
+  note: Introduced ideal numbers to restore unique factorization in cyclotomic integers, and proved Fermat's last theorem for the regular primes.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Kummer/
+  checked: 2026-12-27
+- id: cassels-john
+  name: J. W. S. Cassels
+  born: 1922
+  died: 2015
+  shelves: [T, G, C]
+  volumes: [G12, T4, T5, T8, C9]
+  field: Diophantine approximation, geometry of numbers and elliptic curves
+  note: Wrote short courses on Diophantine approximation, the geometry of numbers, local fields, rational quadratic forms and elliptic curves that the volumes of the shelf use.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Cassels/
+  checked: 2026-12-27
+- id: hasse-helmut
+  name: Helmut Hasse
+  born: 1898
+  died: 1979
+  shelves: [T, A]
+  volumes: [A6, A10, T2, T4, T5]
+  field: Algebraic number theory
+  note: Proved the local to global principle for quadratic forms, proved the Riemann hypothesis for elliptic curves over finite fields, and helped to prove that central division algebras over number fields are cyclic.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Hasse/
+  checked: 2026-12-27
+- id: hensel-kurt
+  name: Kurt Hensel
+  born: 1861
+  died: 1941
+  shelves: [T, A, N]
+  volumes: [A7, N3, T1, T2, T5]
+  field: Algebraic number theory and p-adic numbers
+  note: Introduced the p-adic numbers as expansions in powers of a prime, and built the theory of algebraic numbers on them.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Hensel/
+  checked: 2026-12-27
+- id: eisenstein-gotthold
+  name: Gotthold Eisenstein
+  born: 1823
+  died: 1852
+  shelves: [T, A, N]
+  volumes: [A4, N5, T1, T4, T5]
+  field: Number theory and elliptic functions
+  note: Gave the irreducibility criterion that carries his name, a proof of quadratic reciprocity by lattice points, and elliptic functions as sums over a lattice.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Eisenstein/
+  checked: 2026-12-27
+- id: koblitz-neal
+  name: Neal Koblitz
+  born: 1948
+  shelves: [T, N, C]
+  volumes: [N3, T2, T4, T5, C9]
+  field: Number theory and cryptography
+  note: Proposed elliptic curve cryptography, and wrote textbooks on p-adic numbers and on elliptic curves and modular forms through the congruent number problem.
+  links:
+    homepage: https://sites.math.washington.edu/~koblitz/
+    wikipedia: https://en.wikipedia.org/wiki/Neal_Koblitz
+  checked: 2026-12-27
+- id: vallee-poussin-charles-jean
+  name: Charles-Jean de la Vallée Poussin
+  born: 1866
+  died: 1962
+  shelves: [T, N, P]
+  volumes: [N5, T1, T2, T3, P3]
+  field: Analytic number theory and analysis
+  note: Proved the prime number theorem in 1896, also for primes in arithmetic progressions, and gave the first zero free region of the zeta function with an error term.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Vallee_Poussin/
+  checked: 2026-12-27
+- id: mahler-kurt
+  name: Kurt Mahler
+  born: 1903
+  died: 1988
+  shelves: [T, N, G]
+  volumes: [N16, G12, T2, T8]
+  field: Diophantine approximation and transcendence
+  note: Extended the theorem of Thue and Siegel to p-adic absolute values, classified the complex numbers by their approximation, and proved transference for convex bodies.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Mahler/
+  checked: 2026-12-27
+- id: roth-klaus
+  name: Klaus Friedrich Roth
+  born: 1925
+  died: 2015
+  shelves: [T, D, N]
+  volumes: [N16, T8, D4, D7]
+  field: Diophantine approximation and combinatorial number theory
+  note: Proved that an algebraic irrational number has only finitely many rational approximations with exponent above 2, and that a dense set of integers has a progression of three terms.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Roth_Klaus/
+  checked: 2026-12-27
+- id: niven-ivan
+  name: Ivan Niven
+  born: 1915
+  died: 1999
+  shelves: [T, N, S]
+  volumes: [S12, N1, T1, T8]
+  field: Number theory
+  note: Gave a one page proof that pi is irrational, wrote a book on irrational numbers, and wrote with Zuckerman and Montgomery a standard first text on number theory.
+  links:
+    wikipedia: https://en.wikipedia.org/wiki/Ivan_M._Niven
+  checked: 2026-12-27
+- id: pomerance-carl
+  name: Carl Pomerance
+  born: 1944
+  shelves: [T, D, C]
+  volumes: [T1, T4, D12, C9]
+  field: Computational number theory
+  note: Invented the quadratic sieve for factoring, proved with Alford and Granville that there are infinitely many Carmichael numbers, and wrote with Crandall a book on computation with primes.
+  links:
+    homepage: https://math.dartmouth.edu/~carlp/
+    wikipedia: https://en.wikipedia.org/wiki/Carl_Pomerance
+  checked: 2026-12-27
+- id: scholze-peter
+  name: Peter Scholze
+  born: 1987
+  shelves: [T, A, G]
+  volumes: [A10, G13, T5, T8]
+  field: Arithmetic geometry
+  note: Defined perfectoid fields and spaces and their tilts, and set the challenge of the liquid tensor experiment in Lean.
+  links:
+    homepage: https://people.mpim-bonn.mpg.de/scholze/
+    wikipedia: https://en.wikipedia.org/wiki/Peter_Scholze
+  checked: 2026-12-27
+- id: wiles-andrew
+  name: Andrew Wiles
+  born: 1953
+  shelves: [T, S]
+  volumes: [S16, T1, T2, T4]
+  field: Number theory
+  note: Proved that semistable elliptic curves over the rationals are modular, with a step by Taylor and Wiles, and so completed the proof of Fermat's last theorem.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Wiles/
+    institution: https://www.maths.ox.ac.uk/people/andrew.wiles
+  checked: 2026-12-27
+- id: zagier-don
+  name: Don Zagier
+  born: 1951
+  shelves: [T, F]
+  volumes: [F1, T1, T3, T4]
+  field: Number theory and modular forms
+  note: Proved with Gross the formula for Heegner points and derivatives of L-series, gave a one sentence proof of the two squares theorem, and wrote up Newman's short proof of the prime number theorem.
+  links:
+    homepage: https://people.mpim-bonn.mpg.de/zagier/
+    wikipedia: https://en.wikipedia.org/wiki/Don_Zagier
+  checked: 2026-12-27
+- id: baker-alan
+  name: Alan Baker
+  born: 1939
+  died: 2018
+  shelves: [T]
+  volumes: [T2, T4, T8]
+  field: Transcendence and Diophantine equations
+  note: Gave effective lower bounds for linear forms in logarithms of algebraic numbers, and used them to bound the solutions of Thue equations and to find the imaginary quadratic fields of class number one.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Baker_Alan/
+  checked: 2026-12-27
+- id: montgomery-hugh
+  name: Hugh L. Montgomery
+  born: 1944
+  shelves: [T]
+  volumes: [T1, T2, T3]
+  field: Analytic number theory
+  note: Proved with Vaughan the large sieve with sharp constants, and wrote with Vaughan the text on multiplicative number theory that the volume on analytic number theory follows.
+  links:
+    wikipedia: https://en.wikipedia.org/wiki/Hugh_Lowell_Montgomery
+  checked: 2026-12-27
+- id: davenport-harold
+  name: Harold Davenport
+  born: 1907
+  died: 1969
+  shelves: [T]
+  volumes: [T2, T3, T8]
+  field: Analytic number theory and Diophantine approximation
+  note: Wrote the short text Multiplicative Number Theory, solved a pair of Pell equations with Baker, and found Dirichlet series with zeros to the right of the line of real part 1.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Davenport/
+  checked: 2026-12-27
+- id: hellman-martin
+  name: Martin E. Hellman
+  born: 1945
+  shelves: [T, C]
+  volumes: [T1, T4, C9]
+  field: Cryptography
+  note: Proposed public key cryptography with Diffie through the key exchange by powers modulo a prime, and reduced with Pohlig the discrete logarithm to the prime factors of the group order.
+  links:
+    homepage: https://ee.stanford.edu/~hellman/
+    wikipedia: https://en.wikipedia.org/wiki/Martin_Hellman
+  checked: 2026-12-27
+- id: jarnik-vojtech
+  name: Vojtěch Jarník
+  born: 1897
+  died: 1970
+  shelves: [T, D]
+  volumes: [T8, D1, D12]
+  field: Number theory and analysis
+  note: Found the dimension of the sets of well approximable numbers, worked on the transference principle of Khinchin, and gave an algorithm for the minimum spanning tree in 1930.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Jarnik/
+  checked: 2026-12-27
+- id: nagell-trygve
+  name: Trygve Nagell
+  born: 1895
+  died: 1988
+  shelves: [T]
+  volumes: [T2, T4]
+  field: Diophantine equations
+  note: Proved that rational torsion points on an elliptic curve with integer coefficients have integer coordinates, and solved the equation x^2 + 7 = 2^n of Ramanujan.
+  links:
+    wikipedia: https://en.wikipedia.org/wiki/Trygve_Nagell
+  checked: 2026-12-27
+- id: vaughan-robert
+  name: Robert C. Vaughan
+  born: 1945
+  shelves: [T]
+  volumes: [T3, T8]
+  field: Analytic number theory
+  note: Gave the identity for the von Mangoldt function that carries his name, proved with Montgomery the large sieve with sharp constants, and wrote with Montgomery a text on multiplicative number theory.
+  links:
+    wikipedia: https://en.wikipedia.org/wiki/Bob_Vaughan
+  checked: 2026-12-27
+- id: carlitz-leonard
+  name: Leonard Carlitz
+  born: 1907
+  died: 1999
+  shelves: [T]
+  volumes: [T2, T5]
+  field: Arithmetic of polynomials over finite fields
+  note: Introduced the action of polynomials over a finite field that carries his name, with its exponential and its division polynomials, and proved that there are infinitely many irregular primes.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Carlitz/
+  checked: 2026-12-27

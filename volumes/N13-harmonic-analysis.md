@@ -318,6 +318,7 @@ Key ideas: Besicovitch set, Kakeya needle problem, Perron tree, Nikodym set, Kak
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Issai Schur](https://mathshistory.st-andrews.ac.uk/Biographies/Schur/) - 1875 to 1941, Group representations and matrix theory. Founded the theory of projective representations, gave character theory a new base with Schur's lemma, and proved that a unitary change of basis makes a matrix triangular. Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A10](../volumes/A10-homological-algebra.md), [N7](../volumes/N7-functional-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [G12](../volumes/G12-lie-groups.md) and 6 more. Cited works: 12.
 - **Elias M. Stein** - Volumes: [N5](../volumes/N5-complex-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [N11](../volumes/N11-elliptic-equations.md), [N13](../volumes/N13-harmonic-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 16.
 - **Charles Fefferman** - Volumes: [S23](../volumes/S23-vectors-and-complex-numbers.md), [N13](../volumes/N13-harmonic-analysis.md). Cited works: 9.
 - **Antoni Zygmund** - Volumes: [N11](../volumes/N11-elliptic-equations.md), [N13](../volumes/N13-harmonic-analysis.md), [D4](../volumes/D4-probabilistic-method.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md), [P6](../volumes/P6-stochastic-calculus.md). Cited works: 8.
@@ -329,7 +330,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Raymond E. A. C. Paley** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [N24](../volumes/N24-integral-equations.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D5](../volumes/D5-coding-theory.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md) and 1 more. Cited works: 9.
 - **Benjamin Muckenhoupt** - Volumes: [N13](../volumes/N13-harmonic-analysis.md). Cited works: 3.
 - **Guido Weiss** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [N13](../volumes/N13-harmonic-analysis.md). Cited works: 3.
-- **Hong Wang** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 4.
 
 ## Recent results
 

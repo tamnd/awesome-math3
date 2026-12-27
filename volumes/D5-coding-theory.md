@@ -270,6 +270,8 @@ Key ideas: decoding radius, list decoding, Johnson bound, list decoding capacity
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Ernst Witt](https://mathshistory.st-andrews.ac.uk/Biographies/Witt/) - 1911 to 1991, Algebra and quadratic forms. Proved that a finite division ring is commutative, built the theory of quadratic forms over any field, and defined the Witt vectors for fields of characteristic p. Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A4](../volumes/A4-rings.md), [A6](../volumes/A6-modules.md), [A9](../volumes/A9-lie-algebras.md), [T5](../volumes/T5-local-fields.md), [D5](../volumes/D5-coding-theory.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 5.
+- [Évariste Galois](https://mathshistory.st-andrews.ac.uk/Biographies/Galois/) - 1811 to 1832, Algebra. Linked the solution of equations by radicals to groups of permutations, and studied the finite fields and periodic continued fractions that the volumes treat. Volumes: [A5](../volumes/A5-galois-theory.md), [T1](../volumes/T1-elementary-number-theory.md), [D5](../volumes/D5-coding-theory.md). Cited works: 3.
 - **Neil J. A. Sloane** - Volumes: [D2](../volumes/D2-combinatorics.md), [D5](../volumes/D5-coding-theory.md). Cited works: 6.
 - **Alexander Vardy** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 3.
 - **Elwyn R. Berlekamp** - Volumes: [A4](../volumes/A4-rings.md), [D5](../volumes/D5-coding-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 6.
@@ -280,8 +282,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **W. Wesley Peterson** - Volumes: [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md). Cited works: 4.
 - **Alexander Barg** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 2.
 - **Avi Wigderson** - Volumes: [G17](../volumes/G17-geometric-group-theory.md), [D5](../volumes/D5-coding-theory.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 5.
-- **Clement W. H. Lam** - Volumes: [G2](../volumes/G2-classical-geometry.md), [D5](../volumes/D5-coding-theory.md). Cited works: 2.
-- **Daniel A. Spielman** - Volumes: [D5](../volumes/D5-coding-theory.md), [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md). Cited works: 4.
 
 ## Recent results
 

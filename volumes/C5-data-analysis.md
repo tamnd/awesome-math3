@@ -311,6 +311,9 @@ Key ideas: matrix completion, nuclear norm, singular value thresholding, samplin
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Adrien-Marie Legendre](https://mathshistory.st-andrews.ac.uk/Biographies/Legendre/) - 1752 to 1833, Number theory, geometry and least squares. Introduced the symbol for quadratic residues, stated the law of quadratic reciprocity, gave a formula for the number of primes, and printed the first account of least squares. Volumes: [S14](../volumes/S14-linear-functions.md), [S16](../volumes/S16-euclidean-geometry.md), [S22](../volumes/S22-statistics.md), [S24](../volumes/S24-precalculus.md), [A1](../volumes/A1-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [G2](../volumes/G2-classical-geometry.md), [G3](../volumes/G3-curves-and-surfaces.md) and 6 more. Cited works: 5.
+- [Gilbert Strang](https://math.mit.edu/~gs/) - Born 1934, Linear algebra and numerical analysis. Teaches linear algebra through the four fundamental subspaces, in his textbooks and in the video lectures of MIT course 18.06. Volumes: [S23](../volumes/S23-vectors-and-complex-numbers.md), [A1](../volumes/A1-linear-algebra.md), [C5](../volumes/C5-data-analysis.md). Cited works: 4.
+- [Issai Schur](https://mathshistory.st-andrews.ac.uk/Biographies/Schur/) - 1875 to 1941, Group representations and matrix theory. Founded the theory of projective representations, gave character theory a new base with Schur's lemma, and proved that a unitary change of basis makes a matrix triangular. Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A10](../volumes/A10-homological-algebra.md), [N7](../volumes/N7-functional-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [G12](../volumes/G12-lie-groups.md) and 6 more. Cited works: 12.
 - **Robert Tibshirani** - Volumes: [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md), [C6](../volumes/C6-signal-processing.md). Cited works: 8.
 - **Trevor Hastie** - Volumes: [P2](../volumes/P2-statistics.md), [C5](../volumes/C5-data-analysis.md). Cited works: 8.
 - **Bradley Efron** - Volumes: [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md), [P8](../volumes/P8-high-dimensional-probability.md), [C5](../volumes/C5-data-analysis.md). Cited works: 10.
@@ -320,9 +323,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Bernhard Schölkopf** - Volumes: [C5](../volumes/C5-data-analysis.md). Cited works: 3.
 - **Grace Wahba** - Volumes: [C5](../volumes/C5-data-analysis.md). Cited works: 3.
 - **Carl de Boor** - Volumes: [C1](../volumes/C1-numerical-analysis.md), [C5](../volumes/C5-data-analysis.md). Cited works: 2.
-- **Christopher M. Bishop** - Volumes: [C5](../volumes/C5-data-analysis.md). Cited works: 2.
-- **Donald B. Rubin** - Volumes: [P2](../volumes/P2-statistics.md), [C5](../volumes/C5-data-analysis.md). Cited works: 3.
-- **Gale Young** - Volumes: [A1](../volumes/A1-linear-algebra.md), [C3](../volumes/C3-numerical-linear-algebra.md), [C5](../volumes/C5-data-analysis.md). Cited works: 2.
 
 ## Recent results
 

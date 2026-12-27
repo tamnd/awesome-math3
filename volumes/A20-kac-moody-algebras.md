@@ -16,13 +16,33 @@ Drop the finiteness condition from a Cartan matrix and you get infinite-dimensio
 
 **Milestone.** The Weyl-Kac character formula for integrable highest weight modules, with the Macdonald identities as the denominator identities of the affine algebras.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Bombay Lectures on Highest Weight Representations of Infinite Dimensional Lie Algebras](https://doi.org/10.1142/0476) - V. G. Kac and A. K. Raina, 1988, book, World Scientific. Short lectures on the Heisenberg and Virasoro algebras and affine Lie algebras, with the boson-fermion correspondence and the oscillator representations; a shorter start than Kac's monograph.
+
 ## Chapters in the plan
 
 1 Generalized Cartan matrices; 2 Kac-Moody algebras by generators and relations; 3 The invariant bilinear form; 4 Real and imaginary roots and the Weyl group; 5 Affine algebras as central extensions of loop algebras; 6 Integrable highest weight modules; 7 The Weyl-Kac character formula; 8 The Macdonald identities and Jacobi's triple product; 9 The Virasoro algebra and the Sugawara construction; 10 Theta functions and the modular invariance of characters; 11 Vertex operator constructions of the basic representation; 12 Borcherds algebras and monstrous moonshine: an overview.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Bombay Lectures on Highest Weight Representations of Infinite Dimensional Lie Algebras](https://doi.org/10.1142/0476) - V. G. Kac and A. K. Raina, 1988, book, World Scientific. Short lectures on the Heisenberg and Virasoro algebras and affine Lie algebras, with the boson-fermion correspondence and the oscillator representations; a shorter start than Kac's monograph.
+- [Umbral moonshine](https://doi.org/10.4310/CNTP.2014.v8.n2.a1) - Miranda C. N. Cheng, John F. R. Duncan and others, 2014, article (free), Communications in Number Theory and Physics. States the umbral moonshine conjectures, which attach mock modular forms to finite groups as the monster is attached to the j-function.
+- [Proof of the umbral moonshine conjecture](https://doi.org/10.1186/s40687-015-0044-7) - John F. R. Duncan, Michael J. Griffin and others, 2015, article (free), Research in the Mathematical Sciences. Proves that the umbral moonshine modules exist for all twenty-three Niemeier lattices, with the theory of mock modular forms.
+
 ## Sources in the plan
 
 Kac, Infinite Dimensional Lie Algebras (1990); Carter, Lie Algebras of Finite and Affine Type (2005); Kac and Raina, Bombay Lectures on Highest Weight Representations (1987).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **John F. R. Duncan** - Volumes: [A20](../volumes/A20-kac-moody-algebras.md). Cited works: 2.
 
 ### Recent research in the plan
 

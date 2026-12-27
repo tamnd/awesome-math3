@@ -14,13 +14,35 @@ Is $\zeta(5)$ irrational? Is $\pi + e$? As of December 2026 no refereed proof is
 
 **Milestone.** The theorem of Ball and Rivoal (2001): infinitely many of the values $\zeta(3), \zeta(5), \zeta(7), \dots$ are irrational.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Periods and Nori Motives](https://doi.org/10.1007/978-3-319-50926-6) - Annette Huber and Stefan Müller-Stach, 2017, book, Springer. Builds Nori motives and the period isomorphism, and states the period conjecture of Kontsevich and Zagier in this setting.
+
 ## Chapters in the plan
 
 1 Periods in the sense of Kontsevich and Zagier; 2 Siegel E-functions and the Siegel-Shidlovskii theorem; 3 The Schneider-Lang criterion; 4 Wüstholz's analytic subgroup theorem; 5 Transcendence of periods of elliptic curves and abelian varieties; 6 Apéry's theorem on $\zeta(3)$; 7 The Ball-Rivoal theorem; 8 Multiple zeta values and their relations; 9 Mixed Tate motives and Brown's theorem; 10 Arithmetic holonomy bounds; 11 Grothendieck's period conjecture; 12 Schanuel's conjecture and what follows from it.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Periods and Nori Motives](https://doi.org/10.1007/978-3-319-50926-6) - Annette Huber and Stefan Müller-Stach, 2017, book, Springer. Builds Nori motives and the period isomorphism, and states the period conjecture of Kontsevich and Zagier in this setting.
+- [Irrationalité d'une infinité de valeurs de la fonction zêta aux entiers impairs](https://doi.org/10.1007/s002220100168) - Keith Ball and Tanguy Rivoal, 2001, article, Inventiones Mathematicae. In French. The proof that infinitely many values of the zeta function at odd integers are irrational, the milestone of the volume.
+- [Periods](https://doi.org/10.1007/978-3-642-56478-9_39) - Maxim Kontsevich and Don Zagier, 2001, chapter, Mathematics Unlimited, 2001 and Beyond. Defines periods as integrals of algebraic functions over algebraic domains, and states the conjecture that all relations between them come from the rules of calculus.
+- [Mixed Tate motives over Z](https://doi.org/10.4007/annals.2012.175.2.10) - Francis Brown, 2012, article, Annals of Mathematics. Proves that the periods of mixed Tate motives over the integers are multiple zeta values, and that the motivic ones with arguments 2 and 3 form a basis.
+- [The unbounded denominators conjecture](https://doi.org/10.1090/jams/1053) - Frank Calegari, Vesselin Dimitrov and others, 2025, article, Journal of the American Mathematical Society. Proves that a modular form for a noncongruence subgroup has Fourier coefficients with unbounded denominators, by arithmetic holonomy bounds.
+
 ## Sources in the plan
 
 Baker and Wüstholz, Logarithmic Forms and Diophantine Geometry (2007); Huber and Müller-Stach, Periods and Nori Motives (2017); Waldschmidt, Diophantine Approximation on Linear Algebraic Groups (2000).
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [The unbounded denominators conjecture](https://doi.org/10.1090/jams/1053) - Frank Calegari, Vesselin Dimitrov and others, 2025, article, Journal of the American Mathematical Society. Proves that a modular form for a noncongruence subgroup has Fourier coefficients with unbounded denominators, by arithmetic holonomy bounds.
 
 ### Recent research in the plan
 

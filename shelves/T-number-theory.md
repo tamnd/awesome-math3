@@ -8,34 +8,34 @@ Shelf T holds number theory: elementary, algebraic, analytic and arithmetic, and
 
 ### Undergraduate
 
-- [T1 Elementary Number Theory](../volumes/T1-elementary-number-theory.md) - Undergraduate, year 2, released; needs F1. Read: [Read online](https://math3.tamnd.com/read/t1/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T1-elementary-number-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T1-elementary-number-theory.epub), [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T1-elementary-number-theory-vi.pdf), [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T1-elementary-number-theory-vi.epub). 114 works.
-- [T2 Algebraic Number Theory](../volumes/T2-algebraic-number-theory.md) - Undergraduate, year 4, released; needs T1, A7, N5. Read: [Read online](https://math3.tamnd.com/read/t2/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T2-algebraic-number-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T2-algebraic-number-theory.epub), [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T2-algebraic-number-theory-vi.pdf), [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T2-algebraic-number-theory-vi.epub). 111 works.
-- [T4 Elliptic Curves](../volumes/T4-elliptic-curves.md) - Undergraduate, year 3, released; needs T1, A5, N5. Read: [Read online](https://math3.tamnd.com/read/t4/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T4-elliptic-curves.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T4-elliptic-curves.epub), [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T4-elliptic-curves-vi.pdf), [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T4-elliptic-curves-vi.epub). 84 works.
+- [T1 Elementary Number Theory](../volumes/T1-elementary-number-theory.md) - Undergraduate, year 2, released; needs F1. Read: [Read online](https://math3.tamnd.com/read/t1/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T1-elementary-number-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T1-elementary-number-theory.epub), [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T1-elementary-number-theory-vi.pdf), [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T1-elementary-number-theory-vi.epub). 114 works, 1 course.
+- [T2 Algebraic Number Theory](../volumes/T2-algebraic-number-theory.md) - Undergraduate, year 4, released; needs T1, A7, N5. Read: [Read online](https://math3.tamnd.com/read/t2/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T2-algebraic-number-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T2-algebraic-number-theory.epub), [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T2-algebraic-number-theory-vi.pdf), [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T2-algebraic-number-theory-vi.epub). 111 works, 1 course.
+- [T4 Elliptic Curves](../volumes/T4-elliptic-curves.md) - Undergraduate, year 3, released; needs T1, A5, N5. Read: [Read online](https://math3.tamnd.com/read/t4/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T4-elliptic-curves.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T4-elliptic-curves.epub), [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T4-elliptic-curves-vi.pdf), [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T4-elliptic-curves-vi.epub). 84 works, 1 course.
 
 ### Graduate
 
-- [T3 Analytic Number Theory](../volumes/T3-analytic-number-theory.md) - Graduate, released; needs T1, N5. Read: [Read online](https://math3.tamnd.com/read/t3/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T3-analytic-number-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T3-analytic-number-theory.epub), [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T3-analytic-number-theory-vi.pdf), [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T3-analytic-number-theory-vi.epub). 58 works.
-- [T5 Local Fields](../volumes/T5-local-fields.md) - Graduate, released; needs T2, G1. Read: [Read online](https://math3.tamnd.com/read/t5/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T5-local-fields.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T5-local-fields.epub), [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T5-local-fields-vi.pdf), [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T5-local-fields-vi.epub). 88 works.
-- [T6 Class Field Theory](../volumes/T6-class-field-theory.md) - Graduate, planned; needs T5, A10.
-- [T7 Modular Forms](../volumes/T7-modular-forms.md) - Graduate, planned; needs T3, G6.
-- [T8 Diophantine Approximation](../volumes/T8-diophantine-approximation.md) - Graduate, released; needs T2, N6. Read: [Read online](https://math3.tamnd.com/read/t8/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T8-diophantine-approximation.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T8-diophantine-approximation.epub), [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T8-diophantine-approximation-vi.pdf), [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T8-diophantine-approximation-vi.epub). 160 works.
-- [T10 Abelian Varieties](../volumes/T10-abelian-varieties.md) - Graduate, planned; needs T4, G14.
-- [T11 Automorphic Forms](../volumes/T11-automorphic-forms.md) - Graduate, planned; needs T6, T7, G12, N12, A21.
-- [T16 Arithmetic of Elliptic Curves](../volumes/T16-arithmetic-of-elliptic-curves.md) - Graduate, planned; needs T4, T6.
+- [T3 Analytic Number Theory](../volumes/T3-analytic-number-theory.md) - Graduate, released; needs T1, N5. Read: [Read online](https://math3.tamnd.com/read/t3/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T3-analytic-number-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T3-analytic-number-theory.epub), [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T3-analytic-number-theory-vi.pdf), [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T3-analytic-number-theory-vi.epub). 58 works, 3 courses.
+- [T5 Local Fields](../volumes/T5-local-fields.md) - Graduate, released; needs T2, G1. Read: [Read online](https://math3.tamnd.com/read/t5/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T5-local-fields.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T5-local-fields.epub), [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T5-local-fields-vi.pdf), [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T5-local-fields-vi.epub). 88 works, 2 courses.
+- [T6 Class Field Theory](../volumes/T6-class-field-theory.md) - Graduate, planned; needs T5, A10. 5 works.
+- [T7 Modular Forms](../volumes/T7-modular-forms.md) - Graduate, planned; needs T3, G6. 5 works.
+- [T8 Diophantine Approximation](../volumes/T8-diophantine-approximation.md) - Graduate, released; needs T2, N6. Read: [Read online](https://math3.tamnd.com/read/t8/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T8-diophantine-approximation.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T8-diophantine-approximation.epub), [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T8-diophantine-approximation-vi.pdf), [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T8-diophantine-approximation-vi.epub). 160 works, 1 course.
+- [T10 Abelian Varieties](../volumes/T10-abelian-varieties.md) - Graduate, planned; needs T4, G14. 5 works.
+- [T11 Automorphic Forms](../volumes/T11-automorphic-forms.md) - Graduate, planned; needs T6, T7, G12, N12, A21. 7 works.
+- [T16 Arithmetic of Elliptic Curves](../volumes/T16-arithmetic-of-elliptic-curves.md) - Graduate, planned; needs T4, T6. 3 works.
 
 ### Research
 
-- [T9 Sieve Methods](../volumes/T9-sieve-methods.md) - Research, planned; needs T3.
-- [T12 Galois Representations](../volumes/T12-galois-representations.md) - Research, planned; needs T4, T6, T7, G19.
-- [T13 Rational Points](../volumes/T13-rational-points.md) - Research, planned; needs T10, T12.
-- [T14 p-adic Hodge Theory](../volumes/T14-p-adic-hodge-theory.md) - Research, planned; needs T12.
-- [T15 Iwasawa Theory](../volumes/T15-iwasawa-theory.md) - Research, planned; needs T12, T16.
-- [T17 Automorphic L-Functions](../volumes/T17-automorphic-l-functions.md) - Research, planned; needs T11.
-- [T18 The Riemann Zeta Function](../volumes/T18-riemann-zeta-function.md) - Research, planned; needs T3, P9.
-- [T19 The Circle Method](../volumes/T19-circle-method.md) - Research, planned; needs T3, N13.
-- [T20 Arithmetic Statistics](../volumes/T20-arithmetic-statistics.md) - Research, planned; needs T16, P1.
-- [T21 Heights and Unlikely Intersections](../volumes/T21-heights-unlikely-intersections.md) - Research, planned; needs T8, T10.
-- [T22 Transcendence and Periods](../volumes/T22-transcendence-and-periods.md) - Research, planned; needs T8, G14.
+- [T9 Sieve Methods](../volumes/T9-sieve-methods.md) - Research, planned; needs T3. 5 works.
+- [T12 Galois Representations](../volumes/T12-galois-representations.md) - Research, planned; needs T4, T6, T7, G19. 5 works.
+- [T13 Rational Points](../volumes/T13-rational-points.md) - Research, planned; needs T10, T12. 6 works.
+- [T14 p-adic Hodge Theory](../volumes/T14-p-adic-hodge-theory.md) - Research, planned; needs T12. 4 works.
+- [T15 Iwasawa Theory](../volumes/T15-iwasawa-theory.md) - Research, planned; needs T12, T16. 5 works.
+- [T17 Automorphic L-Functions](../volumes/T17-automorphic-l-functions.md) - Research, planned; needs T11. 6 works.
+- [T18 The Riemann Zeta Function](../volumes/T18-riemann-zeta-function.md) - Research, planned; needs T3, P9. 3 works.
+- [T19 The Circle Method](../volumes/T19-circle-method.md) - Research, planned; needs T3, N13. 5 works.
+- [T20 Arithmetic Statistics](../volumes/T20-arithmetic-statistics.md) - Research, planned; needs T16, P1. 7 works.
+- [T21 Heights and Unlikely Intersections](../volumes/T21-heights-unlikely-intersections.md) - Research, planned; needs T8, T10. 6 works.
+- [T22 Transcendence and Periods](../volumes/T22-transcendence-and-periods.md) - Research, planned; needs T8, G14. 5 works.
 
 ## Most cited books
 
@@ -56,6 +56,21 @@ The books that the chapters of this shelf cite most often.
 - [A Course in Computational Algebraic Number Theory](https://doi.org/10.1007/978-3-662-02945-9) - Henri Cohen, 1993, book, Springer. Volume 138 of the series. Chapter 5, "Algorithms for Quadratic Fields", pages 218 to 296, computes class groups and units of quadratic fields with forms. The Crossref records of the book and of its chapters were read. Cited in [T2](../volumes/T2-algebraic-number-theory.md), [T5](../volumes/T5-local-fields.md).
 - **An Introduction to the Theory of Numbers** - Ivan Niven, Herbert S. Zuckerman and others, 1991, book, Wiley. Chapter 2 treats congruences, the Chinese remainder theorem, polynomial congruences, Lagrange's theorem, Wilson's theorem and the lifting of roots to prime powers, with many exercises. Cited in [T1](../volumes/T1-elementary-number-theory.md).
 - [Local Fields](https://doi.org/10.1007/978-1-4757-5673-9) - Jean-Pierre Serre, 1979, book, Springer. Translated from the French by Marvin Jay Greenberg. Its third part treats group cohomology and Galois cohomology, and the fourth part uses them for local class field theory. Cited in [A10](../volumes/A10-homological-algebra.md), [T5](../volumes/T5-local-fields.md).
+
+## Courses
+
+### Undergraduate
+
+- [18.783 Elliptic Curves](https://ocw.mit.edu/courses/18-783-elliptic-curves-fall-2025/) - MIT OpenCourseWare, Andrew V. Sutherland, Fall 2025, code, notes, problems (free). Notes and slides for 25 lectures on the group law, isogenies, point counting, elliptic curve factoring, curves over C and complex multiplication, with Sage worksheets and problem sets. For [T4](../volumes/T4-elliptic-curves.md).
+- [18.781 Theory of Numbers](https://ocw.mit.edu/courses/18-781-theory-of-numbers-spring-2012/) - MIT OpenCourseWare, Abhinav Kumar, Spring 2012, exams, notes, problems, solutions (free). Lecture notes on congruences, primitive roots, quadratic reciprocity, arithmetic functions, continued fractions, Pell's equation and sums of squares, with problem sets and exams with solutions. For [T1](../volumes/T1-elementary-number-theory.md).
+
+### Graduate
+
+- [Analytic Number Theory](https://courant.nyu.edu/~bourgade/AN2013/AN2013.html) - Harvard University, Paul Bourgade, Spring 2013, problems (free). A schedule of lectures from Dirichlet series and the prime number theorem to the large sieve, exponential sums and the Bombieri-Vinogradov theorem, with four problem sets. For [T3](../volumes/T3-analytic-number-theory.md).
+- [18.785 Number Theory I](https://ocw.mit.edu/courses/18-785-number-theory-i-fall-2021/) - MIT OpenCourseWare, Andrew V. Sutherland, Fall 2021, notes, problems (free). Twenty-eight lectures in notes on Dedekind domains, local fields, Hensel's lemma, the different, the geometry of numbers, the unit theorem, zeta and L-functions and class field theory, with problem sets. For [T2](../volumes/T2-algebraic-number-theory.md), [T5](../volumes/T5-local-fields.md), [T3](../volumes/T3-analytic-number-theory.md).
+- [Math 539 Analytic Number Theory](https://personal.math.ubc.ca/~lior/teaching/1516/539_W16/) - University of British Columbia, Lior Silberman, Spring 2016, notes, problems, solutions (free). Lecture notes on the prime number theorem, primes in progressions, the large sieve and the Bombieri-Vinogradov theorem, with problem sets and some solutions. For [T3](../volumes/T3-analytic-number-theory.md).
+- [Math 204B Number Theory II (Local Fields)](https://mathweb.ucsd.edu/~csorense/teaching/math204B_W20/index.html) - University of California San Diego, Claus Sorensen, Winter 2020, notes, problems (free). Weekly lecture notes on absolute values, completions, Hensel's lemma, ramification, Krasner's lemma and higher units, up to local class field theory, with a set of optional exercises. For [T5](../volumes/T5-local-fields.md).
+- [Diophantine Approximation](https://webspace.science.uu.nl/~koyma001/DA.html) - Utrecht University, Peter Koymans, notes, problems (free). Seven chapters of notes by Jan-Hendrik Evertse on the geometry of numbers, transcendence, linear forms in logarithms, Roth's theorem and the subspace theorem, with exercises. For [T8](../volumes/T8-diophantine-approximation.md).
 
 ## Resources
 

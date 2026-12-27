@@ -264,6 +264,7 @@ Key ideas: forward fundamental solution, Helmholtz equation, Sommerfeld's radiat
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [William Rowan Hamilton](https://mathshistory.st-andrews.ac.uk/Biographies/Hamilton/) - 1805 to 1865, Algebra, optics and dynamics. Discovered the quaternions, the first number system with a multiplication that does not commute, and founded the Hamiltonian form of dynamics. Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [A6](../volumes/A6-modules.md), [N9](../volumes/N9-partial-differential-equations.md), [G2](../volumes/G2-classical-geometry.md), [G4](../volumes/G4-manifolds.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 5.
 - **Richard Courant** - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [S24](../volumes/S24-precalculus.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N7](../volumes/N7-functional-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N11](../volumes/N11-elliptic-equations.md) and 3 more. Cited works: 7.
 - **Eberhard Hopf** - Volumes: [N9](../volumes/N9-partial-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [N11](../volumes/N11-elliptic-equations.md), [N16](../volumes/N16-ergodic-theory.md). Cited works: 7.
 - **Hans Lewy** - Volumes: [N9](../volumes/N9-partial-differential-equations.md). Cited works: 3.
@@ -275,7 +276,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - [Leonhard Euler](https://mathshistory.st-andrews.ac.uk/Biographies/Euler/) - Volumes: [S10](../volumes/S10-integers-and-rational-numbers.md), [S11](../volumes/S11-expressions-and-equations.md), [S16](../volumes/S16-euclidean-geometry.md), [S17](../volumes/S17-functions-and-graphs.md), [S18](../volumes/S18-exponentials-and-logarithms.md), [S20](../volumes/S20-sequences-and-series.md), [S23](../volumes/S23-vectors-and-complex-numbers.md), [S24](../volumes/S24-precalculus.md) and 23 more. Cited works: 29.
 - **Randall J. LeVeque** - Volumes: [N9](../volumes/N9-partial-differential-equations.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 4.
 - **Siméon-Denis Poisson** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md). Cited works: 2.
-- **William Thomson** - Volumes: [N9](../volumes/N9-partial-differential-equations.md). Cited works: 2.
 
 ## Recent results
 

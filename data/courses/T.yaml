@@ -1,0 +1,88 @@
+- id: mit-18-781-2012
+  title: Theory of Numbers
+  number: "18.781"
+  institution: MIT OpenCourseWare
+  instructors: [Abhinav Kumar]
+  term: Spring 2012
+  url: https://ocw.mit.edu/courses/18-781-theory-of-numbers-spring-2012/
+  materials: [notes, problems, solutions, exams]
+  free: true
+  level: undergraduate
+  volumes: [T1]
+  note: Lecture notes on congruences, primitive roots, quadratic reciprocity, arithmetic functions, continued fractions, Pell's equation and sums of squares, with problem sets and exams with solutions.
+  checked: 2026-12-27
+- id: mit-18-785-2021
+  title: Number Theory I
+  number: "18.785"
+  institution: MIT OpenCourseWare
+  instructors: [Andrew V. Sutherland]
+  term: Fall 2021
+  url: https://ocw.mit.edu/courses/18-785-number-theory-i-fall-2021/
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [T2, T5, T3]
+  note: Twenty-eight lectures in notes on Dedekind domains, local fields, Hensel's lemma, the different, the geometry of numbers, the unit theorem, zeta and L-functions and class field theory, with problem sets.
+  checked: 2026-12-27
+- id: mit-18-783-2025
+  title: Elliptic Curves
+  number: "18.783"
+  institution: MIT OpenCourseWare
+  instructors: [Andrew V. Sutherland]
+  term: Fall 2025
+  url: https://ocw.mit.edu/courses/18-783-elliptic-curves-fall-2025/
+  materials: [notes, problems, code]
+  free: true
+  level: undergraduate
+  volumes: [T4]
+  note: Notes and slides for 25 lectures on the group law, isogenies, point counting, elliptic curve factoring, curves over C and complex multiplication, with Sage worksheets and problem sets.
+  checked: 2026-12-27
+- id: ubc-math-539-2016
+  title: Analytic Number Theory
+  number: "Math 539"
+  institution: University of British Columbia
+  instructors: [Lior Silberman]
+  term: Spring 2016
+  url: https://personal.math.ubc.ca/~lior/teaching/1516/539_W16/
+  materials: [notes, problems, solutions]
+  free: true
+  level: graduate
+  volumes: [T3]
+  note: Lecture notes on the prime number theorem, primes in progressions, the large sieve and the Bombieri-Vinogradov theorem, with problem sets and some solutions.
+  checked: 2026-12-27
+- id: harvard-analytic-number-theory-2013
+  title: Analytic Number Theory
+  institution: Harvard University
+  instructors: [Paul Bourgade]
+  term: Spring 2013
+  url: https://courant.nyu.edu/~bourgade/AN2013/AN2013.html
+  materials: [problems]
+  free: true
+  level: graduate
+  volumes: [T3]
+  note: A schedule of lectures from Dirichlet series and the prime number theorem to the large sieve, exponential sums and the Bombieri-Vinogradov theorem, with four problem sets.
+  checked: 2026-12-27
+- id: ucsd-math-204b-2020
+  title: Number Theory II (Local Fields)
+  number: "Math 204B"
+  institution: University of California San Diego
+  instructors: [Claus Sorensen]
+  term: Winter 2020
+  url: https://mathweb.ucsd.edu/~csorense/teaching/math204B_W20/index.html
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [T5]
+  note: Weekly lecture notes on absolute values, completions, Hensel's lemma, ramification, Krasner's lemma and higher units, up to local class field theory, with a set of optional exercises.
+  checked: 2026-12-27
+- id: utrecht-diophantine-approximation
+  title: Diophantine Approximation
+  institution: Utrecht University
+  instructors: [Peter Koymans]
+  url: https://webspace.science.uu.nl/~koyma001/DA.html
+  materials: [notes, problems]
+  free: true
+  level: graduate
+  volumes: [T8]
+  note: Seven chapters of notes by Jan-Hendrik Evertse on the geometry of numbers, transcendence, linear forms in logarithms, Roth's theorem and the subspace theorem, with exercises.
+  checked: 2026-12-27

@@ -14,9 +14,24 @@ In the 1970s Hochster stated a family of conjectures on local rings that all fol
 
 **Milestone.** The direct summand theorem (André, 2018): a regular ring is a direct summand, as a module, of every module-finite extension ring.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Cohen-Macaulay Rings](https://doi.org/10.1017/CBO9780511608681) - Winfried Bruns and H. Jürgen Herzog, 1998, book, Cambridge University Press. The reference text on depth, Cohen-Macaulay and Gorenstein rings, canonical modules, Stanley-Reisner rings and Hilbert functions.
+- [Topics in the Homological Theory of Modules over Commutative Rings](https://doi.org/10.1090/cbms/024) - Melvin Hochster, 1975, book, American Mathematical Society. The lectures that set out the homological conjectures, with big Cohen-Macaulay modules and the reduction to characteristic p.
+
 ## Chapters in the plan
 
 1 Hochster's homological conjectures and how they imply each other; 2 Frobenius and tight closure in characteristic $p$; 3 Big Cohen-Macaulay algebras in characteristic $p$; 4 The new intersection theorem; 5 Why mixed characteristic is hard; 6 Perfectoid rings and almost mathematics; 7 André's flatness lemma and the direct summand theorem; 8 Big Cohen-Macaulay algebras in mixed characteristic; 9 Bhatt's theorem on the absolute integral closure; 10 Singularities in mixed characteristic: perfectoid test ideals; 11 Serre's positivity conjecture and the minimal model program in mixed characteristic.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Topics in the Homological Theory of Modules over Commutative Rings](https://doi.org/10.1090/cbms/024) - Melvin Hochster, 1975, book, American Mathematical Society. The lectures that set out the homological conjectures, with big Cohen-Macaulay modules and the reduction to characteristic p.
+- [Cohen-Macaulay Rings](https://doi.org/10.1017/CBO9780511608681) - Winfried Bruns and H. Jürgen Herzog, 1998, book, Cambridge University Press. The reference text on depth, Cohen-Macaulay and Gorenstein rings, canonical modules, Stanley-Reisner rings and Hilbert functions.
+- [On the direct summand conjecture and its derived variant](https://doi.org/10.1007/s00222-017-0768-7) - Bhargav Bhatt, 2017, article (free), Inventiones mathematicae. A short proof of the derived direct summand conjecture with perfectoid methods, which builds on the work of André.
 
 ## Sources in the plan
 
