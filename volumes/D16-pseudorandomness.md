@@ -1,0 +1,39 @@
+# D16 Pseudorandomness
+
+[Awesome Math 3.0](../README.md) / [Discrete mathematics](../shelves/D-discrete-mathematics.md) / D16
+
+Graduate. Status: planned. Size: 400 pages.
+
+## Before and after
+
+Read first: [D5 Coding Theory](../volumes/D5-coding-theory.md), [D14 Computational Complexity](../volumes/D14-computational-complexity.md).
+
+Read next: [D22 Spectral Graph Theory and Expanders](../volumes/D22-spectral-graph-theory.md), [D25 Probabilistically Checkable Proofs](../volumes/D25-probabilistically-checkable-proofs.md).
+
+## Why read it
+
+Expander graphs, randomness extractors, list-decodable codes and pseudorandom generators look like four subjects, but they are one object seen four ways. This volume shows the link, and it uses expanders to settle a question about memory: you can decide whether two vertices of a graph are connected with logarithmic space.
+
+**Milestone.** Reingold's theorem SL = L (2008): undirected s-t connectivity is decidable in deterministic logarithmic space, by the zig-zag product.
+
+## Chapters in the plan
+
+1 What randomness buys in computation; 2 Limited independence and small-bias spaces; 3 Expander graphs: spectral, vertex and edge expansion; 4 Random walks on expanders and error reduction; 5 Explicit expanders: Margulis graphs and the zig-zag product; 6 List-decodable codes as pseudorandom objects; 7 Randomness extractors; 8 Extractors from codes: Trevisan's construction; 9 Pseudorandom generators and the hybrid argument; 10 Hardness versus randomness: the Nisan-Wigderson generator; 11 Pseudorandom generators for space-bounded computation; 12 Undirected connectivity in logarithmic space.
+
+## Sources in the plan
+
+Vadhan, Pseudorandomness (2012); Hoory, Linial and Wigderson, Expander graphs and their applications (Bull. Amer. Math. Soc., 2006).
+
+### Recent research in the plan
+
+Chattopadhyay and Zuckerman (2016) built explicit two-source extractors for polylogarithmic min-entropy and, from them, explicit Ramsey graphs far better than earlier ones; later work brought the entropy close to optimal. Ta-Shma (2017) built explicit small-bias codes of near-optimal rate. Locally testable codes with constant rate, distance and locality (2022) came from high-dimensional expanders and square Cayley complexes. Whether BPP = P without hardness assumptions is open. As of December 2026 no refereed proof is known of BPL = L; a preprint of OpenAI of September 2026 claims one.
+
+## Formal mathematics
+
+Where the subject stands in [Mathlib](https://leanprover-community.github.io/mathlib4_docs/), the library of formal mathematics in Lean, as the plan of the volume says:
+
+`Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean`, `Mathlib/Combinatorics/SimpleGraph/LapMatrix.lean`, `Mathlib/Analysis/Matrix/Spectrum.lean`; expanders, extractors and generators have little support.
+
+---
+
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

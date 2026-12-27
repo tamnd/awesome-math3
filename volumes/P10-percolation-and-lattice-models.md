@@ -1,0 +1,39 @@
+# P10 Percolation and Lattice Models
+
+[Awesome Math 3.0](../README.md) / [Probability and statistics](../shelves/P-probability-and-statistics.md) / P10
+
+Research. Status: planned. Size: 400 pages.
+
+## Before and after
+
+Read first: [P4 Stochastic Processes](../volumes/P4-stochastic-processes.md), [N5 Complex Analysis](../volumes/N5-complex-analysis.md).
+
+Read next: [P12 Schramm-Loewner Evolution and Liouville Quantum Gravity](../volumes/P12-sle-and-lqg.md).
+
+## Why read it
+
+Percolation and the Ising model are the simplest models of a phase transition: a small change in one parameter changes the global behaviour of the system. This volume proves where the transitions are and how sharp they are, and ends with the theorem that critical planar percolation is conformally invariant.
+
+**Milestone.** Smirnov's theorem (2001): crossing probabilities of critical site percolation on the triangular lattice converge to Cardy's formula, and the scaling limit is conformally invariant.
+
+## Chapters in the plan
+
+1 Bond percolation and the phase transition; 2 Correlation inequalities and the BK inequality; 3 Russo's formula and sharp thresholds; 4 The Harris-Kesten theorem: p_c = 1/2 on Z^2; 5 Sharpness of the phase transition; 6 Uniqueness of the infinite cluster; 7 The Ising model and Peierls's argument; 8 The random cluster model; 9 Parafermionic observables and the connective constant of the hexagonal lattice; 10 Uniform spanning trees and Wilson's algorithm; 11 Cardy's formula and conformal invariance.
+
+## Sources in the plan
+
+Grimmett, Percolation (2nd ed., 1999); Bollobás and Riordan, Percolation (2006); Friedli and Velenik, Statistical Mechanics of Lattice Systems (2017).
+
+### Recent research in the plan
+
+Duminil-Copin and Smirnov (2012) proved that the connective constant of the hexagonal lattice is sqrt(2 + sqrt 2). Duminil-Copin and Tassion (2016) gave a short proof of sharpness, and Duminil-Copin, Raoufi and Tassion (2019) proved sharpness for random cluster and Potts models with the OSSS inequality. Aizenman, Duminil-Copin and Sidoravicius (2015) proved that the 3D Ising phase transition is continuous, and Aizenman and Duminil-Copin (2021) proved marginal triviality of the 4D Ising and phi^4 models. Duminil-Copin, Kozlowski, Krachun, Manolescu and Oulamara (2020) proved rotational invariance of critical planar random cluster models. Duminil-Copin, Goswami, Raoufi, Severo and Yadin (2020) proved p_c < 1 on transitive graphs of superlinear growth, and Easo and Hutchcroft (2023) proved Schramm's locality conjecture. Duminil-Copin received the Fields Medal in 2022. As of December 2026 no refereed proof is known that the phase transition of 3D percolation is continuous; a preprint of OpenAI of September 2026 claims one on the cubic lattice.
+
+## Formal mathematics
+
+Where the subject stands in [Mathlib](https://leanprover-community.github.io/mathlib4_docs/), the library of formal mathematics in Lean, as the plan of the volume says:
+
+Little support.
+
+---
+
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

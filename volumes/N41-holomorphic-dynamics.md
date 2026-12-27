@@ -1,0 +1,37 @@
+# N41 Holomorphic Dynamics
+
+[Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N41
+
+Research. Status: planned. Size: 400 pages.
+
+## Before and after
+
+Read first: [N10 Dynamical Systems](../volumes/N10-dynamical-systems.md), [N29 Geometric Function Theory](../volumes/N29-geometric-function-theory.md).
+
+## Why read it
+
+Iterating z ↦ z² + c gives the Mandelbrot set, one of the most studied objects in mathematics. Complex analysis makes the dynamics rigid enough to prove strong theorems, and quasiconformal maps let you cut and paste dynamical systems. The main open problem, whether the Mandelbrot set is locally connected, drives the field.
+
+**Milestone.** Density of hyperbolicity in the real quadratic family, proved by Lyubich and by Graczyk and Świątek (1997).
+
+## Chapters in the plan
+
+1 Fatou and Julia sets; 2 Fixed points and local linearization: Koenigs, Böttcher and Siegel; 3 Sullivan's theorem on wandering domains; 4 Classification of Fatou components; 5 The Mandelbrot set: connectedness and external rays; 6 Yoccoz puzzles and local connectivity; 7 Quasiconformal surgery; 8 Renormalization and Feigenbaum universality; 9 Density of hyperbolicity in the real quadratic family; 10 Thurston's characterization of rational maps; 11 Julia sets of positive area; 12 Transcendental dynamics; 13 Holomorphic dynamics in several variables.
+
+## Sources in the plan
+
+Milnor, *Dynamics in One Complex Variable* (3rd edition, 2006); Carleson and Gamelin, *Complex Dynamics* (1993); McMullen, *Complex Dynamics and Renormalization* (1994); Branner and Fagella, *Quasiconformal Surgery in Holomorphic Dynamics* (2014).
+
+### Recent research in the plan
+
+Kozlovski, Shen and van Strien (Annals of Mathematics, 2007): density of hyperbolicity for real polynomials. Rottenfusser, Rückert, Rempe and Schleicher (Annals of Mathematics, 2011): dynamic rays of entire functions of bounded type. Buff and Chéritat (Annals of Mathematics, 2012): quadratic Julia sets of positive area. Bishop (Acta Mathematica, 2015): quasiconformal folding and an entire function with a wandering domain in the Eremenko-Lyubich class. Astorg, Buff, Dujardin, Peters and Raissy (Annals of Mathematics, 2016): a polynomial map of ℂ^2 with a wandering Fatou component. Avila and Lyubich (Annals of Mathematics, 2022): Feigenbaum Julia sets of positive area. Open: local connectivity of the Mandelbrot set (MLC).
+
+## Formal mathematics
+
+Where the subject stands in [Mathlib](https://leanprover-community.github.io/mathlib4_docs/), the library of formal mathematics in Lean, as the plan of the volume says:
+
+`Mathlib/Dynamics` (`PeriodicPts`, `FixedPoints`); little support for complex dynamics.
+
+---
+
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

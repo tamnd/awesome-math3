@@ -1,0 +1,37 @@
+# F20 Reverse Mathematics
+
+[Awesome Math 3.0](../README.md) / [Foundations](../shelves/F-foundations.md) / F20
+
+Research. Status: planned. Size: 400 pages.
+
+## Before and after
+
+Read first: [F13 Proof Theory](../volumes/F13-proof-theory.md), [G1 Topology](../volumes/G1-topology.md).
+
+## Why read it
+
+Reverse mathematics asks which axioms a theorem needs, and finds that most theorems of classical mathematics are equivalent to one of five systems. Ramsey's theorem for pairs is the famous exception, and the study of the theorems below it is an active field that joins computability and proof theory.
+
+**Milestone.** Liu's theorem (2012): Ramsey's theorem for pairs and two colours does not imply weak König's lemma over $\mathrm{RCA}_0$.
+
+## Chapters in the plan
+
+1 Which axioms prove which theorems; 2 Second-order arithmetic and $\mathrm{RCA}_0$; 3 Weak König's lemma: compactness, the Heine-Borel theorem and the completeness theorem; 4 Arithmetic comprehension: Bolzano-Weierstrass and König's lemma; 5 $\mathrm{ATR}_0$ and the comparability of well-orders; 6 $\Pi^1_1$ comprehension and the Cantor-Bendixson theorem; 7 Conservation results and first-order parts; 8 Ramsey's theorem for pairs: Seetapun, Cholak-Jockusch-Slaman and Liu; 9 The zoo below arithmetic comprehension; 10 Weihrauch reducibility and computable reducibility; 11 Higher-order reverse mathematics; 12 Open problems.
+
+## Sources in the plan
+
+Simpson, Subsystems of Second Order Arithmetic (2009); Hirschfeldt, Slicing the Truth (2014); Dzhafarov and Mummert, Reverse Mathematics: Problems, Reductions, and Proofs (2022).
+
+### Recent research in the plan
+
+Liu's theorem (2012); Chong, Slaman and Yang's proof that stable Ramsey's theorem for pairs does not imply Ramsey's theorem for pairs over $\mathrm{RCA}_0$ (2014), and the separation of the two over ω-models (Monin and Patey); the conservation results for Ramsey's theorem for pairs of Patey and Yokoyama (2018); Weihrauch complexity as the finer measure of the strength of theorems (survey of Brattka, Gherardi and Pauly, 2021); the higher-order reverse mathematics of Normann and Sanders, which finds that the uncountability of the reals is hard to prove in higher-order systems; Dzhafarov and Mummert's book (2022), which unifies the reductions; the exact first-order strength of Ramsey's theorem for pairs, open.
+
+## Formal mathematics
+
+Where the subject stands in [Mathlib](https://leanprover-community.github.io/mathlib4_docs/), the library of formal mathematics in Lean, as the plan of the volume says:
+
+Little support. `Mathlib/Computability` gives the computable sets that build ω-models, and `Mathlib/ModelTheory` the language of second-order arithmetic as a two-sorted first-order theory; the equivalences are stated as theorems about ω-models, with a written reason for those that need nonstandard models.
+
+---
+
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

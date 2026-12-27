@@ -1,0 +1,725 @@
+# People
+
+[Awesome Math 3.0](../README.md) / People
+
+The mathematicians behind each shelf: the people that the handbook cites in at least three works, the people with a MacTutor biography in the handbook, and the people chosen by hand. Each person is under the shelf where most of their cited work is. A link goes to the person's own page or to their MacTutor biography.
+
+## School
+
+- **Richard Rusczyk** - Volumes: [S9](../volumes/S9-ratio-and-rate.md), [S10](../volumes/S10-integers-and-rational-numbers.md), [S11](../volumes/S11-expressions-and-equations.md), [S12](../volumes/S12-geometry-and-transformations.md), [S13](../volumes/S13-data-and-chance.md), [S14](../volumes/S14-linear-functions.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S16](../volumes/S16-euclidean-geometry.md) and 5 more. Cited works: 5.
+- **Hung-Hsi Wu** - Volumes: [S1](../volumes/S1-numbers-to-100.md), [S2](../volumes/S2-adding-and-subtracting.md), [S4](../volumes/S4-big-numbers.md), [S5](../volumes/S5-fractions.md), [S6](../volumes/S6-decimals-and-percent.md), [S8](../volumes/S8-patterns-rules-and-data.md), [S9](../volumes/S9-ratio-and-rate.md), [S10](../volumes/S10-integers-and-rational-numbers.md) and 4 more. Cited works: 4.
+- **Kunihiko Kodaira** - Volumes: [S10](../volumes/S10-integers-and-rational-numbers.md), [S11](../volumes/S11-expressions-and-equations.md), [S12](../volumes/S12-geometry-and-transformations.md), [S13](../volumes/S13-data-and-chance.md), [S14](../volumes/S14-linear-functions.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S17](../volumes/S17-functions-and-graphs.md), [S19](../volumes/S19-trigonometry.md). Cited works: 4.
+- [René Descartes](https://mathshistory.st-andrews.ac.uk/Biographies/Descartes/) - Volumes: [S8](../volumes/S8-patterns-rules-and-data.md), [S10](../volumes/S10-integers-and-rational-numbers.md), [S12](../volumes/S12-geometry-and-transformations.md), [S14](../volumes/S14-linear-functions.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S16](../volumes/S16-euclidean-geometry.md), [S17](../volumes/S17-functions-and-graphs.md). Cited works: 1.
+- [Euclid of Alexandria](https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/) - Volumes: [S7](../volumes/S7-shapes-area-and-volume.md), [S11](../volumes/S11-expressions-and-equations.md), [S12](../volumes/S12-geometry-and-transformations.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S17](../volumes/S17-functions-and-graphs.md). Cited through the MacTutor biography.
+- [Thomas Harriot](https://mathshistory.st-andrews.ac.uk/Biographies/Harriot/) - Volumes: [S11](../volumes/S11-expressions-and-equations.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S17](../volumes/S17-functions-and-graphs.md), [S20](../volumes/S20-sequences-and-series.md). Cited through the MacTutor biography.
+- [François Viète](https://mathshistory.st-andrews.ac.uk/Biographies/Viete/) - Volumes: [S8](../volumes/S8-patterns-rules-and-data.md), [S11](../volumes/S11-expressions-and-equations.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S23](../volumes/S23-vectors-and-complex-numbers.md). Cited through the MacTutor biography.
+- [Simon Stevin](https://mathshistory.st-andrews.ac.uk/Biographies/Stevin/) - Volumes: [S6](../volumes/S6-decimals-and-percent.md), [S10](../volumes/S10-integers-and-rational-numbers.md), [S18](../volumes/S18-exponentials-and-logarithms.md). Cited through the MacTutor biography.
+- [Abu Ja'far Muhammad ibn Musa Al-Khwarizmi](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/) - Volumes: [S11](../volumes/S11-expressions-and-equations.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md). Cited through the MacTutor biography.
+- [Rafael Bombelli](https://mathshistory.st-andrews.ac.uk/Biographies/Bombelli/) - Volumes: [S17](../volumes/S17-functions-and-graphs.md), [S23](../volumes/S23-vectors-and-complex-numbers.md). Cited through the MacTutor biography.
+- [Theodorus of Cyrene](https://mathshistory.st-andrews.ac.uk/Biographies/Theodorus/) - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S17](../volumes/S17-functions-and-graphs.md). Cited through the MacTutor biography.
+- [William George Horner](https://mathshistory.st-andrews.ac.uk/Biographies/Horner/) - Volumes: [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S17](../volumes/S17-functions-and-graphs.md). Cited through the MacTutor biography.
+- [William Oughtred](https://mathshistory.st-andrews.ac.uk/Biographies/Oughtred/) - Volumes: [S3](../volumes/S3-multiplying-and-dividing.md), [S18](../volumes/S18-exponentials-and-logarithms.md). Cited through the MacTutor biography.
+- [Zhu Shijie](https://mathshistory.st-andrews.ac.uk/Biographies/Zhu_Shijie/) - Volumes: [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S21](../volumes/S21-counting-and-probability.md). Cited through the MacTutor biography.
+- [Niccolò Tartaglia](https://mathshistory.st-andrews.ac.uk/Biographies/Tartaglia/) - Volumes: [S17](../volumes/S17-functions-and-graphs.md), [S23](../volumes/S23-vectors-and-complex-numbers.md). Cited through the MacTutor biography.
+- **E. Rutherford** - Volumes: [S18](../volumes/S18-exponentials-and-logarithms.md). Cited works: 3.
+- [John Napier](https://mathshistory.st-andrews.ac.uk/Biographies/Napier/) - Volumes: [S18](../volumes/S18-exponentials-and-logarithms.md). Cited works: 1.
+- [Heron of Alexandria](https://mathshistory.st-andrews.ac.uk/Biographies/Heron/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md). Cited through the MacTutor biography.
+- [Farkas Wolfgang Bolyai](https://mathshistory.st-andrews.ac.uk/Biographies/Bolyai_Farkas/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md). Cited through the MacTutor biography.
+- [Henry Briggs](https://mathshistory.st-andrews.ac.uk/Biographies/Briggs/) - Volumes: [S18](../volumes/S18-exponentials-and-logarithms.md). Cited through the MacTutor biography.
+- [Bonaventura Francesco Cavalieri](https://mathshistory.st-andrews.ac.uk/Biographies/Cavalieri/) - Volumes: [S12](../volumes/S12-geometry-and-transformations.md). Cited through the MacTutor biography.
+- [Anders Celsius](https://mathshistory.st-andrews.ac.uk/Biographies/Celsius/) - Volumes: [S11](../volumes/S11-expressions-and-equations.md). Cited through the MacTutor biography.
+- [Hippocrates of Chios](https://mathshistory.st-andrews.ac.uk/Biographies/Hippocrates/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md). Cited through the MacTutor biography.
+- [Eudoxus of Cnidus](https://mathshistory.st-andrews.ac.uk/Biographies/Eudoxus/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md). Cited through the MacTutor biography.
+- [Jean Baptiste Joseph Delambre](https://mathshistory.st-andrews.ac.uk/Biographies/Delambre/) - Volumes: [S6](../volumes/S6-decimals-and-percent.md). Cited through the MacTutor biography.
+- [Hippias of Elis](https://mathshistory.st-andrews.ac.uk/Biographies/Hippias/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md). Cited through the MacTutor biography.
+- [Karl Wilhelm Feuerbach](https://mathshistory.st-andrews.ac.uk/Biographies/Feuerbach/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md). Cited through the MacTutor biography.
+- [Leonardo Pisano Fibonacci](https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/) - Volumes: [S20](../volumes/S20-sequences-and-series.md). Cited through the MacTutor biography.
+- [Sir Ronald Aylmer Fisher](https://mathshistory.st-andrews.ac.uk/Biographies/Fisher/) - Volumes: [S22](../volumes/S22-statistics.md). Cited through the MacTutor biography.
+- [Zu Geng](https://mathshistory.st-andrews.ac.uk/Biographies/Zu_Geng/) - Volumes: [S12](../volumes/S12-geometry-and-transformations.md). Cited through the MacTutor biography.
+- [Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) - Volumes: [S21](../volumes/S21-counting-and-probability.md). Cited through the MacTutor biography.
+- [William Sealy Gosset](https://mathshistory.st-andrews.ac.uk/Biographies/Gosset/) - Volumes: [S22](../volumes/S22-statistics.md). Cited through the MacTutor biography.
+- [Guido Grandi](https://mathshistory.st-andrews.ac.uk/Biographies/Grandi/) - Volumes: [S24](../volumes/S24-precalculus.md). Cited through the MacTutor biography.
+- [Edmund Gunter](https://mathshistory.st-andrews.ac.uk/Biographies/Gunter/) - Volumes: [S18](../volumes/S18-exponentials-and-logarithms.md). Cited through the MacTutor biography.
+- [Yang Hui](https://mathshistory.st-andrews.ac.uk/Biographies/Yang_Hui/) - Volumes: [S21](../volumes/S21-counting-and-probability.md). Cited through the MacTutor biography.
+- [Leonid Vitalyevich Kantorovich](https://mathshistory.st-andrews.ac.uk/Biographies/Kantorovich/) - Volumes: [S14](../volumes/S14-linear-functions.md). Cited through the MacTutor biography.
+- [Christian Kramp](https://mathshistory.st-andrews.ac.uk/Biographies/Kramp/) - Volumes: [S21](../volumes/S21-counting-and-probability.md). Cited through the MacTutor biography.
+- [Nikolai Ivanovich Lobachevsky](https://mathshistory.st-andrews.ac.uk/Biographies/Lobachevsky/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md). Cited through the MacTutor biography.
+- [Lorenzo Mascheroni](https://mathshistory.st-andrews.ac.uk/Biographies/Mascheroni/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md). Cited through the MacTutor biography.
+- [Francesco Maurolico](https://mathshistory.st-andrews.ac.uk/Biographies/Maurolico/) - Volumes: [S20](../volumes/S20-sequences-and-series.md). Cited through the MacTutor biography.
+- [Marin Mersenne](https://mathshistory.st-andrews.ac.uk/Biographies/Mersenne/) - Volumes: [S21](../volumes/S21-counting-and-probability.md). Cited through the MacTutor biography.
+- [Thales of Miletus](https://mathshistory.st-andrews.ac.uk/Biographies/Thales/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md). Cited through the MacTutor biography.
+- [Georg Mohr](https://mathshistory.st-andrews.ac.uk/Biographies/Mohr/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md). Cited through the MacTutor biography.
+- [Florence Nightingale](https://mathshistory.st-andrews.ac.uk/Biographies/Nightingale/) - Volumes: [S13](../volumes/S13-data-and-chance.md). Cited through the MacTutor biography.
+- [Robert Recorde](https://mathshistory.st-andrews.ac.uk/Biographies/Recorde/) - Volumes: [S11](../volumes/S11-expressions-and-equations.md). Cited through the MacTutor biography.
+- [Pythagoras of Samos](https://mathshistory.st-andrews.ac.uk/Biographies/Pythagoras/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md). Cited through the MacTutor biography.
+- [Abu Ali al-Hasan ibn al-Haytham](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Haytham/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md). Cited through the MacTutor biography.
+- [Abu Bekr ibn Muhammad ibn al-Husayn al-Karaji](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Karaji/) - Volumes: [S21](../volumes/S21-counting-and-probability.md). Cited through the MacTutor biography.
+- [Ghiyath al-Din Jamshid Mas'ud al-Kashi](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Kashi/) - Volumes: [S6](../volumes/S6-decimals-and-percent.md). Cited through the MacTutor biography.
+
+## Foundations
+
+- **Georg Cantor** - Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [F3](../volumes/F3-set-theory.md), [F4](../volumes/F4-formal-mathematics.md), [A5](../volumes/A5-galois-theory.md), [N1](../volumes/N1-calculus.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md) and 3 more. Cited works: 9.
+- **Alfred Tarski** - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [F2](../volumes/F2-logic.md), [F3](../volumes/F3-set-theory.md), [F5](../volumes/F5-computability.md), [F9](../volumes/F9-forcing.md), [N6](../volumes/N6-measure.md), [N16](../volumes/N16-ergodic-theory.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 9.
+- **Kurt Gödel** - Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [F3](../volumes/F3-set-theory.md), [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md), [F9](../volumes/F9-forcing.md). Cited works: 7.
+- **Thoralf Skolem** - Volumes: [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md), [F9](../volumes/F9-forcing.md), [A6](../volumes/A6-modules.md), [T2](../volumes/T2-algebraic-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 5.
+- **Alan M. Turing** - Volumes: [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md), [D12](../volumes/D12-algorithms.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
+- **Saunders Mac Lane** - Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md), [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 8.
+- **Ernst Zermelo** - Volumes: [F1](../volumes/F1-proofs.md), [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md), [N16](../volumes/N16-ergodic-theory.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 6.
+- **Gregory H. Moore** - Volumes: [F3](../volumes/F3-set-theory.md), [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N3](../volumes/N3-real-analysis.md), [G1](../volumes/G1-topology.md). Cited works: 5.
+- **Theodore S. Motzkin** - Volumes: [F4](../volumes/F4-formal-mathematics.md), [A4](../volumes/A4-rings.md), [N11](../volumes/N11-elliptic-equations.md), [T2](../volumes/T2-algebraic-number-theory.md), [C4](../volumes/C4-optimization.md). Cited works: 3.
+- **Saharon Shelah** - Volumes: [F9](../volumes/F9-forcing.md), [A10](../volumes/A10-homological-algebra.md), [D7](../volumes/D7-extremal-combinatorics.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 7.
+- **Alonzo Church** - Volumes: [F2](../volumes/F2-logic.md), [F4](../volumes/F4-formal-mathematics.md), [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md). Cited works: 6.
+- **Casimir Kuratowski** - Volumes: [F3](../volumes/F3-set-theory.md), [F14](../volumes/F14-monoidal-categories.md), [N3](../volumes/N3-real-analysis.md), [G1](../volumes/G1-topology.md). Cited works: 4.
+- **Wilhelm Ackermann** - Volumes: [F3](../volumes/F3-set-theory.md), [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md), [D12](../volumes/D12-algorithms.md). Cited works: 3.
+- **Floris van Doorn** - Volumes: [F3](../volumes/F3-set-theory.md), [F7](../volumes/F7-type-theory.md), [F9](../volumes/F9-forcing.md), [G9](../volumes/G9-differential-topology.md). Cited works: 3.
+- **Gerhard Gentzen** - Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [F3](../volumes/F3-set-theory.md), [F7](../volumes/F7-type-theory.md). Cited works: 3.
+- **Georges Gonthier** - Volumes: [F1](../volumes/F1-proofs.md), [F4](../volumes/F4-formal-mathematics.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md). Cited works: 3.
+- **Leonardo de Moura** - Volumes: [F1](../volumes/F1-proofs.md), [F3](../volumes/F3-set-theory.md), [F4](../volumes/F4-formal-mathematics.md), [F7](../volumes/F7-type-theory.md). Cited works: 3.
+- **Emil L. Post** - Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md). Cited works: 7.
+- **S. C. Kleene** - Volumes: [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md), [D2](../volumes/D2-combinatorics.md). Cited works: 6.
+- **Martin Davis** - Volumes: [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md), [D12](../volumes/D12-algorithms.md). Cited works: 5.
+- **Johan Commelin** - Volumes: [F4](../volumes/F4-formal-mathematics.md), [G13](../volumes/G13-schemes.md), [T5](../volumes/T5-local-fields.md). Cited works: 4.
+- **Per Martin-Löf** - Volumes: [F4](../volumes/F4-formal-mathematics.md), [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md). Cited works: 4.
+- **Jan Mycielski** - Volumes: [F9](../volumes/F9-forcing.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md). Cited works: 4.
+- **Hilary Putnam** - Volumes: [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md), [D12](../volumes/D12-algorithms.md). Cited works: 4.
+- **Paul J. Cohen** - Volumes: [F1](../volumes/F1-proofs.md), [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md). Cited works: 3.
+- **H. B. Curry** - Volumes: [F4](../volumes/F4-formal-mathematics.md), [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md). Cited works: 3.
+- **Albert R. Meyer** - Volumes: [F5](../volumes/F5-computability.md), [A7](../volumes/A7-commutative-algebra.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 3.
+- **J. Barkley Rosser** - Volumes: [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md). Cited works: 3.
+- **Philip Wadler** - Volumes: [F4](../volumes/F4-formal-mathematics.md), [F6](../volumes/F6-category-theory.md), [F7](../volumes/F7-type-theory.md). Cited works: 3.
+- **Thierry Coquand** - Volumes: [F4](../volumes/F4-formal-mathematics.md), [F7](../volumes/F7-type-theory.md). Cited works: 6.
+- **G. M. Kelly** - Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md). Cited works: 6.
+- **Azriel Lévy** - Volumes: [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md). Cited works: 5.
+- **Henk Barendregt** - Volumes: [F4](../volumes/F4-formal-mathematics.md), [F7](../volumes/F7-type-theory.md). Cited works: 3.
+- **Cyril Cohen** - Volumes: [F4](../volumes/F4-formal-mathematics.md), [F7](../volumes/F7-type-theory.md). Cited works: 3.
+- **Jean-Yves Girard** - Volumes: [F4](../volumes/F4-formal-mathematics.md), [F7](../volumes/F7-type-theory.md). Cited works: 3.
+- **Thomas Jech** - Volumes: [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md). Cited works: 3.
+- **Akihiro Kanamori** - Volumes: [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md). Cited works: 3.
+- **Robin Milner** - Volumes: [F4](../volumes/F4-formal-mathematics.md), [F7](../volumes/F7-type-theory.md). Cited works: 3.
+- **Andrzej Mostowski** - Volumes: [F3](../volumes/F3-set-theory.md), [F5](../volumes/F5-computability.md). Cited works: 3.
+- **André Joyal** - Volumes: [F14](../volumes/F14-monoidal-categories.md). Cited works: 4.
+- **Ross Street** - Volumes: [F14](../volumes/F14-monoidal-categories.md). Cited works: 4.
+- **Gregory J. Chaitin** - Volumes: [F5](../volumes/F5-computability.md). Cited works: 3.
+- **James P. Jones** - Volumes: [F5](../volumes/F5-computability.md). Cited works: 3.
+- **Menachem Magidor** - Volumes: [F9](../volumes/F9-forcing.md). Cited works: 3.
+- **Assia Mahboubi** - Volumes: [F4](../volumes/F4-formal-mathematics.md). Cited works: 3.
+- **Donald A. Martin** - Volumes: [F9](../volumes/F9-forcing.md). Cited works: 3.
+- **Yuri Matiyasevich** - Volumes: [F5](../volumes/F5-computability.md). Cited works: 3.
+- **John C. Reynolds** - Volumes: [F7](../volumes/F7-type-theory.md). Cited works: 3.
+- **Julia Robinson** - Volumes: [F5](../volumes/F5-computability.md). Cited works: 3.
+- **Dana Scott** - Volumes: [F9](../volumes/F9-forcing.md). Cited works: 3.
+- **Robert I. Soare** - Volumes: [F5](../volumes/F5-computability.md). Cited works: 3.
+- **Robert M. Solovay** - Volumes: [F9](../volumes/F9-forcing.md). Cited works: 3.
+
+## Algebra
+
+- **Issai Schur** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A10](../volumes/A10-homological-algebra.md), [N7](../volumes/N7-functional-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [G12](../volumes/G12-lie-groups.md) and 6 more. Cited works: 12.
+- **Emil Artin** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [A3](../volumes/A3-groups.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [N5](../volumes/N5-complex-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [N23](../volumes/N23-special-functions-asymptotics-approximation.md) and 5 more. Cited works: 11.
+- **Arthur Cayley** - Volumes: [F6](../volumes/F6-category-theory.md), [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [N2](../volumes/N2-multivariable-calculus.md), [N10](../volumes/N10-dynamical-systems.md), [G2](../volumes/G2-classical-geometry.md), [G17](../volumes/G17-geometric-group-theory.md) and 2 more. Cited works: 8.
+- **Emmy Noether** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md) and 2 more. Cited works: 8.
+- **Serge Lang** - Volumes: [S9](../volumes/S9-ratio-and-rate.md), [S10](../volumes/S10-integers-and-rational-numbers.md), [S19](../volumes/S19-trigonometry.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [G7](../volumes/G7-algebraic-varieties.md) and 2 more. Cited works: 7.
+- **Thomas Hawkins** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A9](../volumes/A9-lie-algebras.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [G2](../volumes/G2-classical-geometry.md), [G4](../volumes/G4-manifolds.md) and 1 more. Cited works: 7.
+- **David A. Cox** - Volumes: [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md), [A7](../volumes/A7-commutative-algebra.md), [N5](../volumes/N5-complex-analysis.md), [G6](../volumes/G6-riemann-surfaces.md), [G7](../volumes/G7-algebraic-varieties.md), [T2](../volumes/T2-algebraic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md) and 1 more. Cited works: 4.
+- **William Rowan Hamilton** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [A6](../volumes/A6-modules.md), [N9](../volumes/N9-partial-differential-equations.md), [G2](../volumes/G2-classical-geometry.md), [G4](../volumes/G4-manifolds.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 5.
+- **Sheldon Axler** - Volumes: [S18](../volumes/S18-exponentials-and-logarithms.md), [S19](../volumes/S19-trigonometry.md), [S24](../volumes/S24-precalculus.md), [F4](../volumes/F4-formal-mathematics.md), [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N5](../volumes/N5-complex-analysis.md). Cited works: 3.
+- **Georg Frobenius** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [G12](../volumes/G12-lie-groups.md), [T2](../volumes/T2-algebraic-number-theory.md), [D2](../volumes/D2-combinatorics.md). Cited works: 8.
+- **Wolfgang Krull** - Volumes: [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md), [G7](../volumes/G7-algebraic-varieties.md), [G13](../volumes/G13-schemes.md), [T5](../volumes/T5-local-fields.md). Cited works: 7.
+- **Ferdinand Georg Frobenius** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [G4](../volumes/G4-manifolds.md), [D2](../volumes/D2-combinatorics.md). Cited works: 6.
+- **Charles Hermite** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [G12](../volumes/G12-lie-groups.md), [T2](../volumes/T2-algebraic-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md), [C7](../volumes/C7-combinatorial-optimization.md). Cited works: 6.
+- **James Joseph Sylvester** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A9](../volumes/A9-lie-algebras.md), [N2](../volumes/N2-multivariable-calculus.md), [G2](../volumes/G2-classical-geometry.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md). Cited works: 5.
+- **Ernst Witt** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A4](../volumes/A4-rings.md), [A6](../volumes/A6-modules.md), [A9](../volumes/A9-lie-algebras.md), [T5](../volumes/T5-local-fields.md), [D5](../volumes/D5-coding-theory.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 5.
+- **I. M. Gelfand** - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S14](../volumes/S14-linear-functions.md), [S17](../volumes/S17-functions-and-graphs.md), [S19](../volumes/S19-trigonometry.md), [S23](../volumes/S23-vectors-and-complex-numbers.md), [S24](../volumes/S24-precalculus.md), [A9](../volumes/A9-lie-algebras.md). Cited works: 4.
+- **Israel Kleiner** - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S17](../volumes/S17-functions-and-graphs.md), [S24](../volumes/S24-precalculus.md), [F1](../volumes/F1-proofs.md), [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md). Cited works: 4.
+- **Samuel Eilenberg** - Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md), [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [N20](../volumes/N20-geometric-measure-theory.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 10.
+- **Leopold Kronecker** - Volumes: [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md), [G7](../volumes/G7-algebraic-varieties.md), [G17](../volumes/G17-geometric-group-theory.md), [T2](../volumes/T2-algebraic-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 5.
+- **Ernst Steinitz** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md). Cited works: 3.
+- [Girolamo Cardano](https://mathshistory.st-andrews.ac.uk/Biographies/Cardan/) - Volumes: [S13](../volumes/S13-data-and-chance.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S17](../volumes/S17-functions-and-graphs.md), [S21](../volumes/S21-counting-and-probability.md), [S23](../volumes/S23-vectors-and-complex-numbers.md), [A5](../volumes/A5-galois-theory.md). Cited works: 1.
+- **Hans Zassenhaus** - Volumes: [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [G12](../volumes/G12-lie-groups.md), [T2](../volumes/T2-algebraic-number-theory.md), [T5](../volumes/T5-local-fields.md). Cited works: 5.
+- **Peter Gustav Lejeune Dirichlet** - Volumes: [A5](../volumes/A5-galois-theory.md), [A7](../volumes/A7-commutative-algebra.md), [N8](../volumes/N8-fourier-analysis.md), [T1](../volumes/T1-elementary-number-theory.md), [T2](../volumes/T2-algebraic-number-theory.md). Cited works: 4.
+- **Otto Schreier** - Volumes: [A3](../volumes/A3-groups.md), [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md), [G12](../volumes/G12-lie-groups.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 4.
+- **Richard Brauer** - Volumes: [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A10](../volumes/A10-homological-algebra.md), [T2](../volumes/T2-algebraic-number-theory.md). Cited works: 5.
+- **Heinz Prüfer** - Volumes: [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md), [N4](../volumes/N4-ordinary-differential-equations.md), [D1](../volumes/D1-discrete-mathematics.md). Cited works: 4.
+- **Garrett Birkhoff** - Volumes: [A9](../volumes/A9-lie-algebras.md), [G12](../volumes/G12-lie-groups.md), [D1](../volumes/D1-discrete-mathematics.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
+- **William Burnside** - Volumes: [A3](../volumes/A3-groups.md), [A8](../volumes/A8-representations-of-finite-groups.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md). Cited works: 3.
+- **Hyman Bass** - Volumes: [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 5.
+- **Reinhold Baer** - Volumes: [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 4.
+- **Gilbert Strang** - Volumes: [S23](../volumes/S23-vectors-and-complex-numbers.md), [A1](../volumes/A1-linear-algebra.md), [C5](../volumes/C5-data-analysis.md). Cited works: 4.
+- **Peter Gabriel** - Volumes: [F6](../volumes/F6-category-theory.md), [A6](../volumes/A6-modules.md), [A9](../volumes/A9-lie-algebras.md). Cited works: 3.
+- **Évariste Galois** - Volumes: [A5](../volumes/A5-galois-theory.md), [T1](../volumes/T1-elementary-number-theory.md), [D5](../volumes/D5-coding-theory.md). Cited works: 3.
+- **Irving Kaplansky** - Volumes: [A4](../volumes/A4-rings.md), [A6](../volumes/A6-modules.md), [D1](../volumes/D1-discrete-mathematics.md). Cited works: 3.
+- **János Kollár** - Volumes: [A7](../volumes/A7-commutative-algebra.md), [G7](../volumes/G7-algebraic-varieties.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
+- **Bertram Kostant** - Volumes: [A9](../volumes/A9-lie-algebras.md), [A10](../volumes/A10-homological-algebra.md), [G12](../volumes/G12-lie-groups.md). Cited works: 3.
+- **E. H. Moore** - Volumes: [A5](../volumes/A5-galois-theory.md), [A8](../volumes/A8-representations-of-finite-groups.md), [G1](../volumes/G1-topology.md). Cited works: 3.
+- **B. L. van der Waerden** - Volumes: [A9](../volumes/A9-lie-algebras.md), [N16](../volumes/N16-ergodic-theory.md), [D1](../volumes/D1-discrete-mathematics.md). Cited works: 3.
+- **Helmut Wielandt** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [N12](../volumes/N12-spectral-theory.md). Cited works: 3.
+- [Ferdinand Lindemann](https://mathshistory.st-andrews.ac.uk/Biographies/Lindemann/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [A5](../volumes/A5-galois-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 1.
+- **Matej Balog** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
+- **Pavel Etingof** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [A9](../volumes/A9-lie-algebras.md). Cited works: 3.
+- **James E. Humphreys** - Volumes: [A9](../volumes/A9-lie-algebras.md), [G12](../volumes/G12-lie-groups.md). Cited works: 3.
+- **T. Y. Lam** - Volumes: [A6](../volumes/A6-modules.md), [T5](../volumes/T5-local-fields.md). Cited works: 3.
+- **Francisco J. R. Ruiz** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
+- [Pierre Laurent Wantzel](https://mathshistory.st-andrews.ac.uk/Biographies/Wantzel/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [A5](../volumes/A5-galois-theory.md). Cited works: 1.
+- [Sun Zi](https://mathshistory.st-andrews.ac.uk/Biographies/Sun_Zi/) - Volumes: [S3](../volumes/S3-multiplying-and-dividing.md), [A4](../volumes/A4-rings.md). Cited through the MacTutor biography.
+- **Amnon Neeman** - Volumes: [A10](../volumes/A10-homological-algebra.md). Cited works: 3.
+- **Pierre Samuel** - Volumes: [A7](../volumes/A7-commutative-algebra.md). Cited works: 3.
+- **Virginia Vassilevska Williams** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md). Cited works: 3.
+- **Renfei Zhou** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md). Cited works: 3.
+- [Qin Jiushao](https://mathshistory.st-andrews.ac.uk/Biographies/Qin_Jiushao/) - Volumes: [A4](../volumes/A4-rings.md). Cited through the MacTutor biography.
+
+## Analysis
+
+- [Leonhard Euler](https://mathshistory.st-andrews.ac.uk/Biographies/Euler/) - Volumes: [S10](../volumes/S10-integers-and-rational-numbers.md), [S11](../volumes/S11-expressions-and-equations.md), [S16](../volumes/S16-euclidean-geometry.md), [S17](../volumes/S17-functions-and-graphs.md), [S18](../volumes/S18-exponentials-and-logarithms.md), [S20](../volumes/S20-sequences-and-series.md), [S23](../volumes/S23-vectors-and-complex-numbers.md), [S24](../volumes/S24-precalculus.md) and 23 more. Cited works: 29.
+- [Carl Friedrich Gauss](https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/) - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S14](../volumes/S14-linear-functions.md), [S16](../volumes/S16-euclidean-geometry.md), [S20](../volumes/S20-sequences-and-series.md), [S22](../volumes/S22-statistics.md), [S23](../volumes/S23-vectors-and-complex-numbers.md), [S24](../volumes/S24-precalculus.md), [F1](../volumes/F1-proofs.md) and 23 more. Cited works: 14.
+- **David Hilbert** - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S16](../volumes/S16-euclidean-geometry.md), [S18](../volumes/S18-exponentials-and-logarithms.md), [F5](../volumes/F5-computability.md), [A1](../volumes/A1-linear-algebra.md), [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md) and 20 more. Cited works: 19.
+- **Hermann Weyl** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A9](../volumes/A9-lie-algebras.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [N11](../volumes/N11-elliptic-equations.md) and 14 more. Cited works: 17.
+- **John von Neumann** - Volumes: [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N10](../volumes/N10-dynamical-systems.md), [N12](../volumes/N12-spectral-theory.md) and 10 more. Cited works: 20.
+- **Terence Tao** - Volumes: [S20](../volumes/S20-sequences-and-series.md), [F1](../volumes/F1-proofs.md), [F4](../volumes/F4-formal-mathematics.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md) and 7 more. Cited works: 17.
+- **Carl Gustav Jacob Jacobi** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N5](../volumes/N5-complex-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [G4](../volumes/G4-manifolds.md), [G6](../volumes/G6-riemann-surfaces.md) and 6 more. Cited works: 8.
+- **G. H. Hardy** - Volumes: [S10](../volumes/S10-integers-and-rational-numbers.md), [S12](../volumes/S12-geometry-and-transformations.md), [F1](../volumes/F1-proofs.md), [N1](../volumes/N1-calculus.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [N12](../volumes/N12-spectral-theory.md) and 6 more. Cited works: 6.
+- **Camille Jordan** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N5](../volumes/N5-complex-analysis.md) and 6 more. Cited works: 6.
+- [Bernhard Riemann](https://mathshistory.st-andrews.ac.uk/Biographies/Riemann/) - Volumes: [S24](../volumes/S24-precalculus.md), [N1](../volumes/N1-calculus.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N5](../volumes/N5-complex-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md) and 6 more. Cited works: 6.
+- **Felix Hausdorff** - Volumes: [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md) and 5 more. Cited works: 7.
+- **Adolf Hurwitz** - Volumes: [A8](../volumes/A8-representations-of-finite-groups.md), [N5](../volumes/N5-complex-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md), [G3](../volumes/G3-curves-and-surfaces.md), [G6](../volumes/G6-riemann-surfaces.md), [G7](../volumes/G7-algebraic-varieties.md), [G12](../volumes/G12-lie-groups.md) and 4 more. Cited works: 11.
+- [Joseph-Louis Lagrange](https://mathshistory.st-andrews.ac.uk/Biographies/Lagrange/) - Volumes: [A5](../volumes/A5-galois-theory.md), [N1](../volumes/N1-calculus.md), [N2](../volumes/N2-multivariable-calculus.md), [N6](../volumes/N6-measure.md), [N9](../volumes/N9-partial-differential-equations.md), [N11](../volumes/N11-elliptic-equations.md), [G3](../volumes/G3-curves-and-surfaces.md), [T1](../volumes/T1-elementary-number-theory.md) and 4 more. Cited works: 11.
+- **Norbert Wiener** - Volumes: [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N12](../volumes/N12-spectral-theory.md), [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [P3](../volumes/P3-probability-theory.md) and 3 more. Cited works: 11.
+- **Jacques Hadamard** - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [N1](../volumes/N1-calculus.md), [N2](../volumes/N2-multivariable-calculus.md), [N5](../volumes/N5-complex-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [G8](../volumes/G8-riemannian-geometry.md), [T1](../volumes/T1-elementary-number-theory.md) and 2 more. Cited works: 10.
+- **Henri Lebesgue** - Volumes: [F9](../volumes/F9-forcing.md), [N1](../volumes/N1-calculus.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N20](../volumes/N20-geometric-measure-theory.md) and 2 more. Cited works: 7.
+- **Richard Courant** - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [S24](../volumes/S24-precalculus.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N7](../volumes/N7-functional-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N11](../volumes/N11-elliptic-equations.md) and 2 more. Cited works: 6.
+- **Oskar Perron** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N5](../volumes/N5-complex-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [N11](../volumes/N11-elliptic-equations.md), [N13](../volumes/N13-harmonic-analysis.md), [G6](../volumes/G6-riemann-surfaces.md) and 2 more. Cited works: 5.
+- [Karl Weierstrass](https://mathshistory.st-andrews.ac.uk/Biographies/Weierstrass/) - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A4](../volumes/A4-rings.md), [N1](../volumes/N1-calculus.md), [N3](../volumes/N3-real-analysis.md), [N5](../volumes/N5-complex-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [G3](../volumes/G3-curves-and-surfaces.md), [G6](../volumes/G6-riemann-surfaces.md) and 1 more. Cited works: 8.
+- [Augustin-Louis Cauchy](https://mathshistory.st-andrews.ac.uk/Biographies/Cauchy/) - Volumes: [S24](../volumes/S24-precalculus.md), [F1](../volumes/F1-proofs.md), [N1](../volumes/N1-calculus.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N5](../volumes/N5-complex-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md), [D2](../volumes/D2-combinatorics.md) and 1 more. Cited works: 7.
+- **Paul R. Halmos** - Volumes: [F1](../volumes/F1-proofs.md), [F3](../volumes/F3-set-theory.md), [F4](../volumes/F4-formal-mathematics.md), [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N16](../volumes/N16-ergodic-theory.md), [D1](../volumes/D1-discrete-mathematics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 9.
+- **Stefan Banach** - Volumes: [F3](../volumes/F3-set-theory.md), [N1](../volumes/N1-calculus.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 8.
+- [Émile Borel](https://mathshistory.st-andrews.ac.uk/Biographies/Borel/) - Volumes: [N1](../volumes/N1-calculus.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N16](../volumes/N16-ergodic-theory.md), [T8](../volumes/T8-diophantine-approximation.md), [P1](../volumes/P1-probability.md), [P3](../volumes/P3-probability-theory.md). Cited works: 5.
+- [Isaac Newton](https://mathshistory.st-andrews.ac.uk/Biographies/Newton/) - Volumes: [S24](../volumes/S24-precalculus.md), [A5](../volumes/A5-galois-theory.md), [N1](../volumes/N1-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N9](../volumes/N9-partial-differential-equations.md), [G7](../volumes/G7-algebraic-varieties.md), [T4](../volumes/T4-elliptic-curves.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 5.
+- **Mark Kac** - Volumes: [N9](../volumes/N9-partial-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [N12](../volumes/N12-spectral-theory.md), [N16](../volumes/N16-ergodic-theory.md), [D4](../volumes/D4-probabilistic-method.md), [P1](../volumes/P1-probability.md), [P4](../volumes/P4-stochastic-processes.md), [P5](../volumes/P5-information-theory.md). Cited works: 4.
+- **Christiaan Huygens** - Volumes: [S8](../volumes/S8-patterns-rules-and-data.md), [S13](../volumes/S13-data-and-chance.md), [S21](../volumes/S21-counting-and-probability.md), [S24](../volumes/S24-precalculus.md), [N2](../volumes/N2-multivariable-calculus.md), [N9](../volumes/N9-partial-differential-equations.md), [P1](../volumes/P1-probability.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 3.
+- [Pierre de Fermat](https://mathshistory.st-andrews.ac.uk/Biographies/Fermat/) - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S14](../volumes/S14-linear-functions.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S16](../volumes/S16-euclidean-geometry.md), [S21](../volumes/S21-counting-and-probability.md), [S24](../volumes/S24-precalculus.md), [N1](../volumes/N1-calculus.md), [T4](../volumes/T4-elliptic-curves.md). Cited works: 1.
+- **Niels Henrik Abel** - Volumes: [A5](../volumes/A5-galois-theory.md), [N1](../volumes/N1-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N5](../volumes/N5-complex-analysis.md), [G6](../volumes/G6-riemann-surfaces.md), [T4](../volumes/T4-elliptic-curves.md), [D2](../volumes/D2-combinatorics.md). Cited works: 6.
+- **Giuseppe Peano** - Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [A1](../volumes/A1-linear-algebra.md), [N1](../volumes/N1-calculus.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N4](../volumes/N4-ordinary-differential-equations.md). Cited works: 5.
+- **Marshall H. Stone** - Volumes: [F2](../volumes/F2-logic.md), [F6](../volumes/F6-category-theory.md), [F9](../volumes/F9-forcing.md), [N3](../volumes/N3-real-analysis.md), [N7](../volumes/N7-functional-analysis.md), [N12](../volumes/N12-spectral-theory.md), [G1](../volumes/G1-topology.md). Cited works: 5.
+- **Ernst Lindelöf** - Volumes: [N1](../volumes/N1-calculus.md), [N3](../volumes/N3-real-analysis.md), [N4](../volumes/N4-ordinary-differential-equations.md), [G1](../volumes/G1-topology.md), [G3](../volumes/G3-curves-and-surfaces.md), [T3](../volumes/T3-analytic-number-theory.md), [C1](../volumes/C1-numerical-analysis.md). Cited works: 4.
+- [Nicole Oresme](https://mathshistory.st-andrews.ac.uk/Biographies/Oresme/) - Volumes: [S8](../volumes/S8-patterns-rules-and-data.md), [S9](../volumes/S9-ratio-and-rate.md), [S14](../volumes/S14-linear-functions.md), [S17](../volumes/S17-functions-and-graphs.md), [S18](../volumes/S18-exponentials-and-logarithms.md), [S20](../volumes/S20-sequences-and-series.md), [N1](../volumes/N1-calculus.md). Cited through the MacTutor biography.
+- **Elias M. Stein** - Volumes: [N5](../volumes/N5-complex-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [N11](../volumes/N11-elliptic-equations.md), [N13](../volumes/N13-harmonic-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 11.
+- **Frigyes Riesz** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N12](../volumes/N12-spectral-theory.md). Cited works: 7.
+- **Sergei Bernstein** - Volumes: [N3](../volumes/N3-real-analysis.md), [N11](../volumes/N11-elliptic-equations.md), [N20](../volumes/N20-geometric-measure-theory.md), [G3](../volumes/G3-curves-and-surfaces.md), [P1](../volumes/P1-probability.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 6.
+- **Maurice Fréchet** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [G1](../volumes/G1-topology.md). Cited works: 6.
+- **Edmund Landau** - Volumes: [F1](../volumes/F1-proofs.md), [N1](../volumes/N1-calculus.md), [N3](../volumes/N3-real-analysis.md), [N5](../volumes/N5-complex-analysis.md), [T2](../volumes/T2-algebraic-number-theory.md), [T3](../volumes/T3-analytic-number-theory.md). Cited works: 6.
+- **R. E. A. C. Paley** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [D3](../volumes/D3-graph-theory.md), [D5](../volumes/D5-coding-theory.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md), [P6](../volumes/P6-stochastic-calculus.md). Cited works: 6.
+- **Wacław Sierpiński** - Volumes: [F9](../volumes/F9-forcing.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [N10](../volumes/N10-dynamical-systems.md), [N13](../volumes/N13-harmonic-analysis.md). Cited works: 6.
+- **Andrey Kolmogorov** - Volumes: [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [G13](../volumes/G13-schemes.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md). Cited works: 5.
+- [Vito Volterra](https://mathshistory.st-andrews.ac.uk/Biographies/Volterra/) - Volumes: [N1](../volumes/N1-calculus.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N6](../volumes/N6-measure.md), [G4](../volumes/G4-manifolds.md). Cited works: 4.
+- **Lawrence C. Evans** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N11](../volumes/N11-elliptic-equations.md), [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 3.
+- **Israel M. Gelfand** - Volumes: [S11](../volumes/S11-expressions-and-equations.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S17](../volumes/S17-functions-and-graphs.md), [S20](../volumes/S20-sequences-and-series.md), [N8](../volumes/N8-fourier-analysis.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 3.
+- **Alfred Haar** - Volumes: [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [G12](../volumes/G12-lie-groups.md), [C1](../volumes/C1-numerical-analysis.md), [C6](../volumes/C6-signal-processing.md). Cited works: 3.
+- **Walter Rudin** - Volumes: [N1](../volumes/N1-calculus.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N7](../volumes/N7-functional-analysis.md), [N12](../volumes/N12-spectral-theory.md), [N16](../volumes/N16-ergodic-theory.md). Cited works: 3.
+- [Jacob Bernoulli](https://mathshistory.st-andrews.ac.uk/Biographies/Bernoulli_Jacob/) - Volumes: [S13](../volumes/S13-data-and-chance.md), [S18](../volumes/S18-exponentials-and-logarithms.md), [S21](../volumes/S21-counting-and-probability.md), [S24](../volumes/S24-precalculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [P1](../volumes/P1-probability.md). Cited works: 2.
+- [John Wallis](https://mathshistory.st-andrews.ac.uk/Biographies/Wallis/) - Volumes: [S5](../volumes/S5-fractions.md), [S18](../volumes/S18-exponentials-and-logarithms.md), [S20](../volumes/S20-sequences-and-series.md), [S21](../volumes/S21-counting-and-probability.md), [S24](../volumes/S24-precalculus.md), [N1](../volumes/N1-calculus.md). Cited works: 2.
+- **Jean Bourgain** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [G12](../volumes/G12-lie-groups.md), [T3](../volumes/T3-analytic-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 6.
+- **Shizuo Kakutani** - Volumes: [N6](../volumes/N6-measure.md), [N9](../volumes/N9-partial-differential-equations.md), [N16](../volumes/N16-ergodic-theory.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md). Cited works: 6.
+- **Jürgen Moser** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [N11](../volumes/N11-elliptic-equations.md), [N20](../volumes/N20-geometric-measure-theory.md), [G16](../volumes/G16-symplectic-geometry.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 6.
+- **Enrico Bombieri** - Volumes: [N11](../volumes/N11-elliptic-equations.md), [N20](../volumes/N20-geometric-measure-theory.md), [G3](../volumes/G3-curves-and-surfaces.md), [T3](../volumes/T3-analytic-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 5.
+- **Constantin Carathéodory** - Volumes: [N5](../volumes/N5-complex-analysis.md), [N6](../volumes/N6-measure.md), [N20](../volumes/N20-geometric-measure-theory.md), [G2](../volumes/G2-classical-geometry.md), [C4](../volumes/C4-optimization.md). Cited works: 5.
+- **Jean Dieudonné** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [G1](../volumes/G1-topology.md), [G2](../volumes/G2-classical-geometry.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 5.
+- **Otto Hölder** - Volumes: [A3](../volumes/A3-groups.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N11](../volumes/N11-elliptic-equations.md), [N23](../volumes/N23-special-functions-asymptotics-approximation.md). Cited works: 5.
+- **Joseph Liouville** - Volumes: [A5](../volumes/A5-galois-theory.md), [N4](../volumes/N4-ordinary-differential-equations.md), [G3](../volumes/G3-curves-and-surfaces.md), [T8](../volumes/T8-diophantine-approximation.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 5.
+- **Hermann Amandus Schwarz** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [N5](../volumes/N5-complex-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N20](../volumes/N20-geometric-measure-theory.md), [G6](../volumes/G6-riemann-surfaces.md). Cited works: 5.
+- **Aurel Wintner** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [N12](../volumes/N12-spectral-theory.md), [N16](../volumes/N16-ergodic-theory.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md). Cited works: 5.
+- **Andrei N. Kolmogorov** - Volumes: [F5](../volumes/F5-computability.md), [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md), [P8](../volumes/P8-high-dimensional-probability.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 4.
+- **Gerald B. Folland** - Volumes: [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [G12](../volumes/G12-lie-groups.md). Cited works: 3.
+- **Philip Hartman** - Volumes: [N4](../volumes/N4-ordinary-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [N11](../volumes/N11-elliptic-equations.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md). Cited works: 3.
+- [Joseph Fourier](https://mathshistory.st-andrews.ac.uk/Biographies/Fourier/) - Volumes: [F4](../volumes/F4-formal-mathematics.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [C4](../volumes/C4-optimization.md). Cited works: 2.
+- **Eberhard Hopf** - Volumes: [N9](../volumes/N9-partial-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [N11](../volumes/N11-elliptic-equations.md), [N16](../volumes/N16-ergodic-theory.md). Cited works: 7.
+- **Morris W. Hirsch** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [G9](../volumes/G9-differential-topology.md). Cited works: 5.
+- **A. Khintchine** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [T8](../volumes/T8-diophantine-approximation.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 5.
+- **Peter D. Lax** - Volumes: [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N11](../volumes/N11-elliptic-equations.md). Cited works: 4.
+- **Pierre-Louis Lions** - Volumes: [N9](../volumes/N9-partial-differential-equations.md), [N13](../volumes/N13-harmonic-analysis.md), [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md). Cited works: 4.
+- **Marcel Riesz** - Volumes: [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [T3](../volumes/T3-analytic-number-theory.md). Cited works: 4.
+- **Andrey Tychonoff** - Volumes: [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [G1](../volumes/G1-topology.md). Cited works: 4.
+- **Manfred Einsiedler** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md), [G12](../volumes/G12-lie-groups.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 3.
+- **Peter Henrici** - Volumes: [N9](../volumes/N9-partial-differential-equations.md), [N12](../volumes/N12-spectral-theory.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
+- **Fritz John** - Volumes: [N9](../volumes/N9-partial-differential-equations.md), [N11](../volumes/N11-elliptic-equations.md), [N13](../volumes/N13-harmonic-analysis.md), [C4](../volumes/C4-optimization.md). Cited works: 3.
+- **Cornelius Lanczos** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [N5](../volumes/N5-complex-analysis.md), [N12](../volumes/N12-spectral-theory.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
+- **John C. Oxtoby** - Volumes: [F9](../volumes/F9-forcing.md), [N3](../volumes/N3-real-analysis.md), [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md). Cited works: 3.
+- **Erhard Schmidt** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N7](../volumes/N7-functional-analysis.md), [P8](../volumes/P8-high-dimensional-probability.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
+- **Hugo Steinhaus** - Volumes: [F9](../volumes/F9-forcing.md), [N3](../volumes/N3-real-analysis.md), [N7](../volumes/N7-functional-analysis.md), [C5](../volumes/C5-data-analysis.md). Cited works: 3.
+- **Edward Charles Titchmarsh** - Volumes: [N5](../volumes/N5-complex-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [T3](../volumes/T3-analytic-number-theory.md). Cited works: 3.
+- **Giuseppe Vitali** - Volumes: [N6](../volumes/N6-measure.md), [N20](../volumes/N20-geometric-measure-theory.md), [P1](../volumes/P1-probability.md), [P3](../volumes/P3-probability-theory.md). Cited works: 3.
+- **Shing-Tung Yau** - Volumes: [N12](../volumes/N12-spectral-theory.md), [N20](../volumes/N20-geometric-measure-theory.md), [G8](../volumes/G8-riemannian-geometry.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
+- [Johann Heinrich Lambert](https://mathshistory.st-andrews.ac.uk/Biographies/Lambert/) - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [N1](../volumes/N1-calculus.md), [G3](../volumes/G3-curves-and-surfaces.md), [T1](../volumes/T1-elementary-number-theory.md). Cited works: 1.
+- **Louis Nirenberg** - Volumes: [N9](../volumes/N9-partial-differential-equations.md), [N11](../volumes/N11-elliptic-equations.md), [N13](../volumes/N13-harmonic-analysis.md). Cited works: 9.
+- **A. S. Besicovitch** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 7.
+- **Ennio De Giorgi** - Volumes: [N11](../volumes/N11-elliptic-equations.md), [N20](../volumes/N20-geometric-measure-theory.md), [G3](../volumes/G3-curves-and-surfaces.md). Cited works: 7.
+- **Elliott H. Lieb** - Volumes: [N11](../volumes/N11-elliptic-equations.md), [N12](../volumes/N12-spectral-theory.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 6.
+- **J. E. Littlewood** - Volumes: [N6](../volumes/N6-measure.md), [N10](../volumes/N10-dynamical-systems.md), [N13](../volumes/N13-harmonic-analysis.md). Cited works: 6.
+- **Benjamin Weiss** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 6.
+- **George D. Birkhoff** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md), [D3](../volumes/D3-graph-theory.md). Cited works: 5.
+- **Richard Schoen** - Volumes: [N11](../volumes/N11-elliptic-equations.md), [N20](../volumes/N20-geometric-measure-theory.md), [G8](../volumes/G8-riemannian-geometry.md). Cited works: 5.
+- **Ludwig Bieberbach** - Volumes: [N5](../volumes/N5-complex-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md), [G8](../volumes/G8-riemannian-geometry.md). Cited works: 4.
+- **Lennart Carleson** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [N10](../volumes/N10-dynamical-systems.md), [N13](../volumes/N13-harmonic-analysis.md). Cited works: 4.
+- **Enrico Giusti** - Volumes: [N11](../volumes/N11-elliptic-equations.md), [N20](../volumes/N20-geometric-measure-theory.md), [G3](../volumes/G3-curves-and-surfaces.md). Cited works: 4.
+- **John H. Hubbard** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md). Cited works: 4.
+- **Yitzhak Katznelson** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md). Cited works: 4.
+- **Renato Caccioppoli** - Volumes: [N3](../volumes/N3-real-analysis.md), [N11](../volumes/N11-elliptic-equations.md), [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 3.
+- **Guy David** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md), [D2](../volumes/D2-combinatorics.md). Cited works: 3.
+- **Israel Gelfand** - Volumes: [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [G13](../volumes/G13-schemes.md). Cited works: 3.
+- **Hans Hahn** - Volumes: [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [T5](../volumes/T5-local-fields.md). Cited works: 3.
+- **Edwin Hewitt** - Volumes: [N7](../volumes/N7-functional-analysis.md), [G1](../volumes/G1-topology.md), [P3](../volumes/P3-probability-theory.md). Cited works: 3.
+- **Lars Hörmander** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N13](../volumes/N13-harmonic-analysis.md). Cited works: 3.
+- **Victor J. Katz** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [N6](../volumes/N6-measure.md), [G4](../volumes/G4-manifolds.md). Cited works: 3.
+- **Alfred J. Lotka** - Volumes: [N4](../volumes/N4-ordinary-differential-equations.md), [N9](../volumes/N9-partial-differential-equations.md), [P4](../volumes/P4-stochastic-processes.md). Cited works: 3.
+- **Marston Morse** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md), [G9](../volumes/G9-differential-topology.md). Cited works: 3.
+- **Rami Shakarchi** - Volumes: [N5](../volumes/N5-complex-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md). Cited works: 3.
+- [Ulisse Dini](https://mathshistory.st-andrews.ac.uk/Biographies/Dini/) - Volumes: [N1](../volumes/N1-calculus.md), [N3](../volumes/N3-real-analysis.md), [N8](../volumes/N8-fourier-analysis.md). Cited works: 1.
+- [Gottfried Wilhelm von Leibniz](https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/) - Volumes: [S21](../volumes/S21-counting-and-probability.md), [S24](../volumes/S24-precalculus.md), [N1](../volumes/N1-calculus.md). Cited through the MacTutor biography.
+- **Barry Simon** - Volumes: [N12](../volumes/N12-spectral-theory.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 9.
+- **Charles Fefferman** - Volumes: [S23](../volumes/S23-vectors-and-complex-numbers.md), [N13](../volumes/N13-harmonic-analysis.md). Cited works: 8.
+- **Herbert Federer** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md), [G9](../volumes/G9-differential-topology.md). Cited works: 6.
+- **Tosio Kato** - Volumes: [N12](../volumes/N12-spectral-theory.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 5.
+- **Mario Miranda** - Volumes: [N11](../volumes/N11-elliptic-equations.md), [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 5.
+- **Juliusz Schauder** - Volumes: [N7](../volumes/N7-functional-analysis.md), [N11](../volumes/N11-elliptic-equations.md). Cited works: 5.
+- **Luigi Ambrosio** - Volumes: [N11](../volumes/N11-elliptic-equations.md), [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 4.
+- **A. P. Calderón** - Volumes: [N11](../volumes/N11-elliptic-equations.md), [N13](../volumes/N13-harmonic-analysis.md). Cited works: 4.
+- **Peter W. Jones** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 4.
+- **Randall J. LeVeque** - Volumes: [N9](../volumes/N9-partial-differential-equations.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 4.
+- **Donald S. Ornstein** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 4.
+- **Vladimir A. Rokhlin** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [G9](../volumes/G9-differential-topology.md). Cited works: 4.
+- **Hong Wang** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 4.
+- **Joshua Zahl** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 4.
+- **A. Zygmund** - Volumes: [N11](../volumes/N11-elliptic-equations.md), [N13](../volumes/N13-harmonic-analysis.md). Cited works: 4.
+- **Roy L. Adler** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md). Cited works: 3.
+- **Kurt Friedrichs** - Volumes: [N9](../volumes/N9-partial-differential-equations.md), [N12](../volumes/N12-spectral-theory.md). Cited works: 3.
+- **Aaron Naber** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md), [G8](../volumes/G8-riemannian-geometry.md). Cited works: 3.
+- **Charles C. Pugh** - Volumes: [N3](../volumes/N3-real-analysis.md), [N10](../volumes/N10-dynamical-systems.md). Cited works: 3.
+- **Erwin Schrödinger** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [N12](../volumes/N12-spectral-theory.md). Cited works: 3.
+- **Jeffrey Shallit** - Volumes: [F1](../volumes/F1-proofs.md), [N16](../volumes/N16-ergodic-theory.md). Cited works: 3.
+- **Michael Shub** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [C9](../volumes/C9-cryptography.md). Cited works: 3.
+- **Guido Weiss** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [N13](../volumes/N13-harmonic-analysis.md). Cited works: 3.
+- [Eduard Heine](https://mathshistory.st-andrews.ac.uk/Biographies/Heine/) - Volumes: [N1](../volumes/N1-calculus.md), [N3](../volumes/N3-real-analysis.md). Cited works: 1.
+- [Caspar Wessel](https://mathshistory.st-andrews.ac.uk/Biographies/Wessel/) - Volumes: [S23](../volumes/S23-vectors-and-complex-numbers.md), [N5](../volumes/N5-complex-analysis.md). Cited works: 1.
+- [Thomas Simpson](https://mathshistory.st-andrews.ac.uk/Biographies/Simpson/) - Volumes: [S8](../volumes/S8-patterns-rules-and-data.md), [N1](../volumes/N1-calculus.md). Cited through the MacTutor biography.
+- [Brook Taylor](https://mathshistory.st-andrews.ac.uk/Biographies/Taylor/) - Volumes: [S24](../volumes/S24-precalculus.md), [N1](../volumes/N1-calculus.md). Cited through the MacTutor biography.
+- **Harry Furstenberg** - Volumes: [N16](../volumes/N16-ergodic-theory.md). Cited works: 8.
+- **Camillo De Lellis** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 7.
+- **Leon Simon** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 7.
+- **Otis Chodosh** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 5.
+- **Ronald R. Coifman** - Volumes: [N13](../volumes/N13-harmonic-analysis.md). Cited works: 5.
+- **Guido De Philippis** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 5.
+- **Yakov G. Sinai** - Volumes: [N16](../volumes/N16-ergodic-theory.md). Cited works: 5.
+- **E. M. Stein** - Volumes: [N13](../volumes/N13-harmonic-analysis.md). Cited works: 5.
+- **Francesco Maggi** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 4.
+- **David Preiss** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 4.
+- **Michael Reed** - Volumes: [N12](../volumes/N12-spectral-theory.md). Cited works: 4.
+- **James Serrin** - Volumes: [N11](../volumes/N11-elliptic-equations.md). Cited works: 4.
+- **Rufus Bowen** - Volumes: [N10](../volumes/N10-dynamical-systems.md). Cited works: 3.
+- **Xavier Cabré** - Volumes: [N11](../volumes/N11-elliptic-equations.md). Cited works: 3.
+- **Michael A. B. Deakin** - Volumes: [N4](../volumes/N4-ordinary-differential-equations.md). Cited works: 3.
+- **Wendell H. Fleming** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 3.
+- **José L. Rubio de Francia** - Volumes: [N13](../volumes/N13-harmonic-analysis.md). Cited works: 3.
+- **Nicola Fusco** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 3.
+- **Nikolai V. Krylov** - Volumes: [N11](../volumes/N11-elliptic-equations.md). Cited works: 3.
+- **Hans Lewy** - Volumes: [N9](../volumes/N9-partial-differential-equations.md). Cited works: 3.
+- **Chao Li** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 3.
+- **Benjamin Muckenhoupt** - Volumes: [N13](../volumes/N13-harmonic-analysis.md). Cited works: 3.
+- **Donald Ornstein** - Volumes: [N16](../volumes/N16-ergodic-theory.md). Cited works: 3.
+- **Thierry de la Rue** - Volumes: [N16](../volumes/N16-ergodic-theory.md). Cited works: 3.
+- **Felix Schulze** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 3.
+- **Emanuele Spadaro** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md). Cited works: 3.
+- **Guido Stampacchia** - Volumes: [N11](../volumes/N11-elliptic-equations.md). Cited works: 3.
+- [Bernard Placidus Johann Nepomuk Bolzano](https://mathshistory.st-andrews.ac.uk/Biographies/Bolzano/) - Volumes: [N1](../volumes/N1-calculus.md). Cited through the MacTutor biography.
+- [James Gregory](https://mathshistory.st-andrews.ac.uk/Biographies/Gregory/) - Volumes: [N1](../volumes/N1-calculus.md). Cited through the MacTutor biography.
+- [Guillaume François Antoine Marquis de L'Hôpital](https://mathshistory.st-andrews.ac.uk/Biographies/De_LHopital/) - Volumes: [N1](../volumes/N1-calculus.md). Cited through the MacTutor biography.
+- [John Machin](https://mathshistory.st-andrews.ac.uk/Biographies/Machin/) - Volumes: [N1](../volumes/N1-calculus.md). Cited through the MacTutor biography.
+- [Michel Rolle](https://mathshistory.st-andrews.ac.uk/Biographies/Rolle/) - Volumes: [N1](../volumes/N1-calculus.md). Cited through the MacTutor biography.
+- [Werner Romberg](https://mathshistory.st-andrews.ac.uk/Biographies/Romberg/) - Volumes: [N1](../volumes/N1-calculus.md). Cited through the MacTutor biography.
+- [Madhava of Sangamagrama](https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/) - Volumes: [N1](../volumes/N1-calculus.md). Cited through the MacTutor biography.
+- [Carl Johannes Thomae](https://mathshistory.st-andrews.ac.uk/Biographies/Thomae/) - Volumes: [N1](../volumes/N1-calculus.md). Cited through the MacTutor biography.
+
+## Geometry and topology
+
+- **Jean-Pierre Serre** - Volumes: [F6](../volumes/F6-category-theory.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A9](../volumes/A9-lie-algebras.md), [A10](../volumes/A10-homological-algebra.md) and 11 more. Cited works: 13.
+- **Thomas L. Heath** - Volumes: [S4](../volumes/S4-big-numbers.md), [S6](../volumes/S6-decimals-and-percent.md), [S7](../volumes/S7-shapes-area-and-volume.md), [S9](../volumes/S9-ratio-and-rate.md), [S12](../volumes/S12-geometry-and-transformations.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S16](../volumes/S16-euclidean-geometry.md), [S18](../volumes/S18-exponentials-and-logarithms.md) and 10 more. Cited works: 4.
+- **Henri Poincaré** - Volumes: [A9](../volumes/A9-lie-algebras.md), [N2](../volumes/N2-multivariable-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md), [G1](../volumes/G1-topology.md), [G2](../volumes/G2-classical-geometry.md), [G3](../volumes/G3-curves-and-surfaces.md) and 8 more. Cited works: 18.
+- **Hassler Whitney** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A6](../volumes/A6-modules.md), [N11](../volumes/N11-elliptic-equations.md), [N20](../volumes/N20-geometric-measure-theory.md), [G3](../volumes/G3-curves-and-surfaces.md), [G4](../volumes/G4-manifolds.md), [G5](../volumes/G5-algebraic-topology.md), [G8](../volumes/G8-riemannian-geometry.md) and 4 more. Cited works: 13.
+- **André Weil** - Volumes: [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [G1](../volumes/G1-topology.md), [G4](../volumes/G4-manifolds.md), [G6](../volumes/G6-riemann-surfaces.md), [G7](../volumes/G7-algebraic-varieties.md), [G12](../volumes/G12-lie-groups.md), [G13](../volumes/G13-schemes.md) and 4 more. Cited works: 12.
+- **John Stillwell** - Volumes: [S10](../volumes/S10-integers-and-rational-numbers.md), [S12](../volumes/S12-geometry-and-transformations.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S23](../volumes/S23-vectors-and-complex-numbers.md), [S24](../volumes/S24-precalculus.md), [F1](../volumes/F1-proofs.md), [A9](../volumes/A9-lie-algebras.md), [N1](../volumes/N1-calculus.md) and 4 more. Cited works: 4.
+- **Heinz Hopf** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [A10](../volumes/A10-homological-algebra.md), [N4](../volumes/N4-ordinary-differential-equations.md), [G3](../volumes/G3-curves-and-surfaces.md), [G4](../volumes/G4-manifolds.md), [G5](../volumes/G5-algebraic-topology.md), [G8](../volumes/G8-riemannian-geometry.md), [G9](../volumes/G9-differential-topology.md) and 2 more. Cited works: 14.
+- **Claude Chevalley** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A7](../volumes/A7-commutative-algebra.md), [A10](../volumes/A10-homological-algebra.md), [G4](../volumes/G4-manifolds.md), [G7](../volumes/G7-algebraic-varieties.md), [G12](../volumes/G12-lie-groups.md), [G13](../volumes/G13-schemes.md), [T5](../volumes/T5-local-fields.md) and 1 more. Cited works: 8.
+- **Ben Green** - Volumes: [S20](../volumes/S20-sequences-and-series.md), [F4](../volumes/F4-formal-mathematics.md), [N16](../volumes/N16-ergodic-theory.md), [G12](../volumes/G12-lie-groups.md), [G17](../volumes/G17-geometric-group-theory.md), [T1](../volumes/T1-elementary-number-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md) and 1 more. Cited works: 5.
+- **August Ferdinand Möbius** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [N5](../volumes/N5-complex-analysis.md), [G1](../volumes/G1-topology.md), [G2](../volumes/G2-classical-geometry.md), [G3](../volumes/G3-curves-and-surfaces.md), [G5](../volumes/G5-algebraic-topology.md), [G7](../volumes/G7-algebraic-varieties.md), [T1](../volumes/T1-elementary-number-theory.md) and 1 more. Cited works: 5.
+- **Élie Cartan** - Volumes: [A6](../volumes/A6-modules.md), [A9](../volumes/A9-lie-algebras.md), [N2](../volumes/N2-multivariable-calculus.md), [G2](../volumes/G2-classical-geometry.md), [G4](../volumes/G4-manifolds.md), [G8](../volumes/G8-riemannian-geometry.md), [G12](../volumes/G12-lie-groups.md). Cited works: 13.
+- **H. S. M. Coxeter** - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S16](../volumes/S16-euclidean-geometry.md), [S23](../volumes/S23-vectors-and-complex-numbers.md), [A3](../volumes/A3-groups.md), [A9](../volumes/A9-lie-algebras.md), [G2](../volumes/G2-classical-geometry.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 6.
+- **Heinrich Weber** - Volumes: [A5](../volumes/A5-galois-theory.md), [G6](../volumes/G6-riemann-surfaces.md), [G7](../volumes/G7-algebraic-varieties.md), [G13](../volumes/G13-schemes.md), [T2](../volumes/T2-algebraic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md), [T5](../volumes/T5-local-fields.md). Cited works: 3.
+- **John Milnor** - Volumes: [A10](../volumes/A10-homological-algebra.md), [N10](../volumes/N10-dynamical-systems.md), [G4](../volumes/G4-manifolds.md), [G8](../volumes/G8-riemannian-geometry.md), [G9](../volumes/G9-differential-topology.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 14.
+- **Persi Diaconis** - Volumes: [G12](../volumes/G12-lie-groups.md), [D1](../volumes/D1-discrete-mathematics.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [P4](../volumes/P4-stochastic-processes.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 9.
+- **Henri Cartan** - Volumes: [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [G1](../volumes/G1-topology.md), [G5](../volumes/G5-algebraic-topology.md), [G7](../volumes/G7-algebraic-varieties.md), [G13](../volumes/G13-schemes.md). Cited works: 5.
+- **Robin Hartshorne** - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [A7](../volumes/A7-commutative-algebra.md), [A10](../volumes/A10-homological-algebra.md), [G2](../volumes/G2-classical-geometry.md), [G7](../volumes/G7-algebraic-varieties.md), [G13](../volumes/G13-schemes.md). Cited works: 5.
+- **Tibor Radó** - Volumes: [F5](../volumes/F5-computability.md), [N5](../volumes/N5-complex-analysis.md), [N20](../volumes/N20-geometric-measure-theory.md), [G3](../volumes/G3-curves-and-surfaces.md), [G5](../volumes/G5-algebraic-topology.md), [G6](../volumes/G6-riemann-surfaces.md). Cited works: 5.
+- **Hans Samelson** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [G3](../volumes/G3-curves-and-surfaces.md), [G4](../volumes/G4-manifolds.md), [G5](../volumes/G5-algebraic-topology.md), [G9](../volumes/G9-differential-topology.md), [G12](../volumes/G12-lie-groups.md). Cited works: 5.
+- **William Fulton** - Volumes: [A8](../volumes/A8-representations-of-finite-groups.md), [A9](../volumes/A9-lie-algebras.md), [N2](../volumes/N2-multivariable-calculus.md), [G5](../volumes/G5-algebraic-topology.md), [G6](../volumes/G6-riemann-surfaces.md), [G7](../volumes/G7-algebraic-varieties.md). Cited works: 3.
+- **Alexander Grothendieck** - Volumes: [F6](../volumes/F6-category-theory.md), [A7](../volumes/A7-commutative-algebra.md), [A10](../volumes/A10-homological-algebra.md), [G13](../volumes/G13-schemes.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 11.
+- [Max Dehn](https://mathshistory.st-andrews.ac.uk/Biographies/Dehn/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [A3](../volumes/A3-groups.md), [G5](../volumes/G5-algebraic-topology.md), [G9](../volumes/G9-differential-topology.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 6.
+- **David Eisenbud** - Volumes: [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md), [A10](../volumes/A10-homological-algebra.md), [G7](../volumes/G7-algebraic-varieties.md), [G13](../volumes/G13-schemes.md). Cited works: 5.
+- **Joe Harris** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A9](../volumes/A9-lie-algebras.md), [G7](../volumes/G7-algebraic-varieties.md), [G13](../volumes/G13-schemes.md). Cited works: 5.
+- **Wilhelm Killing** - Volumes: [A9](../volumes/A9-lie-algebras.md), [G2](../volumes/G2-classical-geometry.md), [G4](../volumes/G4-manifolds.md), [G8](../volumes/G8-riemannian-geometry.md), [G12](../volumes/G12-lie-groups.md). Cited works: 5.
+- **John W. Milnor** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [G3](../volumes/G3-curves-and-surfaces.md), [G4](../volumes/G4-manifolds.md), [G5](../volumes/G5-algebraic-topology.md), [G9](../volumes/G9-differential-topology.md). Cited works: 5.
+- [Jakob Steiner](https://mathshistory.st-andrews.ac.uk/Biographies/Steiner/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [N20](../volumes/N20-geometric-measure-theory.md), [G2](../volumes/G2-classical-geometry.md), [G3](../volumes/G3-curves-and-surfaces.md), [D1](../volumes/D1-discrete-mathematics.md). Cited works: 5.
+- **J. H. C. Whitehead** - Volumes: [A10](../volumes/A10-homological-algebra.md), [G4](../volumes/G4-manifolds.md), [G5](../volumes/G5-algebraic-topology.md), [G8](../volumes/G8-riemannian-geometry.md), [G9](../volumes/G9-differential-topology.md). Cited works: 5.
+- **Heisuke Hironaka** - Volumes: [S1](../volumes/S1-numbers-to-100.md), [S7](../volumes/S7-shapes-area-and-volume.md), [A7](../volumes/A7-commutative-algebra.md), [G7](../volumes/G7-algebraic-varieties.md), [G13](../volumes/G13-schemes.md). Cited works: 4.
+- **Georges de Rham** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [N20](../volumes/N20-geometric-measure-theory.md), [G4](../volumes/G4-manifolds.md), [G5](../volumes/G5-algebraic-topology.md), [G8](../volumes/G8-riemannian-geometry.md). Cited works: 3.
+- [Albert Girard](https://mathshistory.st-andrews.ac.uk/Biographies/Girard_Albert/) - Volumes: [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S17](../volumes/S17-functions-and-graphs.md), [S23](../volumes/S23-vectors-and-complex-numbers.md), [G2](../volumes/G2-classical-geometry.md), [G3](../volumes/G3-curves-and-surfaces.md). Cited works: 1.
+- [Blaise Pascal](https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/) - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S13](../volumes/S13-data-and-chance.md), [S21](../volumes/S21-counting-and-probability.md), [G2](../volumes/G2-classical-geometry.md), [G7](../volumes/G7-algebraic-varieties.md). Cited works: 1.
+- **Stephen Smale** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [G9](../volumes/G9-differential-topology.md). Cited works: 8.
+- **Felix Klein** - Volumes: [A3](../volumes/A3-groups.md), [A5](../volumes/A5-galois-theory.md), [G2](../volumes/G2-classical-geometry.md), [G6](../volumes/G6-riemann-surfaces.md). Cited works: 6.
+- **Joseph Bertrand** - Volumes: [G3](../volumes/G3-curves-and-surfaces.md), [T1](../volumes/T1-elementary-number-theory.md), [P1](../volumes/P1-probability.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 5.
+- **Salomon Bochner** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [G8](../volumes/G8-riemannian-geometry.md), [P3](../volumes/P3-probability-theory.md), [C5](../volumes/C5-data-analysis.md). Cited works: 4.
+- **Raoul Bott** - Volumes: [G4](../volumes/G4-manifolds.md), [G5](../volumes/G5-algebraic-topology.md), [G8](../volumes/G8-riemannian-geometry.md), [G9](../volumes/G9-differential-topology.md). Cited works: 4.
+- **Luitzen Egbertus Jan Brouwer** - Volumes: [N3](../volumes/N3-real-analysis.md), [G4](../volumes/G4-manifolds.md), [G5](../volumes/G5-algebraic-topology.md), [G9](../volumes/G9-differential-topology.md). Cited works: 4.
+- **John R. Stallings** - Volumes: [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md), [G9](../volumes/G9-differential-topology.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 4.
+- **Manfredo P. do Carmo** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [G3](../volumes/G3-curves-and-surfaces.md), [G4](../volumes/G4-manifolds.md), [G8](../volumes/G8-riemannian-geometry.md). Cited works: 3.
+- **Barry Mazur** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [G5](../volumes/G5-algebraic-topology.md), [G9](../volumes/G9-differential-topology.md), [T4](../volumes/T4-elliptic-curves.md). Cited works: 3.
+- **John Nash** - Volumes: [N11](../volumes/N11-elliptic-equations.md), [G3](../volumes/G3-curves-and-surfaces.md), [G8](../volumes/G8-riemannian-geometry.md), [G9](../volumes/G9-differential-topology.md). Cited works: 3.
+- **Eduard Stiefel** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [G12](../volumes/G12-lie-groups.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
+- **Oscar Zariski** - Volumes: [A7](../volumes/A7-commutative-algebra.md), [G7](../volumes/G7-algebraic-varieties.md), [G13](../volumes/G13-schemes.md). Cited works: 7.
+- **Jeff Cheeger** - Volumes: [G8](../volumes/G8-riemannian-geometry.md), [P4](../volumes/P4-stochastic-processes.md), [C5](../volumes/C5-data-analysis.md). Cited works: 3.
+- **Wei-Liang Chow** - Volumes: [G4](../volumes/G4-manifolds.md), [G6](../volumes/G6-riemann-surfaces.md), [G13](../volumes/G13-schemes.md). Cited works: 3.
+- **Werner Fenchel** - Volumes: [G3](../volumes/G3-curves-and-surfaces.md), [G6](../volumes/G6-riemann-surfaces.md), [C4](../volumes/C4-optimization.md). Cited works: 3.
+- **Hans Freudenthal** - Volumes: [A9](../volumes/A9-lie-algebras.md), [G12](../volumes/G12-lie-groups.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
+- **Detlef Gromoll** - Volumes: [G8](../volumes/G8-riemannian-geometry.md), [G9](../volumes/G9-differential-topology.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
+- [Apollonius of Perga](https://mathshistory.st-andrews.ac.uk/Biographies/Apollonius/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [S24](../volumes/S24-precalculus.md), [G2](../volumes/G2-classical-geometry.md). Cited works: 1.
+- **Steven L. Kleiman** - Volumes: [G7](../volumes/G7-algebraic-varieties.md), [G13](../volumes/G13-schemes.md). Cited works: 5.
+- **James W. Alexander** - Volumes: [G1](../volumes/G1-topology.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 4.
+- **Michel A. Kervaire** - Volumes: [G4](../volumes/G4-manifolds.md), [G9](../volumes/G9-differential-topology.md). Cited works: 4.
+- **Max Noether** - Volumes: [G6](../volumes/G6-riemann-surfaces.md), [G7](../volumes/G7-algebraic-varieties.md). Cited works: 4.
+- **James W. Cannon** - Volumes: [G2](../volumes/G2-classical-geometry.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
+- **Michael Gromov** - Volumes: [G8](../volumes/G8-riemannian-geometry.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
+- **A. M. Macbeath** - Volumes: [G6](../volumes/G6-riemann-surfaces.md), [G12](../volumes/G12-lie-groups.md). Cited works: 3.
+- **G. A. Margulis** - Volumes: [G12](../volumes/G12-lie-groups.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 3.
+- **Julius Plücker** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [G7](../volumes/G7-algebraic-varieties.md). Cited works: 3.
+- **Herbert Seifert** - Volumes: [G5](../volumes/G5-algebraic-topology.md), [G8](../volumes/G8-riemannian-geometry.md). Cited works: 3.
+- **Jacques Tits** - Volumes: [G12](../volumes/G12-lie-groups.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
+- **Joseph A. Wolf** - Volumes: [G8](../volumes/G8-riemannian-geometry.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
+- [János Bolyai](https://mathshistory.st-andrews.ac.uk/Biographies/Bolyai/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [G2](../volumes/G2-classical-geometry.md). Cited works: 1.
+- [Moritz Pasch](https://mathshistory.st-andrews.ac.uk/Biographies/Pasch/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [G2](../volumes/G2-classical-geometry.md). Cited works: 1.
+- [John Playfair](https://mathshistory.st-andrews.ac.uk/Biographies/Playfair/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [G2](../volumes/G2-classical-geometry.md). Cited works: 1.
+- [Girolamo Saccheri](https://mathshistory.st-andrews.ac.uk/Biographies/Saccheri/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [G2](../volumes/G2-classical-geometry.md). Cited works: 1.
+- [Pierre Varignon](https://mathshistory.st-andrews.ac.uk/Biographies/Varignon/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [G2](../volumes/G2-classical-geometry.md). Cited works: 1.
+- **Armand Borel** - Volumes: [G12](../volumes/G12-lie-groups.md). Cited works: 4.
+- **Paul Alexandroff** - Volumes: [G1](../volumes/G1-topology.md). Cited works: 3.
+- **M. J. Dunwoody** - Volumes: [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
+- **Benson Farb** - Volumes: [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
+- **Pierre de la Harpe** - Volumes: [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
+- **Marek Kaluba** - Volumes: [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
+- **Piotr W. Nowak** - Volumes: [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
+- **Peter Petersen** - Volumes: [G8](../volumes/G8-riemannian-geometry.md). Cited works: 3.
+- **Mehrdad Shahshahani** - Volumes: [G12](../volumes/G12-lie-groups.md). Cited works: 3.
+- **René Thom** - Volumes: [G9](../volumes/G9-differential-topology.md). Cited works: 3.
+- **Paul Urysohn** - Volumes: [G1](../volumes/G1-topology.md). Cited works: 3.
+- **Guozhen Wang** - Volumes: [G9](../volumes/G9-differential-topology.md). Cited works: 3.
+- **Daniel T. Wise** - Volumes: [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
+- **Zhouli Xu** - Volumes: [G9](../volumes/G9-differential-topology.md). Cited works: 3.
+
+## Number theory
+
+- [Richard Dedekind](https://mathshistory.st-andrews.ac.uk/Biographies/Dedekind/) - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S16](../volumes/S16-euclidean-geometry.md), [S18](../volumes/S18-exponentials-and-logarithms.md), [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [F3](../volumes/F3-set-theory.md), [F5](../volumes/F5-computability.md), [A4](../volumes/A4-rings.md) and 9 more. Cited works: 10.
+- [Adrien-Marie Legendre](https://mathshistory.st-andrews.ac.uk/Biographies/Legendre/) - Volumes: [S14](../volumes/S14-linear-functions.md), [S16](../volumes/S16-euclidean-geometry.md), [S22](../volumes/S22-statistics.md), [S24](../volumes/S24-precalculus.md), [A1](../volumes/A1-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [G2](../volumes/G2-classical-geometry.md), [G3](../volumes/G3-curves-and-surfaces.md) and 6 more. Cited works: 5.
+- **Hermann Minkowski** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [N6](../volumes/N6-measure.md), [G2](../volumes/G2-classical-geometry.md), [G12](../volumes/G12-lie-groups.md), [G13](../volumes/G13-schemes.md), [T2](../volumes/T2-algebraic-number-theory.md), [T5](../volumes/T5-local-fields.md), [T8](../volumes/T8-diophantine-approximation.md) and 4 more. Cited works: 4.
+- **Eugène Catalan** - Volumes: [G3](../volumes/G3-curves-and-surfaces.md), [T1](../volumes/T1-elementary-number-theory.md), [T2](../volumes/T2-algebraic-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 3.
+- [Johann Peter Gustav Lejeune Dirichlet](https://mathshistory.st-andrews.ac.uk/Biographies/Dirichlet/) - Volumes: [S20](../volumes/S20-sequences-and-series.md), [N1](../volumes/N1-calculus.md), [N8](../volumes/N8-fourier-analysis.md), [T1](../volumes/T1-elementary-number-theory.md), [T2](../volumes/T2-algebraic-number-theory.md), [T3](../volumes/T3-analytic-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 3.
+- **Carl Ludwig Siegel** - Volumes: [G6](../volumes/G6-riemann-surfaces.md), [G12](../volumes/G12-lie-groups.md), [T2](../volumes/T2-algebraic-number-theory.md), [T3](../volumes/T3-analytic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 6.
+- [Ernst Eduard Kummer](https://mathshistory.st-andrews.ac.uk/Biographies/Kummer/) - Volumes: [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md), [A7](../volumes/A7-commutative-algebra.md), [N23](../volumes/N23-special-functions-asymptotics-approximation.md), [T1](../volumes/T1-elementary-number-theory.md), [T2](../volumes/T2-algebraic-number-theory.md). Cited works: 4.
+- **J. W. S. Cassels** - Volumes: [G12](../volumes/G12-lie-groups.md), [T4](../volumes/T4-elliptic-curves.md), [T5](../volumes/T5-local-fields.md), [T8](../volumes/T8-diophantine-approximation.md), [C9](../volumes/C9-cryptography.md). Cited works: 6.
+- **Helmut Hasse** - Volumes: [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [T2](../volumes/T2-algebraic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md), [T5](../volumes/T5-local-fields.md). Cited works: 6.
+- **Kurt Hensel** - Volumes: [A7](../volumes/A7-commutative-algebra.md), [N3](../volumes/N3-real-analysis.md), [T1](../volumes/T1-elementary-number-theory.md), [T2](../volumes/T2-algebraic-number-theory.md), [T5](../volumes/T5-local-fields.md). Cited works: 4.
+- **Gotthold Eisenstein** - Volumes: [A4](../volumes/A4-rings.md), [N5](../volumes/N5-complex-analysis.md), [T1](../volumes/T1-elementary-number-theory.md), [T4](../volumes/T4-elliptic-curves.md), [T5](../volumes/T5-local-fields.md). Cited works: 3.
+- **Neal Koblitz** - Volumes: [N3](../volumes/N3-real-analysis.md), [T2](../volumes/T2-algebraic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md), [T5](../volumes/T5-local-fields.md), [C9](../volumes/C9-cryptography.md). Cited works: 3.
+- **Charles-Jean de la Vallée Poussin** - Volumes: [N5](../volumes/N5-complex-analysis.md), [T1](../volumes/T1-elementary-number-theory.md), [T2](../volumes/T2-algebraic-number-theory.md), [T3](../volumes/T3-analytic-number-theory.md), [P3](../volumes/P3-probability-theory.md). Cited works: 3.
+- **Kurt Mahler** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [G12](../volumes/G12-lie-groups.md), [T2](../volumes/T2-algebraic-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 7.
+- **Alexander Ostrowski** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [T2](../volumes/T2-algebraic-number-theory.md), [T5](../volumes/T5-local-fields.md). Cited works: 4.
+- **Ivan Niven** - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [N1](../volumes/N1-calculus.md), [T1](../volumes/T1-elementary-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 3.
+- **Carl Pomerance** - Volumes: [T1](../volumes/T1-elementary-number-theory.md), [T4](../volumes/T4-elliptic-curves.md), [D12](../volumes/D12-algorithms.md), [C9](../volumes/C9-cryptography.md). Cited works: 3.
+- **Peter Scholze** - Volumes: [A10](../volumes/A10-homological-algebra.md), [G13](../volumes/G13-schemes.md), [T5](../volumes/T5-local-fields.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 3.
+- **Alan Baker** - Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 11.
+- **Hugh L. Montgomery** - Volumes: [T1](../volumes/T1-elementary-number-theory.md), [T2](../volumes/T2-algebraic-number-theory.md), [T3](../volumes/T3-analytic-number-theory.md). Cited works: 7.
+- **Harold Davenport** - Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T3](../volumes/T3-analytic-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 6.
+- **Martin E. Hellman** - Volumes: [T1](../volumes/T1-elementary-number-theory.md), [T4](../volumes/T4-elliptic-curves.md), [C9](../volumes/C9-cryptography.md). Cited works: 3.
+- **Vojtěch Jarník** - Volumes: [T8](../volumes/T8-diophantine-approximation.md), [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md). Cited works: 3.
+- **Franz Lemmermeyer** - Volumes: [A4](../volumes/A4-rings.md), [T1](../volumes/T1-elementary-number-theory.md), [T2](../volumes/T2-algebraic-number-theory.md). Cited works: 3.
+- **Andrei Andreevich Markov** - Volumes: [N6](../volumes/N6-measure.md), [T1](../volumes/T1-elementary-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 3.
+- **Klaus F. Roth** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [T8](../volumes/T8-diophantine-approximation.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
+- **Jan-Hendrik Evertse** - Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 5.
+- **Trygve Nagell** - Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md). Cited works: 5.
+- **Leonard Carlitz** - Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T5](../volumes/T5-local-fields.md). Cited works: 4.
+- **Frits Beukers** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 3.
+- **Kálmán Győry** - Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 3.
+- **D. R. Heath-Brown** - Volumes: [T1](../volumes/T1-elementary-number-theory.md), [T4](../volumes/T4-elliptic-curves.md). Cited works: 3.
+- **L. J. Mordell** - Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md). Cited works: 3.
+- **Ludwig Stickelberger** - Volumes: [A3](../volumes/A3-groups.md), [T2](../volumes/T2-algebraic-number-theory.md). Cited works: 3.
+- [Diophantus of Alexandria](https://mathshistory.st-andrews.ac.uk/Biographies/Diophantus/) - Volumes: [S11](../volumes/S11-expressions-and-equations.md), [T4](../volumes/T4-elliptic-curves.md). Cited works: 1.
+- **Yann Bugeaud** - Volumes: [T8](../volumes/T8-diophantine-approximation.md). Cited works: 5.
+- **Wolfgang M. Schmidt** - Volumes: [T8](../volumes/T8-diophantine-approximation.md). Cited works: 5.
+- **Hans Peter Schlickewei** - Volumes: [T8](../volumes/T8-diophantine-approximation.md). Cited works: 4.
+- **Robert C. Vaughan** - Volumes: [T3](../volumes/T3-analytic-number-theory.md). Cited works: 4.
+- **Sanju Velani** - Volumes: [T8](../volumes/T8-diophantine-approximation.md). Cited works: 4.
+- **Michael A. Bennett** - Volumes: [T8](../volumes/T8-diophantine-approximation.md). Cited works: 3.
+- **Victor Beresnevich** - Volumes: [T8](../volumes/T8-diophantine-approximation.md). Cited works: 3.
+- **Jean-Marc Fontaine** - Volumes: [T5](../volumes/T5-local-fields.md). Cited works: 3.
+- **Alexander O. Gelfond** - Volumes: [T8](../volumes/T8-diophantine-approximation.md). Cited works: 3.
+- [Zu Chongzhi](https://mathshistory.st-andrews.ac.uk/Biographies/Zu_Chongzhi/) - Volumes: [T1](../volumes/T1-elementary-number-theory.md). Cited through the MacTutor biography.
+
+## Discrete mathematics
+
+- **Donald E. Knuth** - Volumes: [S17](../volumes/S17-functions-and-graphs.md), [S20](../volumes/S20-sequences-and-series.md), [S21](../volumes/S21-counting-and-probability.md), [S24](../volumes/S24-precalculus.md), [F1](../volumes/F1-proofs.md), [F5](../volumes/F5-computability.md), [A4](../volumes/A4-rings.md), [N1](../volumes/N1-calculus.md) and 11 more. Cited works: 10.
+- **Paul Erdős** - Volumes: [F2](../volumes/F2-logic.md), [F9](../volumes/F9-forcing.md), [N16](../volumes/N16-ergodic-theory.md), [G1](../volumes/G1-topology.md), [T1](../volumes/T1-elementary-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md) and 6 more. Cited works: 34.
+- **Ronald L. Graham** - Volumes: [S17](../volumes/S17-functions-and-graphs.md), [S20](../volumes/S20-sequences-and-series.md), [S21](../volumes/S21-counting-and-probability.md), [S24](../volumes/S24-precalculus.md), [F1](../volumes/F1-proofs.md), [N1](../volumes/N1-calculus.md), [N16](../volumes/N16-ergodic-theory.md), [D1](../volumes/D1-discrete-mathematics.md) and 5 more. Cited works: 5.
+- **Claude E. Shannon** - Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [N8](../volumes/N8-fourier-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [D3](../volumes/D3-graph-theory.md), [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md) and 4 more. Cited works: 7.
+- **László Lovász** - Volumes: [T5](../volumes/T5-local-fields.md), [T8](../volumes/T8-diophantine-approximation.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md), [D14](../volumes/D14-computational-complexity.md) and 3 more. Cited works: 20.
+- **Richard M. Karp** - Volumes: [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md), [C6](../volumes/C6-signal-processing.md) and 1 more. Cited works: 9.
+- **N. G. de Bruijn** - Volumes: [F2](../volumes/F2-logic.md), [F4](../volumes/F4-formal-mathematics.md), [F7](../volumes/F7-type-theory.md), [G1](../volumes/G1-topology.md), [D2](../volumes/D2-combinatorics.md), [D3](../volumes/D3-graph-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 7.
+- **Noga Alon** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [P3](../volumes/P3-probability-theory.md), [P5](../volumes/P5-information-theory.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 19.
+- **Ronald L. Rivest** - Volumes: [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [F1](../volumes/F1-proofs.md), [T1](../volumes/T1-elementary-number-theory.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D12](../volumes/D12-algorithms.md), [C9](../volumes/C9-cryptography.md). Cited works: 4.
+- **Volker Strassen** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md), [P4](../volumes/P4-stochastic-processes.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
+- **David Gale** - Volumes: [F9](../volumes/F9-forcing.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D11](../volumes/D11-olympiad-combinatorics.md), [D12](../volumes/D12-algorithms.md), [C4](../volumes/C4-optimization.md). Cited works: 6.
+- **Richard P. Stanley** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A9](../volumes/A9-lie-algebras.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md), [D3](../volumes/D3-graph-theory.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 6.
+- **László Babai** - Volumes: [A1](../volumes/A1-linear-algebra.md), [D1](../volumes/D1-discrete-mathematics.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 4.
+- **Gustav Kirchhoff** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md). Cited works: 3.
+- **Vašek Chvátal** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D11](../volumes/D11-olympiad-combinatorics.md), [D12](../volumes/D12-algorithms.md), [C4](../volumes/C4-optimization.md). Cited works: 7.
+- **Herbert S. Wilf** - Volumes: [F1](../volumes/F1-proofs.md), [A8](../volumes/A8-representations-of-finite-groups.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md), [D3](../volumes/D3-graph-theory.md). Cited works: 6.
+- **Jack Edmonds** - Volumes: [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D12](../volumes/D12-algorithms.md), [C7](../volumes/C7-combinatorial-optimization.md). Cited works: 5.
+- **Michael J. Fischer** - Volumes: [F5](../volumes/F5-computability.md), [N3](../volumes/N3-real-analysis.md), [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 5.
+- **Stephen A. Cook** - Volumes: [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 4.
+- **Leonid A. Levin** - Volumes: [F5](../volumes/F5-computability.md), [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 4.
+- **P. Erdős** - Volumes: [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 18.
+- **Richard Bellman** - Volumes: [D3](../volumes/D3-graph-theory.md), [D12](../volumes/D12-algorithms.md), [C5](../volumes/C5-data-analysis.md), [C7](../volumes/C7-combinatorial-optimization.md). Cited works: 5.
+- **W. T. Gowers** - Volumes: [F4](../volumes/F4-formal-mathematics.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [P5](../volumes/P5-information-theory.md). Cited works: 5.
+- **Avi Wigderson** - Volumes: [G17](../volumes/G17-geometric-group-theory.md), [D5](../volumes/D5-coding-theory.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 5.
+- **Rudolf Ahlswede** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [P5](../volumes/P5-information-theory.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 4.
+- **Endre Szemerédi** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 4.
+- **E. N. Gilbert** - Volumes: [D2](../volumes/D2-combinatorics.md), [D4](../volumes/D4-probabilistic-method.md), [D5](../volumes/D5-coding-theory.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 3.
+- **Andrew M. Gleason** - Volumes: [G12](../volumes/G12-lie-groups.md), [D1](../volumes/D1-discrete-mathematics.md), [D5](../volumes/D5-coding-theory.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 3.
+- **Juris Hartmanis** - Volumes: [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 3.
+- **David S. Johnson** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md), [C7](../volumes/C7-combinatorial-optimization.md). Cited works: 3.
+- **Édouard Lucas** - Volumes: [S8](../volumes/S8-patterns-rules-and-data.md), [S18](../volumes/S18-exponentials-and-logarithms.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md). Cited works: 3.
+- **Øystein Ore** - Volumes: [F6](../volumes/F6-category-theory.md), [T5](../volumes/T5-local-fields.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md). Cited works: 3.
+- **Richard Rado** - Volumes: [F9](../volumes/F9-forcing.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D12](../volumes/D12-algorithms.md). Cited works: 3.
+- **Srinivasa Ramanujan** - Volumes: [T1](../volumes/T1-elementary-number-theory.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md), [D4](../volumes/D4-probabilistic-method.md). Cited works: 3.
+- **Zoltán Füredi** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 10.
+- **Jeff Kahn** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [P5](../volumes/P5-information-theory.md). Cited works: 7.
+- **Alfréd Rényi** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [D4](../volumes/D4-probabilistic-method.md), [P3](../volumes/P3-probability-theory.md). Cited works: 7.
+- **Michael Sipser** - Volumes: [F5](../volumes/F5-computability.md), [D5](../volumes/D5-coding-theory.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 6.
+- **Robert Endre Tarjan** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 6.
+- **Elwyn R. Berlekamp** - Volumes: [A4](../volumes/A4-rings.md), [D5](../volumes/D5-coding-theory.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 5.
+- **Carsten Thomassen** - Volumes: [G5](../volumes/G5-algebraic-topology.md), [G17](../volumes/G17-geometric-group-theory.md), [D3](../volumes/D3-graph-theory.md). Cited works: 5.
+- **Manuel Blum** - Volumes: [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 4.
+- **John H. Conway** - Volumes: [S20](../volumes/S20-sequences-and-series.md), [G2](../volumes/G2-classical-geometry.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 4.
+- **Michael Luby** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 4.
+- **Jiří Matoušek** - Volumes: [G9](../volumes/G9-differential-topology.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 4.
+- **Daniel A. Spielman** - Volumes: [D5](../volumes/D5-coding-theory.md), [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md). Cited works: 4.
+- **Larry J. Stockmeyer** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 4.
+- **Miklós Ajtai** - Volumes: [D14](../volumes/D14-computational-complexity.md), [P8](../volumes/P8-high-dimensional-probability.md), [C9](../volumes/C9-cryptography.md). Cited works: 3.
+- **J. A. Bondy** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
+- **Fan R. K. Chung** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md), [P5](../volumes/P5-information-theory.md), [C5](../volumes/C5-data-analysis.md). Cited works: 3.
+- **V. Chvátal** - Volumes: [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
+- **Adriano M. Garsia** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [D2](../volumes/D2-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 3.
+- **John Hopcroft** - Volumes: [D3](../volumes/D3-graph-theory.md), [D14](../volumes/D14-computational-complexity.md), [C5](../volumes/C5-data-analysis.md). Cited works: 3.
+- **Jinyoung Park** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 3.
+- **J. Spencer** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [P3](../volumes/P3-probability-theory.md). Cited works: 3.
+- **V. T. Sós** - Volumes: [D3](../volumes/D3-graph-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 3.
+- **Robert Tarjan** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D12](../volumes/D12-algorithms.md). Cited works: 3.
+- **Shang-Hua Teng** - Volumes: [D14](../volumes/D14-computational-complexity.md), [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md). Cited works: 3.
+- **Katalin Vesztergombi** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
+- **Béla Bollobás** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 9.
+- **P. Frankl** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md), [C5](../volumes/C5-data-analysis.md). Cited works: 9.
+- **M. Simonovits** - Volumes: [D3](../volumes/D3-graph-theory.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 8.
+- **Jacob Fox** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 6.
+- **Richard K. Guy** - Volumes: [S20](../volumes/S20-sequences-and-series.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 5.
+- **Richard J. Lipton** - Volumes: [D14](../volumes/D14-computational-complexity.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 5.
+- **Robert Morris** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 5.
+- **Benny Sudakov** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 5.
+- **E. Szemerédi** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 5.
+- **Svante Janson** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 4.
+- **Gil Kalai** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 4.
+- **Daniel J. Kleitman** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 4.
+- **W. Wesley Peterson** - Volumes: [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md). Cited works: 4.
+- **N. J. A. Sloane** - Volumes: [D2](../volumes/D2-combinatorics.md), [D5](../volumes/D5-coding-theory.md). Cited works: 4.
+- **Tomasz Łuczak** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 4.
+- **Claude Berge** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md). Cited works: 3.
+- **Marcelo Campos** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
+- **Gabriel A. Dirac** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md). Cited works: 3.
+- **Lance Fortnow** - Volumes: [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 3.
+- **Peter Frankl** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md), [P5](../volumes/P5-information-theory.md). Cited works: 3.
+- **C. A. R. Hoare** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md). Cited works: 3.
+- **John E. Hopcroft** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md). Cited works: 3.
+- **Russell Impagliazzo** - Volumes: [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 3.
+- **Michael Krivelevich** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
+- **Shachar Lovett** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
+- **Neil Robertson** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md). Cited works: 3.
+- **C. A. Rogers** - Volumes: [G12](../volumes/G12-lie-groups.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
+- **V. Rödl** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
+- **Andrew Thomason** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
+- **William T. Tutte** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md). Cited works: 3.
+- **Vijay V. Vazirani** - Volumes: [D3](../volumes/D3-graph-theory.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 3.
+- **Yufei Zhao** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md), [P5](../volumes/P5-information-theory.md). Cited works: 3.
+- [Jacques Binet](https://mathshistory.st-andrews.ac.uk/Biographies/Binet/) - Volumes: [S20](../volumes/S20-sequences-and-series.md), [D1](../volumes/D1-discrete-mathematics.md). Cited works: 1.
+- [Pierre Rémond de Montmort](https://mathshistory.st-andrews.ac.uk/Biographies/Montmort/) - Volumes: [S21](../volumes/S21-counting-and-probability.md), [D1](../volumes/D1-discrete-mathematics.md). Cited works: 1.
+- **David Conlon** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 8.
+- **Joel Spencer** - Volumes: [D4](../volumes/D4-probabilistic-method.md). Cited works: 8.
+- **Z. Füredi** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 6.
+- **Wojciech Samotij** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 5.
+- **Leslie G. Valiant** - Volumes: [D14](../volumes/D14-computational-complexity.md). Cited works: 5.
+- **Tibor Gallai** - Volumes: [D3](../volumes/D3-graph-theory.md). Cited works: 4.
+- **A. A. Razborov** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 4.
+- **Vojtěch Rödl** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 4.
+- **Will Sawin** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 4.
+- **Robert E. Tarjan** - Volumes: [D12](../volumes/D12-algorithms.md). Cited works: 4.
+- **József Balogh** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
+- **Robert W. Floyd** - Volumes: [D12](../volumes/D12-algorithms.md). Cited works: 3.
+- **Venkatesan Guruswami** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 3.
+- **Joonkyung Lee** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
+- **Percy A. MacMahon** - Volumes: [D2](../volumes/D2-combinatorics.md). Cited works: 3.
+- **Robert J. McEliece** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 3.
+- **Christos H. Papadimitriou** - Volumes: [D14](../volumes/D14-computational-complexity.md). Cited works: 3.
+- **O. Pikhurko** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
+- **Vera Pless** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 3.
+- **David Saxton** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
+- **Madhu Sudan** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 3.
+- **W. T. Tutte** - Volumes: [D3](../volumes/D3-graph-theory.md). Cited works: 3.
+- **Alexander Vardy** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 3.
+- **Richard M. Wilson** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
+
+## Probability and statistics
+
+- **John W. Tukey** - Volumes: [S13](../volumes/S13-data-and-chance.md), [S22](../volumes/S22-statistics.md), [F3](../volumes/F3-set-theory.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N8](../volumes/N8-fourier-analysis.md), [G5](../volumes/G5-algebraic-topology.md), [D12](../volumes/D12-algorithms.md), [P2](../volumes/P2-statistics.md) and 2 more. Cited works: 5.
+- [George Pólya](https://mathshistory.st-andrews.ac.uk/Biographies/Polya/) - Volumes: [S5](../volumes/S5-fractions.md), [A3](../volumes/A3-groups.md), [N1](../volumes/N1-calculus.md), [N12](../volumes/N12-spectral-theory.md), [G2](../volumes/G2-classical-geometry.md), [D2](../volumes/D2-combinatorics.md), [P1](../volumes/P1-probability.md), [P3](../volumes/P3-probability-theory.md) and 1 more. Cited works: 7.
+- [Pierre-Simon Laplace](https://mathshistory.st-andrews.ac.uk/Biographies/Laplace/) - Volumes: [S21](../volumes/S21-counting-and-probability.md), [S22](../volumes/S22-statistics.md), [N1](../volumes/N1-calculus.md), [N2](../volumes/N2-multivariable-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N9](../volumes/N9-partial-differential-equations.md), [P1](../volumes/P1-probability.md), [P2](../volumes/P2-statistics.md) and 1 more. Cited works: 5.
+- **Yuval Peres** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N20](../volumes/N20-geometric-measure-theory.md), [P1](../volumes/P1-probability.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md), [P6](../volumes/P6-stochastic-calculus.md) and 1 more. Cited works: 5.
+- [Karl Pearson](https://mathshistory.st-andrews.ac.uk/Biographies/Pearson/) - Volumes: [S21](../volumes/S21-counting-and-probability.md), [S22](../volumes/S22-statistics.md), [A1](../volumes/A1-linear-algebra.md), [P1](../volumes/P1-probability.md), [P2](../volumes/P2-statistics.md), [P3](../volumes/P3-probability-theory.md), [C3](../volumes/C3-numerical-linear-algebra.md), [C5](../volumes/C5-data-analysis.md). Cited works: 4.
+- **Ronald A. Fisher** - Volumes: [S21](../volumes/S21-counting-and-probability.md), [S22](../volumes/S22-statistics.md), [A1](../volumes/A1-linear-algebra.md), [D5](../volumes/D5-coding-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [P2](../volumes/P2-statistics.md), [C5](../volumes/C5-data-analysis.md). Cited works: 5.
+- [Francis Galton](https://mathshistory.st-andrews.ac.uk/Biographies/Galton/) - Volumes: [S13](../volumes/S13-data-and-chance.md), [S14](../volumes/S14-linear-functions.md), [S22](../volumes/S22-statistics.md), [D2](../volumes/D2-combinatorics.md), [P1](../volumes/P1-probability.md), [P2](../volumes/P2-statistics.md), [P4](../volumes/P4-stochastic-processes.md). Cited works: 4.
+- **Paul Lévy** - Volumes: [N1](../volumes/N1-calculus.md), [N16](../volumes/N16-ergodic-theory.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md), [P6](../volumes/P6-stochastic-calculus.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 7.
+- **Harry Kesten** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [G17](../volumes/G17-geometric-group-theory.md), [D4](../volumes/D4-probabilistic-method.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 6.
+- **Andrey N. Kolmogorov** - Volumes: [S21](../volumes/S21-counting-and-probability.md), [N6](../volumes/N6-measure.md), [P1](../volumes/P1-probability.md), [P2](../volumes/P2-statistics.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md). Cited works: 6.
+- **Joel A. Tropp** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [P8](../volumes/P8-high-dimensional-probability.md), [C3](../volumes/C3-numerical-linear-algebra.md), [C5](../volumes/C5-data-analysis.md), [C6](../volumes/C6-signal-processing.md). Cited works: 6.
+- **J. Michael Steele** - Volumes: [S24](../volumes/S24-precalculus.md), [A1](../volumes/A1-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N16](../volumes/N16-ergodic-theory.md), [P1](../volumes/P1-probability.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 4.
+- **William Feller** - Volumes: [S21](../volumes/S21-counting-and-probability.md), [D1](../volumes/D1-discrete-mathematics.md), [P1](../volumes/P1-probability.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md). Cited works: 5.
+- **Stephen M. Stigler** - Volumes: [S14](../volumes/S14-linear-functions.md), [S22](../volumes/S22-statistics.md), [A1](../volumes/A1-linear-algebra.md), [P1](../volumes/P1-probability.md), [P2](../volumes/P2-statistics.md). Cited works: 4.
+- **Antoni Zygmund** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [D4](../volumes/D4-probabilistic-method.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md), [P6](../volumes/P6-stochastic-calculus.md). Cited works: 4.
+- **Patrick Billingsley** - Volumes: [N6](../volumes/N6-measure.md), [P1](../volumes/P1-probability.md), [P2](../volumes/P2-statistics.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md). Cited works: 3.
+- **Thomas M. Cover** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [P5](../volumes/P5-information-theory.md), [P8](../volumes/P8-high-dimensional-probability.md), [C5](../volumes/C5-data-analysis.md). Cited works: 3.
+- [Abraham de Moivre](https://mathshistory.st-andrews.ac.uk/Biographies/De_Moivre/) - Volumes: [S21](../volumes/S21-counting-and-probability.md), [S22](../volumes/S22-statistics.md), [S23](../volumes/S23-vectors-and-complex-numbers.md), [N1](../volumes/N1-calculus.md), [P1](../volumes/P1-probability.md). Cited works: 2.
+- **Aryeh Dvoretzky** - Volumes: [P2](../volumes/P2-statistics.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 3.
+- **J. M. Hammersley** - Volumes: [D12](../volumes/D12-algorithms.md), [P3](../volumes/P3-probability-theory.md), [P7](../volumes/P7-mathematical-statistics.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 3.
+- **James Clerk Maxwell** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [G4](../volumes/G4-manifolds.md), [P1](../volumes/P1-probability.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 3.
+- **Nicholas Metropolis** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [N10](../volumes/N10-dynamical-systems.md), [P1](../volumes/P1-probability.md), [P4](../volumes/P4-stochastic-processes.md). Cited works: 3.
+- **Herbert Robbins** - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [S24](../volumes/S24-precalculus.md), [P7](../volumes/P7-mathematical-statistics.md), [C4](../volumes/C4-optimization.md). Cited works: 3.
+- **Abraham Wald** - Volumes: [P1](../volumes/P1-probability.md), [P2](../volumes/P2-statistics.md), [P3](../volumes/P3-probability-theory.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 3.
+- [Thomas Bayes](https://mathshistory.st-andrews.ac.uk/Biographies/Bayes/) - Volumes: [S21](../volumes/S21-counting-and-probability.md), [D1](../volumes/D1-discrete-mathematics.md), [P1](../volumes/P1-probability.md), [P2](../volumes/P2-statistics.md). Cited works: 1.
+- **Roman Vershynin** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [C5](../volumes/C5-data-analysis.md), [C6](../volumes/C6-signal-processing.md). Cited works: 7.
+- **E. L. Lehmann** - Volumes: [S22](../volumes/S22-statistics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 6.
+- [Jerzy Neyman](https://mathshistory.st-andrews.ac.uk/Biographies/Neyman/) - Volumes: [S22](../volumes/S22-statistics.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 4.
+- **George Casella** - Volumes: [P1](../volumes/P1-probability.md), [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 3.
+- **Harald Cramér** - Volumes: [P2](../volumes/P2-statistics.md), [P3](../volumes/P3-probability-theory.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 3.
+- **Luc Devroye** - Volumes: [P1](../volumes/P1-probability.md), [P8](../volumes/P8-high-dimensional-probability.md), [C5](../volumes/C5-data-analysis.md). Cited works: 3.
+- **Aleksandr Khinchin** - Volumes: [P1](../volumes/P1-probability.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md). Cited works: 3.
+- **Henry Scheffé** - Volumes: [P2](../volumes/P2-statistics.md), [P3](../volumes/P3-probability-theory.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 3.
+- [John Arbuthnot](https://mathshistory.st-andrews.ac.uk/Biographies/Arbuthnot/) - Volumes: [S21](../volumes/S21-counting-and-probability.md), [S22](../volumes/S22-statistics.md), [P2](../volumes/P2-statistics.md). Cited works: 1.
+- **Michel Talagrand** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 13.
+- **R. A. Fisher** - Volumes: [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md). Cited works: 4.
+- **Mark Rudelson** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [C6](../volumes/C6-signal-processing.md). Cited works: 4.
+- **Peter Elias** - Volumes: [D5](../volumes/D5-coding-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 3.
+- **David G. Kendall** - Volumes: [P1](../volumes/P1-probability.md), [P4](../volumes/P4-stochastic-processes.md). Cited works: 3.
+- **János Komlós** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 3.
+- **Gábor Lugosi** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [C5](../volumes/C5-data-analysis.md). Cited works: 3.
+- **Radford M. Neal** - Volumes: [P5](../volumes/P5-information-theory.md), [C5](../volumes/C5-data-analysis.md). Cited works: 3.
+- **Charles Stein** - Volumes: [P7](../volumes/P7-mathematical-statistics.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 3.
+- **Jacob Ziv** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 3.
+- **Michel Ledoux** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 4.
+- **Richard M. Dudley** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 3.
+- **Kiyosi Itô** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 3.
+- **George Marsaglia** - Volumes: [P1](../volumes/P1-probability.md). Cited works: 3.
+- **Vladimir N. Sudakov** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 3.
+- **Sergio Verdú** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 3.
+- **Shinzo Watanabe** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 3.
+
+## Computation and applications
+
+- **Lloyd N. Trefethen** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N1](../volumes/N1-calculus.md), [N3](../volumes/N3-real-analysis.md), [N5](../volumes/N5-complex-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N23](../volumes/N23-special-functions-asymptotics-approximation.md), [P2](../volumes/P2-statistics.md) and 2 more. Cited works: 12.
+- **Gene H. Golub** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N12](../volumes/N12-spectral-theory.md), [P2](../volumes/P2-statistics.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md), [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md) and 1 more. Cited works: 12.
+- **Nicholas J. Higham** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N1](../volumes/N1-calculus.md), [N8](../volumes/N8-fourier-analysis.md), [G12](../volumes/G12-lie-groups.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md), [C6](../volumes/C6-signal-processing.md). Cited works: 7.
+- **Alexander Schrijver** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D12](../volumes/D12-algorithms.md), [C4](../volumes/C4-optimization.md), [C7](../volumes/C7-combinatorial-optimization.md). Cited works: 6.
+- **Ernst Hairer** - Volumes: [S24](../volumes/S24-precalculus.md), [N1](../volumes/N1-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [C1](../volumes/C1-numerical-analysis.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 5.
+- **Michael O. Rabin** - Volumes: [F5](../volumes/F5-computability.md), [A5](../volumes/A5-galois-theory.md), [T1](../volumes/T1-elementary-number-theory.md), [D12](../volumes/D12-algorithms.md), [C9](../volumes/C9-cryptography.md). Cited works: 5.
+- **Gerhard Wanner** - Volumes: [S24](../volumes/S24-precalculus.md), [N1](../volumes/N1-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [C1](../volumes/C1-numerical-analysis.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 5.
+- **Leonard Adleman** - Volumes: [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [F1](../volumes/F1-proofs.md), [T1](../volumes/T1-elementary-number-theory.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 3.
+- **Magnus R. Hestenes** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md), [C4](../volumes/C4-optimization.md). Cited works: 3.
+- **Bradley Efron** - Volumes: [P2](../volumes/P2-statistics.md), [P7](../volumes/P7-mathematical-statistics.md), [P8](../volumes/P8-high-dimensional-probability.md), [C5](../volumes/C5-data-analysis.md). Cited works: 10.
+- **Emmanuel J. Candès** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md), [C6](../volumes/C6-signal-processing.md). Cited works: 8.
+- **Vladimir I. Arnold** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [G4](../volumes/G4-manifolds.md), [G16](../volumes/G16-symplectic-geometry.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 6.
+- **Shafi Goldwasser** - Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md), [T8](../volumes/T8-diophantine-approximation.md), [C9](../volumes/C9-cryptography.md). Cited works: 6.
+- **Alan J. Hoffman** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [D3](../volumes/D3-graph-theory.md), [C3](../volumes/C3-numerical-linear-algebra.md), [C7](../volumes/C7-combinatorial-optimization.md). Cited works: 4.
+- **Johann Radon** - Volumes: [N6](../volumes/N6-measure.md), [G2](../volumes/G2-classical-geometry.md), [C4](../volumes/C4-optimization.md), [C6](../volumes/C6-signal-processing.md). Cited works: 3.
+- **Adi Shamir** - Volumes: [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [F1](../volumes/F1-proofs.md), [T1](../volumes/T1-elementary-number-theory.md), [C9](../volumes/C9-cryptography.md). Cited works: 3.
+- **G. W. Stewart** - Volumes: [A1](../volumes/A1-linear-algebra.md), [G12](../volumes/G12-lie-groups.md), [C3](../volumes/C3-numerical-linear-algebra.md), [C5](../volumes/C5-data-analysis.md). Cited works: 3.
+- **Robert Tibshirani** - Volumes: [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md), [C6](../volumes/C6-signal-processing.md). Cited works: 8.
+- **Oded Goldreich** - Volumes: [D5](../volumes/D5-coding-theory.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 7.
+- **David L. Donoho** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [P8](../volumes/P8-high-dimensional-probability.md), [C6](../volumes/C6-signal-processing.md). Cited works: 6.
+- **Benjamin Recht** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md). Cited works: 6.
+- **J. H. Wilkinson** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 5.
+- **Åke Björck** - Volumes: [A1](../volumes/A1-linear-algebra.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 4.
+- **Johan Håstad** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 4.
+- **William Kahan** - Volumes: [A1](../volumes/A1-linear-algebra.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 4.
+- **Friedrich L. Bauer** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
+- **Alan Edelman** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
+- **Arjen K. Lenstra** - Volumes: [T5](../volumes/T5-local-fields.md), [T8](../volumes/T8-diophantine-approximation.md), [C9](../volumes/C9-cryptography.md). Cited works: 3.
+- **Charles Van Loan** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N4](../volumes/N4-ordinary-differential-equations.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
+- **James H. Wilkinson** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
+- [Johannes Kepler](https://mathshistory.st-andrews.ac.uk/Biographies/Kepler/) - Volumes: [S18](../volumes/S18-exponentials-and-logarithms.md), [S24](../volumes/S24-precalculus.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 2.
+- **Trevor Hastie** - Volumes: [P2](../volumes/P2-statistics.md), [C5](../volumes/C5-data-analysis.md). Cited works: 8.
+- **Silvio Micali** - Volumes: [D3](../volumes/D3-graph-theory.md), [C9](../volumes/C9-cryptography.md). Cited works: 7.
+- **Zdeněk Strakoš** - Volumes: [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 7.
+- **Ingrid Daubechies** - Volumes: [C4](../volumes/C4-optimization.md), [C6](../volumes/C6-signal-processing.md). Cited works: 6.
+- **Stephen Boyd** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [C4](../volumes/C4-optimization.md). Cited works: 5.
+- **Pierrick Gaudry** - Volumes: [T1](../volumes/T1-elementary-number-theory.md), [C9](../volumes/C9-cryptography.md). Cited works: 4.
+- **Michael I. Jordan** - Volumes: [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md). Cited works: 4.
+- **Jorge Nocedal** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [C4](../volumes/C4-optimization.md). Cited works: 4.
+- **Emmanuel Thomé** - Volumes: [T1](../volumes/T1-elementary-number-theory.md), [C9](../volumes/C9-cryptography.md). Cited works: 4.
+- **Paul Zimmermann** - Volumes: [T1](../volumes/T1-elementary-number-theory.md), [C9](../volumes/C9-cryptography.md). Cited works: 4.
+- **Elaine Barker** - Volumes: [T4](../volumes/T4-elliptic-curves.md), [C9](../volumes/C9-cryptography.md). Cited works: 3.
+- **Amir Beck** - Volumes: [C4](../volumes/C4-optimization.md), [C6](../volumes/C6-signal-processing.md). Cited works: 3.
+- **Ronald DeVore** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [C6](../volumes/C6-signal-processing.md). Cited works: 3.
+- **Rong Ge** - Volumes: [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md). Cited works: 3.
+- **Anne Greenbaum** - Volumes: [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
+- **Per Christian Hansen** - Volumes: [C3](../volumes/C3-numerical-linear-algebra.md), [C4](../volumes/C4-optimization.md). Cited works: 3.
+- **Nadia Heninger** - Volumes: [T1](../volumes/T1-elementary-number-theory.md), [C9](../volumes/C9-cryptography.md). Cited works: 3.
+- **Harold W. Kuhn** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [C4](../volumes/C4-optimization.md). Cited works: 3.
+- **Jason D. Lee** - Volumes: [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md). Cited works: 3.
+- **Bertrand Mercier** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md). Cited works: 3.
+- **Charles Rackoff** - Volumes: [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 3.
+- **Oded Regev** - Volumes: [C6](../volumes/C6-signal-processing.md), [C9](../volumes/C9-cryptography.md). Cited works: 3.
+- **Stephen J. Wright** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [C4](../volumes/C4-optimization.md). Cited works: 3.
+- **Mihir Bellare** - Volumes: [C9](../volumes/C9-cryptography.md). Cited works: 6.
+- **Dan Boneh** - Volumes: [C9](../volumes/C9-cryptography.md). Cited works: 4.
+- **John C. Butcher** - Volumes: [C1](../volumes/C1-numerical-analysis.md). Cited works: 4.
+- **Michael Elad** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 4.
+- **Victor Shoup** - Volumes: [C9](../volumes/C9-cryptography.md). Cited works: 4.
+- **Ran Canetti** - Volumes: [C9](../volumes/C9-cryptography.md). Cited works: 3.
+- **Tony F. Chan** - Volumes: [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
+- **Albert Cohen** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 3.
+- **Chi Jin** - Volumes: [C4](../volumes/C4-optimization.md). Cited works: 3.
+- **Jörg Liesen** - Volumes: [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
+- **Dustin Moody** - Volumes: [C9](../volumes/C9-cryptography.md). Cited works: 3.
+- **Yurii Nesterov** - Volumes: [C4](../volumes/C4-optimization.md). Cited works: 3.
+- **C. C. Paige** - Volumes: [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
+- **Christopher C. Paige** - Volumes: [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
+- **B. T. Polyak** - Volumes: [C4](../volumes/C4-optimization.md). Cited works: 3.
+- **Angela Robinson** - Volumes: [C9](../volumes/C9-cryptography.md). Cited works: 3.
+- **R. Tyrrell Rockafellar** - Volumes: [C4](../volumes/C4-optimization.md). Cited works: 3.
+- **Phillip Rogaway** - Volumes: [C9](../volumes/C9-cryptography.md). Cited works: 3.
+- **Miroslav Rozložník** - Volumes: [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 3.
+- **Bernhard Schölkopf** - Volumes: [C5](../volumes/C5-data-analysis.md). Cited works: 3.
+- **Grace Wahba** - Volumes: [C5](../volumes/C5-data-analysis.md). Cited works: 3.
+- **Philip Wolfe** - Volumes: [C4](../volumes/C4-optimization.md). Cited works: 3.
+
+---
+
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

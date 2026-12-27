@@ -1,0 +1,196 @@
+# S14 Linear Functions
+
+[Awesome Math 3.0](../README.md) / [School](../shelves/S-school.md) / S14
+
+Middle school, grade 8. Status: released. Size: 300 pages.
+
+## Read it
+
+- [Read online](https://math3.tamnd.com/read/s14/) - The handbook volume on the website, chapter by chapter.
+- [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/S14-linear-functions.pdf) - The handbook volume as one PDF, from the latest release.
+- [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/S14-linear-functions.epub) - The handbook volume as an e-book, from the latest release.
+- [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/S14-linear-functions-vi.pdf) - The Vietnamese edition as one PDF.
+- [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/S14-linear-functions-vi.epub) - The Vietnamese edition as an e-book.
+
+## Before and after
+
+Read first: [S12 Geometry and Transformations](../volumes/S12-geometry-and-transformations.md), [S13 Data and Chance](../volumes/S13-data-and-chance.md).
+
+Read next: [S15 Polynomials and Quadratic Equations](../volumes/S15-polynomials-and-quadratic-equations.md).
+
+## Why read it
+
+A taxi fare, a phone plan and a burning candle follow straight-line rules. You will read and write these rules, draw them, and solve two equations at once to find where two rules agree.
+
+**Milestone.** You can find the equation of the line through any two points, and solve any system of two linear equations in two unknowns by a graph, by substitution or by elimination.
+
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Introduction to Algebra](https://artofproblemsolving.com/store/book/intro-algebra) - Richard Rusczyk, 2007, book, AoPS Incorporated. A second edition appeared in 2015 with the ISBN 978-1-934124-14-7.
+- **Japanese Grade 8 Mathematics** - Kunihiko Kodaira, 1992, book, University of Chicago School Mathematics Project. Kodaira is the editor; Hiromi Nagata translated the book and George Fowler edited the translation. The book has chapters on simultaneous linear equations, linear functions and simultaneous linear inequalities.
+- **Rational Numbers to Linear Equations** - Hung-Hsi Wu, 2020, book, American Mathematical Society.
+- **The Method of Coordinates** - I. M. Gelfand, E. G. Glagoleva and others, 1990, book, Birkhäuser. Translation of the Russian book of 1966 for school students.
+- **Elementary and Middle School Mathematics: Teaching Developmentally** - John A. Van de Walle, Karen S. Karp and others, 2019, book, Pearson. For teachers. The early number chapters build more and less, part and whole, and the facts to 20 with ten frames, number bonds and games.
+
+## Chapters
+
+### 1. What is a function? Rules, tables and graphs
+
+[Read the chapter online](https://math3.tamnd.com/read/s14/rules-tables-graphs/).
+
+Key ideas: input, output, linear function.
+
+- **Functions and Graphs** - I. M. Gelfand, E. G. Glagoleva and others, 1990, book, Birkhäuser. Translation of a Russian book for school students, from the correspondence school of Gelfand. Dover reprinted it in 2002 (ISBN 978-0-486-42564-1).
+- **Japanese Grade 8 Mathematics** - Kunihiko Kodaira, 1992, book, University of Chicago School Mathematics Project. Kodaira is the editor; Hiromi Nagata translated the book and George Fowler edited the translation. The book has chapters on simultaneous linear equations, linear functions and simultaneous linear inequalities.
+- [Introduction to Algebra](https://artofproblemsolving.com/store/book/intro-algebra) - Richard Rusczyk, 2007, book, AoPS Incorporated. A second edition appeared in 2015 with the ISBN 978-1-934124-14-7.
+- **Elementary and Middle School Mathematics: Teaching Developmentally** - John A. Van de Walle, Karen S. Karp and others, 2019, book, Pearson. For teachers. The early number chapters build more and less, part and whole, and the facts to 20 with ten frames, number bonds and games.
+- **Rational Numbers to Linear Equations** - Hung-Hsi Wu, 2020, book, American Mathematical Society.
+- [Nicole Oresme](https://mathshistory.st-andrews.ac.uk/Biographies/Oresme/) - John J. O'Connor and Edmund F. Robertson, 2003, web page (free). Oresme (1323 to 1382) proposed the use of a graph for plotting a variable magnitude whose value depends on another variable, and in De configurationibus qualitatum et motuum found the equivalence between tabulating values and graphing them. He was the first to prove Merton's theorem: the distance travelled in a fixed time by a body moving under uniform acceleration is the same as if the body moved at a uniform speed equal to its speed at the midpoint of the time period.
+- [The function concept](https://mathshistory.st-andrews.ac.uk/HistTopics/Functions/) - John J. O'Connor and Edmund F. Robertson, 2005, web page (free). Leibniz used the word function in August 1673 in its everyday sense; Johann Bernoulli in a letter of 2 September 1694 called a function a quantity formed from indeterminate and constant quantities; Euler in 1748 defined a function as an analytic expression; Fourier in 1822 allowed arbitrary values; Dirichlet in 1837 gave a function that is 0 at the rational numbers and 1 at the irrational numbers; Suppes in 1960 gave the definition by sets.
+
+### 2. How steep? Slope from similar triangles
+
+[Read the chapter online](https://math3.tamnd.com/read/s14/how-steep/).
+
+Key ideas: rise, run, slope.
+
+- **The Rhind Mathematical Papyrus: An Ancient Egyptian Text** - Gay Robins and Charles Shute, 1987, book, British Museum Publications. A short edition of the papyrus with photographs and a commentary; problems 56 to 60 find the seked of a pyramid, the horizontal run in palms for each cubit of rise.
+- **The Method of Coordinates** - I. M. Gelfand, E. G. Glagoleva and others, 1990, book, Birkhäuser. Translation of the Russian book of 1966 for school students.
+- **Japanese Grade 8 Mathematics** - Kunihiko Kodaira, 1992, book, University of Chicago School Mathematics Project. Kodaira is the editor; Hiromi Nagata translated the book and George Fowler edited the translation. The book has chapters on simultaneous linear equations, linear functions and simultaneous linear inequalities.
+- [Introduction to Algebra](https://artofproblemsolving.com/store/book/intro-algebra) - Richard Rusczyk, 2007, book, AoPS Incorporated. A second edition appeared in 2015 with the ISBN 978-1-934124-14-7.
+- **Elementary and Middle School Mathematics: Teaching Developmentally** - John A. Van de Walle, Karen S. Karp and others, 2019, book, Pearson. For teachers. The early number chapters build more and less, part and whole, and the facts to 20 with ten frames, number bonds and games.
+- **Rational Numbers to Linear Equations** - Hung-Hsi Wu, 2020, book, American Mathematical Society.
+- [Euclid's Elements, Book VI, Proposition 4](https://mathcs.clarku.edu/~djoyce/java/elements/bookVI/propVI4.html) - David E. Joyce, 1996, web page (free), Clark University. A web edition of the Elements; the proposition says that in triangles with equal angles the sides about the equal angles are proportional.
+- [René Descartes](https://mathshistory.st-andrews.ac.uk/Biographies/Descartes/) - John J. O'Connor and Edmund F. Robertson, 1997, web page (free). A biography of Descartes (1596 to 1650). La Géométrie appeared in 1637 at Leiden as one of three appendices to the Discours de la méthode; it applies algebra to geometry.
+- [Pierre de Fermat](https://mathshistory.st-andrews.ac.uk/Biographies/Fermat/) - John J. O'Connor and Edmund F. Robertson, 2002, web page (free). A biography of Fermat. In Bordeaux in the late 1620s he did important work on maxima and minima, and Descartes later attacked his method of maxima, minima and tangents, until Fermat was shown to be right.
+
+### 3. The equation y = mx + b
+
+[Read the chapter online](https://math3.tamnd.com/read/s14/slope-intercept/).
+
+Key ideas: y-intercept, x-intercept, slope-intercept form, linear equation in two variables.
+
+- **The Method of Coordinates** - I. M. Gelfand, E. G. Glagoleva and others, 1990, book, Birkhäuser. Translation of the Russian book of 1966 for school students.
+- **Japanese Grade 8 Mathematics** - Kunihiko Kodaira, 1992, book, University of Chicago School Mathematics Project. Kodaira is the editor; Hiromi Nagata translated the book and George Fowler edited the translation. The book has chapters on simultaneous linear equations, linear functions and simultaneous linear inequalities.
+- [Introduction to Algebra](https://artofproblemsolving.com/store/book/intro-algebra) - Richard Rusczyk, 2007, book, AoPS Incorporated. A second edition appeared in 2015 with the ISBN 978-1-934124-14-7.
+- **Elementary and Middle School Mathematics: Teaching Developmentally** - John A. Van de Walle, Karen S. Karp and others, 2019, book, Pearson. For teachers. The early number chapters build more and less, part and whole, and the facts to 20 with ten frames, number bonds and games.
+- **Rational Numbers to Linear Equations** - Hung-Hsi Wu, 2020, book, American Mathematical Society.
+- [René Descartes](https://mathshistory.st-andrews.ac.uk/Biographies/Descartes/) - John J. O'Connor and Edmund F. Robertson, 1997, web page (free). A biography of Descartes (1596 to 1650). La Géométrie appeared in 1637 at Leiden as one of three appendices to the Discours de la méthode; it applies algebra to geometry.
+- [Pierre de Fermat](https://mathshistory.st-andrews.ac.uk/Biographies/Fermat/) - John J. O'Connor and Edmund F. Robertson, 2002, web page (free). A biography of Fermat. In Bordeaux in the late 1620s he did important work on maxima and minima, and Descartes later attacked his method of maxima, minima and tangents, until Fermat was shown to be right.
+- [Quotations by Pierre de Fermat](https://mathshistory.st-andrews.ac.uk/Biographies/Fermat/quotations/) - John J. O'Connor and Edmund F. Robertson, 2002, web page (free). Quotations of Fermat. From the Introduction to Plane and Solid Loci, the sentence that when two unknown magnitudes appear in a final equation, we have a locus, and the end of one unknown describes a straight line or a curve.
+
+### 4. The line through two points
+
+[Read the chapter online](https://math3.tamnd.com/read/s14/two-points/).
+
+Key ideas: point-slope form, linear interpolation.
+
+- **The Method of Coordinates** - I. M. Gelfand, E. G. Glagoleva and others, 1990, book, Birkhäuser. Translation of the Russian book of 1966 for school students.
+- **Japanese Grade 8 Mathematics** - Kunihiko Kodaira, 1992, book, University of Chicago School Mathematics Project. Kodaira is the editor; Hiromi Nagata translated the book and George Fowler edited the translation. The book has chapters on simultaneous linear equations, linear functions and simultaneous linear inequalities.
+- [Introduction to Algebra](https://artofproblemsolving.com/store/book/intro-algebra) - Richard Rusczyk, 2007, book, AoPS Incorporated. A second edition appeared in 2015 with the ISBN 978-1-934124-14-7.
+- **Elementary and Middle School Mathematics: Teaching Developmentally** - John A. Van de Walle, Karen S. Karp and others, 2019, book, Pearson. For teachers. The early number chapters build more and less, part and whole, and the facts to 20 with ten frames, number bonds and games.
+- **Rational Numbers to Linear Equations** - Hung-Hsi Wu, 2020, book, American Mathematical Society.
+- [A chronology of interpolation: from ancient astronomy to modern signal and image processing](https://doi.org/10.1109/5.993400) - Erik Meijering, 2002, article (free), Proceedings of the IEEE. A history of interpolation. Section II.A tells that the astronomical tablets of Uruk and Babylon of the Seleucid period fill gaps in their lists by linear interpolation, that Hipparchus probably used it for his table of chords, and that Ptolemy used it in the Almagest. It quotes Thiele, who called interpolation the art of reading between the lines in a table.
+
+### 5. Parallel and perpendicular lines
+
+[Read the chapter online](https://math3.tamnd.com/read/s14/parallel-perpendicular/).
+
+Key ideas: negative reciprocal.
+
+- **The Method of Coordinates** - I. M. Gelfand, E. G. Glagoleva and others, 1990, book, Birkhäuser. Translation of the Russian book of 1966 for school students.
+- **Japanese Grade 8 Mathematics** - Kunihiko Kodaira, 1992, book, University of Chicago School Mathematics Project. Kodaira is the editor; Hiromi Nagata translated the book and George Fowler edited the translation. The book has chapters on simultaneous linear equations, linear functions and simultaneous linear inequalities.
+- [Introduction to Algebra](https://artofproblemsolving.com/store/book/intro-algebra) - Richard Rusczyk, 2007, book, AoPS Incorporated. A second edition appeared in 2015 with the ISBN 978-1-934124-14-7.
+- **Rational Numbers to Linear Equations** - Hung-Hsi Wu, 2020, book, American Mathematical Society.
+- [Euclid's Elements, Book I](https://mathcs.clarku.edu/~djoyce/java/elements/bookI/bookI.html) - David E. Joyce, 1996, web page (free), Clark University. A web edition of the Elements; Definitions 15 to 22 of Book I define the circle, the triangle, the square and the oblong.
+- [René Descartes](https://mathshistory.st-andrews.ac.uk/Biographies/Descartes/) - John J. O'Connor and Edmund F. Robertson, 1997, web page (free). A biography of Descartes (1596 to 1650). La Géométrie appeared in 1637 at Leiden as one of three appendices to the Discours de la méthode; it applies algebra to geometry.
+
+### 6. Two conditions at once: systems of equations
+
+[Read the chapter online](https://math3.tamnd.com/read/s14/two-conditions/).
+
+Key ideas: system of equations, solution of a system.
+
+- **The Method of Coordinates** - I. M. Gelfand, E. G. Glagoleva and others, 1990, book, Birkhäuser. Translation of the Russian book of 1966 for school students.
+- **Japanese Grade 8 Mathematics** - Kunihiko Kodaira, 1992, book, University of Chicago School Mathematics Project. Kodaira is the editor; Hiromi Nagata translated the book and George Fowler edited the translation. The book has chapters on simultaneous linear equations, linear functions and simultaneous linear inequalities.
+- [Introduction to Algebra](https://artofproblemsolving.com/store/book/intro-algebra) - Richard Rusczyk, 2007, book, AoPS Incorporated. A second edition appeared in 2015 with the ISBN 978-1-934124-14-7.
+- **Rational Numbers to Linear Equations** - Hung-Hsi Wu, 2020, book, American Mathematical Society.
+- [Nine Chapters on the Mathematical Art](https://mathshistory.st-andrews.ac.uk/HistTopics/Nine_chapters/) - John J. O'Connor and Edmund F. Robertson, 2003, web page (free). A history of the Chinese classic, dated by most historians to about 200 BC to 50 AD. Problem 1 of chapter 7, on excess and deficit, has people who pay 8 each with 3 too many and 7 each with 4 too few; the answer is 7 people and 53 coins. Chapter 8 solves systems of up to six linear equations with a table of coefficients.
+
+### 7. Solving by substitution
+
+[Read the chapter online](https://math3.tamnd.com/read/s14/substitution-method/).
+
+Key ideas: substitution method.
+
+- **The Method of Coordinates** - I. M. Gelfand, E. G. Glagoleva and others, 1990, book, Birkhäuser. Translation of the Russian book of 1966 for school students.
+- **Japanese Grade 8 Mathematics** - Kunihiko Kodaira, 1992, book, University of Chicago School Mathematics Project. Kodaira is the editor; Hiromi Nagata translated the book and George Fowler edited the translation. The book has chapters on simultaneous linear equations, linear functions and simultaneous linear inequalities.
+- [Introduction to Algebra](https://artofproblemsolving.com/store/book/intro-algebra) - Richard Rusczyk, 2007, book, AoPS Incorporated. A second edition appeared in 2015 with the ISBN 978-1-934124-14-7.
+- **Rational Numbers to Linear Equations** - Hung-Hsi Wu, 2020, book, American Mathematical Society.
+- [Matrices and determinants](https://mathshistory.st-andrews.ac.uk/HistTopics/Matrices_and_determinants/) - John J. O'Connor and Edmund F. Robertson, 1996, web page (free). A history of determinants and matrices from Chinese elimination to Frobenius. It names Sylvester as the first to use the word matrix, in 1850.
+
+### 8. Solving by elimination
+
+[Read the chapter online](https://math3.tamnd.com/read/s14/elimination-method/).
+
+Key ideas: elimination method.
+
+- **The Method of Coordinates** - I. M. Gelfand, E. G. Glagoleva and others, 1990, book, Birkhäuser. Translation of the Russian book of 1966 for school students.
+- **Japanese Grade 8 Mathematics** - Kunihiko Kodaira, 1992, book, University of Chicago School Mathematics Project. Kodaira is the editor; Hiromi Nagata translated the book and George Fowler edited the translation. The book has chapters on simultaneous linear equations, linear functions and simultaneous linear inequalities.
+- [Introduction to Algebra](https://artofproblemsolving.com/store/book/intro-algebra) - Richard Rusczyk, 2007, book, AoPS Incorporated. A second edition appeared in 2015 with the ISBN 978-1-934124-14-7.
+- **Rational Numbers to Linear Equations** - Hung-Hsi Wu, 2020, book, American Mathematical Society.
+- [Matrices and determinants](https://mathshistory.st-andrews.ac.uk/HistTopics/Matrices_and_determinants/) - John J. O'Connor and Edmund F. Robertson, 1996, web page (free). A history of determinants and matrices from Chinese elimination to Frobenius. It names Sylvester as the first to use the word matrix, in 1850.
+
+### 9. Lines through data: scatter plots and trend lines
+
+[Read the chapter online](https://math3.tamnd.com/read/s14/trend-lines/).
+
+Key ideas: scatter plot, trend line.
+
+- [Nouvelles méthodes pour la détermination des orbites des comètes](https://books.google.com/books?id=FRcOAAAAQAAJ) - Adrien-Marie Legendre, 1805, book (free), Firmin Didot. The appendix "Sur la méthode des moindres quarrés", pages 72 to 80, is the first printed account of least squares; it ends with the measurement of the meridian by Delambre and Méchain.
+- [Theoria motus corporum coelestium in sectionibus conicis solem ambientium](https://www.e-rara.ch/zut/doi/10.3931/e-rara-522) - Carl Friedrich Gauss, 1809, book (free), Friedrich Perthes und I. H. Besser. [doi](https://doi.org/10.3931/e-rara-522). The theory of the orbits of planets and comets; Book 2, Section 3 derives least squares from the normal law of errors, and Gauss says that he used the method since 1795.
+- **The History of Statistics: The Measurement of Uncertainty before 1900** - Stephen M. Stigler, 1986, book, Belknap Press of Harvard University Press. The history of the normal law from de Moivre to Pearson.
+- **Statistics** - David Freedman, Robert Pisani and others, 2007, book, W. W. Norton. Part III, Correlation and Regression, reads scatter diagrams, the point of averages and the regression line, with many warnings about prediction and cause.
+- [Regression towards mediocrity in hereditary stature](https://doi.org/10.2307/2841583) - Francis Galton, 1886, article, The Journal of the Anthropological Institute of Great Britain and Ireland. Heights of 928 adult children and their parents, with elliptic lines of equal frequency and the regression to the mean.
+
+### 10. Which plan is cheaper? Models with lines
+
+[Read the chapter online](https://math3.tamnd.com/read/s14/cheaper-plan/).
+
+Key ideas: linear model, break-even point.
+
+- **Japanese Grade 8 Mathematics** - Kunihiko Kodaira, 1992, book, University of Chicago School Mathematics Project. Kodaira is the editor; Hiromi Nagata translated the book and George Fowler edited the translation. The book has chapters on simultaneous linear equations, linear functions and simultaneous linear inequalities.
+- [Fibonacci's Liber Abaci: A Translation into Modern English of Leonardo Pisano's Book of Calculation](https://doi.org/10.1007/978-1-4613-0079-3) - Laurence E. Sigler, 2002, book, Springer. The first full English translation of the Liber Abaci of 1202. The problem of the rabbits is in Chapter 12.
+- [Introduction to Algebra](https://artofproblemsolving.com/store/book/intro-algebra) - Richard Rusczyk, 2007, book, AoPS Incorporated. A second edition appeared in 2015 with the ISBN 978-1-934124-14-7.
+- **Rational Numbers to Linear Equations** - Hung-Hsi Wu, 2020, book, American Mathematical Society.
+- [Nine Chapters on the Mathematical Art](https://mathshistory.st-andrews.ac.uk/HistTopics/Nine_chapters/) - John J. O'Connor and Edmund F. Robertson, 2003, web page (free). A history of the Chinese classic, dated by most historians to about 200 BC to 50 AD. Problem 1 of chapter 7, on excess and deficit, has people who pay 8 each with 3 too many and 7 each with 4 too few; the answer is 7 people and 53 coins. Chapter 8 solves systems of up to six linear equations with a table of coefficients.
+
+### 11. Regions in the plane: linear inequalities
+
+[Read the chapter online](https://math3.tamnd.com/read/s14/half-planes/).
+
+Key ideas: half-plane, boundary line.
+
+- **The Method of Coordinates** - I. M. Gelfand, E. G. Glagoleva and others, 1990, book, Birkhäuser. Translation of the Russian book of 1966 for school students.
+- **Japanese Grade 8 Mathematics** - Kunihiko Kodaira, 1992, book, University of Chicago School Mathematics Project. Kodaira is the editor; Hiromi Nagata translated the book and George Fowler edited the translation. The book has chapters on simultaneous linear equations, linear functions and simultaneous linear inequalities.
+- [Introduction to Algebra](https://artofproblemsolving.com/store/book/intro-algebra) - Richard Rusczyk, 2007, book, AoPS Incorporated. A second edition appeared in 2015 with the ISBN 978-1-934124-14-7.
+- [Leonid Vitalyevich Kantorovich](https://mathshistory.st-andrews.ac.uk/Biographies/Kantorovich/) - John J. O'Connor and Edmund F. Robertson, 2014, web page (free). A biography of Kantorovich. In 1938 a plywood trust in Leningrad asked how to schedule eight lathes for five kinds of plywood, and in July 1939 he published the pamphlet Mathematical Methods of Organising and Planning Production. He shared the Nobel Prize in Economics of 1975 with Tjalling Koopmans.
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **E. G. Glagoleva** - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S14](../volumes/S14-linear-functions.md), [S17](../volumes/S17-functions-and-graphs.md), [S23](../volumes/S23-vectors-and-complex-numbers.md), [S24](../volumes/S24-precalculus.md). Cited works: 2.
+- **I. M. Gelfand** - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S14](../volumes/S14-linear-functions.md), [S17](../volumes/S17-functions-and-graphs.md), [S19](../volumes/S19-trigonometry.md), [S23](../volumes/S23-vectors-and-complex-numbers.md), [S24](../volumes/S24-precalculus.md), [A9](../volumes/A9-lie-algebras.md). Cited works: 4.
+
+## Formal mathematics
+
+Where the subject stands in [Mathlib](https://leanprover-community.github.io/mathlib4_docs/), the library of formal mathematics in Lean, as the plan of the volume says:
+
+`Mathlib/LinearAlgebra/AffineSpace/Slope.lean` (`slope`), `Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean` (the inverse of a 2 by 2 matrix, for the hidden proof of the elimination formulas), `Mathlib/Tactic/Linarith`.
+
+---
+
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

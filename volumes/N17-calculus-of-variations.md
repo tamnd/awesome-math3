@@ -1,0 +1,39 @@
+# N17 Calculus of Variations
+
+[Awesome Math 3.0](../README.md) / [Analysis](../shelves/N-analysis.md) / N17
+
+Graduate. Status: planned. Size: 400 pages.
+
+## Before and after
+
+Read first: [N11 Elliptic Equations](../volumes/N11-elliptic-equations.md), [C8 Classical Mechanics](../volumes/C8-classical-mechanics.md).
+
+Read next: [N21 Optimal Transport](../volumes/N21-optimal-transport.md), [N32 Nonlinear Elliptic and Parabolic Regularity](../volumes/N32-nonlinear-elliptic-parabolic-regularity.md), [N34 Minimal Surfaces and Min-Max Theory](../volumes/N34-minimal-surfaces-min-max.md), [C41 Mathematics of Materials](../volumes/C41-mathematics-of-materials.md).
+
+## Why read it
+
+Many laws of nature say that a quantity is as small as it can be: light takes the fastest path, a soap film has least area, an elastic body has least energy. This volume finds minimizers by compactness and convexity, proves that they are regular, and extends the method to optimal control and to the Hamilton-Jacobi equation.
+
+**Milestone.** The solution of Hilbert's 19th problem: minimizers of regular convex integrals are smooth (De Giorgi and Nash).
+
+## Chapters in the plan
+
+1 Classical problems and the Euler-Lagrange equation; 2 The second variation, Jacobi fields and conjugate points; 3 Symmetries and Noether's theorem; 4 The direct method; 5 Convexity, lower semicontinuity and Tonelli's theorem; 6 Regularity of minimizers and Hilbert's 19th problem; 7 Quasiconvexity, polyconvexity and nonlinear elasticity; 8 Relaxation and Young measures; 9 Gamma-convergence; 10 Critical points and the mountain pass theorem; 11 Optimal control and Pontryagin's maximum principle; 12 Hamilton-Jacobi equations and viscosity solutions.
+
+## Sources in the plan
+
+Dacorogna, *Direct Methods in the Calculus of Variations* (2nd edition, 2008); Giusti, *Direct Methods in the Calculus of Variations* (2003); Struwe, *Variational Methods* (4th edition, 2008); Bardi and Capuzzo-Dolcetta, *Optimal Control and Viscosity Solutions of Hamilton-Jacobi-Bellman Equations* (1997).
+
+### Recent research in the plan
+
+Figalli, Maggi and Pratelli (Inventiones, 2010) proved a sharp quantitative form of the Wulff isoperimetric inequality. Evans and Smart (2011) proved that infinity-harmonic functions are differentiable everywhere. Cabré, Figalli, Ros-Oton and Serra (Acta Mathematica, 2020) proved that stable solutions of semilinear elliptic equations are smooth up to dimension 9.
+
+## Formal mathematics
+
+Where the subject stands in [Mathlib](https://leanprover-community.github.io/mathlib4_docs/), the library of formal mathematics in Lean, as the plan of the volume says:
+
+`Mathlib/Analysis/Calculus/LagrangeMultipliers.lean`, `Mathlib/Analysis/Convex`; little support for the Euler-Lagrange equation and the direct method.
+
+---
+
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `c2c6ba9`, 27 December 2026, release v0.1.59. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
