@@ -408,18 +408,18 @@ Key ideas: independent set of a hypergraph, maximum codegree, container, fingerp
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **P. Erdős** - Volumes: [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 18.
+- **Paul Erdős** - Volumes: [F2](../volumes/F2-logic.md), [F9](../volumes/F9-forcing.md), [N16](../volumes/N16-ergodic-theory.md), [G1](../volumes/G1-topology.md), [T1](../volumes/T1-elementary-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md) and 6 more. Cited works: 52.
+- **Zoltán Füredi** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 16.
+- **Peter Frankl** - Volumes: [A1](../volumes/A1-linear-algebra.md), [D7](../volumes/D7-extremal-combinatorics.md), [P5](../volumes/P5-information-theory.md), [C5](../volumes/C5-data-analysis.md). Cited works: 13.
+- **Miklós Simonovits** - Volumes: [D3](../volumes/D3-graph-theory.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 10.
 - **Noga Alon** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [P3](../volumes/P3-probability-theory.md), [P5](../volumes/P5-information-theory.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 19.
 - **David Conlon** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 8.
-- **M. Simonovits** - Volumes: [D3](../volumes/D3-graph-theory.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 8.
-- **P. Frankl** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md), [C5](../volumes/C5-data-analysis.md). Cited works: 9.
-- **Zoltán Füredi** - Volumes: [N20](../volumes/N20-geometric-measure-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 10.
-- **Z. Füredi** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 6.
-- **László Lovász** - Volumes: [T5](../volumes/T5-local-fields.md), [T8](../volumes/T8-diophantine-approximation.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md), [D14](../volumes/D14-computational-complexity.md) and 3 more. Cited works: 20.
+- **Béla Bollobás** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 11.
+- **László Lovász** - Volumes: [T5](../volumes/T5-local-fields.md), [T8](../volumes/T8-diophantine-approximation.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md), [D14](../volumes/D14-computational-complexity.md) and 3 more. Cited works: 22.
+- **Vojtěch Rödl** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 7.
+- **Alexander A. Razborov** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 7.
+- **Endre Szemerédi** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 9.
 - **Wojciech Samotij** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 5.
-- **A. A. Razborov** - Volumes: [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 4.
-- **Béla Bollobás** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 9.
-- **E. Szemerédi** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 5.
 
 ## Recent results
 

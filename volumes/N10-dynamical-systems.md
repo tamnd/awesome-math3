@@ -296,17 +296,17 @@ Key ideas: quadratic family, escape radius, filled Julia set, Julia set, complet
 The people whose works this volume cites most, and the people chosen for it.
 
 - **Henri Poincaré** - Volumes: [A9](../volumes/A9-lie-algebras.md), [N2](../volumes/N2-multivariable-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md), [G1](../volumes/G1-topology.md), [G2](../volumes/G2-classical-geometry.md), [G3](../volumes/G3-curves-and-surfaces.md) and 8 more. Cited works: 18.
-- **George D. Birkhoff** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md), [D3](../volumes/D3-graph-theory.md). Cited works: 5.
+- **Stephen Smale** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [G5](../volumes/G5-algebraic-topology.md), [G9](../volumes/G9-differential-topology.md). Cited works: 11.
+- **Vladimir I. Arnold** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [G4](../volumes/G4-manifolds.md), [G16](../volumes/G16-symplectic-geometry.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 7.
+- **George D. Birkhoff** - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S16](../volumes/S16-euclidean-geometry.md), [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md), [D3](../volumes/D3-graph-theory.md). Cited works: 6.
+- **Robert L. Devaney** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md). Cited works: 3.
 - **Rufus Bowen** - Volumes: [N10](../volumes/N10-dynamical-systems.md). Cited works: 3.
-- **Vladimir I. Arnold** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [G4](../volumes/G4-manifolds.md), [G16](../volumes/G16-symplectic-geometry.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 6.
 - **A. A. Andronov** - Volumes: [N10](../volumes/N10-dynamical-systems.md). Cited works: 2.
 - **Adrien Douady** - Volumes: [N10](../volumes/N10-dynamical-systems.md). Cited works: 2.
 - **Charles C. Pugh** - Volumes: [N3](../volumes/N3-real-analysis.md), [N10](../volumes/N10-dynamical-systems.md). Cited works: 3.
 - **Gustav A. Hedlund** - Volumes: [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md). Cited works: 2.
+- **Jacob Palis** - Volumes: [N10](../volumes/N10-dynamical-systems.md). Cited works: 2.
 - **Jacques Hadamard** - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [N1](../volumes/N1-calculus.md), [N2](../volumes/N2-multivariable-calculus.md), [N5](../volumes/N5-complex-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [G8](../volumes/G8-riemannian-geometry.md), [T1](../volumes/T1-elementary-number-theory.md) and 2 more. Cited works: 10.
-- **James A. Yorke** - Volumes: [N10](../volumes/N10-dynamical-systems.md). Cited works: 2.
-- **John H. Hubbard** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md). Cited works: 4.
-- **John Milnor** - Volumes: [A10](../volumes/A10-homological-algebra.md), [N10](../volumes/N10-dynamical-systems.md), [G4](../volumes/G4-manifolds.md), [G8](../volumes/G8-riemannian-geometry.md), [G9](../volumes/G9-differential-topology.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 14.
 
 ## Recent results
 

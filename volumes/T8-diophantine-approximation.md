@@ -334,7 +334,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Hans Peter Schlickewei** - Volumes: [T8](../volumes/T8-diophantine-approximation.md). Cited works: 4.
 - **Jan-Hendrik Evertse** - Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 5.
 - **Sanju Velani** - Volumes: [T8](../volumes/T8-diophantine-approximation.md). Cited works: 4.
-- **A. Khintchine** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [T8](../volumes/T8-diophantine-approximation.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 5.
+- **Aleksandr Khinchin** - Volumes: [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [T8](../volumes/T8-diophantine-approximation.md), [P1](../volumes/P1-probability.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 10.
 - **Alexander O. Gelfond** - Volumes: [T8](../volumes/T8-diophantine-approximation.md). Cited works: 3.
 - **Harold Davenport** - Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T3](../volumes/T3-analytic-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md). Cited works: 6.
 - **J. W. S. Cassels** - Volumes: [G12](../volumes/G12-lie-groups.md), [T4](../volumes/T4-elliptic-curves.md), [T5](../volumes/T5-local-fields.md), [T8](../volumes/T8-diophantine-approximation.md), [C9](../volumes/C9-cryptography.md). Cited works: 6.

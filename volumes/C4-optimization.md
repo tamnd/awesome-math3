@@ -297,9 +297,10 @@ Key ideas: ε-stationary point, Polyak-Łojasiewicz inequality, Kurdyka-Łojasie
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- **Boris T. Polyak** - Volumes: [C4](../volumes/C4-optimization.md). Cited works: 5.
 - **Stephen Boyd** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [C4](../volumes/C4-optimization.md). Cited works: 5.
+- **Yurii Nesterov** - Volumes: [C4](../volumes/C4-optimization.md). Cited works: 5.
 - **Jorge Nocedal** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [C4](../volumes/C4-optimization.md). Cited works: 4.
-- **B. T. Polyak** - Volumes: [C4](../volumes/C4-optimization.md). Cited works: 3.
 - **Chi Jin** - Volumes: [C4](../volumes/C4-optimization.md). Cited works: 3.
 - **Harold W. Kuhn** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [C4](../volumes/C4-optimization.md). Cited works: 3.
 - **Jason D. Lee** - Volumes: [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md). Cited works: 3.
@@ -308,7 +309,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **R. Tyrrell Rockafellar** - Volumes: [C4](../volumes/C4-optimization.md). Cited works: 3.
 - **Rong Ge** - Volumes: [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md). Cited works: 3.
 - **Stephen J. Wright** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [C4](../volumes/C4-optimization.md). Cited works: 3.
-- **Yurii Nesterov** - Volumes: [C4](../volumes/C4-optimization.md). Cited works: 3.
 
 ## Recent results
 

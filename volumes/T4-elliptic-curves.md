@@ -254,17 +254,17 @@ Key ideas: conductor of an elliptic curve, L-function of an elliptic curve, root
 The people whose works this volume cites most, and the people chosen for it.
 
 - **André Weil** - Volumes: [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [G1](../volumes/G1-topology.md), [G4](../volumes/G4-manifolds.md), [G6](../volumes/G6-riemann-surfaces.md), [G7](../volumes/G7-algebraic-varieties.md), [G12](../volumes/G12-lie-groups.md), [G13](../volumes/G13-schemes.md) and 4 more. Cited works: 12.
+- **Andrew Wiles** - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [T1](../volumes/T1-elementary-number-theory.md), [T2](../volumes/T2-algebraic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md). Cited works: 3.
 - **Alexander Smith** - Volumes: [T4](../volumes/T4-elliptic-curves.md). Cited works: 2.
-- **Andrew Wiles** - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [T1](../volumes/T1-elementary-number-theory.md), [T2](../volumes/T2-algebraic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md). Cited works: 2.
 - **B. J. Birch** - Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md). Cited works: 2.
 - **D. R. Heath-Brown** - Volumes: [T1](../volumes/T1-elementary-number-theory.md), [T4](../volumes/T4-elliptic-curves.md). Cited works: 3.
 - **Donald E. Knuth** - Volumes: [S17](../volumes/S17-functions-and-graphs.md), [S20](../volumes/S20-sequences-and-series.md), [S21](../volumes/S21-counting-and-probability.md), [S24](../volumes/S24-precalculus.md), [F1](../volumes/F1-proofs.md), [F5](../volumes/F5-computability.md), [A4](../volumes/A4-rings.md), [N1](../volumes/N1-calculus.md) and 11 more. Cited works: 10.
 - **Fred Diamond** - Volumes: [G6](../volumes/G6-riemann-surfaces.md), [T4](../volumes/T4-elliptic-curves.md). Cited works: 2.
 - **H. P. F. Swinnerton-Dyer** - Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md). Cited works: 2.
-- **Jean-Pierre Serre** - Volumes: [F6](../volumes/F6-category-theory.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A9](../volumes/A9-lie-algebras.md), [A10](../volumes/A10-homological-algebra.md) and 11 more. Cited works: 13.
+- **Jean-Pierre Serre** - Volumes: [F6](../volumes/F6-category-theory.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A9](../volumes/A9-lie-algebras.md), [A10](../volumes/A10-homological-algebra.md) and 11 more. Cited works: 14.
+- **John Tate** - Volumes: [G7](../volumes/G7-algebraic-varieties.md), [T4](../volumes/T4-elliptic-curves.md). Cited works: 3.
 - **Joseph H. Silverman** - Volumes: [T2](../volumes/T2-algebraic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md), [C9](../volumes/C9-cryptography.md). Cited works: 2.
 - **Martin E. Hellman** - Volumes: [T1](../volumes/T1-elementary-number-theory.md), [T4](../volumes/T4-elliptic-curves.md), [C9](../volumes/C9-cryptography.md). Cited works: 3.
-- **Neal Koblitz** - Volumes: [N3](../volumes/N3-real-analysis.md), [T2](../volumes/T2-algebraic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md), [T5](../volumes/T5-local-fields.md), [C9](../volumes/C9-cryptography.md). Cited works: 3.
 
 ## Recent results
 

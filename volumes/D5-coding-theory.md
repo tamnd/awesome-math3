@@ -270,8 +270,9 @@ Key ideas: decoding radius, list decoding, Johnson bound, list decoding capacity
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- **Neil J. A. Sloane** - Volumes: [D2](../volumes/D2-combinatorics.md), [D5](../volumes/D5-coding-theory.md). Cited works: 6.
 - **Alexander Vardy** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 3.
-- **Elwyn R. Berlekamp** - Volumes: [A4](../volumes/A4-rings.md), [D5](../volumes/D5-coding-theory.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 5.
+- **Elwyn R. Berlekamp** - Volumes: [A4](../volumes/A4-rings.md), [D5](../volumes/D5-coding-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 6.
 - **Madhu Sudan** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 3.
 - **Robert J. McEliece** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 3.
 - **Venkatesan Guruswami** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 3.
@@ -281,7 +282,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Avi Wigderson** - Volumes: [G17](../volumes/G17-geometric-group-theory.md), [D5](../volumes/D5-coding-theory.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 5.
 - **Clement W. H. Lam** - Volumes: [G2](../volumes/G2-classical-geometry.md), [D5](../volumes/D5-coding-theory.md). Cited works: 2.
 - **Daniel A. Spielman** - Volumes: [D5](../volumes/D5-coding-theory.md), [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md). Cited works: 4.
-- **F. J. MacWilliams** - Volumes: [D5](../volumes/D5-coding-theory.md). Cited works: 2.
 
 ## Recent results
 

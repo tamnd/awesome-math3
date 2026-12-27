@@ -119,6 +119,7 @@ The people whose works this volume cites most, and the people chosen for it.
 
 - **Kiyosi Itô** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 3.
 - **Shinzo Watanabe** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 3.
+- **Burgess Davis** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 2.
 - **D. L. Burkholder** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 2.
 - **Norbert Wiener** - Volumes: [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N12](../volumes/N12-spectral-theory.md), [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [P3](../volumes/P3-probability-theory.md) and 3 more. Cited works: 11.
 - **Paul-André Meyer** - Volumes: [P6](../volumes/P6-stochastic-calculus.md). Cited works: 2.

@@ -220,16 +220,16 @@ Key ideas: compressed sensing, measurement matrix, null space property, restrict
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **David L. Donoho** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [P8](../volumes/P8-high-dimensional-probability.md), [C6](../volumes/C6-signal-processing.md). Cited works: 6.
+- **David L. Donoho** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [P8](../volumes/P8-high-dimensional-probability.md), [C6](../volumes/C6-signal-processing.md). Cited works: 8.
 - **Ingrid Daubechies** - Volumes: [C4](../volumes/C4-optimization.md), [C6](../volumes/C6-signal-processing.md). Cited works: 6.
 - **Michael Elad** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 4.
 - **Albert Cohen** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 3.
-- **Emmanuel J. Candès** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md), [C6](../volumes/C6-signal-processing.md). Cited works: 8.
+- **Emmanuel J. Candès** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md), [C6](../volumes/C6-signal-processing.md). Cited works: 9.
 - **Ronald DeVore** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [C6](../volumes/C6-signal-processing.md). Cited works: 3.
-- **David Donoho** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 2.
+- **Stéphane G. Mallat** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 3.
+- **Alfred M. Bruckstein** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 2.
 - **Karlheinz Gröchenig** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 2.
 - **Ronald W. Schafer** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 2.
-- **Stéphane G. Mallat** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 2.
 - **Terence Tao** - Volumes: [S20](../volumes/S20-sequences-and-series.md), [F1](../volumes/F1-proofs.md), [F4](../volumes/F4-formal-mathematics.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md) and 7 more. Cited works: 17.
 
 ## Recent results

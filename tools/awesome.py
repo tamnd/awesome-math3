@@ -355,6 +355,8 @@ class Data:
         self.works = load_list("works/*.yaml")
         rp = os.path.join(DATA, "resources.yaml")
         self.resources = [("data/resources.yaml", r) for r in (load_yaml(rp) or [])] if os.path.exists(rp) else []
+        ap = os.path.join(DATA, "aliases.yaml")
+        self.aliases = load_yaml(ap) or {} if os.path.exists(ap) else {}
         lp = os.path.join(DATA, "handbook.lock")
         self.lock = load_yaml(lp) if os.path.exists(lp) else {}
 
@@ -428,7 +430,15 @@ class Model:
             self.person_records[p["id"]] = p
             for n in [p["name"], *(p.get("aliases") or [])]:
                 self.alias[n] = p["id"]
+        # data/aliases.yaml: other spellings of the name of one person, with no full record
+        for e in self.data.aliases.get("people") or []:
+            names = [e["name"], *(e.get("aliases") or [])]
+            pid = next((self.alias[n] for n in names if n in self.alias), "name:" + e["name"])
+            for n in names:
+                self.alias.setdefault(n, pid)
         self.organizations = {pid for pid, p in self.person_records.items() if p.get("kind") == "organization"}
+        self.organizations |= {self.pid(n) for n in self.data.aliases.get("organizations") or []}
+        self.not_organizations = {self.pid(n) for n in self.data.aliases.get("not_organizations") or []}
         self.person_works: dict[str, list[str]] = collections.defaultdict(list)
         self.person_name: dict[str, str] = {}
         for k, r in self.works.items():
@@ -445,6 +455,10 @@ class Model:
                 self.person_name.setdefault(pid, a)
         for pid, p in self.person_records.items():
             self.person_name[pid] = p["name"]
+        for e in self.data.aliases.get("people") or []:
+            pid = self.pid(e["name"])
+            if pid not in self.person_records:
+                self.person_name[pid] = e["name"]
         # MacTutor biographies: a checked link, and the volumes that cite the biography
         self.mactutor: dict[str, str] = {}
         self.bio_volumes: dict[str, set] = collections.defaultdict(set)
@@ -478,8 +492,10 @@ class Model:
         return self.alias.get(name, "name:" + name)
 
     def is_org(self, pid: str) -> bool:
-        if pid in self.person_records:
+        if pid in self.person_records or pid in self.organizations:
             return pid in self.organizations
+        if pid in self.not_organizations:
+            return False
         name = self.person_name.get(pid, "")
         return " " not in name or bool(ORG_WORDS.search(name))
 
@@ -1262,10 +1278,43 @@ class Checker:
             if c not in self.hb.volumes:
                 self.fault(where, f"unknown volume {c}")
 
+    def aliases(self):
+        al = self.data.aliases
+        w = "data/aliases.yaml"
+        for k in set(al) - {"people", "organizations", "not_organizations"}:
+            self.fault(w, f"unknown key {k!r}")
+        authors = {a for r in self.hb.refs.values() for a in authors_of(r)}
+        authors |= {one_line(r.get("title", "")).strip('"') for r in self.hb.refs.values() if "mathshistory.st-andrews.ac.uk/Biographies/" in (r.get("url") or "")}
+        records = {n for _, p in self.data.people for n in [p.get("name"), *(p.get("aliases") or [])]}
+        seen: dict[str, str] = {}
+        for e in al.get("people") or []:
+            if not isinstance(e, dict) or "name" not in e:
+                self.fault(w, f"entry without a name: {e!r}")
+                continue
+            self.fields(f"{w}:{e['name']}", e, {"name", "aliases"}, {"name", "aliases"})
+            names = [e["name"], *(e.get("aliases") or [])]
+            for n in names:
+                if n in seen:
+                    self.fault(w, f"{n!r} is in the entries of {seen[n]!r} and {e['name']!r}")
+                seen[n] = e["name"]
+            for n in e.get("aliases") or []:
+                if n not in authors and n not in records:
+                    self.warn(w, f"{n!r} is not an author in the handbook")
+            if not e.get("aliases"):
+                self.fault(w, f"{e['name']!r} has no aliases")
+        for key in ("organizations", "not_organizations"):
+            for n in al.get(key) or []:
+                if n not in authors and n not in records:
+                    self.warn(w, f"{key}: {n!r} is not an author in the handbook")
+        both = set(al.get("organizations") or []) & set(al.get("not_organizations") or [])
+        for n in sorted(both):
+            self.fault(w, f"{n!r} is in organizations and in not_organizations")
+
     def run(self):
         hb = self.hb
         ids = {}
         urls = {}
+        self.aliases()
         for f, c in self.data.courses:
             w = f"{f}:{c.get('id', '?')}"
             self.fields(w, c, COURSE_FIELDS, COURSE_REQ)

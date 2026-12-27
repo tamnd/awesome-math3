@@ -251,13 +251,14 @@ Key ideas: combinatorial game, normal play, impartial game, P-position, N-positi
 The people whose works this volume cites most, and the people chosen for it.
 
 - **Richard K. Guy** - Volumes: [S20](../volumes/S20-sequences-and-series.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 5.
-- **John H. Conway** - Volumes: [S20](../volumes/S20-sequences-and-series.md), [G2](../volumes/G2-classical-geometry.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 4.
-- **N. G. de Bruijn** - Volumes: [F2](../volumes/F2-logic.md), [F4](../volumes/F4-formal-mathematics.md), [F7](../volumes/F7-type-theory.md), [G1](../volumes/G1-topology.md), [D2](../volumes/D2-combinatorics.md), [D3](../volumes/D3-graph-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 7.
-- **P. Erdős** - Volumes: [D3](../volumes/D3-graph-theory.md), [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 18.
+- **Paul Erdős** - Volumes: [F2](../volumes/F2-logic.md), [F9](../volumes/F9-forcing.md), [N16](../volumes/N16-ergodic-theory.md), [G1](../volumes/G1-topology.md), [T1](../volumes/T1-elementary-number-theory.md), [T8](../volumes/T8-diophantine-approximation.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md) and 6 more. Cited works: 52.
+- **John Horton Conway** - Volumes: [S20](../volumes/S20-sequences-and-series.md), [G2](../volumes/G2-classical-geometry.md), [G8](../volumes/G8-riemannian-geometry.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 5.
+- **Nicolaas G. de Bruijn** - Volumes: [F2](../volumes/F2-logic.md), [F4](../volumes/F4-formal-mathematics.md), [F7](../volumes/F7-type-theory.md), [G1](../volumes/G1-topology.md), [D2](../volumes/D2-combinatorics.md), [D3](../volumes/D3-graph-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 9.
 - **David Gale** - Volumes: [F9](../volumes/F9-forcing.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md), [D11](../volumes/D11-olympiad-combinatorics.md), [D12](../volumes/D12-algorithms.md), [C4](../volumes/C4-optimization.md). Cited works: 6.
-- **Elwyn R. Berlekamp** - Volumes: [A4](../volumes/A4-rings.md), [D5](../volumes/D5-coding-theory.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 5.
+- **Elwyn R. Berlekamp** - Volumes: [A4](../volumes/A4-rings.md), [D5](../volumes/D5-coding-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 6.
 - **Richard P. Stanley** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A9](../volumes/A9-lie-algebras.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md), [D3](../volumes/D3-graph-theory.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 6.
-- **V. T. Sós** - Volumes: [D3](../volumes/D3-graph-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 3.
+- **Solomon W. Golomb** - Volumes: [F1](../volumes/F1-proofs.md), [A5](../volumes/A5-galois-theory.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 3.
+- **Vera T. Sós** - Volumes: [T8](../volumes/T8-diophantine-approximation.md), [D3](../volumes/D3-graph-theory.md), [D7](../volumes/D7-extremal-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 5.
 
 ## Recent results
 

@@ -145,7 +145,7 @@ Key ideas: co-Yoneda lemma, tensor product of functors, profunctor, Karoubi enve
 The people whose works this volume cites most, and the people chosen for it.
 
 - **G. M. Kelly** - Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md). Cited works: 6.
-- **André Joyal** - Volumes: [F14](../volumes/F14-monoidal-categories.md). Cited works: 4.
+- **André Joyal** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [D2](../volumes/D2-combinatorics.md). Cited works: 5.
 - **Ross Street** - Volumes: [F14](../volumes/F14-monoidal-categories.md). Cited works: 4.
 - **Saunders Mac Lane** - Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md), [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 8.
 - **Christian Kassel** - Volumes: [F14](../volumes/F14-monoidal-categories.md). Cited works: 2.

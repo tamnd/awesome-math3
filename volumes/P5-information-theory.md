@@ -165,16 +165,16 @@ Key ideas: universal code, regret of a code, Krichevsky-Trofimov estimator, Lemp
 The people whose works this volume cites most, and the people chosen for it.
 
 - **Jacob Ziv** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 3.
+- **Jorma J. Rissanen** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 3.
 - **Sergio Verdú** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 3.
 - **Abraham Lempel** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 2.
 - **Brockway McMillan** - Volumes: [N16](../volumes/N16-ergodic-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 2.
-- **Claude E. Shannon** - Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [N8](../volumes/N8-fourier-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [D3](../volumes/D3-graph-theory.md), [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md) and 4 more. Cited works: 7.
+- **Claude E. Shannon** - Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [N8](../volumes/N8-fourier-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [D3](../volumes/D3-graph-theory.md), [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md) and 4 more. Cited works: 8.
 - **Ian H. Witten** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 2.
 - **Imre Csiszár** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 2.
 - **Imre Z. Ruzsa** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 2.
 - **Jeff Kahn** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [P5](../volumes/P5-information-theory.md). Cited works: 7.
-- **Jorma J. Rissanen** - Volumes: [P5](../volumes/P5-information-theory.md). Cited works: 2.
-- **Peter Elias** - Volumes: [D5](../volumes/D5-coding-theory.md), [P5](../volumes/P5-information-theory.md). Cited works: 3.
+- **Peter Elias** - Volumes: [D5](../volumes/D5-coding-theory.md), [D12](../volumes/D12-algorithms.md), [P5](../volumes/P5-information-theory.md). Cited works: 4.
 - **Radford M. Neal** - Volumes: [P5](../volumes/P5-information-theory.md), [C5](../volumes/C5-data-analysis.md). Cited works: 3.
 
 ## Recent results

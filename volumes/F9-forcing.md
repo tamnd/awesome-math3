@@ -297,18 +297,18 @@ Key ideas: sets as trees, deep embedding, Boolean-valued model.
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Saharon Shelah** - Volumes: [F9](../volumes/F9-forcing.md), [A10](../volumes/A10-homological-algebra.md), [D7](../volumes/D7-extremal-combinatorics.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 7.
+- **Saharon Shelah** - Volumes: [F9](../volumes/F9-forcing.md), [A10](../volumes/A10-homological-algebra.md), [D7](../volumes/D7-extremal-combinatorics.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 8.
 - **Azriel Lévy** - Volumes: [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md). Cited works: 5.
-- **Dana Scott** - Volumes: [F9](../volumes/F9-forcing.md). Cited works: 3.
-- **Donald A. Martin** - Volumes: [F9](../volumes/F9-forcing.md). Cited works: 3.
+- **Robert M. Solovay** - Volumes: [F5](../volumes/F5-computability.md), [F9](../volumes/F9-forcing.md), [T1](../volumes/T1-elementary-number-theory.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 7.
+- **Donald A. Martin** - Volumes: [F9](../volumes/F9-forcing.md). Cited works: 4.
+- **Dana Scott** - Volumes: [F5](../volumes/F5-computability.md), [F9](../volumes/F9-forcing.md), [D2](../volumes/D2-combinatorics.md). Cited works: 4.
+- **Jack Silver** - Volumes: [F9](../volumes/F9-forcing.md). Cited works: 3.
 - **Jan Mycielski** - Volumes: [F9](../volumes/F9-forcing.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md). Cited works: 4.
 - **Kurt Gödel** - Volumes: [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md), [F3](../volumes/F3-set-theory.md), [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md), [F9](../volumes/F9-forcing.md). Cited works: 7.
 - **Menachem Magidor** - Volumes: [F9](../volumes/F9-forcing.md). Cited works: 3.
 - **Paul J. Cohen** - Volumes: [F1](../volumes/F1-proofs.md), [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md). Cited works: 3.
-- **Robert M. Solovay** - Volumes: [F9](../volumes/F9-forcing.md). Cited works: 3.
 - **Akihiro Kanamori** - Volumes: [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md). Cited works: 3.
 - **Alfred Tarski** - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [F2](../volumes/F2-logic.md), [F3](../volumes/F3-set-theory.md), [F5](../volumes/F5-computability.md), [F9](../volumes/F9-forcing.md), [N6](../volumes/N6-measure.md), [N16](../volumes/N16-ergodic-theory.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 9.
-- **Ernst Zermelo** - Volumes: [F1](../volumes/F1-proofs.md), [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md), [N16](../volumes/N16-ergodic-theory.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 6.
 
 ## Recent results
 

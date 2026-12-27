@@ -301,7 +301,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Joel A. Tropp** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [P8](../volumes/P8-high-dimensional-probability.md), [C3](../volumes/C3-numerical-linear-algebra.md), [C5](../volumes/C5-data-analysis.md), [C6](../volumes/C6-signal-processing.md). Cited works: 6.
 - **Mark Rudelson** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [C6](../volumes/C6-signal-processing.md). Cited works: 4.
 - **Michel Ledoux** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 4.
-- **Emmanuel J. Candès** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md), [C6](../volumes/C6-signal-processing.md). Cited works: 8.
+- **Emmanuel J. Candès** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md), [C6](../volumes/C6-signal-processing.md). Cited works: 9.
 - **Paul Lévy** - Volumes: [N1](../volumes/N1-calculus.md), [N16](../volumes/N16-ergodic-theory.md), [P3](../volumes/P3-probability-theory.md), [P4](../volumes/P4-stochastic-processes.md), [P6](../volumes/P6-stochastic-calculus.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 7.
 - **Richard M. Dudley** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 3.
 - **Vladimir N. Sudakov** - Volumes: [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 3.

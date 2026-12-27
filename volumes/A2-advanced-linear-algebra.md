@@ -287,18 +287,18 @@ Key ideas: machine epsilon, backward stable, Hessenberg matrix, Krylov subspace,
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Ferdinand Georg Frobenius** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [G4](../volumes/G4-manifolds.md), [D2](../volumes/D2-combinatorics.md). Cited works: 6.
-- **J. H. Wilkinson** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 5.
+- **Georg Frobenius** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [N4](../volumes/N4-ordinary-differential-equations.md), [G4](../volumes/G4-manifolds.md) and 3 more. Cited works: 15.
+- **James H. Wilkinson** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 8.
 - **Renfei Zhou** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md). Cited works: 3.
 - **Virginia Vassilevska Williams** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md). Cited works: 3.
 - **Charles R. Johnson** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [C3](../volumes/C3-numerical-linear-algebra.md), [C5](../volumes/C5-data-analysis.md). Cited works: 2.
 - **Felix Hausdorff** - Volumes: [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N8](../volumes/N8-fourier-analysis.md) and 5 more. Cited works: 7.
 - **Francisco J. R. Ruiz** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
-- **Gene H. Golub** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N12](../volumes/N12-spectral-theory.md), [P2](../volumes/P2-statistics.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md), [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md) and 1 more. Cited works: 12.
+- **Gene H. Golub** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N12](../volumes/N12-spectral-theory.md), [P2](../volumes/P2-statistics.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md), [C4](../volumes/C4-optimization.md), [C5](../volumes/C5-data-analysis.md) and 1 more. Cited works: 15.
+- **Helmut Wielandt** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [N12](../volumes/N12-spectral-theory.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 4.
 - **J. G. F. Francis** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 2.
 - **Josh Alman** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md). Cited works: 2.
 - **Matej Balog** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 3.
-- **Nicholas J. Higham** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N1](../volumes/N1-calculus.md), [N8](../volumes/N8-fourier-analysis.md), [G12](../volumes/G12-lie-groups.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md), [C6](../volumes/C6-signal-processing.md). Cited works: 7.
 
 ## Recent results
 

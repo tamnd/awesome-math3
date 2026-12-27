@@ -284,9 +284,10 @@ Key ideas: codifferential, Hodge Laplacian, harmonic form on a Riemannian manifo
 The people whose works this volume cites most, and the people chosen for it.
 
 - **Heinz Hopf** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [A10](../volumes/A10-homological-algebra.md), [N4](../volumes/N4-ordinary-differential-equations.md), [G3](../volumes/G3-curves-and-surfaces.md), [G4](../volumes/G4-manifolds.md), [G5](../volumes/G5-algebraic-topology.md), [G8](../volumes/G8-riemannian-geometry.md), [G9](../volumes/G9-differential-topology.md) and 2 more. Cited works: 14.
-- **John Milnor** - Volumes: [A10](../volumes/A10-homological-algebra.md), [N10](../volumes/N10-dynamical-systems.md), [G4](../volumes/G4-manifolds.md), [G8](../volumes/G8-riemannian-geometry.md), [G9](../volumes/G9-differential-topology.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 14.
+- **John Milnor** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [A10](../volumes/A10-homological-algebra.md), [N10](../volumes/N10-dynamical-systems.md), [G3](../volumes/G3-curves-and-surfaces.md), [G4](../volumes/G4-manifolds.md), [G5](../volumes/G5-algebraic-topology.md), [G8](../volumes/G8-riemannian-geometry.md), [G9](../volumes/G9-differential-topology.md) and 1 more. Cited works: 19.
 - **Peter Petersen** - Volumes: [G8](../volumes/G8-riemannian-geometry.md). Cited works: 3.
 - **Salomon Bochner** - Volumes: [N8](../volumes/N8-fourier-analysis.md), [G8](../volumes/G8-riemannian-geometry.md), [P3](../volumes/P3-probability-theory.md), [C5](../volumes/C5-data-analysis.md). Cited works: 4.
+- **Sumner Byron Myers** - Volumes: [G8](../volumes/G8-riemannian-geometry.md). Cited works: 3.
 - **Barrett O'Neill** - Volumes: [G8](../volumes/G8-riemannian-geometry.md). Cited works: 2.
 - [Carl Friedrich Gauss](https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/) - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S14](../volumes/S14-linear-functions.md), [S16](../volumes/S16-euclidean-geometry.md), [S20](../volumes/S20-sequences-and-series.md), [S22](../volumes/S22-statistics.md), [S23](../volumes/S23-vectors-and-complex-numbers.md), [S24](../volumes/S24-precalculus.md), [F1](../volumes/F1-proofs.md) and 23 more. Cited works: 14.
 - **Daniel Meyer** - Volumes: [G8](../volumes/G8-riemannian-geometry.md). Cited works: 2.
@@ -294,7 +295,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Herbert Seifert** - Volumes: [G5](../volumes/G5-algebraic-topology.md), [G8](../volumes/G8-riemannian-geometry.md). Cited works: 3.
 - **Hermann Karcher** - Volumes: [G8](../volumes/G8-riemannian-geometry.md). Cited works: 2.
 - **J. L. Synge** - Volumes: [G8](../volumes/G8-riemannian-geometry.md). Cited works: 2.
-- **Jeff Cheeger** - Volumes: [G8](../volumes/G8-riemannian-geometry.md), [P4](../volumes/P4-stochastic-processes.md), [C5](../volumes/C5-data-analysis.md). Cited works: 3.
 
 ## Recent results
 

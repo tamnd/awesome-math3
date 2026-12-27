@@ -261,15 +261,15 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Wolfgang Krull** - Volumes: [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md), [G7](../volumes/G7-algebraic-varieties.md), [G13](../volumes/G13-schemes.md), [T5](../volumes/T5-local-fields.md). Cited works: 7.
 - **Oscar Zariski** - Volumes: [A7](../volumes/A7-commutative-algebra.md), [G7](../volumes/G7-algebraic-varieties.md), [G13](../volumes/G13-schemes.md). Cited works: 7.
 - **Emmy Noether** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md) and 2 more. Cited works: 8.
+- **Irvin S. Cohen** - Volumes: [A7](../volumes/A7-commutative-algebra.md), [T5](../volumes/T5-local-fields.md). Cited works: 3.
 - **Pierre Samuel** - Volumes: [A7](../volumes/A7-commutative-algebra.md). Cited works: 3.
 - **Alexander Grothendieck** - Volumes: [F6](../volumes/F6-category-theory.md), [A7](../volumes/A7-commutative-algebra.md), [A10](../volumes/A10-homological-algebra.md), [G13](../volumes/G13-schemes.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 11.
 - **Bruno Buchberger** - Volumes: [A7](../volumes/A7-commutative-algebra.md). Cited works: 2.
 - **David Hilbert** - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S16](../volumes/S16-euclidean-geometry.md), [S18](../volumes/S18-exponentials-and-logarithms.md), [F5](../volumes/F5-computability.md), [A1](../volumes/A1-linear-algebra.md), [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md) and 20 more. Cited works: 19.
+- **Francis Sowerby Macaulay** - Volumes: [A7](../volumes/A7-commutative-algebra.md). Cited works: 2.
 - **Hideyuki Matsumura** - Volumes: [A7](../volumes/A7-commutative-algebra.md), [G13](../volumes/G13-schemes.md). Cited works: 2.
 - **Irena Swanson** - Volumes: [A7](../volumes/A7-commutative-algebra.md). Cited works: 2.
-- **Irvin S. Cohen** - Volumes: [A7](../volumes/A7-commutative-algebra.md), [T5](../volumes/T5-local-fields.md). Cited works: 2.
-- **Jean-Pierre Serre** - Volumes: [F6](../volumes/F6-category-theory.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A9](../volumes/A9-lie-algebras.md), [A10](../volumes/A10-homological-algebra.md) and 11 more. Cited works: 13.
-- **Peter Gustav Lejeune Dirichlet** - Volumes: [A5](../volumes/A5-galois-theory.md), [A7](../volumes/A7-commutative-algebra.md), [N8](../volumes/N8-fourier-analysis.md), [T1](../volumes/T1-elementary-number-theory.md), [T2](../volumes/T2-algebraic-number-theory.md). Cited works: 4.
+- **Jean-Pierre Serre** - Volumes: [F6](../volumes/F6-category-theory.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A9](../volumes/A9-lie-algebras.md), [A10](../volumes/A10-homological-algebra.md) and 11 more. Cited works: 14.
 
 ## Recent results
 

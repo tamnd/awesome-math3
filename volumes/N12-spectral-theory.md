@@ -275,7 +275,7 @@ Key ideas: wave operator, Cook's method, asymptotic completeness, scattering ope
 The people whose works this volume cites most, and the people chosen for it.
 
 - **Barry Simon** - Volumes: [N12](../volumes/N12-spectral-theory.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 9.
-- **John von Neumann** - Volumes: [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N10](../volumes/N10-dynamical-systems.md), [N12](../volumes/N12-spectral-theory.md) and 10 more. Cited works: 20.
+- **John von Neumann** - Volumes: [F3](../volumes/F3-set-theory.md), [F9](../volumes/F9-forcing.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N7](../volumes/N7-functional-analysis.md), [N10](../volumes/N10-dynamical-systems.md), [N12](../volumes/N12-spectral-theory.md) and 10 more. Cited works: 21.
 - **Tosio Kato** - Volumes: [N12](../volumes/N12-spectral-theory.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 5.
 - **Elliott H. Lieb** - Volumes: [N11](../volumes/N11-elliptic-equations.md), [N12](../volumes/N12-spectral-theory.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 6.
 - **Michael Reed** - Volumes: [N12](../volumes/N12-spectral-theory.md). Cited works: 4.

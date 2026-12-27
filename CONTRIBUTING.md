@@ -77,6 +77,24 @@ An extra work has the fields of a reference of the handbook (`key`, `type`, `aut
 
 A general resource has `id`, `group`, `title`, `url`, `free`, `note` and `checked`, and `shelves` if it is for some shelves only. The groups are `search`, `reference`, `questions`, `history`, `formal`, `software`, `texts` and `courses`.
 
+## Names of people
+
+The handbook cites some authors with more than one spelling of the name, for example "P. Erdős" and "Paul Erdős". The file `data/aliases.yaml` joins these names, so that the people page shows one person.
+
+```yaml
+people:
+  - name: Paul Erdős
+    aliases: [P. Erdős]
+organizations:
+  - OpenAI
+not_organizations: []
+```
+
+- The first name is the name on the pages.
+- Add a name only when the works show that the names are one person. Two people can have the same family name and the same initials, for example Klaus Wagner and Klaus W. Wagner.
+- A person with a record in `data/people/` keeps the other names in the `aliases` field of the record.
+- `organizations` lists authors that are organizations, when the words of the name do not show it. `not_organizations` lists single names of people, which the generator would take as organizations.
+
 ## Correct an entry
 
 If a link is dead or an entry is wrong, open an issue with the template "Dead link or wrong entry", or send a pull request that corrects the record. If the entry comes from the handbook, the correction goes to math3-handbook.
