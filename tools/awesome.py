@@ -231,7 +231,7 @@ class Handbook:
         self.shelf_intro: dict[str, str] = {}
         self.plans: dict[str, dict[str, str]] = {}
         for letter in self.shelves:
-            files = glob.glob(os.path.join(self.root, "docs/plan/roadmap", f"{letter}-*.md"))
+            files = sorted(glob.glob(os.path.join(self.root, "docs/plan/roadmap", f"{letter}-*.md")))
             if not files:
                 continue
             text = open(files[0], encoding="utf-8").read()
@@ -303,14 +303,14 @@ class Handbook:
 
     def _load_refs(self):
         self.refs: dict[str, dict] = {}
-        for f in glob.glob(os.path.join(self.root, "refs/*.yaml")):
+        for f in sorted(glob.glob(os.path.join(self.root, "refs/*.yaml"))):
             r = load_yaml(f)
             if isinstance(r, dict) and "key" in r:
                 self.refs[r["key"]] = r
 
     def _load_concepts(self):
         self.concepts: dict[str, str] = {}
-        for f in glob.glob(os.path.join(self.root, "concepts/*.yaml")):
+        for f in sorted(glob.glob(os.path.join(self.root, "concepts/*.yaml"))):
             for c in load_yaml(f) or []:
                 if isinstance(c, dict) and "id" in c:
                     t = c.get("term") or {}
@@ -461,7 +461,9 @@ class Model:
                 matches = [p for p in by_family.get(family(subject), []) if same_person(self.person_name[p], subject)]
                 pid = matches[0] if len(matches) == 1 else "name:" + subject
             self.person_name.setdefault(pid, subject)
-            self.mactutor.setdefault(pid, url)
+            # a person can have a biography and a quotations page: link the shorter URL, the biography
+            if pid not in self.mactutor or (len(url), url) < (len(self.mactutor[pid]), self.mactutor[pid]):
+                self.mactutor[pid] = url
             self.bio_volumes[pid] |= set(self.work_volumes.get(k) or [])
         # the volumes of a person
         self.person_volumes: dict[str, list[str]] = {}
