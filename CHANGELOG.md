@@ -4,14 +4,13 @@ All important changes to this list and its tools are in this file. The format fo
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-27
+
+This release closes milestone M5, the Vietnamese edition. The list now has a Vietnamese README and Vietnamese pages for the 10 shelves, the 302 volumes and the topics (#25).
+
 ### Added
 
-- A Vietnamese edition in `vi/`.
-  The generator writes it from the same data as the English pages, with the same file names.
-  The volume and chapter titles come from the Vietnamese files of the handbook, and the concept terms come from the `vi` field of the concept registry.
-  Each volume page links the Vietnamese PDF and EPUB when the release in `data/handbook.lock` has them, and the Vietnamese site when the handbook has the volume in Vietnamese.
-  The notes of works, courses and people stay in English.
-  Each English page links its Vietnamese page, and each Vietnamese page links back.
+- A Vietnamese edition in `vi/`. The generator writes it from the same data as the English pages, with the same file names. The volume and chapter titles come from the Vietnamese files of the handbook, and the concept terms come from the `vi` field of the concept registry. Each volume page links the Vietnamese PDF and EPUB when the release in `data/handbook.lock` has them, and the Vietnamese site when the handbook has the volume in Vietnamese. The notes of works, courses and people stay in English. Each English page links its Vietnamese page, and each Vietnamese page links back.
 
 ## [0.4.0] - 2026-12-27
 
@@ -86,7 +85,8 @@ This release closes milestone M1, the generator and the first pages.
 
 - The build gives the same pages on Linux and on macOS.
 
-[Unreleased]: https://github.com/tamnd/awesome-math3/compare/v0.4.0...HEAD
+[Unreleased]: https://github.com/tamnd/awesome-math3/compare/v0.5.0...HEAD
+[0.5.0]: https://github.com/tamnd/awesome-math3/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/tamnd/awesome-math3/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/tamnd/awesome-math3/compare/v0.2.2...v0.3.0
 [0.2.2]: https://github.com/tamnd/awesome-math3/compare/v0.2.1...v0.2.2
