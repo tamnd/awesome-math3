@@ -61,6 +61,13 @@ The books that the chapters of this shelf cite most often.
 - [The Theory of Error-Correcting Codes](https://doi.org/10.1016/s0924-6509(08)x7030-8) - F. J. MacWilliams and N. J. A. Sloane, 1977, book, North-Holland. The standard reference on algebraic codes, with weight enumerators, designs from codes, Reed-Muller codes and tables of the best codes. Cited in [D5](../volumes/D5-coding-theory.md).
 - **The Art and Craft of Problem Solving** - Paul Zeitz, 2017, book, Wiley. Strategies and tactics for problems, from getting started and looking at small cases to writing up, with chapters on combinatorics, number theory and calculus for the olympiad reader. Cited in [S20](../volumes/S20-sequences-and-series.md), [S21](../volumes/S21-counting-and-probability.md), [D11](../volumes/D11-olympiad-combinatorics.md).
 
+## Resources
+
+The general resources that are most useful for this shelf. All resources are on the [resources page](../topics/resources.md).
+
+- [House of Graphs](https://houseofgraphs.org/) - Free. A database of interesting graphs, with their invariants and a search by property.
+- [The On-Line Encyclopedia of Integer Sequences](https://oeis.org/) - Free. A database of integer sequences, where you type the first terms of a sequence and get its formulas, references and programs.
+
 ## People
 
 The people of this shelf are on the [people page](../topics/people.md#discrete-mathematics).

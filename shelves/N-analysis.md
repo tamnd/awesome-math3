@@ -87,6 +87,14 @@ The books that the chapters of this shelf cite most often.
 - **An Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism** - George Green, 1828, book (free), Printed for the author by T. Wheelhouse, Nottingham. Introduces the potential and proves the identity in space that relates the integrals of u times the Laplacian of v and of v times the Laplacian of u over a solid to an integral over its boundary surface. Reprinted in the Mathematical Papers of the Late George Green, edited by N. M. Ferrers, Macmillan, 1871, pages 3 to 115. Cited in [N2](../volumes/N2-multivariable-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N9](../volumes/N9-partial-differential-equations.md), [G4](../volumes/G4-manifolds.md), [G6](../volumes/G6-riemann-surfaces.md).
 - [Differential Equations, Dynamical Systems, and an Introduction to Chaos](https://doi.org/10.1016/C2009-0-61160-0) - Morris W. Hirsch, Stephen Smale and others, 2013, book, Academic Press. Chapters 2 to 6 treat linear systems of differential equations, their phase portraits and the exponential of a matrix, the subject of Sections 9.4 to 9.6. Cited in [A1](../volumes/A1-linear-algebra.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md).
 
+## Resources
+
+The general resources that are most useful for this shelf. All resources are on the [resources page](../topics/resources.md).
+
+- [3Blue1Brown](https://www.3blue1brown.com/) - Free. Animated lessons by Grant Sanderson that show the ideas of linear algebra, calculus and other topics as pictures.
+- [NIST Digital Library of Mathematical Functions](https://dlmf.nist.gov/) - Free. The reference of the special functions, with formulas, graphs, methods of computation and a source for each formula.
+- [OpenStax mathematics](https://openstax.org/subjects/math) - Free. Free textbooks from Rice University for algebra, precalculus, calculus and statistics, with exercises and answers.
+
 ## People
 
 The people of this shelf are on the [people page](../topics/people.md#analysis).

@@ -1,0 +1,473 @@
+# General resources for all of mathematics. Each entry has a group from RESOURCE_GROUPS in tools/awesome.py.
+# Keep one sentence in each note. Say what the reader gets. Record the day you opened the link in `checked`.
+
+# search
+- id: arxiv
+  group: search
+  title: arXiv
+  url: https://arxiv.org/
+  free: true
+  note: The open archive of preprints, where most new papers in mathematics appear first, with a daily list for each subject area.
+  checked: 2026-12-27
+- id: zbmath-open
+  group: search
+  title: zbMATH Open
+  url: https://zbmath.org/
+  free: true
+  note: The open database of reviews of the mathematical literature since 1868, with search by author, subject class and formula.
+  checked: 2026-12-27
+- id: mathscinet
+  group: search
+  title: MathSciNet
+  url: https://mathscinet.ams.org/mathscinet/
+  free: false
+  note: The database of Mathematical Reviews of the American Mathematical Society, with reviews, citations and author profiles, through a library subscription.
+  checked: 2026-12-27
+- id: google-scholar
+  group: search
+  title: Google Scholar
+  url: https://scholar.google.com/
+  free: true
+  note: A search of papers and books with the list of works that cite each result, useful to follow a theorem forward in time.
+  checked: 2026-12-27
+- id: semantic-scholar
+  group: search
+  title: Semantic Scholar
+  url: https://www.semanticscholar.org/
+  free: true
+  note: A search of papers with citation graphs and links to open copies.
+  checked: 2026-12-27
+- id: numdam
+  group: search
+  title: Numdam
+  url: https://www.numdam.org/
+  free: true
+  note: The French digital library of mathematics, with free scans of old and current journals and seminar notes, such as the Séminaire Bourbaki.
+  checked: 2026-12-27
+- id: eudml
+  group: search
+  title: EuDML
+  url: https://eudml.org/
+  free: true
+  note: The European Digital Mathematics Library, one search over the open digital collections of many European journals and archives.
+  checked: 2026-12-27
+- id: project-euclid
+  group: search
+  title: Project Euclid
+  url: https://projecteuclid.org/
+  free: true
+  note: A platform of journals and books in mathematics and statistics, many of them open access.
+  checked: 2026-12-27
+
+# reference
+- id: stacks-project
+  group: reference
+  title: The Stacks Project
+  url: https://stacks.math.columbia.edu/
+  free: true
+  shelves: [G, A]
+  note: An open text on algebraic geometry and algebraic stacks, with a fixed tag for each result so that a reference never changes.
+  checked: 2026-12-27
+- id: kerodon
+  group: reference
+  title: Kerodon
+  url: https://kerodon.net/
+  free: true
+  shelves: [G, F]
+  note: An online text on categorical homotopy theory and higher categories by Jacob Lurie, with tags in the style of the Stacks Project.
+  checked: 2026-12-27
+- id: nlab
+  group: reference
+  title: nLab
+  url: https://ncatlab.org/nlab/show/HomePage
+  free: true
+  shelves: [F, G]
+  note: A wiki on mathematics, physics and philosophy from the point of view of category theory and higher category theory.
+  checked: 2026-12-27
+- id: dlmf
+  group: reference
+  title: NIST Digital Library of Mathematical Functions
+  url: https://dlmf.nist.gov/
+  free: true
+  shelves: [N, C]
+  note: The reference of the special functions, with formulas, graphs, methods of computation and a source for each formula.
+  checked: 2026-12-27
+- id: oeis
+  group: reference
+  title: The On-Line Encyclopedia of Integer Sequences
+  url: https://oeis.org/
+  free: true
+  shelves: [D, T]
+  note: A database of integer sequences, where you type the first terms of a sequence and get its formulas, references and programs.
+  checked: 2026-12-27
+- id: lmfdb
+  group: reference
+  title: The L-functions and modular forms database
+  url: https://www.lmfdb.org/
+  free: true
+  shelves: [T]
+  note: A database of L-functions, modular forms, elliptic curves, number fields and Galois groups, with the data computed and checked.
+  checked: 2026-12-27
+- id: house-of-graphs
+  group: reference
+  title: House of Graphs
+  url: https://houseofgraphs.org/
+  free: true
+  shelves: [D]
+  note: A database of interesting graphs, with their invariants and a search by property.
+  checked: 2026-12-27
+- id: encyclopedia-of-mathematics
+  group: reference
+  title: Encyclopedia of Mathematics
+  url: https://encyclopediaofmath.org/wiki/Main_Page
+  free: true
+  note: The open edition of the Springer encyclopedia, with articles on definitions and theorems by experts and references to the literature.
+  checked: 2026-12-27
+- id: mathworld
+  group: reference
+  title: Wolfram MathWorld
+  url: https://mathworld.wolfram.com/
+  free: true
+  note: An encyclopedia of definitions, formulas and named results, with references for each entry.
+  checked: 2026-12-27
+- id: proofwiki
+  group: reference
+  title: ProofWiki
+  url: https://proofwiki.org/wiki/Main_Page
+  free: true
+  note: A wiki of definitions and full proofs, where each proof links the results it uses.
+  checked: 2026-12-27
+- id: groupprops
+  group: reference
+  title: Groupprops
+  url: https://groupprops.subwiki.org/
+  free: true
+  shelves: [A]
+  note: A wiki on group theory, with pages for group properties, the implications between them and examples of small groups.
+  checked: 2026-12-27
+- id: topospaces
+  group: reference
+  title: Topospaces
+  url: https://topospaces.subwiki.org/
+  free: true
+  shelves: [G]
+  note: A wiki on topology, with pages for the properties of spaces and the implications between them.
+  checked: 2026-12-27
+
+# questions
+- id: math-stack-exchange
+  group: questions
+  title: Mathematics Stack Exchange
+  url: https://math.stackexchange.com/
+  free: true
+  note: A question and answer site for mathematics at all levels, where a search often finds your question already answered.
+  checked: 2026-12-27
+- id: mathoverflow
+  group: questions
+  title: MathOverflow
+  url: https://mathoverflow.net/
+  free: true
+  note: A question and answer site for research mathematicians, for questions at the level of graduate study and research.
+  checked: 2026-12-27
+- id: lean-zulip
+  group: questions
+  title: Lean Zulip chat
+  url: https://leanprover.zulipchat.com/
+  free: true
+  shelves: [F]
+  note: The chat of the Lean community, with a stream for new users where you can ask about Lean and Mathlib.
+  checked: 2026-12-27
+- id: aops-wiki
+  group: questions
+  title: Art of Problem Solving wiki
+  url: https://artofproblemsolving.com/wiki/
+  free: true
+  shelves: [S]
+  note: A wiki of problems and solutions from mathematics competitions, with articles on the methods they use.
+  checked: 2026-12-27
+
+# history
+- id: mactutor
+  group: history
+  title: MacTutor History of Mathematics Archive
+  url: https://mathshistory.st-andrews.ac.uk/
+  free: true
+  note: Biographies of more than 3000 mathematicians and histories of topics, from the University of St Andrews.
+  checked: 2026-12-27
+- id: math-genealogy
+  group: history
+  title: Mathematics Genealogy Project
+  url: https://www.mathgenealogy.org/
+  free: true
+  note: A database of doctoral degrees in mathematics, where you find the advisor and the students of a mathematician.
+  checked: 2026-12-27
+- id: earliest-uses
+  group: history
+  title: Earliest Known Uses of Some of the Words of Mathematics
+  url: https://mathshistory.st-andrews.ac.uk/Miller/mathword/
+  free: true
+  note: The first known uses of mathematical words and symbols, with the sources, collected by Jeff Miller.
+  checked: 2026-12-27
+- id: euler-archive
+  group: history
+  title: The Euler Archive
+  url: https://scholarlycommons.pacific.edu/euler/
+  free: true
+  note: The works of Leonhard Euler as scans, with translations into English of some of them.
+  checked: 2026-12-27
+
+# formal
+- id: lean
+  group: formal
+  title: Lean
+  url: https://lean-lang.org/
+  free: true
+  shelves: [F]
+  note: The proof assistant and programming language in which the handbook states its Lean ties.
+  checked: 2026-12-27
+- id: mathlib-docs
+  group: formal
+  title: Mathlib documentation
+  url: https://leanprover-community.github.io/mathlib4_docs/
+  free: true
+  shelves: [F]
+  note: The searchable documentation of Mathlib, the library of formal mathematics in Lean, with each definition and theorem.
+  checked: 2026-12-27
+- id: lean-community
+  group: formal
+  title: Lean community website
+  url: https://leanprover-community.github.io/
+  free: true
+  shelves: [F]
+  note: The home of Mathlib, with the guides to install Lean, the list of learning resources and the overview of what Mathlib covers.
+  checked: 2026-12-27
+- id: natural-number-game
+  group: formal
+  title: Natural Number Game
+  url: https://adam.math.hhu.de/#/g/leanprover-community/nng4
+  free: true
+  shelves: [F]
+  note: A game in the browser that teaches Lean by proving the properties of addition and multiplication of natural numbers from the axioms.
+  checked: 2026-12-27
+- id: mathematics-in-lean
+  group: formal
+  title: Mathematics in Lean
+  url: https://leanprover-community.github.io/mathematics_in_lean/
+  free: true
+  shelves: [F]
+  note: An online book that teaches you to formalize undergraduate mathematics in Lean with Mathlib, with exercises and solutions.
+  checked: 2026-12-27
+- id: isabelle
+  group: formal
+  title: Isabelle
+  url: https://isabelle.in.tum.de/
+  free: true
+  shelves: [F]
+  note: A proof assistant for higher order logic, with a large library and the Sledgehammer link to automatic provers.
+  checked: 2026-12-27
+- id: archive-of-formal-proofs
+  group: formal
+  title: Archive of Formal Proofs
+  url: https://www.isa-afp.org/
+  free: true
+  shelves: [F]
+  note: A refereed collection of proof developments in Isabelle, from algebra and analysis to the verification of algorithms.
+  checked: 2026-12-27
+- id: rocq
+  group: formal
+  title: The Rocq Prover
+  url: https://rocq-prover.org/
+  free: true
+  shelves: [F]
+  note: The proof assistant that was called Coq, based on the calculus of inductive constructions, used for the four colour theorem and the odd order theorem.
+  checked: 2026-12-27
+- id: metamath
+  group: formal
+  title: Metamath
+  url: https://us.metamath.org/
+  free: true
+  shelves: [F]
+  note: A small language for formal proofs, whose set theory database shows each step of each proof down to the axioms.
+  checked: 2026-12-27
+
+# software
+- id: sagemath
+  group: software
+  title: SageMath
+  url: https://www.sagemath.org/
+  free: true
+  note: An open computer algebra system in Python that joins many open programs for algebra, number theory, geometry and combinatorics.
+  checked: 2026-12-27
+- id: gap
+  group: software
+  title: GAP
+  url: https://www.gap-system.org/
+  free: true
+  shelves: [A]
+  note: A system for computational discrete algebra, in particular group theory, with libraries of small groups and character tables.
+  checked: 2026-12-27
+- id: macaulay2
+  group: software
+  title: Macaulay2
+  url: https://macaulay2.com/
+  free: true
+  shelves: [A, G]
+  note: A system for research in commutative algebra and algebraic geometry, with Gröbner bases and free resolutions.
+  checked: 2026-12-27
+- id: singular
+  group: software
+  title: Singular
+  url: https://www.singular.uni-kl.de/
+  free: true
+  shelves: [A, G]
+  note: A computer algebra system for polynomial computations, with a focus on commutative algebra, algebraic geometry and singularity theory.
+  checked: 2026-12-27
+- id: oscar
+  group: software
+  title: OSCAR
+  url: https://www.oscar-system.org/
+  free: true
+  shelves: [A, G, T]
+  note: A computer algebra system in Julia that joins GAP, Singular, polymake and Antic for algebra, geometry and number theory.
+  checked: 2026-12-27
+- id: flint
+  group: software
+  title: FLINT
+  url: https://flintlib.org/
+  free: true
+  shelves: [T, C]
+  note: A C library for fast arithmetic in number theory, with integers, polynomials, matrices and ball arithmetic for real and complex numbers.
+  checked: 2026-12-27
+- id: snappy
+  group: software
+  title: SnapPy
+  url: https://snappy.computop.org/
+  free: true
+  shelves: [G]
+  note: A program for the study of the topology and geometry of 3-manifolds, with a focus on hyperbolic structures.
+  checked: 2026-12-27
+- id: julia
+  group: software
+  title: Julia
+  url: https://julialang.org/
+  free: true
+  shelves: [C]
+  note: A fast programming language for numerical and scientific computing.
+  checked: 2026-12-27
+- id: scipy
+  group: software
+  title: SciPy
+  url: https://scipy.org/
+  free: true
+  shelves: [C, P]
+  note: The Python library for scientific computing, with linear algebra, optimization, integration, statistics and signal processing.
+  checked: 2026-12-27
+- id: sympy
+  group: software
+  title: SymPy
+  url: https://sympy.org/
+  free: true
+  note: A Python library for symbolic mathematics, to check algebra, derivatives, integrals and series by computer.
+  checked: 2026-12-27
+- id: r-project
+  group: software
+  title: The R Project for Statistical Computing
+  url: https://www.r-project.org/
+  free: true
+  shelves: [P]
+  note: A language and environment for statistics and graphics, with thousands of packages for statistical methods.
+  checked: 2026-12-27
+- id: cocalc
+  group: software
+  title: CoCalc
+  url: https://cocalc.com/
+  free: true
+  note: An online workspace with SageMath, Python, R, Julia and LaTeX in the browser, with a free plan.
+  checked: 2026-12-27
+- id: geogebra
+  group: software
+  title: GeoGebra
+  url: https://www.geogebra.org/
+  free: true
+  shelves: [S, G]
+  note: Dynamic software for geometry, graphs and algebra, to draw a construction and move its points.
+  checked: 2026-12-27
+- id: desmos
+  group: software
+  title: Desmos graphing calculator
+  url: https://www.desmos.com/calculator
+  free: true
+  shelves: [S]
+  note: A graphing calculator in the browser, with sliders to see how a graph changes with a parameter.
+  checked: 2026-12-27
+
+# texts
+- id: open-textbook-library
+  group: texts
+  title: Open Textbook Library, mathematics
+  url: https://open.umn.edu/opentextbooks/subjects/mathematics
+  free: true
+  note: A catalog of open textbooks in mathematics, many of them with reviews by teachers.
+  checked: 2026-12-27
+- id: openstax-math
+  group: texts
+  title: OpenStax mathematics
+  url: https://openstax.org/subjects/math
+  free: true
+  shelves: [S, N, P]
+  note: Free textbooks from Rice University for algebra, precalculus, calculus and statistics, with exercises and answers.
+  checked: 2026-12-27
+- id: libretexts-math
+  group: texts
+  title: Mathematics LibreTexts
+  url: https://math.libretexts.org/
+  free: true
+  note: A library of open texts in mathematics, from arithmetic to graduate topics.
+  checked: 2026-12-27
+- id: ranicki-archive
+  group: texts
+  title: The archive of Andrew Ranicki
+  url: https://www.maths.ed.ac.uk/~v1ranick/
+  free: true
+  shelves: [G]
+  note: Scans of books, lecture notes and papers in topology and algebra that are hard to find elsewhere, collected by Andrew Ranicki.
+  checked: 2026-12-27
+
+# courses
+- id: mit-ocw-math
+  group: courses
+  title: MIT OpenCourseWare, mathematics
+  url: https://ocw.mit.edu/search/?d=Mathematics
+  free: true
+  note: The materials of MIT courses in mathematics, with lecture notes, problem sets and exams with solutions, and videos for some courses.
+  checked: 2026-12-27
+- id: khan-academy-math
+  group: courses
+  title: Khan Academy, mathematics
+  url: https://www.khanacademy.org/math
+  free: true
+  shelves: [S]
+  note: Lessons and practice for school mathematics, from arithmetic to calculus, with hints for each step.
+  checked: 2026-12-27
+- id: 3blue1brown
+  group: courses
+  title: 3Blue1Brown
+  url: https://www.3blue1brown.com/
+  free: true
+  shelves: [A, N]
+  note: Animated lessons by Grant Sanderson that show the ideas of linear algebra, calculus and other topics as pictures.
+  checked: 2026-12-27
+- id: slmath
+  group: courses
+  title: SLMath summer schools and lectures
+  url: https://www.slmath.org/
+  free: true
+  note: The institute in Berkeley that was called MSRI, with videos of lectures from its programs and summer graduate schools.
+  checked: 2026-12-27
+- id: isaac-newton-institute
+  group: courses
+  title: Isaac Newton Institute
+  url: https://www.newton.ac.uk/
+  free: true
+  note: The research institute in Cambridge, with videos of the seminars and lectures of its programs.
+  checked: 2026-12-27

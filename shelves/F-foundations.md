@@ -60,6 +60,23 @@ The books that the chapters of this shelf cite most often.
 - [Begriffsschrift, eine der arithmetischen nachgebildete Formelsprache des reinen Denkens](https://archive.org/details/rcin.org.pl.WA35_20448_6464_Begriffsschrift_50430) - Gottlob Frege, 1879, book (free), Louis Nebert. In German. The first formal language for logic with implication, negation and quantifiers, and rules of proof for it. Cited in [F1](../volumes/F1-proofs.md), [F2](../volumes/F2-logic.md).
 - **Combinatory Logic, Volume I** - Haskell B. Curry and Robert Feys, 1958, book, North-Holland. The treatise on combinatory logic and the λ-calculus. It gives the definition of substitution with renaming by cases that most later books use, and it states the standardization theorem. Cited in [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md).
 
+## Resources
+
+The general resources that are most useful for this shelf. All resources are on the [resources page](../topics/resources.md).
+
+- [Archive of Formal Proofs](https://www.isa-afp.org/) - Free. A refereed collection of proof developments in Isabelle, from algebra and analysis to the verification of algorithms.
+- [Isabelle](https://isabelle.in.tum.de/) - Free. A proof assistant for higher order logic, with a large library and the Sledgehammer link to automatic provers.
+- [Kerodon](https://kerodon.net/) - Free. An online text on categorical homotopy theory and higher categories by Jacob Lurie, with tags in the style of the Stacks Project.
+- [Lean](https://lean-lang.org/) - Free. The proof assistant and programming language in which the handbook states its Lean ties.
+- [Lean community website](https://leanprover-community.github.io/) - Free. The home of Mathlib, with the guides to install Lean, the list of learning resources and the overview of what Mathlib covers.
+- [Lean Zulip chat](https://leanprover.zulipchat.com/) - Free. The chat of the Lean community, with a stream for new users where you can ask about Lean and Mathlib.
+- [Mathematics in Lean](https://leanprover-community.github.io/mathematics_in_lean/) - Free. An online book that teaches you to formalize undergraduate mathematics in Lean with Mathlib, with exercises and solutions.
+- [Mathlib documentation](https://leanprover-community.github.io/mathlib4_docs/) - Free. The searchable documentation of Mathlib, the library of formal mathematics in Lean, with each definition and theorem.
+- [Metamath](https://us.metamath.org/) - Free. A small language for formal proofs, whose set theory database shows each step of each proof down to the axioms.
+- [Natural Number Game](https://adam.math.hhu.de/#/g/leanprover-community/nng4) - Free. A game in the browser that teaches Lean by proving the properties of addition and multiplication of natural numbers from the axioms.
+- [nLab](https://ncatlab.org/nlab/show/HomePage) - Free. A wiki on mathematics, physics and philosophy from the point of view of category theory and higher category theory.
+- [The Rocq Prover](https://rocq-prover.org/) - Free. The proof assistant that was called Coq, based on the calculus of inductive constructions, used for the four colour theorem and the odd order theorem.
+
 ## People
 
 The people of this shelf are on the [people page](../topics/people.md#foundations).
