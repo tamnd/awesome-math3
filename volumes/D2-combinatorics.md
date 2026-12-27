@@ -259,6 +259,9 @@ Key ideas: compositional inverse, Lagrange inversion formula, Łukasiewicz word,
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Dana Scott](https://www.cmu.edu/math/people/faculty/scott.html) - Born 1932, Logic, set theory and semantics. Shared the Turing Award with Rabin for their work on finite automata, proved that a measurable cardinal contradicts the axiom of constructibility, and used Boolean-valued models to prove the continuum hypothesis independent. Volumes: [F5](../volumes/F5-computability.md), [F9](../volumes/F9-forcing.md), [D2](../volumes/D2-combinatorics.md). Cited works: 4.
+- [Michael O. Rabin](https://en.wikipedia.org/wiki/Michael_O._Rabin) - 1931 to 2026, Automata, algorithms and cryptography. Wrote with Dana Scott the paper on finite automata and their decision problems, found the Miller-Rabin randomized primality test, and gave a signature scheme that is as hard to break as factoring. Volumes: [F5](../volumes/F5-computability.md), [A5](../volumes/A5-galois-theory.md), [T1](../volumes/T1-elementary-number-theory.md), [D2](../volumes/D2-combinatorics.md), [D12](../volumes/D12-algorithms.md), [C9](../volumes/C9-cryptography.md). Cited works: 6.
+- [Stephen Cole Kleene](https://mathshistory.st-andrews.ac.uk/Biographies/Kleene/) - 1909 to 1994, Recursion theory. Developed recursion theory, with the arithmetical hierarchy, degrees of computability, finite automata and regular sets, and recursive realizability, and wrote Introduction to Metamathematics. Volumes: [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md), [D2](../volumes/D2-combinatorics.md). Cited works: 9.
 - **Donald E. Knuth** - Volumes: [S17](../volumes/S17-functions-and-graphs.md), [S20](../volumes/S20-sequences-and-series.md), [S21](../volumes/S21-counting-and-probability.md), [S24](../volumes/S24-precalculus.md), [F1](../volumes/F1-proofs.md), [F5](../volumes/F5-computability.md), [A4](../volumes/A4-rings.md), [N1](../volumes/N1-calculus.md) and 11 more. Cited works: 10.
 - **Richard P. Stanley** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A9](../volumes/A9-lie-algebras.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md), [D3](../volumes/D3-graph-theory.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 6.
 - **Arthur Cayley** - Volumes: [F6](../volumes/F6-category-theory.md), [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [N2](../volumes/N2-multivariable-calculus.md), [N10](../volumes/N10-dynamical-systems.md), [G2](../volumes/G2-classical-geometry.md), [G17](../volumes/G17-geometric-group-theory.md) and 2 more. Cited works: 8.
@@ -268,9 +271,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Andrew Odlyzko** - Volumes: [D2](../volumes/D2-combinatorics.md), [D5](../volumes/D5-coding-theory.md), [P3](../volumes/P3-probability-theory.md). Cited works: 3.
 - **Dominique Foata** - Volumes: [D2](../volumes/D2-combinatorics.md). Cited works: 2.
 - **Fabian Franklin** - Volumes: [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md). Cited works: 2.
-- **Georg Frobenius** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [N4](../volumes/N4-ordinary-differential-equations.md), [G4](../volumes/G4-manifolds.md) and 3 more. Cited works: 15.
-- **Gian-Carlo Rota** - Volumes: [D2](../volumes/D2-combinatorics.md). Cited works: 2.
-- **Gérard Viennot** - Volumes: [A1](../volumes/A1-linear-algebra.md), [D2](../volumes/D2-combinatorics.md). Cited works: 2.
 
 ## Formal mathematics
 

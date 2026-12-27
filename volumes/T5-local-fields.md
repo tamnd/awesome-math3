@@ -267,6 +267,7 @@ Key ideas: product formula for the Hilbert symbol, Meyer's theorem, Davenport-Ca
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Johan Commelin](https://leanprover-community.github.io/teams/moderation.html) - Arithmetic geometry and formalized mathematics. Directs the Mathlib Initiative and co-wrote the Lean formalizations of perfectoid spaces, Witt vectors and the Liquid Tensor Experiment. Volumes: [F4](../volumes/F4-formal-mathematics.md), [G13](../volumes/G13-schemes.md), [T5](../volumes/T5-local-fields.md). Cited works: 4.
 - **Helmut Hasse** - Volumes: [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [T2](../volumes/T2-algebraic-number-theory.md), [T4](../volumes/T4-elliptic-curves.md), [T5](../volumes/T5-local-fields.md). Cited works: 6.
 - **Alexander M. Ostrowski** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [T2](../volumes/T2-algebraic-number-theory.md), [T5](../volumes/T5-local-fields.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 7.
 - **J. W. S. Cassels** - Volumes: [G12](../volumes/G12-lie-groups.md), [T4](../volumes/T4-elliptic-curves.md), [T5](../volumes/T5-local-fields.md), [T8](../volumes/T8-diophantine-approximation.md), [C9](../volumes/C9-cryptography.md). Cited works: 6.
@@ -278,7 +279,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **David Hilbert** - Volumes: [S12](../volumes/S12-geometry-and-transformations.md), [S16](../volumes/S16-euclidean-geometry.md), [S18](../volumes/S18-exponentials-and-logarithms.md), [F5](../volumes/F5-computability.md), [A1](../volumes/A1-linear-algebra.md), [A4](../volumes/A4-rings.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md) and 20 more. Cited works: 19.
 - **Emil Artin** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [A3](../volumes/A3-groups.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [N5](../volumes/N5-complex-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [N23](../volumes/N23-special-functions-asymptotics-approximation.md) and 5 more. Cited works: 11.
 - **Ernst Witt** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A4](../volumes/A4-rings.md), [A6](../volumes/A6-modules.md), [A9](../volumes/A9-lie-algebras.md), [T5](../volumes/T5-local-fields.md), [D5](../volumes/D5-coding-theory.md), [D7](../volumes/D7-extremal-combinatorics.md). Cited works: 5.
-- **Friedrich Karl Schmidt** - Volumes: [T5](../volumes/T5-local-fields.md). Cited works: 2.
 
 ## Recent results
 

@@ -249,6 +249,7 @@ Key ideas: qubit, quantum state, quantum measurement, entangled state, no-clonin
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Robert M. Solovay](https://math.berkeley.edu/people/faculty/robert-m-solovay) - Born 1938, Set theory and computability. Built a model of set theory in which every set of reals is Lebesgue measurable, showed with Martin that Martin's axiom is consistent, and found the Solovay-Strassen primality test. Volumes: [F5](../volumes/F5-computability.md), [F9](../volumes/F9-forcing.md), [T1](../volumes/T1-elementary-number-theory.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 7.
 - **Leslie G. Valiant** - Volumes: [D14](../volumes/D14-computational-complexity.md). Cited works: 6.
 - **Larry J. Stockmeyer** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 7.
 - **Michael Sipser** - Volumes: [F5](../volumes/F5-computability.md), [D5](../volumes/D5-coding-theory.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 6.
@@ -260,7 +261,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Albert R. Meyer** - Volumes: [F5](../volumes/F5-computability.md), [A7](../volumes/A7-commutative-algebra.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 5.
 - **Avi Wigderson** - Volumes: [G17](../volumes/G17-geometric-group-theory.md), [D5](../volumes/D5-coding-theory.md), [D14](../volumes/D14-computational-complexity.md), [C9](../volumes/C9-cryptography.md). Cited works: 5.
 - **R. Ryan Williams** - Volumes: [D14](../volumes/D14-computational-complexity.md). Cited works: 3.
-- **Richard E. Stearns** - Volumes: [F5](../volumes/F5-computability.md), [D1](../volumes/D1-discrete-mathematics.md), [D12](../volumes/D12-algorithms.md), [D14](../volumes/D14-computational-complexity.md). Cited works: 3.
 
 ## Recent results
 

@@ -262,6 +262,7 @@ Key ideas: Lefschetz number, carrier of a point, simplicial map, open star, simp
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Saunders Mac Lane](https://mathshistory.st-andrews.ac.uk/Biographies/MacLane/) - 1909 to 2005, Category theory and homological algebra. Introduced categories, functors and natural transformations with Eilenberg in 1945, and wrote Homology, Categories for the Working Mathematician and, with Moerdijk, Sheaves in Geometry and Logic. Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md), [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 8.
 - **Heinz Hopf** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [A10](../volumes/A10-homological-algebra.md), [N4](../volumes/N4-ordinary-differential-equations.md), [G3](../volumes/G3-curves-and-surfaces.md), [G4](../volumes/G4-manifolds.md), [G5](../volumes/G5-algebraic-topology.md), [G8](../volumes/G8-riemannian-geometry.md), [G9](../volumes/G9-differential-topology.md) and 2 more. Cited works: 14.
 - **Samuel Eilenberg** - Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md), [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [N20](../volumes/N20-geometric-measure-theory.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 10.
 - **Henri Poincaré** - Volumes: [A9](../volumes/A9-lie-algebras.md), [N2](../volumes/N2-multivariable-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N10](../volumes/N10-dynamical-systems.md), [N16](../volumes/N16-ergodic-theory.md), [G1](../volumes/G1-topology.md), [G2](../volumes/G2-classical-geometry.md), [G3](../volumes/G3-curves-and-surfaces.md) and 8 more. Cited works: 18.
@@ -271,7 +272,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Hermann Künneth** - Volumes: [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 2.
 - [Max Dehn](https://mathshistory.st-andrews.ac.uk/Biographies/Dehn/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [A3](../volumes/A3-groups.md), [G5](../volumes/G5-algebraic-topology.md), [G9](../volumes/G9-differential-topology.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 6.
 - **Oswald Veblen** - Volumes: [N2](../volumes/N2-multivariable-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 2.
-- **Saunders Mac Lane** - Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md), [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 8.
 
 ## Recent results
 

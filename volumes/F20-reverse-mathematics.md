@@ -14,9 +14,25 @@ Reverse mathematics asks which axioms a theorem needs, and finds that most theor
 
 **Milestone.** Liu's theorem (2012): Ramsey's theorem for pairs and two colours does not imply weak König's lemma over $\mathrm{RCA}_0$.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Slicing the Truth: On the Computable and Reverse Mathematics of Combinatorial Principles](https://math.uchicago.edu/~drh/Papers/Papers/rm.pdf) - Denis R. Hirschfeldt, 2014, book (free), World Scientific. [doi](https://doi.org/10.1142/9208). Lecture notes on computable and reverse mathematics, from König's lemma to Ramsey's theorem for pairs, with stability, cohesiveness, Mathias forcing and conservation results; the author gives a free preprint.
+- [Reverse Mathematics: Problems, Reductions, and Proofs](https://doi.org/10.1007/978-3-031-11367-3) - Damir D. Dzhafarov and Carl Mummert, 2022, book, Springer. A textbook that treats theorems as problems and compares them by computable, Weihrauch and provability reductions, with a long part on Ramsey's theorem and its consequences.
+- [Subsystems of Second Order Arithmetic](https://doi.org/10.1017/CBO9780511581007) - Stephen G. Simpson, 2009, book, Cambridge University Press. A book on reverse mathematics that sorts theorems of ordinary mathematics by the five subsystems of second order arithmetic that prove them, with the models of each system.
+
 ## Chapters in the plan
 
 1 Which axioms prove which theorems; 2 Second-order arithmetic and $\mathrm{RCA}_0$; 3 Weak König's lemma: compactness, the Heine-Borel theorem and the completeness theorem; 4 Arithmetic comprehension: Bolzano-Weierstrass and König's lemma; 5 $\mathrm{ATR}_0$ and the comparability of well-orders; 6 $\Pi^1_1$ comprehension and the Cantor-Bendixson theorem; 7 Conservation results and first-order parts; 8 Ramsey's theorem for pairs: Seetapun, Cholak-Jockusch-Slaman and Liu; 9 The zoo below arithmetic comprehension; 10 Weihrauch reducibility and computable reducibility; 11 Higher-order reverse mathematics; 12 Open problems.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Slicing the Truth: On the Computable and Reverse Mathematics of Combinatorial Principles](https://math.uchicago.edu/~drh/Papers/Papers/rm.pdf) - Denis R. Hirschfeldt, 2014, book (free), World Scientific. [doi](https://doi.org/10.1142/9208). Lecture notes on computable and reverse mathematics, from König's lemma to Ramsey's theorem for pairs, with stability, cohesiveness, Mathias forcing and conservation results; the author gives a free preprint.
+- [Subsystems of Second Order Arithmetic](https://doi.org/10.1017/CBO9780511581007) - Stephen G. Simpson, 2009, book, Cambridge University Press. A book on reverse mathematics that sorts theorems of ordinary mathematics by the five subsystems of second order arithmetic that prove them, with the models of each system.
+- [Reverse Mathematics: Problems, Reductions, and Proofs](https://doi.org/10.1007/978-3-031-11367-3) - Damir D. Dzhafarov and Carl Mummert, 2022, book, Springer. A textbook that treats theorems as problems and compares them by computable, Weihrauch and provability reductions, with a long part on Ramsey's theorem and its consequences.
 
 ## Sources in the plan
 

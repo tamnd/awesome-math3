@@ -18,9 +18,31 @@ A theorem of finite combinatorics often fails when you ask for a solution that i
 
 1 Polish spaces and the Borel hierarchy; 2 Analytic sets and the separation theorems; 3 Baire category and measure on Polish spaces; 4 Borel determinacy and its uses; 5 Borel graphs and Borel chromatic numbers; 6 Marks's determinacy method; 7 Borel matchings and the Borel circle squaring; 8 Measurable combinatorics and the Lovász local lemma; 9 Distributed algorithms and descriptive combinatorics; 10 Countable Borel equivalence relations and hyperfiniteness; 11 Orbit equivalence and cost; 12 Open problems: Weiss's question and Martin's conjecture.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Borel combinatorics of locally finite graphs](https://doi.org/10.1017/9781009036214.008) - Oleg Pikhurko, 2021, chapter (free), Surveys in Combinatorics 2021. A survey of Borel, measurable and Baire measurable colorings, matchings and equidecompositions of locally finite graphs, free on arXiv.
+- [A determinacy approach to Borel combinatorics](https://doi.org/10.1090/jams/836) - Andrew Marks, 2016, article, Journal of the American Mathematical Society. Uses Borel determinacy to show that some Borel graphs have no Borel colorings or matchings that exist in the plain sense.
+- [Borel circle squaring](https://doi.org/10.4007/annals.2017.186.2.4) - Andrew S. Marks and Spencer T. Unger, 2017, article, Annals of Mathematics. Proves that a disk and a square of the same area can be cut into finitely many Borel pieces that are translated to one another.
+- [Descriptive Graph Combinatorics](https://math.berkeley.edu/~marks/papers/combinatorics20book.pdf) - Alexander S. Kechris and Andrew S. Marks, 2020, preprint (free). A free survey of Borel and measurable colorings, matchings and paradoxical decompositions of definable graphs, with open problems.
+
 ## Sources in the plan
 
 Kechris, Classical Descriptive Set Theory (1995); Kechris and Marks, Descriptive Graph Combinatorics (survey); Pikhurko, Borel Combinatorics of Locally Finite Graphs (survey, 2021).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Andrew S. Marks** - Volumes: [F17](../volumes/F17-borel-combinatorics.md). Cited works: 2.
+
+## Recent results
+
+Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
+
+- [Borel combinatorics of locally finite graphs](https://doi.org/10.1017/9781009036214.008) - Oleg Pikhurko, 2021, chapter (free), Surveys in Combinatorics 2021. A survey of Borel, measurable and Baire measurable colorings, matchings and equidecompositions of locally finite graphs, free on arXiv.
+- [Descriptive Graph Combinatorics](https://math.berkeley.edu/~marks/papers/combinatorics20book.pdf) - Alexander S. Kechris and Andrew S. Marks, 2020, preprint (free). A free survey of Borel and measurable colorings, matchings and paradoxical decompositions of definable graphs, with open problems.
 
 ### Recent research in the plan
 

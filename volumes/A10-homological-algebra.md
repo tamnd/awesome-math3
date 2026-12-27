@@ -301,10 +301,11 @@ Key ideas: total derived functor, adapted class for a functor, derived Hom, deri
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Saunders Mac Lane](https://mathshistory.st-andrews.ac.uk/Biographies/MacLane/) - 1909 to 2005, Category theory and homological algebra. Introduced categories, functors and natural transformations with Eilenberg in 1945, and wrote Homology, Categories for the Working Mathematician and, with Moerdijk, Sheaves in Geometry and Logic. Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md), [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 8.
+- [Saharon Shelah](https://mathshistory.st-andrews.ac.uk/Biographies/Shelah/) - Born 1945, Model theory and set theory. Created stability theory and the theory of proper forcing, showed that the Whitehead problem is independent of the axioms of set theory, and wrote Cardinal Arithmetic on possible cofinalities. Volumes: [F9](../volumes/F9-forcing.md), [A10](../volumes/A10-homological-algebra.md), [D7](../volumes/D7-extremal-combinatorics.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 8.
 - **Samuel Eilenberg** - Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md), [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [N20](../volumes/N20-geometric-measure-theory.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 10.
 - **Amnon Neeman** - Volumes: [A10](../volumes/A10-homological-algebra.md). Cited works: 3.
 - **Gerhard Hochschild** - Volumes: [A10](../volumes/A10-homological-algebra.md). Cited works: 3.
-- **Saunders Mac Lane** - Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md), [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 8.
 - **Alexei Bondal** - Volumes: [A10](../volumes/A10-homological-algebra.md). Cited works: 2.
 - **Bernhard Keller** - Volumes: [A10](../volumes/A10-homological-algebra.md). Cited works: 2.
 - **Charles A. Weibel** - Volumes: [A10](../volumes/A10-homological-algebra.md). Cited works: 2.
@@ -312,7 +313,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Dieter Happel** - Volumes: [A10](../volumes/A10-homological-algebra.md). Cited works: 2.
 - **Dmitri O. Orlov** - Volumes: [A10](../volumes/A10-homological-algebra.md). Cited works: 2.
 - **Emmy Noether** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A3](../volumes/A3-groups.md), [A4](../volumes/A4-rings.md), [A6](../volumes/A6-modules.md), [A7](../volumes/A7-commutative-algebra.md), [A8](../volumes/A8-representations-of-finite-groups.md), [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md) and 2 more. Cited works: 8.
-- **Heinz Hopf** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [A10](../volumes/A10-homological-algebra.md), [N4](../volumes/N4-ordinary-differential-equations.md), [G3](../volumes/G3-curves-and-surfaces.md), [G4](../volumes/G4-manifolds.md), [G5](../volumes/G5-algebraic-topology.md), [G8](../volumes/G8-riemannian-geometry.md), [G9](../volumes/G9-differential-topology.md) and 2 more. Cited works: 14.
 
 ## Recent results
 

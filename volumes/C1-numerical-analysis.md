@@ -268,6 +268,7 @@ Key ideas: stiff, test equation, stability function, region of absolute stabilit
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Alan M. Turing](https://mathshistory.st-andrews.ac.uk/Biographies/Turing/) - 1912 to 1954, Computability and computer science. Defined the Turing machine and the computable numbers in his 1936 paper on the Entscheidungsproblem, the model of computation that the computability and algorithm volumes start from. Volumes: [F2](../volumes/F2-logic.md), [F5](../volumes/F5-computability.md), [F7](../volumes/F7-type-theory.md), [D12](../volumes/D12-algorithms.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 4.
 - **James H. Wilkinson** - Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 8.
 - **Lloyd N. Trefethen** - Volumes: [A1](../volumes/A1-linear-algebra.md), [A2](../volumes/A2-advanced-linear-algebra.md), [N1](../volumes/N1-calculus.md), [N3](../volumes/N3-real-analysis.md), [N5](../volumes/N5-complex-analysis.md), [N8](../volumes/N8-fourier-analysis.md), [N23](../volumes/N23-special-functions-asymptotics-approximation.md), [P2](../volumes/P2-statistics.md) and 2 more. Cited works: 12.
 - **Ernst Hairer** - Volumes: [S24](../volumes/S24-precalculus.md), [N1](../volumes/N1-calculus.md), [N4](../volumes/N4-ordinary-differential-equations.md), [C1](../volumes/C1-numerical-analysis.md), [C8](../volumes/C8-classical-mechanics.md). Cited works: 5.
@@ -279,7 +280,6 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Carl Gustav Jacob Jacobi** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N2](../volumes/N2-multivariable-calculus.md), [N3](../volumes/N3-real-analysis.md), [N5](../volumes/N5-complex-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [G4](../volumes/G4-manifolds.md), [G6](../volumes/G6-riemann-surfaces.md) and 7 more. Cited works: 10.
 - **Carl Runge** - Volumes: [N4](../volumes/N4-ordinary-differential-equations.md), [C1](../volumes/C1-numerical-analysis.md). Cited works: 2.
 - **Cleve Moler** - Volumes: [A1](../volumes/A1-linear-algebra.md), [N4](../volumes/N4-ordinary-differential-equations.md), [N5](../volumes/N5-complex-analysis.md), [N9](../volumes/N9-partial-differential-equations.md), [N12](../volumes/N12-spectral-theory.md), [C1](../volumes/C1-numerical-analysis.md), [C3](../volumes/C3-numerical-linear-algebra.md). Cited works: 4.
-- **Germund Dahlquist** - Volumes: [C1](../volumes/C1-numerical-analysis.md). Cited works: 2.
 
 ## Recent results
 

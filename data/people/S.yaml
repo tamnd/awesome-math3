@@ -1,0 +1,347 @@
+- id: rusczyk-richard
+  name: Richard Rusczyk
+  born: 1971
+  shelves: [S]
+  volumes: [S9, S10, S11, S12, S13, S14, S15, S16, S17, S18, S20, S23, S24]
+  field: Problem solving and school algebra
+  note: Founded Art of Problem Solving in 2003 and wrote or co-wrote its Prealgebra, Introduction to Algebra, Introduction to Geometry, Intermediate Algebra and Precalculus books, which the School volumes cite from ratio to precalculus.
+  links:
+    institution: https://aopsacademy.org/about
+    wikipedia: https://en.wikipedia.org/wiki/Richard_Rusczyk
+  checked: 2026-12-27
+- id: wu-hung-hsi
+  name: Hung-Hsi Wu
+  shelves: [S]
+  volumes: [S1, S2, S4, S5, S6, S8, S9, S10, S11, S14, S18, S24]
+  field: School mathematics for teachers
+  note: Berkeley mathematician who wrote the AMS books for teachers, from Understanding Numbers in Elementary School Mathematics to Pre-Calculus, Calculus, and Beyond, that the School volumes follow for whole numbers, fractions and algebra.
+  links:
+    homepage: https://math.berkeley.edu/~wu/
+    institution: https://emeritiacademy.berkeley.edu/people/hung-hsi-wu
+  checked: 2026-12-27
+- id: kodaira-kunihiko
+  name: Kunihiko Kodaira
+  born: 1915
+  died: 1997
+  shelves: [S]
+  volumes: [S10, S11, S12, S13, S14, S15, S17, S19]
+  field: Algebraic geometry and school textbooks
+  note: Fields Medal geometer who in later life wrote school textbooks; his Japanese Grade 7 to Grade 10 mathematics books are cited in the School volumes from integers to trigonometry.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Kodaira/
+  checked: 2026-12-27
+- id: descartes-rene
+  name: René Descartes
+  born: 1596
+  died: 1650
+  shelves: [S]
+  volumes: [S8, S10, S12, S14, S15, S16, S17]
+  field: Analytic geometry and philosophy
+  note: Joined algebra and geometry with coordinates in La Géométrie, so that a curve has an equation and an equation has a graph.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Descartes/
+  checked: 2026-12-27
+- id: euclid
+  name: Euclid of Alexandria
+  aliases: [Euclid]
+  shelves: [S]
+  volumes: [S7, S11, S12, S15, S17]
+  field: Geometry
+  note: Wrote the Elements, the Greek treatise on geometry from which the School volumes take definitions, constructions and proofs about shapes, area and proportion.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/
+  checked: 2026-12-27
+- id: harriot-thomas
+  name: Thomas Harriot
+  born: 1560
+  died: 1621
+  shelves: [S]
+  volumes: [S11, S15, S17, S20]
+  field: Algebra and astronomy
+  note: Founded the English school of algebra and worked on the solution of equations, with negative and complex roots, in a form that looks close to the symbolic algebra that learners write today.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Harriot/
+  checked: 2026-12-27
+- id: viete-francois
+  name: François Viète
+  born: 1540
+  died: 1603
+  shelves: [S]
+  volumes: [S8, S11, S15, S23]
+  field: Algebra and algebraic notation
+  note: Introduced the first systematic algebraic notation in In artem analyticam isagoge, with letters for known and unknown quantities, which is the start of writing equations with letters.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Viete/
+  checked: 2026-12-27
+- id: stevin-simon
+  name: Simon Stevin
+  born: 1548
+  died: 1620
+  shelves: [S]
+  volumes: [S6, S10, S18]
+  field: Decimal fractions and mechanics
+  note: Gave the first elementary and thorough account of decimal fractions and brought them into use in mathematics, the base of the decimal notation that learners meet in decimals and percent.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Stevin/
+  checked: 2026-12-27
+- id: al-khwarizmi
+  name: Abu Ja'far Muhammad ibn Musa Al-Khwarizmi
+  aliases: [Al-Khwarizmi]
+  shelves: [S]
+  volumes: [S11, S15]
+  field: Algebra and arithmetic
+  note: Wrote the treatise Hisab al-jabr w'al-muqabala, which gives the word algebra, and reduced linear and quadratic equations to six standard forms that he solved by algebraic and geometric methods.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/
+  checked: 2026-12-27
+- id: bombelli-rafael
+  name: Rafael Bombelli
+  born: 1526
+  shelves: [S]
+  volumes: [S17, S23]
+  field: Algebra and complex numbers
+  note: Wrote an influential Algebra, with its first three books published in 1572, that made free use of negative numbers and complex numbers.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Bombelli/
+  checked: 2026-12-27
+- id: theodorus
+  name: Theodorus of Cyrene
+  aliases: [Theodorus]
+  shelves: [S]
+  volumes: [S12, S17]
+  field: Irrational numbers
+  note: Greek teacher of Plato and Theaetetus who showed that the square roots of the non-square numbers from 3 to 17 are irrational.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Theodorus/
+  checked: 2026-12-27
+- id: horner-william
+  name: William George Horner
+  aliases: [William Horner]
+  born: 1786
+  died: 1837
+  shelves: [S]
+  volumes: [S15, S17]
+  field: Algebraic equations
+  note: English schoolmaster remembered for Horner's method of solving algebraic equations, which he published in the Philosophical Transactions of the Royal Society in 1819.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Horner/
+  checked: 2026-12-27
+- id: oughtred-william
+  name: William Oughtred
+  born: 1574
+  died: 1660
+  shelves: [S]
+  volumes: [S3, S18]
+  field: Notation and calculating instruments
+  note: Invented an early form of the slide rule and many symbols, including the cross for multiplication, and taught algebra through his Clavis Mathematicae of 1631.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Oughtred/
+  checked: 2026-12-27
+- id: zhu-shijie
+  name: Zhu Shijie
+  aliases: [Chu Shih-Chieh]
+  shelves: [S]
+  volumes: [S15, S21]
+  field: Polynomial equations
+  note: Wrote the Jade mirror of the four unknowns (1303), with methods for simultaneous polynomial equations and a figure of Pascal's triangle up to the eighth power.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Zhu_Shijie/
+  checked: 2026-12-27
+- id: tartaglia-niccolo
+  name: Niccolò Tartaglia
+  aliases: [Tartaglia, Niccolò Fontana]
+  born: 1500
+  died: 1557
+  shelves: [S]
+  volumes: [S17, S23]
+  field: Algebra and cubic equations
+  note: Found the algebraic solution of cubic equations, which Cardan later published in his Ars Magna.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Tartaglia/
+  checked: 2026-12-27
+- id: rutherford-ernest
+  name: Ernest Rutherford
+  aliases: [E. Rutherford]
+  born: 1871
+  died: 1937
+  shelves: [S]
+  volumes: [S18]
+  field: Physics of radioactivity
+  note: Physicist who found that half of a radioactive sample decays in a fixed time, named this time the half-life, and with Soddy gave the disintegration theory of radioactivity.
+  links:
+    wikipedia: https://en.wikipedia.org/wiki/Ernest_Rutherford
+  checked: 2026-12-27
+- id: napier-john
+  name: John Napier
+  born: 1550
+  died: 1617
+  shelves: [S]
+  volumes: [S18]
+  field: Logarithms
+  note: Invented logarithms and published them in Mirifici logarithmorum canonis descriptio (1614), so that calculators could save time and avoid errors of calculation.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Napier/
+  checked: 2026-12-27
+- id: heron
+  name: Heron of Alexandria
+  aliases: [Hero of Alexandria]
+  shelves: [S]
+  volumes: [S16]
+  field: Geometry and mechanics
+  note: Gave in Book I of his Metrica the formula for the area of a triangle from the lengths of its three sides.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Heron/
+  checked: 2026-12-27
+- id: bolyai-farkas
+  name: Farkas Wolfgang Bolyai
+  aliases: [Farkas Bolyai]
+  born: 1775
+  died: 1856
+  shelves: [S]
+  volumes: [S16]
+  field: Foundations of geometry
+  note: Mathematics teacher and father of János Bolyai who worked all his life on the foundations of geometry and the parallel axiom; his Tentamen (1832) tried to give geometry a rigorous base.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Bolyai_Farkas/
+  checked: 2026-12-27
+- id: briggs-henry
+  name: Henry Briggs
+  born: 1561
+  died: 1630
+  shelves: [S]
+  volumes: [S18]
+  field: Logarithm tables
+  note: Proposed logarithms to base 10, agreed with Napier that the logarithm of 1 is 0, and published the tables that made scientists accept logarithms.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Briggs/
+  checked: 2026-12-27
+- id: cavalieri-bonaventura
+  name: Bonaventura Francesco Cavalieri
+  aliases: [Bonaventura Cavalieri]
+  born: 1598
+  died: 1647
+  shelves: [S]
+  volumes: [S12]
+  field: Geometry and indivisibles
+  note: Developed the method of indivisibles, which let him find the areas and volumes of geometric figures quickly and later fed into the integral calculus.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Cavalieri/
+  checked: 2026-12-27
+- id: celsius-anders
+  name: Anders Celsius
+  born: 1701
+  died: 1744
+  shelves: [S]
+  volumes: [S11]
+  field: Astronomy and temperature measurement
+  note: Swedish astronomer who in 1742 proposed a thermometer scale of 100 degrees between the freezing and boiling points of water, the scale that is named after him.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Celsius/
+  checked: 2026-12-27
+- id: hippocrates-of-chios
+  name: Hippocrates of Chios
+  shelves: [S]
+  volumes: [S16]
+  field: Geometry
+  note: Found the areas of lunes, crescent-shaped figures, from his theorem that the areas of two circles are in the ratio of the squares of their radii, and was the first known author of an Elements.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Hippocrates/
+  checked: 2026-12-27
+- id: eudoxus
+  name: Eudoxus of Cnidus
+  aliases: [Eudoxus]
+  shelves: [S]
+  volumes: [S16]
+  field: Proportion and astronomy
+  note: Made the theory of proportion of Book V of Euclid's Elements, a definition that lets possibly irrational lengths be compared in a way similar to cross multiplying.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Eudoxus/
+  checked: 2026-12-27
+- id: delambre-jean-baptiste
+  name: Jean Baptiste Joseph Delambre
+  aliases: [Jean-Baptiste-Joseph Delambre]
+  born: 1749
+  died: 1822
+  shelves: [S]
+  volumes: [S6]
+  field: Astronomy and geodesy
+  note: Astronomer who measured the French meridian for the metre, defined as one ten millionth of a quarter of the meridian, and published the work in Base du système métrique.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Delambre/
+  checked: 2026-12-27
+- id: hippias
+  name: Hippias of Elis
+  aliases: [Hippias]
+  shelves: [S]
+  volumes: [S16]
+  field: Geometric curves
+  note: Greek contemporary of Socrates whose contribution to mathematics is the quadratrix, a curve that he may have used to trisect angles and square the circle.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Hippias/
+  checked: 2026-12-27
+- id: feuerbach-karl
+  name: Karl Wilhelm Feuerbach
+  aliases: [Karl Feuerbach]
+  born: 1800
+  died: 1834
+  shelves: [S]
+  volumes: [S16]
+  field: Triangle geometry
+  note: Proved in 1822 that the nine point circle of a triangle touches the inscribed circle and the three escribed circles.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Feuerbach/
+  checked: 2026-12-27
+- id: fibonacci
+  name: Leonardo Pisano Fibonacci
+  aliases: [Fibonacci, Leonardo Pisano, Leonard of Pisa]
+  shelves: [S]
+  volumes: [S20]
+  field: Arithmetic and number sequences
+  note: Brought Hindu-Arabic place-value numerals into Europe with Liber abaci, whose rabbit problem gives the Fibonacci sequence 1, 1, 2, 3, 5, 8 of the sequences volume.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/
+  checked: 2026-12-27
+- id: zu-geng
+  name: Zu Geng
+  shelves: [S]
+  volumes: [S12]
+  field: Geometry and volume
+  note: Chinese mathematician, son of Zu Chongzhi, who found the diameter of a sphere of given volume, a result known through the commentary of Li Chunfeng on the Nine Chapters.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Zu_Geng/
+  checked: 2026-12-27
+- id: levi-ben-gerson
+  name: Levi ben Gerson
+  aliases: [Gersonides]
+  born: 1288
+  died: 1344
+  shelves: [S]
+  volumes: [S21]
+  field: Combinatorics and astronomy
+  note: Wrote on sums of series, permutations, combinations and binomial coefficients, and used induction in his proofs.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Levi/
+  checked: 2026-12-27
+- id: gosset-william
+  name: William Sealy Gosset
+  aliases: [William Gosset, Student]
+  born: 1876
+  died: 1937
+  shelves: [S]
+  volumes: [S22]
+  field: Statistics
+  note: Chemist at the Guinness brewery who invented the t-test for small samples and published it under the name Student in The probable error of a mean (1908).
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Gosset/
+  checked: 2026-12-27
+- id: grandi-guido
+  name: Guido Grandi
+  born: 1671
+  died: 1742
+  shelves: [S]
+  volumes: [S24]
+  field: Geometry and curves
+  note: Camaldolese monk who worked on geometry and hydraulics and first defined the rose curves, or rhodonea, in 1713, curves that learners draw in polar coordinates.
+  links:
+    mactutor: https://mathshistory.st-andrews.ac.uk/Biographies/Grandi/
+  checked: 2026-12-27

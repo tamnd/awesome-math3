@@ -14,9 +14,22 @@ Large cardinal axioms are the strongest axioms that set theorists use, and they 
 
 **Milestone.** The theorem of Martin and Steel: if there are infinitely many Woodin cardinals, then every projective set of reals is determined, and so every projective set is Lebesgue measurable.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Handbook of Set Theory](https://doi.org/10.1007/978-1-4020-5764-9) - 2010, book, Springer. Three volumes of surveys by the researchers of the field, with long chapters on large cardinals, determinacy, forcing axioms and inner models.
+
 ## Chapters in the plan
 
 1 Measurable cardinals and elementary embeddings; 2 Kunen's inconsistency and the top of the hierarchy; 3 Strong and supercompact cardinals; 4 Indestructibility and forcing axioms: PFA and Martin's maximum; 5 Inner models: L[U] and the Dodd-Jensen core model; 6 Fine structure and mice; 7 Woodin cardinals and projective determinacy; 8 The core model induction; 9 Woodin's HOD dichotomy and the Ultimate L program; 10 The Ultrapower Axiom; 11 Forcing axioms and the size of the continuum; 12 Open problems: inner models for a supercompact cardinal and the HOD conjecture.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Handbook of Set Theory](https://doi.org/10.1007/978-1-4020-5764-9) - 2010, book, Springer. Three volumes of surveys by the researchers of the field, with long chapters on large cardinals, determinacy, forcing axioms and inner models.
+- [An Outline of Inner Model Theory](https://doi.org/10.1007/978-1-4020-5764-9_20) - John R. Steel, 2010, chapter, Handbook of Set Theory. The survey of fine structure, iteration trees and mice that the plan of F16 calls the map of inner model theory.
 
 ## Sources in the plan
 

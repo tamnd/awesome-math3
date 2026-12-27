@@ -131,6 +131,19 @@ Key ideas: bar graph.
 - **How to Solve It: A New Aspect of Mathematical Method** - George Polya, 2014, book, Princeton University Press. With a foreword by John H. Conway. The first edition appeared in 1945.
 - **Elementary and Middle School Mathematics: Teaching Developmentally** - John A. Van de Walle, Karen S. Karp and others, 2019, book, Pearson. For teachers. The early number chapters build more and less, part and whole, and the facts to 20 with ten frames, number bonds and games.
 
+## Courses
+
+- [Illustrative Mathematics Grade 3](https://im.kendallhunt.com/K5/teachers/grade-3/units.html) - Illustrative Mathematics and Kendall Hunt, notes, problems (free). An open grade 3 course on multiplication and division, arrays, area as multiplication, scaled bar graphs, fractions on the number line and perimeter, with lessons and practice problems.
+- [3rd grade math](https://www.khanacademy.org/math/cc-third-grade-math) - Khan Academy, exams, problems, video (free). Videos and practice on multiplication as equal groups and arrays, times tables, division, two-step word problems, area by counting squares and bar graphs, with unit tests.
+- [Arithmetic](https://www.khanacademy.org/math/arithmetic) - Khan Academy, exams, problems, video (free). One course of 19 units from intro multiplication and division through place value to a million, fractions, decimals and powers of ten, with practice and unit tests.
+- [Maths, Key Stage 2](https://www.thenational.academy/teachers/programmes/maths-primary/units?keystages=ks2) - Oak National Academy, notes, problems, video (free). The open maths units for years 3 to 6 in England on column methods, times tables, place value to 8 digits, fractions, decimals, percentages, area and angles, each lesson with a video, a worksheet and quizzes.
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- [William Oughtred](https://mathshistory.st-andrews.ac.uk/Biographies/Oughtred/) - 1574 to 1660, Notation and calculating instruments. Invented an early form of the slide rule and many symbols, including the cross for multiplication, and taught algebra through his Clavis Mathematicae of 1631. Volumes: [S3](../volumes/S3-multiplying-and-dividing.md), [S18](../volumes/S18-exponentials-and-logarithms.md).
+
 ## Recent results
 
 Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.

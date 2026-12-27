@@ -162,6 +162,19 @@ Key ideas: length, longer, shorter, measure, unit, earlier, later, hour hand and
 - [Learning and Teaching Early Math: The Learning Trajectories Approach](https://doi.org/10.4324/9780203520574) - Douglas H. Clements and Julie Sarama, 2014, book, Routledge. For parents and teachers. The steps by which young children learn to count, compare, add and see shapes, with activities for each step.
 - **Elementary and Middle School Mathematics: Teaching Developmentally** - John A. Van de Walle, Karen S. Karp and others, 2019, book, Pearson. For teachers. The early number chapters build more and less, part and whole, and the facts to 20 with ten frames, number bonds and games.
 
+## Courses
+
+- [Illustrative Mathematics Grade 1](https://im.kendallhunt.com/K5/teachers/grade-1/units.html) - Illustrative Mathematics and Kendall Hunt, notes, problems (free). An open grade 1 course in eight units on adding and subtracting within 20, numbers to 99 as tens and ones, length, shapes and time, with lesson pages and practice problems.
+- [1st grade math](https://www.khanacademy.org/math/cc-1st-grade-math) - Khan Academy, exams, problems, video (free). Three units on place value with tens and ones up to 100, addition and subtraction within 20 and 100, and measurement, data and shapes, with unit tests.
+- [Kindergarten math](https://www.khanacademy.org/math/cc-kindergarten-math) - Khan Academy, exams, problems, video (free). Short videos and practice on counting, comparing numbers, adding and subtracting within ten, measurement and flat shapes, with unit tests and a course challenge.
+- [Maths, Key Stage 1](https://www.thenational.academy/teachers/programmes/maths-primary/units?keystages=ks1) - Oak National Academy, notes, problems, video (free). The open maths units for years 1 and 2 in England, from counting to 20 and composing numbers to 2-digit addition, coins and time, each lesson with slides, a video, a worksheet and quizzes.
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- [Hung-Hsi Wu](https://math.berkeley.edu/~wu/) - School mathematics for teachers. Berkeley mathematician who wrote the AMS books for teachers, from Understanding Numbers in Elementary School Mathematics to Pre-Calculus, Calculus, and Beyond, that the School volumes follow for whole numbers, fractions and algebra. Volumes: [S1](../volumes/S1-numbers-to-100.md), [S2](../volumes/S2-adding-and-subtracting.md), [S4](../volumes/S4-big-numbers.md), [S5](../volumes/S5-fractions.md), [S6](../volumes/S6-decimals-and-percent.md), [S8](../volumes/S8-patterns-rules-and-data.md), [S9](../volumes/S9-ratio-and-rate.md), [S10](../volumes/S10-integers-and-rational-numbers.md) and 4 more. Cited works: 4.
+
 ## Formal mathematics
 
 Where the subject stands in [Mathlib](https://leanprover-community.github.io/mathlib4_docs/), the library of formal mathematics in Lean, as the plan of the volume says:

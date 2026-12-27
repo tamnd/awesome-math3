@@ -4,6 +4,10 @@ All important changes to this list and its tools are in this file. The format fo
 
 ## [Unreleased]
 
+### Added
+
+- Curated data for shelves S and F: 64 courses (47 for S, 17 for F), 64 people (32 for each shelf) and 52 more works for the planned volumes of F.
+
 ## [0.2.1] - 2026-12-27
 
 This patch release adds the two scheduled workflows of milestone M4.

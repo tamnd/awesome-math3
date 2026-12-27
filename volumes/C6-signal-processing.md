@@ -230,7 +230,7 @@ The people whose works this volume cites most, and the people chosen for it.
 - **Alfred M. Bruckstein** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 2.
 - **Karlheinz Gröchenig** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 2.
 - **Ronald W. Schafer** - Volumes: [C6](../volumes/C6-signal-processing.md). Cited works: 2.
-- **Terence Tao** - Volumes: [S20](../volumes/S20-sequences-and-series.md), [F1](../volumes/F1-proofs.md), [F4](../volumes/F4-formal-mathematics.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md) and 7 more. Cited works: 17.
+- **Terence Tao** - Volumes: [S20](../volumes/S20-sequences-and-series.md), [F1](../volumes/F1-proofs.md), [F4](../volumes/F4-formal-mathematics.md), [F22](../volumes/F22-proof-mining.md), [F24](../volumes/F24-large-scale-formalization.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md) and 9 more. Cited works: 19.
 
 ## Recent results
 

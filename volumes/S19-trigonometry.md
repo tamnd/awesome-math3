@@ -164,6 +164,19 @@ Key ideas: trigonometric equation, general solution.
 - **Trigonometry** - I. M. Gelfand and Mark Saul, 2001, book, Birkhäuser. A school text from the Gelfand School Program. It defines the sine and the cosine first in a right triangle and then on a circle, and it proves the addition formulas and the laws of sines and cosines with care.
 - **Precalculus: A Prelude to Calculus** - Sheldon Axler, 2012, book, Wiley. A precalculus text that gives full reasons. Its chapter on exponents and logarithms builds the powers step by step and ends with e and its uses.
 
+## Courses
+
+- [Trigonometry](https://www.khanacademy.org/math/trigonometry) - Khan Academy, exams, problems, video (free). Four units on right triangle trigonometry, the unit circle and trig graphs, the laws of sines and cosines, and trig identities and equations, with unit tests.
+- [Maths, Key Stage 4, Higher](https://www.thenational.academy/teachers/programmes/maths-secondary/units?keystages=ks4&tiers=higher) - Oak National Academy, notes, problems, video (free). The open GCSE higher tier maths units for years 10 and 11 in England on index laws, surds, similarity, circle theorems, trigonometry, vectors and conditional probability, each lesson with a video, a worksheet and quizzes.
+- [Algebra and Trigonometry 2e](https://openstax.org/details/books/algebra-and-trigonometry-2e) - OpenStax, Rice University, book, problems, solutions (free). A free textbook on functions, polynomial and rational functions, exponentials and logarithms, the unit circle, identities, trigonometric equations, and sequences, counting and probability, with answers to the exercises.
+- [Precalculus 2e](https://openstax.org/details/books/precalculus-2e) - OpenStax, Rice University, book, problems, solutions (free). A free textbook on functions, trigonometry, vectors, polar coordinates and the polar form of complex numbers, conic sections, parametric equations and a first chapter on limits and derivatives, with answers to the exercises.
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- [Kunihiko Kodaira](https://mathshistory.st-andrews.ac.uk/Biographies/Kodaira/) - 1915 to 1997, Algebraic geometry and school textbooks. Fields Medal geometer who in later life wrote school textbooks; his Japanese Grade 7 to Grade 10 mathematics books are cited in the School volumes from integers to trigonometry. Volumes: [S10](../volumes/S10-integers-and-rational-numbers.md), [S11](../volumes/S11-expressions-and-equations.md), [S12](../volumes/S12-geometry-and-transformations.md), [S13](../volumes/S13-data-and-chance.md), [S14](../volumes/S14-linear-functions.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S17](../volumes/S17-functions-and-graphs.md), [S19](../volumes/S19-trigonometry.md). Cited works: 4.
+
 ## Formal mathematics
 
 Where the subject stands in [Mathlib](https://leanprover-community.github.io/mathlib4_docs/), the library of formal mathematics in Lean, as the plan of the volume says:

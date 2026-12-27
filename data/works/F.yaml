@@ -1,0 +1,663 @@
+- key: marker2002
+  type: book
+  authors: [David Marker]
+  title: "Model Theory: An Introduction"
+  series: Graduate Texts in Mathematics
+  publisher: Springer
+  year: 2002
+  doi: 10.1007/b98860
+  open: false
+  volumes: [F8]
+  note: A first graduate text that goes from compactness and quantifier elimination for algebraically closed and real closed fields to types, countable models and Morley's categoricity theorem.
+  checked: 2026-12-27
+- key: tentziegler2012
+  type: book
+  authors: [Katrin Tent, Martin Ziegler]
+  title: A Course in Model Theory
+  series: Lecture Notes in Logic 40
+  publisher: Cambridge University Press
+  year: 2012
+  doi: 10.1017/CBO9781139015417
+  open: false
+  volumes: [F8, F19]
+  note: A short graduate course that covers the basics of model theory and then goes on to stability, forking and Morley rank, for both F8 and F19.
+  checked: 2026-12-27
+- key: hodges1993
+  type: book
+  authors: [Wilfrid Hodges]
+  title: Model Theory
+  series: Encyclopedia of Mathematics and its Applications 42
+  publisher: Cambridge University Press
+  year: 1993
+  doi: 10.1017/CBO9780511551574
+  open: false
+  volumes: [F8]
+  note: A large reference book on model theory, with full proofs of the constructions of models such as ultraproducts, back and forth, and saturated models.
+  checked: 2026-12-27
+- key: johnstone2002
+  type: book
+  authors: [Peter T. Johnstone]
+  title: "Sketches of an Elephant: A Topos Theory Compendium"
+  publisher: Oxford University Press
+  year: 2002
+  doi: 10.1093/oso/9780198515982.001.0001
+  open: false
+  volumes: [F10]
+  note: A compendium in several volumes that treats toposes from the sides of categories, geometry and logic, with classifying toposes and geometric morphisms.
+  checked: 2026-12-27
+- key: caramello2018
+  type: book
+  authors: [Olivia Caramello]
+  title: Theories, Sites, Toposes
+  publisher: Oxford University Press
+  year: 2018
+  doi: 10.1093/oso/9780198758914.001.0001
+  open: false
+  volumes: [F10]
+  note: Shows how one classifying topos can have many sites, and uses this to move results between different theories of the same topos.
+  checked: 2026-12-27
+- key: barwickhaine2019
+  type: preprint
+  authors: [Clark Barwick, Peter Haine]
+  title: "Pyknotic objects, I. Basic notions"
+  year: 2019
+  arxiv: "1904.09966"
+  open: true
+  volumes: [F10]
+  note: Defines pyknotic sets as sheaves on a site of compact spaces, a variant of the condensed sets of Clausen and Scholze, and gives their first properties.
+  checked: 2026-12-27
+- key: lurie2009
+  type: book
+  authors: [Jacob Lurie]
+  title: Higher Topos Theory
+  series: Annals of Mathematics Studies 170
+  publisher: Princeton University Press
+  year: 2009
+  doi: 10.1515/9781400830558
+  open: false
+  volumes: [F10]
+  note: Builds the theory of infinity-categories with quasicategories and defines infinity-toposes, which F10 meets as the higher form of a Grothendieck topos.
+  checked: 2026-12-27
+- key: rijke2025
+  type: book
+  authors: [Egbert Rijke]
+  title: Introduction to Homotopy Type Theory
+  publisher: Cambridge University Press
+  year: 2025
+  doi: 10.1017/9781108933568
+  arxiv: "2212.11082"
+  open: true
+  volumes: [F11]
+  note: A first textbook on dependent type theory and univalent mathematics with more than 200 exercises; the arXiv version of 2022 is free.
+  checked: 2026-12-27
+- key: licatashulman2013
+  type: inproceedings
+  authors: [Daniel R. Licata, Michael Shulman]
+  title: Calculating the Fundamental Group of the Circle in Homotopy Type Theory
+  booktitle: 2013 28th Annual ACM/IEEE Symposium on Logic in Computer Science
+  publisher: IEEE
+  pages: 223-232
+  year: 2013
+  doi: 10.1109/LICS.2013.28
+  open: false
+  volumes: [F11]
+  note: Proves in homotopy type theory that the loop space of the circle is the integers, with the encode and decode method that later proofs use.
+  checked: 2026-12-27
+- key: brunerie2016
+  type: thesis
+  authors: [Guillaume Brunerie]
+  title: On the homotopy groups of spheres in homotopy type theory
+  year: 2016
+  arxiv: "1606.05916"
+  open: true
+  volumes: [F11, F23]
+  note: The PhD thesis that defines the Brunerie number and proves in homotopy type theory that the fourth homotopy group of the 3-sphere has order 2.
+  checked: 2026-12-27
+- key: riehlshulman2017
+  type: preprint
+  authors: [Emily Riehl, Michael Shulman]
+  title: "A type theory for synthetic $\\infty$-categories"
+  year: 2017
+  arxiv: "1705.07442"
+  open: true
+  volumes: [F11, F23]
+  note: Adds shapes and directed paths to homotopy type theory, so that one can define and prove results about infinity-categories inside type theory.
+  checked: 2026-12-27
+- key: katz2009
+  type: book
+  authors: [Victor J. Katz]
+  title: "A History of Mathematics: An Introduction"
+  edition: 3
+  publisher: Addison-Wesley
+  year: 2009
+  isbn: "9780321387004"
+  open: false
+  volumes: [F12]
+  note: A course text of the history of mathematics from Egypt and Mesopotamia to the twentieth century, with the mathematics of each period worked out and exercises.
+  checked: 2026-12-27
+- key: robsonstedall2008
+  type: book
+  editors: [Eleanor Robson, Jacqueline Stedall]
+  title: The Oxford Handbook of the History of Mathematics
+  publisher: Oxford University Press
+  year: 2008
+  doi: 10.1093/oso/9780199213122.001.0001
+  open: false
+  volumes: [F12]
+  note: Essays by historians on how mathematics was made and used in many cultures, which show the methods that F12 Chapter 1 teaches for reading sources.
+  checked: 2026-12-27
+- key: robson2001
+  type: article
+  authors: [Eleanor Robson]
+  title: "Neither Sherlock Holmes nor Babylon: A Reassessment of Plimpton 322"
+  journal: Historia Mathematica
+  volume: 28
+  number: 3
+  pages: 167-206
+  year: 2001
+  doi: 10.1006/hmat.2001.2317
+  open: false
+  volumes: [F12]
+  note: Reads the tablet Plimpton 322 as a table made with the methods of Old Babylonian scribes, and argues against the trigonometric reading.
+  checked: 2026-12-27
+- key: mansfieldwildberger2017
+  type: article
+  authors: [Daniel F. Mansfield, N. J. Wildberger]
+  title: Plimpton 322 is Babylonian exact sexagesimal trigonometry
+  journal: Historia Mathematica
+  volume: 44
+  number: 4
+  pages: 395-419
+  year: 2017
+  doi: 10.1016/j.hm.2017.08.001
+  open: false
+  volumes: [F12]
+  note: Gives the trigonometric reading of Plimpton 322 that F12 sets against the reading of Robson, so that the learner can weigh both.
+  checked: 2026-12-27
+- key: netz2022
+  type: book
+  authors: [Reviel Netz]
+  title: A New History of Greek Mathematics
+  publisher: Cambridge University Press
+  year: 2022
+  doi: 10.1017/9781108982801
+  open: false
+  volumes: [F12]
+  note: A history of Greek mathematics from its start to late antiquity, which reads the works of Euclid, Archimedes and Apollonius in the culture of their time.
+  checked: 2026-12-27
+- key: takeuti1987
+  type: book
+  authors: [Gaisi Takeuti]
+  title: Proof Theory
+  edition: 2
+  series: Studies in Logic and the Foundations of Mathematics 81
+  publisher: North-Holland
+  year: 1987
+  isbn: "9780444879431"
+  open: false
+  volumes: [F13]
+  note: A text on Gentzen's sequent calculus, cut elimination and the consistency proof of arithmetic with ordinals, with appendices by Kreisel, Pohlers, Simpson and Feferman.
+  checked: 2026-12-27
+- key: pohlers2009
+  type: book
+  authors: [Wolfram Pohlers]
+  title: "Proof Theory: The First Step into Impredicativity"
+  series: Universitext
+  publisher: Springer
+  year: 2009
+  doi: 10.1007/978-3-540-69319-2
+  open: false
+  volumes: [F13]
+  note: A course in ordinal analysis, from the ordinal of Peano arithmetic to the first impredicative theory, the theory of one inductive definition.
+  checked: 2026-12-27
+- key: freund2019
+  type: article
+  authors: [Anton Freund]
+  title: "$\\Pi^1_1$-Comprehension as a Well-Ordering Principle"
+  journal: Advances in Mathematics
+  volume: 355
+  pages: "106767"
+  year: 2019
+  doi: 10.1016/j.aim.2019.106767
+  arxiv: "1809.06759"
+  open: true
+  volumes: [F13]
+  note: Proves that Pi-1-1 comprehension is equivalent to a well-ordering principle on dilators, the result that the plan of F13 names.
+  checked: 2026-12-27
+- key: gray2008
+  type: book
+  authors: [Jeremy Gray]
+  title: "Plato's Ghost: The Modernist Transformation of Mathematics"
+  publisher: Princeton University Press
+  year: 2008
+  doi: 10.1515/9781400829040
+  open: false
+  volumes: [F15]
+  note: Reads the change of mathematics from about 1890 to 1930 as a modernist movement, through geometry, analysis, logic and the philosophy of the time.
+  checked: 2026-12-27
+- key: corry2004
+  type: book
+  authors: [Leo Corry]
+  title: Modern Algebra and the Rise of Mathematical Structures
+  publisher: Birkhäuser
+  year: 2004
+  doi: 10.1007/978-3-0348-7917-0
+  open: false
+  volumes: [F15]
+  note: Follows how algebra became the study of structures, from Dedekind and Hilbert through Noether and van der Waerden to Bourbaki and category theory.
+  checked: 2026-12-27
+- key: kromer2007
+  type: book
+  authors: [Ralf Krömer]
+  title: "Tool and Object: A History and Philosophy of Category Theory"
+  series: Science Networks. Historical Studies
+  publisher: Birkhäuser
+  year: 2007
+  doi: 10.1007/978-3-7643-7524-9
+  open: false
+  volumes: [F15]
+  note: A history of category theory from Eilenberg and Mac Lane to Grothendieck and topos theory, and of the debate on categories as a foundation.
+  checked: 2026-12-27
+- key: foremankanamori2010
+  type: book
+  editors: [Matthew Foreman, Akihiro Kanamori]
+  title: Handbook of Set Theory
+  publisher: Springer
+  year: 2010
+  doi: 10.1007/978-1-4020-5764-9
+  open: false
+  volumes: [F16]
+  note: Three volumes of surveys by the researchers of the field, with long chapters on large cardinals, determinacy, forcing axioms and inner models.
+  checked: 2026-12-27
+- key: steel2010
+  type: incollection
+  authors: [John R. Steel]
+  title: An Outline of Inner Model Theory
+  booktitle: Handbook of Set Theory
+  editors: [Matthew Foreman, Akihiro Kanamori]
+  publisher: Springer
+  year: 2010
+  doi: 10.1007/978-1-4020-5764-9_20
+  open: false
+  volumes: [F16]
+  note: The survey of fine structure, iteration trees and mice that the plan of F16 calls the map of inner model theory.
+  checked: 2026-12-27
+- key: kechrismarks2020
+  type: preprint
+  authors: [Alexander S. Kechris, Andrew S. Marks]
+  title: Descriptive Graph Combinatorics
+  year: 2020
+  url: https://math.berkeley.edu/~marks/papers/combinatorics20book.pdf
+  open: true
+  volumes: [F17]
+  note: A free survey of Borel and measurable colorings, matchings and paradoxical decompositions of definable graphs, with open problems.
+  checked: 2026-12-27
+- key: pikhurko2021
+  type: incollection
+  authors: [Oleg Pikhurko]
+  title: Borel combinatorics of locally finite graphs
+  booktitle: Surveys in Combinatorics 2021
+  publisher: Cambridge University Press
+  pages: 267-320
+  year: 2021
+  doi: 10.1017/9781009036214.008
+  arxiv: "2009.09113"
+  open: true
+  volumes: [F17]
+  note: A survey of Borel, measurable and Baire measurable colorings, matchings and equidecompositions of locally finite graphs, free on arXiv.
+  checked: 2026-12-27
+- key: marks2016
+  type: article
+  authors: [Andrew Marks]
+  title: A determinacy approach to Borel combinatorics
+  journal: Journal of the American Mathematical Society
+  volume: 29
+  number: 2
+  pages: 579-600
+  year: 2016
+  doi: 10.1090/jams/836
+  open: false
+  volumes: [F17]
+  note: Uses Borel determinacy to show that some Borel graphs have no Borel colorings or matchings that exist in the plain sense.
+  checked: 2026-12-27
+- key: marksunger2017
+  type: article
+  authors: [Andrew S. Marks, Spencer T. Unger]
+  title: Borel circle squaring
+  journal: Annals of Mathematics
+  volume: 186
+  number: 2
+  pages: 581-605
+  year: 2017
+  doi: 10.4007/annals.2017.186.2.4
+  open: false
+  volumes: [F17]
+  note: Proves that a disk and a square of the same area can be cut into finitely many Borel pieces that are translated to one another.
+  checked: 2026-12-27
+- key: vandendries1998
+  type: book
+  authors: [Lou van den Dries]
+  title: Tame Topology and O-minimal Structures
+  series: London Mathematical Society Lecture Note Series
+  volume: 248
+  publisher: Cambridge University Press
+  year: 1998
+  isbn: 978-0-521-59838-5
+  doi: 10.1017/CBO9780511525919
+  open: false
+  volumes: [F18]
+  note: A book on o-minimal structures, with cell decomposition, dimension and Euler characteristic, and triangulation of definable sets.
+  checked: 2026-12-27
+- key: pila2022
+  type: book
+  authors: [Jonathan Pila]
+  title: Point-Counting and the Zilber-Pink Conjecture
+  series: Cambridge Tracts in Mathematics
+  volume: 228
+  publisher: Cambridge University Press
+  year: 2022
+  isbn: 978-1-009-17031-4
+  doi: 10.1017/9781009170314
+  open: false
+  volumes: [F18]
+  note: Proves the Pila-Wilkie counting theorem for rational points on definable sets and uses it for the Manin-Mumford and André-Oort conjectures and for the conditional cases of Zilber-Pink.
+  checked: 2026-12-27
+- key: zannier2012
+  type: book
+  authors: [Umberto Zannier]
+  title: Some Problems of Unlikely Intersections in Arithmetic and Geometry
+  series: Annals of Mathematics Studies
+  volume: 181
+  publisher: Princeton University Press
+  year: 2012
+  isbn: 978-0-691-15370-4
+  doi: 10.1515/9781400842711
+  open: false
+  volumes: [F18]
+  note: Lecture notes on unlikely intersections in tori, abelian varieties and Shimura varieties, with the point-counting method of Pila and Zannier and appendixes by David Masser.
+  checked: 2026-12-27
+- key: simon2015
+  type: book
+  authors: [Pierre Simon]
+  title: A Guide to NIP Theories
+  series: Lecture Notes in Logic
+  volume: 44
+  publisher: Cambridge University Press
+  year: 2015
+  isbn: 978-1-107-05775-3
+  doi: 10.1017/CBO9781107415133
+  arxiv: "1208.3944"
+  open: true
+  volumes: [F19]
+  note: An introduction to NIP (dependent) theories, with indiscernible sequences, honest definitions, invariant types, dp-rank and distal theories; the arXiv preprint is free.
+  checked: 2026-12-27
+- key: pillay1996
+  type: book
+  authors: [Anand Pillay]
+  title: Geometric Stability Theory
+  publisher: Oxford University Press
+  year: 1996
+  isbn: 978-0-19-853437-2
+  doi: 10.1093/oso/9780198534372.001.0001
+  open: false
+  volumes: [F19]
+  note: A monograph on stable theories after Shelah, with forking, stable groups, regular types and the geometry of minimal types in the sense of Zilber and Hrushovski.
+  checked: 2026-12-27
+- key: hrushovski2012
+  type: article
+  authors: [Ehud Hrushovski]
+  title: Stable group theory and approximate subgroups
+  journal: Journal of the American Mathematical Society
+  volume: 25
+  number: 1
+  pages: 189-243
+  year: 2012
+  doi: 10.1090/S0894-0347-2011-00708-X
+  arxiv: "0909.2190"
+  open: true
+  volumes: [F19]
+  note: Proves the stabilizer theorem in a general first-order setting and uses it to show that approximate subgroups are close to finite subgroups or nilpotent-by-finite groups.
+  checked: 2026-12-27
+- key: simpson2009
+  type: book
+  authors: [Stephen G. Simpson]
+  title: Subsystems of Second Order Arithmetic
+  edition: 2
+  series: Perspectives in Logic
+  publisher: Cambridge University Press
+  year: 2009
+  isbn: 978-0-521-88439-6
+  doi: 10.1017/CBO9780511581007
+  open: false
+  volumes: [F20]
+  note: A book on reverse mathematics that sorts theorems of ordinary mathematics by the five subsystems of second order arithmetic that prove them, with the models of each system.
+  checked: 2026-12-27
+- key: hirschfeldt2014
+  type: book
+  authors: [Denis R. Hirschfeldt]
+  title: "Slicing the Truth: On the Computable and Reverse Mathematics of Combinatorial Principles"
+  series: Lecture Notes Series, Institute for Mathematical Sciences, National University of Singapore
+  publisher: World Scientific
+  year: 2014
+  isbn: 978-981-4612-61-6
+  doi: 10.1142/9208
+  url: https://math.uchicago.edu/~drh/Papers/Papers/rm.pdf
+  open: true
+  volumes: [F20]
+  note: Lecture notes on computable and reverse mathematics, from König's lemma to Ramsey's theorem for pairs, with stability, cohesiveness, Mathias forcing and conservation results; the author gives a free preprint.
+  checked: 2026-12-27
+- key: dzhafarov2022
+  type: book
+  authors: [Damir D. Dzhafarov, Carl Mummert]
+  title: "Reverse Mathematics: Problems, Reductions, and Proofs"
+  series: Theory and Applications of Computability
+  publisher: Springer
+  year: 2022
+  isbn: 978-3-031-11366-6
+  doi: 10.1007/978-3-031-11367-3
+  open: false
+  volumes: [F20]
+  note: A textbook that treats theorems as problems and compares them by computable, Weihrauch and provability reductions, with a long part on Ramsey's theorem and its consequences.
+  checked: 2026-12-27
+- key: downey2010
+  type: book
+  authors: [Rodney G. Downey, Denis R. Hirschfeldt]
+  title: Algorithmic Randomness and Complexity
+  series: Theory and Applications of Computability
+  publisher: Springer
+  year: 2010
+  isbn: 978-0-387-95567-4
+  doi: 10.1007/978-0-387-68441-3
+  open: false
+  volumes: [F21]
+  note: A book on Kolmogorov complexity and randomness of reals, with Martin-Löf randomness, K-triviality, randomness and degrees, and effective dimension.
+  checked: 2026-12-27
+- key: nies2009
+  type: book
+  authors: [André Nies]
+  title: Computability and Randomness
+  series: Oxford Logic Guides
+  publisher: Oxford University Press
+  year: 2009
+  isbn: 978-0-19-923076-1
+  doi: 10.1093/acprof:oso/9780199230761.001.0001
+  open: false
+  volumes: [F21]
+  note: A graduate text that joins computability and randomness, with prefix-free complexity, Martin-Löf randomness, lowness properties and the K-trivial sets.
+  checked: 2026-12-27
+- key: brattka2016
+  type: article
+  authors: [Vasco Brattka, Joseph S. Miller, André Nies]
+  title: Randomness and differentiability
+  journal: Transactions of the American Mathematical Society
+  volume: 368
+  number: 1
+  pages: 581-605
+  year: 2016
+  doi: 10.1090/tran/6484
+  arxiv: "1104.4465"
+  open: true
+  volumes: [F21]
+  note: Shows that a real is computably random if and only if every computable nondecreasing function is differentiable at it, with similar results for weak 2-randomness and Martin-Löf randomness.
+  checked: 2026-12-27
+- key: kohlenbach2008
+  type: book
+  authors: [Ulrich Kohlenbach]
+  title: "Applied Proof Theory: Proof Interpretations and Their Use in Mathematics"
+  series: Springer Monographs in Mathematics
+  publisher: Springer
+  year: 2008
+  isbn: 978-3-540-77532-4
+  doi: 10.1007/978-3-540-77533-1
+  open: false
+  volumes: [F22]
+  note: The textbook of proof mining, with modified realizability, functional interpretation and majorizability, and their use to extract bounds from proofs in approximation theory and fixed point theory.
+  checked: 2026-12-27
+- key: avigad1998
+  type: incollection
+  authors: [Jeremy Avigad, Solomon Feferman]
+  title: Gödel's Functional ("Dialectica") Interpretation
+  booktitle: Handbook of Proof Theory
+  editors: [Samuel R. Buss]
+  series: Studies in Logic and the Foundations of Mathematics
+  volume: 137
+  publisher: Elsevier
+  year: 1998
+  pages: 337-405
+  doi: 10.1016/S0049-237X(98)80020-7
+  open: false
+  volumes: [F22]
+  note: A survey of the Dialectica interpretation, with its definition for Heyting arithmetic in all finite types, its extensions to classical and stronger theories, and the bounds it gives.
+  checked: 2026-12-27
+- key: tao2008
+  type: book
+  authors: [Terence Tao]
+  title: "Structure and Randomness: Pages from Year One of a Mathematical Blog"
+  publisher: American Mathematical Society
+  year: 2008
+  isbn: 978-0-8218-4695-7
+  doi: 10.1090/mbk/059
+  open: false
+  volumes: [F22]
+  note: Essays from the first year of a mathematical blog, with posts on soft and hard analysis that turn infinitary convergence statements into finitary metastable ones, as proof mining does.
+  checked: 2026-12-27
+- key: shulman2019
+  type: preprint
+  authors: [Michael Shulman]
+  title: All (∞,1)-toposes have strict univalent universes
+  year: 2019
+  arxiv: "1904.07004"
+  open: true
+  volumes: [F23, F11]
+  note: Proves that every Grothendieck (∞,1)-topos has a Quillen model category that interprets homotopy type theory with strict univalent universes.
+  checked: 2026-12-27
+- key: riehl2022
+  type: book
+  authors: [Emily Riehl, Dominic Verity]
+  title: Elements of ∞-Category Theory
+  series: Cambridge Studies in Advanced Mathematics
+  volume: 194
+  publisher: Cambridge University Press
+  year: 2022
+  isbn: 978-1-108-83798-9
+  doi: 10.1017/9781108936880
+  url: https://emilyriehl.github.io/files/elements.pdf
+  open: true
+  volumes: [F23]
+  note: Develops ∞-category theory model-independently in an ∞-cosmos, with adjunctions, limits, fibrations and the Yoneda lemma; the authors give a free PDF of the first edition.
+  checked: 2026-12-27
+- key: hou2016
+  type: inproceedings
+  authors: [Kuen-Bang Hou (Favonia), Eric Finster, Daniel R. Licata, Peter LeFanu Lumsdaine]
+  title: A Mechanization of the Blakers-Massey Connectivity Theorem in Homotopy Type Theory
+  booktitle: Proceedings of the 31st Annual ACM/IEEE Symposium on Logic in Computer Science
+  publisher: ACM
+  year: 2016
+  pages: 565-574
+  doi: 10.1145/2933575.2934545
+  arxiv: "1605.03227"
+  open: true
+  volumes: [F23]
+  note: Proves the Blakers-Massey connectivity theorem in homotopy type theory and checks the proof in Agda, which is an example of classical homotopy theory done synthetically.
+  checked: 2026-12-27
+- key: avigad2024
+  type: article
+  authors: [Jeremy Avigad]
+  title: Mathematics and the formal turn
+  journal: Bulletin of the American Mathematical Society
+  volume: 61
+  number: 2
+  pages: 225-240
+  year: 2024
+  doi: 10.1090/bull/1832
+  arxiv: "2311.00007"
+  open: true
+  volumes: [F24]
+  note: A survey of the ways that formal proof, proof assistants and related tools can help mathematicians, from checking proofs to search and the communication of mathematics.
+  checked: 2026-12-27
+- key: buzzard2023b
+  type: inproceedings
+  authors: [Kevin Buzzard]
+  title: What is the point of computers? A question for pure mathematicians
+  booktitle: "International Congress of Mathematicians, 2022 July 6-14"
+  editors: [Dmitry Beliaev, Stanislav Smirnov]
+  publisher: EMS Press
+  year: 2023
+  pages: 578-608
+  doi: 10.4171/ICM2022/166
+  arxiv: "2112.11598"
+  open: true
+  volumes: [F24]
+  note: An ICM 2022 address that argues computer proof assistants will help prove theorems in pure mathematics and help teach it, with examples from Lean and Mathlib.
+  checked: 2026-12-27
+- key: bolan2025
+  type: preprint
+  authors: [Matthew Bolan, Joachim Breitner, Jose Brox, Nicholas Carlini, Mario Carneiro, Floris van Doorn, Martin Dvorak, Andrés Goens, Aaron Hill, Harald Husum, Hernán Ibarra Mejia, Zoltan A. Kocsis, Bruno Le Floch, Amir Livne Bar-on, Lorenzo Luccioli, Douglas McNeil, Alex Meiburg, Pietro Monticone, Pace P. Nielsen, Emmanuel Osalotioman Osazuwa, Giovanni Paolini, Marco Petracci, Bernhard Reinke, David Renshaw, Marcus Rossel, Cody Roux, Jérémy Scanvic, Shreyas Srinivas, Anand Rao Tadipatri, Terence Tao, Vlad Tsyrklevich, Fernando Vaquerizo-Villar, Daniel Weber, Fan Zheng]
+  title: "The Equational Theories Project: Advancing Collaborative Mathematical Research at Scale"
+  year: 2025
+  arxiv: "2512.07087"
+  open: true
+  volumes: [F24]
+  note: Reports how a large online team settled all 22,028,942 implications between 4694 equational laws of magmas, with human and automated proofs checked in Lean.
+  checked: 2026-12-27
+- key: bakalov2001
+  type: book
+  authors: [Bojko Bakalov, Alexander Kirillov]
+  title: Lectures on Tensor Categories and Modular Functors
+  series: University Lecture Series
+  volume: 21
+  publisher: American Mathematical Society
+  year: 2001
+  isbn: 978-0-8218-2686-7
+  doi: 10.1090/ulect/021
+  open: false
+  volumes: [F25]
+  note: Lectures on braided, ribbon and modular tensor categories and their link to 3-dimensional topological field theory, 2-dimensional modular functors and conformal field theory.
+  checked: 2026-12-27
+- key: turaev2016
+  type: book
+  authors: [Vladimir G. Turaev]
+  title: Quantum Invariants of Knots and 3-Manifolds
+  publisher: De Gruyter
+  year: 2016
+  isbn: 978-3-11-043522-1
+  doi: 10.1515/9783110435221
+  open: false
+  volumes: [F25]
+  note: Builds invariants of knots and 3-manifolds and topological quantum field theories from modular categories, after the work of Reshetikhin and Turaev.
+  checked: 2026-12-27
+- key: ngschauenburg2010
+  type: article
+  authors: [Siu-Hung Ng, Peter Schauenburg]
+  title: Congruence Subgroups and Generalized Frobenius-Schur Indicators
+  journal: Communications in Mathematical Physics
+  volume: 300
+  number: 1
+  pages: 1-46
+  year: 2010
+  doi: 10.1007/s00220-010-1096-6
+  arxiv: "0806.2493"
+  open: true
+  volumes: [F25]
+  note: Defines generalized Frobenius-Schur indicators for a class of tensor categories and uses them to prove that the kernel of the modular representation of a modular category is a congruence subgroup.
+  checked: 2026-12-27

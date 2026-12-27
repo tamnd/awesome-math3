@@ -320,6 +320,7 @@ Key ideas: cube complex, flag complex, hyperplane of a cube complex, right-angle
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Alfred Tarski](https://mathshistory.st-andrews.ac.uk/Biographies/Tarski/) - 1901 to 1983, Logic, set theory and measure. Defined truth in formal languages, showed that the first-order theory of the real numbers is decidable, and with Banach proved that a sphere can be cut into finitely many pieces that form two equal spheres. Volumes: [S16](../volumes/S16-euclidean-geometry.md), [F2](../volumes/F2-logic.md), [F3](../volumes/F3-set-theory.md), [F5](../volumes/F5-computability.md), [F9](../volumes/F9-forcing.md), [N6](../volumes/N6-measure.md), [N16](../volumes/N16-ergodic-theory.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 9.
 - **Benson Farb** - Volumes: [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
 - **Daniel T. Wise** - Volumes: [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
 - **M. J. Dunwoody** - Volumes: [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
@@ -327,9 +328,8 @@ The people whose works this volume cites most, and the people chosen for it.
 - [Max Dehn](https://mathshistory.st-andrews.ac.uk/Biographies/Dehn/) - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [A3](../volumes/A3-groups.md), [G5](../volumes/G5-algebraic-topology.md), [G9](../volumes/G9-differential-topology.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 6.
 - **Pierre de la Harpe** - Volumes: [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
 - **Piotr W. Nowak** - Volumes: [G17](../volumes/G17-geometric-group-theory.md). Cited works: 3.
-- **Terence Tao** - Volumes: [S20](../volumes/S20-sequences-and-series.md), [F1](../volumes/F1-proofs.md), [F4](../volumes/F4-formal-mathematics.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md), [N13](../volumes/N13-harmonic-analysis.md), [N16](../volumes/N16-ergodic-theory.md) and 7 more. Cited works: 17.
+- **Terence Tao** - Volumes: [S20](../volumes/S20-sequences-and-series.md), [F1](../volumes/F1-proofs.md), [F4](../volumes/F4-formal-mathematics.md), [F22](../volumes/F22-proof-mining.md), [F24](../volumes/F24-large-scale-formalization.md), [N3](../volumes/N3-real-analysis.md), [N6](../volumes/N6-measure.md), [N8](../volumes/N8-fourier-analysis.md) and 9 more. Cited works: 19.
 - **A. J. Wilkie** - Volumes: [G17](../volumes/G17-geometric-group-theory.md). Cited works: 2.
-- **Alfred Tarski** - Volumes: [S16](../volumes/S16-euclidean-geometry.md), [F2](../volumes/F2-logic.md), [F3](../volumes/F3-set-theory.md), [F5](../volumes/F5-computability.md), [F9](../volumes/F9-forcing.md), [N6](../volumes/N6-measure.md), [N16](../volumes/N16-ergodic-theory.md), [G17](../volumes/G17-geometric-group-theory.md). Cited works: 9.
 - **Andreas Thom** - Volumes: [G17](../volumes/G17-geometric-group-theory.md). Cited works: 2.
 - **Dan Margalit** - Volumes: [G17](../volumes/G17-geometric-group-theory.md). Cited works: 2.
 

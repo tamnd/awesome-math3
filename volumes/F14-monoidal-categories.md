@@ -163,14 +163,21 @@ Key ideas: co-Yoneda lemma, tensor product of functors, profunctor, Karoubi enve
 - [A universal property of the convolution monoidal structure](https://doi.org/10.1016/0022-4049(86)90005-8) - Geun Bin Im and G. M. Kelly, 1986, article, Journal of Pure and Applied Algebra. Shows that the presheaves with the convolution product are the free cocomplete monoidal category on a small monoidal category, with a product that keeps colimits in each variable.
 - [Mathlib, the mathematical library of Lean 4](https://github.com/leanprover-community/mathlib4) - The mathlib Community, 2026, software (free). Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
 
+## Courses
+
+- [18.S097 Applied Category Theory](https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/) - MIT OpenCourseWare, David I. Spivak and Brendan Fong, January IAP 2019, book, problems, video (free). Lecture videos, the Seven Sketches textbook and three problem sets on orders and adjunctions, monoidal preorders and enrichment, functors and limits, profunctors, monoidal categories, props, operads and sheaves.
+- [18.769 Topics in Lie Theory: Tensor Categories](https://ocw.mit.edu/courses/18-769-topics-in-lie-theory-tensor-categories-spring-2009/) - MIT OpenCourseWare, Pavel Etingof, Spring 2009, notes, problems (free). Full lecture notes and problem sets on monoidal categories and functors, MacLane's coherence theorem, rigid and spherical categories, Hopf algebras and quantum groups, fusion categories and module categories.
+- [Applied Category Theory Course](https://math.ucr.edu/home/baez/act_course/) - Online course, John Baez, notes, problems (free). 77 online lectures with puzzles on the first four chapters of Seven Sketches, from Galois connections and enriched categories to functors, Kan extensions, monoidal categories, string diagrams and compact closed categories.
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Saunders Mac Lane](https://mathshistory.st-andrews.ac.uk/Biographies/MacLane/) - 1909 to 2005, Category theory and homological algebra. Introduced categories, functors and natural transformations with Eilenberg in 1945, and wrote Homology, Categories for the Working Mathematician and, with Moerdijk, Sheaves in Geometry and Logic. Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md), [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 8.
+- [Kazimierz Kuratowski](https://mathshistory.st-andrews.ac.uk/Biographies/Kuratowski/) - 1896 to 1980, Topology and set theory. Defined a topological space by closure axioms, treated a function as a set of ordered pairs, wrote Topologie, and proved that a graph is planar when it has no subgraph homeomorphic to K5 or K3,3. Volumes: [F3](../volumes/F3-set-theory.md), [F14](../volumes/F14-monoidal-categories.md), [N3](../volumes/N3-real-analysis.md), [G1](../volumes/G1-topology.md), [D1](../volumes/D1-discrete-mathematics.md), [D3](../volumes/D3-graph-theory.md). Cited works: 6.
 - **André Joyal** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [D2](../volumes/D2-combinatorics.md). Cited works: 6.
 - **G. M. Kelly** - Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md). Cited works: 6.
 - **Ross Street** - Volumes: [F14](../volumes/F14-monoidal-categories.md). Cited works: 5.
-- **Saunders Mac Lane** - Volumes: [F6](../volumes/F6-category-theory.md), [F14](../volumes/F14-monoidal-categories.md), [A6](../volumes/A6-modules.md), [A10](../volumes/A10-homological-algebra.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 8.
 - **Bob Coecke** - Volumes: [F14](../volumes/F14-monoidal-categories.md). Cited works: 2.
 - **Christian Kassel** - Volumes: [F14](../volumes/F14-monoidal-categories.md). Cited works: 2.
 - **Emil Artin** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [A3](../volumes/A3-groups.md), [A5](../volumes/A5-galois-theory.md), [A6](../volumes/A6-modules.md), [A8](../volumes/A8-representations-of-finite-groups.md), [N5](../volumes/N5-complex-analysis.md), [N16](../volumes/N16-ergodic-theory.md), [N23](../volumes/N23-special-functions-asymptotics-approximation.md) and 5 more. Cited works: 11.

@@ -16,9 +16,27 @@ The theorems of your courses were found by people who did not know the modern de
 
 **Milestone.** A source-based account of one problem across four thousand years: the solution of polynomial equations from the Babylonian quadratic through al-Khwarizmi, Khayyam and Cardano to Abel and Galois, each step read in its primary source and restated in modern terms with what the restatement loses.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [A New History of Greek Mathematics](https://doi.org/10.1017/9781108982801) - Reviel Netz, 2022, book, Cambridge University Press. A history of Greek mathematics from its start to late antiquity, which reads the works of Euclid, Archimedes and Apollonius in the culture of their time.
+- **A History of Mathematics: An Introduction** - Victor J. Katz, 2009, book, Addison-Wesley. A course text of the history of mathematics from Egypt and Mesopotamia to the twentieth century, with the mathematics of each period worked out and exercises.
+- [The Oxford Handbook of the History of Mathematics](https://doi.org/10.1093/oso/9780199213122.001.0001) - 2008, book, Oxford University Press. Essays by historians on how mathematics was made and used in many cultures, which show the methods that F12 Chapter 1 teaches for reading sources.
+
 ## Chapters in the plan
 
 1 Sources and methods: how we know what old mathematicians knew; 2 Mesopotamia and Egypt: tablets, papyri and Plimpton 322; 3 Greek mathematics: Euclid's Elements, incommensurability and exhaustion; 4 Archimedes and Apollonius; 5 China and India: the Nine Chapters, Aryabhata, Brahmagupta and the Kerala series; 6 Mathematics in Arabic: al-Khwarizmi, Khayyam's cubics and al-Kashi; 7 Medieval and Renaissance Europe: Fibonacci and the solution of the cubic; 8 Analytic geometry and the calculus: Descartes, Fermat, Newton and Leibniz; 9 The century of Euler; 10 Rigor in analysis: Cauchy, Weierstrass and Dedekind; 11 Algebra becomes structure: Gauss, Abel, Galois and Dedekind; 12 Non-Euclidean geometry and Riemann; 13 Cantor, the infinite and Hilbert's problems of 1900.
+
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [The Oxford Handbook of the History of Mathematics](https://doi.org/10.1093/oso/9780199213122.001.0001) - 2008, book, Oxford University Press. Essays by historians on how mathematics was made and used in many cultures, which show the methods that F12 Chapter 1 teaches for reading sources.
+- **A History of Mathematics: An Introduction** - Victor J. Katz, 2009, book, Addison-Wesley. A course text of the history of mathematics from Egypt and Mesopotamia to the twentieth century, with the mathematics of each period worked out and exercises.
+- [A New History of Greek Mathematics](https://doi.org/10.1017/9781108982801) - Reviel Netz, 2022, book, Cambridge University Press. A history of Greek mathematics from its start to late antiquity, which reads the works of Euclid, Archimedes and Apollonius in the culture of their time.
+- [Neither Sherlock Holmes nor Babylon: A Reassessment of Plimpton 322](https://doi.org/10.1006/hmat.2001.2317) - Eleanor Robson, 2001, article, Historia Mathematica. Reads the tablet Plimpton 322 as a table made with the methods of Old Babylonian scribes, and argues against the trigonometric reading.
+- [Plimpton 322 is Babylonian exact sexagesimal trigonometry](https://doi.org/10.1016/j.hm.2017.08.001) - Daniel F. Mansfield and N. J. Wildberger, 2017, article, Historia Mathematica. Gives the trigonometric reading of Plimpton 322 that F12 sets against the reading of Robson, so that the learner can weigh both.
 
 ## Sources in the plan
 

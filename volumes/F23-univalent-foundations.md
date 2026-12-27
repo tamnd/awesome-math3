@@ -14,13 +14,36 @@ F11 taught homotopy type theory from the inside. This volume asks what it means:
 
 **Milestone.** Shulman's theorem (2019): every Grothendieck (∞,1)-topos is a model of homotopy type theory with strict univalent universes.
 
+## Start here
+
+The books that most chapters of this volume cite.
+
+- [Elements of ∞-Category Theory](https://emilyriehl.github.io/files/elements.pdf) - Emily Riehl and Dominic Verity, 2022, book (free), Cambridge University Press. [doi](https://doi.org/10.1017/9781108936880). Develops ∞-category theory model-independently in an ∞-cosmos, with adjunctions, limits, fibrations and the Yoneda lemma; the authors give a free PDF of the first edition.
+
 ## Chapters in the plan
 
 1 The semantics of dependent type theory: categories with families and natural models; 2 The simplicial set model of univalent foundations; 3 Cubical sets and the model of Cohen, Coquand, Huber and Mörtberg; 4 Cubical type theory: univalence that computes, and canonicity; 5 Higher inductive types in models; 6 Univalent universes in every (∞,1)-topos; 7 Synthetic homotopy theory: Blakers-Massey and $\pi_4(S^3)$; 8 Modal and cohesive type theory; 9 Simplicial type theory and synthetic ∞-categories; 10 Synthetic algebraic geometry; 11 Proof assistants for univalent mathematics; 12 Open problems.
 
+## More works
+
+Works that the handbook does not cite yet, chosen for this volume.
+
+- [Elements of ∞-Category Theory](https://emilyriehl.github.io/files/elements.pdf) - Emily Riehl and Dominic Verity, 2022, book (free), Cambridge University Press. [doi](https://doi.org/10.1017/9781108936880). Develops ∞-category theory model-independently in an ∞-cosmos, with adjunctions, limits, fibrations and the Yoneda lemma; the authors give a free PDF of the first edition.
+- [A Mechanization of the Blakers-Massey Connectivity Theorem in Homotopy Type Theory](https://doi.org/10.1145/2933575.2934545) - Kuen-Bang Hou (Favonia), Eric Finster and others, 2016, paper (free), Proceedings of the 31st Annual ACM/IEEE Symposium on Logic in Computer Science. Proves the Blakers-Massey connectivity theorem in homotopy type theory and checks the proof in Agda, which is an example of classical homotopy theory done synthetically.
+- [On the homotopy groups of spheres in homotopy type theory](https://arxiv.org/abs/1606.05916) - Guillaume Brunerie, 2016, thesis (free). The PhD thesis that defines the Brunerie number and proves in homotopy type theory that the fourth homotopy group of the 3-sphere has order 2.
+- [A type theory for synthetic infty-categories](https://arxiv.org/abs/1705.07442) - Emily Riehl and Michael Shulman, 2017, preprint (free). Adds shapes and directed paths to homotopy type theory, so that one can define and prove results about infinity-categories inside type theory.
+- [All (∞,1)-toposes have strict univalent universes](https://arxiv.org/abs/1904.07004) - Michael Shulman, 2019, preprint (free). Proves that every Grothendieck (∞,1)-topos has a Quillen model category that interprets homotopy type theory with strict univalent universes.
+
 ## Sources in the plan
 
 Kapulkin and Lumsdaine, The Simplicial Model of Univalent Foundations (after Voevodsky), JEMS (2021); Shulman, All (∞,1)-toposes have strict univalent universes (preprint, 2019); Riehl and Verity, Elements of ∞-Category Theory (2022).
+
+## People
+
+The people whose works this volume cites most, and the people chosen for it.
+
+- **Emily Riehl** - Volumes: [F6](../volumes/F6-category-theory.md), [F11](../volumes/F11-homotopy-type-theory.md), [F14](../volumes/F14-monoidal-categories.md), [F23](../volumes/F23-univalent-foundations.md). Cited works: 3.
+- **Michael Shulman** - Volumes: [F7](../volumes/F7-type-theory.md), [F11](../volumes/F11-homotopy-type-theory.md), [F23](../volumes/F23-univalent-foundations.md). Cited works: 4.
 
 ### Recent research in the plan
 

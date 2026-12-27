@@ -163,10 +163,20 @@ Key ideas: edge, vertex, prism, pyramid, net, surface area.
 - [Learning and Teaching Early Math: The Learning Trajectories Approach](https://doi.org/10.4324/9780203520574) - Douglas H. Clements and Julie Sarama, 2014, book, Routledge. For parents and teachers. The steps by which young children learn to count, compare, add and see shapes, with activities for each step.
 - **Elementary and Middle School Mathematics: Teaching Developmentally** - John A. Van de Walle, Karen S. Karp and others, 2019, book, Pearson. For teachers. The early number chapters build more and less, part and whole, and the facts to 20 with ten frames, number bonds and games.
 
+## Courses
+
+- [Illustrative Mathematics Grade 3](https://im.kendallhunt.com/K5/teachers/grade-3/units.html) - Illustrative Mathematics and Kendall Hunt, notes, problems (free). An open grade 3 course on multiplication and division, arrays, area as multiplication, scaled bar graphs, fractions on the number line and perimeter, with lessons and practice problems.
+- [Illustrative Mathematics Grade 4](https://im.kendallhunt.com/K5/teachers/grade-4/units.html) - Illustrative Mathematics and Kendall Hunt, notes, problems (free). An open grade 4 course on factors and multiples, place value to a million, rounding, multi-digit multiplication and division, equivalent fractions, tenths and hundredths, and angles, with lessons and practice problems.
+- [Illustrative Mathematics Grade 5](https://im.kendallhunt.com/K5/teachers/grade-5/units.html) - Illustrative Mathematics and Kendall Hunt, notes, problems (free). An open grade 5 course on volume, multiplying and dividing fractions, decimal operations to thousandths, the coordinate plane and numerical patterns, with lessons and practice problems.
+- [4th grade math](https://www.khanacademy.org/math/cc-fourth-grade-math) - Khan Academy, exams, problems, video (free). Units on place value and rounding, multi-digit multiplication and long division, factors, multiples and primes, equivalent fractions, fraction addition, angles, plane figures, area and perimeter, with unit tests.
+- [Basic geometry and measurement](https://www.khanacademy.org/math/basic-geo) - Khan Academy, exams, problems, video (free). Units on area and perimeter, angles, plane figures, volume, nets, circles, cylinders, cones and spheres, scale, the Pythagorean theorem and transformations, with practice and unit tests.
+- [Maths, Key Stage 2](https://www.thenational.academy/teachers/programmes/maths-primary/units?keystages=ks2) - Oak National Academy, notes, problems, video (free). The open maths units for years 3 to 6 in England on column methods, times tables, place value to 8 digits, fractions, decimals, percentages, area and angles, each lesson with a video, a worksheet and quizzes.
+
 ## People
 
 The people whose works this volume cites most, and the people chosen for it.
 
+- [Euclid of Alexandria](https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/) - Geometry. Wrote the Elements, the Greek treatise on geometry from which the School volumes take definitions, constructions and proofs about shapes, area and proportion. Volumes: [S7](../volumes/S7-shapes-area-and-volume.md), [S11](../volumes/S11-expressions-and-equations.md), [S12](../volumes/S12-geometry-and-transformations.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S17](../volumes/S17-functions-and-graphs.md).
 - **Thomas L. Heath** - Volumes: [S4](../volumes/S4-big-numbers.md), [S6](../volumes/S6-decimals-and-percent.md), [S7](../volumes/S7-shapes-area-and-volume.md), [S9](../volumes/S9-ratio-and-rate.md), [S12](../volumes/S12-geometry-and-transformations.md), [S15](../volumes/S15-polynomials-and-quadratic-equations.md), [S16](../volumes/S16-euclidean-geometry.md), [S18](../volumes/S18-exponentials-and-logarithms.md) and 10 more. Cited works: 4.
 
 ## Formal mathematics
