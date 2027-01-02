@@ -32,7 +32,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 - [Reversible Markov Chains and Random Walks on Graphs](https://www.stat.berkeley.edu/~aldous/RWG/book.html) - David Aldous and James Allen Fill, 2002, book (free). A free draft book on reversible Markov chains and random walks on graphs, with hitting times, electrical networks, cover times, mixing times and many worked examples on special graphs.
 - [Cutoff phenomena for random walks on random regular graphs](https://arxiv.org/abs/0812.0060) - Eyal Lubetzky and Allan Sly, 2010, article (free), Duke Mathematical Journal. [doi](https://doi.org/10.1215/00127094-2010-029). The paper that proves cutoff for the simple and the nonbacktracking random walk on a random regular graph, and finds the cutoff location and the window of the transition.
-- [Spectral Independence in High-Dimensional Expanders and Applications to the Hardcore Model](https://arxiv.org/abs/2001.00303) - Nima Anari, Kuikui Liu and others, 2020, paper (free), 2020 IEEE 61st Annual Symposium on Foundations of Computer Science (FOCS). [doi](https://doi.org/10.1109/focs46700.2020.00125). The paper that defines spectral independence and uses local spectral expanders to prove fast mixing of Glauber dynamics for the hardcore model up to the uniqueness threshold.
+- [Spectral independence in high-dimensional expanders and applications to the hardcore model](https://arxiv.org/abs/2001.00303) - Nima Anari, Kuikui Liu and others, 2020, paper (free), Proceedings of the 61st Annual IEEE Symposium on Foundations of Computer Science (FOCS 2020). [doi](https://doi.org/10.1109/focs46700.2020.00125). Introduces spectral independence and proves that Glauber dynamics for the hardcore model mixes in polynomial time for every λ below the uniqueness threshold.
 - [Mathematical Aspects of Mixing Times in Markov Chains](https://doi.org/10.1561/0400000003) - Ravi Montenegro and Prasad Tetali, 2006, article, Foundations and Trends in Theoretical Computer Science. A survey of the analytic methods that bound the mixing time of a Markov chain, with spectral gap, conductance, log-Sobolev and Nash inequalities, evolving sets and their use for walks on groups and graphs.
 
 ## Sources in the plan
@@ -43,7 +43,7 @@ Levin and Peres, Markov Chains and Mixing Times (2nd ed., 2017); Aldous and Fill
 
 Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
 
-- [Spectral Independence in High-Dimensional Expanders and Applications to the Hardcore Model](https://arxiv.org/abs/2001.00303) - Nima Anari, Kuikui Liu and others, 2020, paper (free), 2020 IEEE 61st Annual Symposium on Foundations of Computer Science (FOCS). [doi](https://doi.org/10.1109/focs46700.2020.00125). The paper that defines spectral independence and uses local spectral expanders to prove fast mixing of Glauber dynamics for the hardcore model up to the uniqueness threshold.
+- [Spectral independence in high-dimensional expanders and applications to the hardcore model](https://arxiv.org/abs/2001.00303) - Nima Anari, Kuikui Liu and others, 2020, paper (free), Proceedings of the 61st Annual IEEE Symposium on Foundations of Computer Science (FOCS 2020). [doi](https://doi.org/10.1109/focs46700.2020.00125). Introduces spectral independence and proves that Glauber dynamics for the hardcore model mixes in polynomial time for every λ below the uniqueness threshold.
 
 ## Recent research in the plan
 
@@ -57,4 +57,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

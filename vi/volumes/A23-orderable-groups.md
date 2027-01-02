@@ -44,7 +44,7 @@ Clay and Rolfsen, Ordered Groups and Topology (2016); Deroin, Navas and Rivas, G
 
 Những người có công trình được tập này trích dẫn nhiều nhất, và những người được chọn cho tập này.
 
-- **Dale Rolfsen** - Các tập: [A23](../volumes/A23-orderable-groups.md), [G18](../volumes/G18-low-dimensional-topology.md). Số công trình được trích dẫn: 3.
+- **Dale Rolfsen** - Các tập: [A14](../volumes/A14-lattices-universal-algebra.md), [A23](../volumes/A23-orderable-groups.md), [G18](../volumes/G18-low-dimensional-topology.md). Số công trình được trích dẫn: 4.
 
 ## Nghiên cứu gần đây trong kế hoạch
 
@@ -58,4 +58,4 @@ Little support: `Mathlib/Algebra/Order/Group` for bi-ordered groups. Left orders
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

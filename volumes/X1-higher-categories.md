@@ -23,8 +23,8 @@ Derived categories forget too much: a cone is not functorial, and homotopy limit
 The books that most chapters of this volume cite.
 
 - [Higher Categories and Homotopical Algebra](https://cisinski.app.uni-regensburg.de/CatLR.pdf) - Denis-Charles Cisinski, 2019, book (free), Cambridge University Press. [doi](https://doi.org/10.1017/9781108588737). Develops infinity-categories from the Joyal model structure, with functors, adjunctions, limits and localization, and gives a second route through chapters 1 to 5; the author gives a free pre-publication version.
+- [Higher Topos Theory](https://arxiv.org/abs/math/0608040) - Jacob Lurie, 2009, book (free), Princeton University Press. [doi](https://doi.org/10.1515/9781400830558). Develops the theory of (∞,1)-toposes, with a form of the theorem of Giraud for them. DOI checked with Crossref on 29 December 2026.
 - [Introduction to Infinity-Categories](https://doi.org/10.1007/978-3-030-61524-6) - Markus Land, 2021, book, Birkhäuser. A textbook from Regensburg courses that goes from simplicial sets and Joyal's quasi-categories to Kan complexes, cocartesian fibrations, limits and colimits and adjunctions, and is a short first route through chapters 1 to 4.
-- [Higher Topos Theory](https://doi.org/10.1515/9781400830558) - Jacob Lurie, 2009, book, Princeton University Press. Builds the theory of infinity-categories with quasicategories and defines infinity-toposes, which F10 meets as the higher form of a Grothendieck topos.
 
 ## Chapters in the plan
 
@@ -34,8 +34,8 @@ The books that most chapters of this volume cite.
 
 Works that the handbook does not cite yet, chosen for this volume.
 
+- [Higher Topos Theory](https://arxiv.org/abs/math/0608040) - Jacob Lurie, 2009, book (free), Princeton University Press. [doi](https://doi.org/10.1515/9781400830558). Develops the theory of (∞,1)-toposes, with a form of the theorem of Giraud for them. DOI checked with Crossref on 29 December 2026.
 - [Higher Categories and Homotopical Algebra](https://cisinski.app.uni-regensburg.de/CatLR.pdf) - Denis-Charles Cisinski, 2019, book (free), Cambridge University Press. [doi](https://doi.org/10.1017/9781108588737). Develops infinity-categories from the Joyal model structure, with functors, adjunctions, limits and localization, and gives a second route through chapters 1 to 5; the author gives a free pre-publication version.
-- [Higher Topos Theory](https://doi.org/10.1515/9781400830558) - Jacob Lurie, 2009, book, Princeton University Press. Builds the theory of infinity-categories with quasicategories and defines infinity-toposes, which F10 meets as the higher form of a Grothendieck topos.
 - [Introduction to Infinity-Categories](https://doi.org/10.1007/978-3-030-61524-6) - Markus Land, 2021, book, Birkhäuser. A textbook from Regensburg courses that goes from simplicial sets and Joyal's quasi-categories to Kan complexes, cocartesian fibrations, limits and colimits and adjunctions, and is a short first route through chapters 1 to 4.
 - [Higher Algebra](https://www.math.ias.edu/~lurie/papers/HA.pdf) - Jacob Lurie, 2017, lecture notes (free). Chapter 1 proves that the homotopy category of a stable infinity-category is triangulated and builds spectra, which is the milestone of the volume, and later chapters treat infinity-operads and E_n-algebras for chapters 7 to 9.
 
@@ -65,4 +65,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

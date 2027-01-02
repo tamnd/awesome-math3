@@ -39,7 +39,7 @@ Janson, Łuczak and Ruciński, Random Graphs (2000); Frieze and Karoński, Intro
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Allan Sly** - Volumes: [D15](../volumes/D15-randomized-algorithms.md), [D18](../volumes/D18-random-graphs.md), [P14](../volumes/P14-mixing-times.md). Cited works: 4.
+- **Allan Sly** - Volumes: [D15](../volumes/D15-randomized-algorithms.md), [D18](../volumes/D18-random-graphs.md), [P14](../volumes/P14-mixing-times.md). Cited works: 5.
 
 ## Recent results
 
@@ -61,4 +61,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

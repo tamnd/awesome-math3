@@ -34,7 +34,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 - [50 Years of Integer Programming 1958-2008](https://doi.org/10.1007/978-3-540-68279-0) - Michael Jünger, Thomas M. Liebling và cs., 2010, sách, Springer. An edited collection that reprints early integer programming papers with comments by their authors and adds surveys on the state of the field in 2008.
 - [Integer Programming](https://doi.org/10.1007/978-3-319-11008-0) - Michele Conforti, Gérard Cornuéjols và cs., 2014, sách, Springer. A graduate text on integer programming, with polyhedral theory, cutting planes, perfect formulations, extended formulations, lattices and Lenstra's algorithm in fixed dimension.
 - [The Subspace Flatness Conjecture and Faster Integer Programming](https://doi.org/10.1109/focs57990.2023.00060) - Victor Reis và Thomas Rothvoss, 2023, bài báo hội nghị (miễn phí), 2023 IEEE 64th Annual Symposium on Foundations of Computer Science (FOCS). Proves the subspace flatness conjecture up to a constant in the exponent, by the reverse Minkowski theorem, and gives the (log n)^{O(n)} algorithm for integer programming named in the milestone.
-- [Integer Programming with a Fixed Number of Variables](https://doi.org/10.1287/moor.8.4.538) - Hendrik W. Lenstra Jr., 1983, bài báo, Mathematics of Operations Research. The paper that proves the milestone of the volume, that integer programming in fixed dimension is solvable in polynomial time, by lattice basis reduction and a flatness argument.
+- [Integer programming with a fixed number of variables](https://doi.org/10.1287/moor.8.4.538) - H. W. Lenstra, 1983, bài báo, Mathematics of Operations Research. Gives an algorithm in polynomial time for integer programs when the number of unknowns is fixed.
 
 ## Nguồn trong kế hoạch
 
@@ -58,4 +58,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

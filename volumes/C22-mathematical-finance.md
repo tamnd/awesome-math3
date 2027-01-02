@@ -24,7 +24,7 @@ The books that most chapters of this volume cite.
 
 - [Stochastic Finance: An Introduction in Discrete Time](https://doi.org/10.1515/9783110463453) - Hans Föllmer and Alexander Schied, 2016, book, De Gruyter. A discrete-time text that proves the fundamental theorem of asset pricing, then treats utility, risk measures, American claims, superhedging and efficient hedging with full proofs.
 - [The Mathematics of Arbitrage](https://doi.org/10.1007/978-3-540-31299-4) - Freddy Delbaen and Walter Schachermayer, 2006, book, Springer. A guided tour of arbitrage theory followed by the original papers, including the proof that no free lunch with vanishing risk is equivalent to an equivalent sigma-martingale measure, the milestone of the volume.
-- [Stochastic Calculus for Finance II: Continuous-Time Models](https://doi.org/10.1007/978-1-4757-4296-1) - Steven E. Shreve, 2004, book, Springer. A course text that builds Brownian motion, the Ito integral and Girsanov's theorem, then uses them for Black-Scholes pricing, risk-neutral measures, American options, jumps and term-structure models.
+- **Stochastic Calculus for Finance II: Continuous-Time Models** - Steven E. Shreve, 2004, book, Springer. A text on Brownian motion, the Itô integral and Girsanov's theorem for finance; Chapters 4 and 5 derive the equation and the formula of Black and Scholes, the martingale measure and the fundamental theorems of asset pricing.
 
 ## Chapters in the plan
 
@@ -34,7 +34,7 @@ The books that most chapters of this volume cite.
 
 Works that the handbook does not cite yet, chosen for this volume.
 
-- [Stochastic Calculus for Finance II: Continuous-Time Models](https://doi.org/10.1007/978-1-4757-4296-1) - Steven E. Shreve, 2004, book, Springer. A course text that builds Brownian motion, the Ito integral and Girsanov's theorem, then uses them for Black-Scholes pricing, risk-neutral measures, American options, jumps and term-structure models.
+- **Stochastic Calculus for Finance II: Continuous-Time Models** - Steven E. Shreve, 2004, book, Springer. A text on Brownian motion, the Itô integral and Girsanov's theorem for finance; Chapters 4 and 5 derive the equation and the formula of Black and Scholes, the martingale measure and the fundamental theorems of asset pricing.
 - [The Mathematics of Arbitrage](https://doi.org/10.1007/978-3-540-31299-4) - Freddy Delbaen and Walter Schachermayer, 2006, book, Springer. A guided tour of arbitrage theory followed by the original papers, including the proof that no free lunch with vanishing risk is equivalent to an equivalent sigma-martingale measure, the milestone of the volume.
 - [Stochastic Finance: An Introduction in Discrete Time](https://doi.org/10.1515/9783110463453) - Hans Föllmer and Alexander Schied, 2016, book, De Gruyter. A discrete-time text that proves the fundamental theorem of asset pricing, then treats utility, risk measures, American claims, superhedging and efficient hedging with full proofs.
 - [Volatility is rough](https://doi.org/10.1080/14697688.2017.1393551) - Jim Gatheral, Thibault Jaisson and others, 2018, article (free), Quantitative Finance. Shows from market data that log-volatility behaves like a fractional Brownian motion with Hurst index near 0.1, and starts the rough volatility models that the volume discusses.
@@ -55,4 +55,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

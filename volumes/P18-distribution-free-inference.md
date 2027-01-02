@@ -31,7 +31,7 @@ The books that most chapters of this volume cite.
 Works that the handbook does not cite yet, chosen for this volume.
 
 - [Algorithmic Learning in a Random World](https://doi.org/10.1007/978-3-031-06649-8) - Vladimir Vovk, Alexander Gammerman and others, 2022, book, Springer. A book on conformal prediction, with validity under exchangeability, conformal predictive distributions, Venn predictors and online testing of exchangeability.
-- [Controlling the false discovery rate via knockoffs](https://doi.org/10.1214/15-AOS1337) - Rina Foygel Barber and Emmanuel J. Candès, 2015, article (free), The Annals of Statistics. Introduces the knockoff filter, which selects variables in linear regression with exact false discovery rate control in finite samples.
+- [Controlling the false discovery rate via knockoffs](https://doi.org/10.1214/15-AOS1337) - Rina Foygel Barber and Emmanuel J. Candès, 2015, article (free), The Annals of Statistics. Builds a copy of each variable of a linear model and controls the false discovery rate in the selection of variables.
 - [Distribution-Free Predictive Inference for Regression](https://doi.org/10.1080/01621459.2017.1307116) - Jing Lei, Max G'Sell and others, 2018, article (free), Journal of the American Statistical Association. Studies full and split conformal prediction intervals for regression, proves their coverage and length properties and uses them for variable importance.
 - [Conformal Prediction: A Gentle Introduction](https://doi.org/10.1561/2200000101) - Anastasios N. Angelopoulos and Stephen Bates, 2023, article (free), Foundations and Trends in Machine Learning. A hands-on introduction to split conformal prediction and conformal risk control, with worked examples and code for classification and regression.
 - [Game-Theoretic Statistics and Safe Anytime-Valid Inference](https://doi.org/10.1214/23-STS894) - Aaditya Ramdas, Peter Grünwald and others, 2023, article (free), Statistical Science. A survey of e-values, test martingales and confidence sequences, which give tests and intervals that stay valid when you stop sampling at any time.
@@ -66,4 +66,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

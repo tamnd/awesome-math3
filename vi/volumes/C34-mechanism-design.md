@@ -8,7 +8,7 @@ Nghiên cứu. Trạng thái: đã lên kế hoạch. Độ dài: 400 trang.
 
 ## Trước và sau
 
-Đọc trước: [C21 Game Theory](../volumes/C21-game-theory.md), [C7 Tối ưu tổ hợp](../volumes/C7-combinatorial-optimization.md).
+Đọc trước: [C21 Lý thuyết trò chơi](../volumes/C21-game-theory.md), [C7 Tối ưu tổ hợp](../volumes/C7-combinatorial-optimization.md).
 
 ## Vì sao nên đọc
 
@@ -20,9 +20,8 @@ Auctions, matching markets and voting rules are games that someone designs, and 
 
 Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 
-- [Twenty Lectures on Algorithmic Game Theory](https://doi.org/10.1017/CBO9781316779309) - Tim Roughgarden, 2016, sách, Cambridge University Press. Short lectures on mechanism design, Myerson's lemma, revenue-maximizing auctions, spectrum auctions, the price of anarchy and smoothness, at the level of a first course.
 - [Auction Theory](https://doi.org/10.1016/C2009-0-22474-3) - Vijay Krishna, 2010, sách, Academic Press. A graduate text on auctions, with revenue equivalence, Myerson's optimal auction, interdependent values, multi-unit auctions and the efficiency of the English auction.
-- [Algorithmic Game Theory](https://doi.org/10.1017/CBO9780511800481) - Noam Nisan, Tim Roughgarden và cs., 2007, sách, Cambridge University Press. An edited collection of survey chapters on equilibrium computation, algorithmic mechanism design, auctions, the price of anarchy and markets, written by the founders of the field.
+- [Algorithmic Game Theory](https://doi.org/10.1017/CBO9780511800481) - Noam Nisan, Tim Roughgarden và cs., 2007, sách, Cambridge University Press. The four names are the editors. Known to us from the abstract of the publisher in the Crossref record, which says that more than 40 researchers wrote its chapters, from basic chapters on algorithmic methods for equilibria, mechanism design and combinatorial auctions to applications.
 
 ## Các chương trong kế hoạch
 
@@ -32,9 +31,9 @@ Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 
 Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập này.
 
-- [Algorithmic Game Theory](https://doi.org/10.1017/CBO9780511800481) - Noam Nisan, Tim Roughgarden và cs., 2007, sách, Cambridge University Press. An edited collection of survey chapters on equilibrium computation, algorithmic mechanism design, auctions, the price of anarchy and markets, written by the founders of the field.
+- [Algorithmic Game Theory](https://doi.org/10.1017/CBO9780511800481) - Noam Nisan, Tim Roughgarden và cs., 2007, sách, Cambridge University Press. The four names are the editors. Known to us from the abstract of the publisher in the Crossref record, which says that more than 40 researchers wrote its chapters, from basic chapters on algorithmic methods for equilibria, mechanism design and combinatorial auctions to applications.
 - [Auction Theory](https://doi.org/10.1016/C2009-0-22474-3) - Vijay Krishna, 2010, sách, Academic Press. A graduate text on auctions, with revenue equivalence, Myerson's optimal auction, interdependent values, multi-unit auctions and the efficiency of the English auction.
-- [Twenty Lectures on Algorithmic Game Theory](https://doi.org/10.1017/CBO9781316779309) - Tim Roughgarden, 2016, sách, Cambridge University Press. Short lectures on mechanism design, Myerson's lemma, revenue-maximizing auctions, spectrum auctions, the price of anarchy and smoothness, at the level of a first course.
+- [Communication complexity (for algorithm designers)](https://arxiv.org/abs/1509.06257) - Tim Roughgarden, 2016, bài báo (miễn phí), Foundations and Trends in Theoretical Computer Science. [doi](https://doi.org/10.1561/0400000076). Lower bounds of communication and their use for algorithms, with deterministic and randomized protocols.
 - [Mechanism Design and Approximation](https://jasonhartline.com/MDnA/) - Jason D. Hartline, 2025, bài giảng (miễn phí). A free book draft from a Northwestern graduate course that sets out Bayesian optimal mechanism design and the theory of approximately optimal mechanisms, such as posted prices and prior-independent auctions.
 
 ## Nguồn trong kế hoạch
@@ -45,7 +44,7 @@ Nisan, Roughgarden, Tardos and Vazirani (editors), *Algorithmic Game Theory* (20
 
 Những người có công trình được tập này trích dẫn nhiều nhất, và những người được chọn cho tập này.
 
-- **Tim Roughgarden** - Các tập: [C34](../volumes/C34-mechanism-design.md). Số công trình được trích dẫn: 2.
+- **Tim Roughgarden** - Các tập: [D15](../volumes/D15-randomized-algorithms.md), [C21](../volumes/C21-game-theory.md), [C34](../volumes/C34-mechanism-design.md). Số công trình được trích dẫn: 3.
 
 ## Kết quả gần đây
 
@@ -65,4 +64,4 @@ Little support.
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

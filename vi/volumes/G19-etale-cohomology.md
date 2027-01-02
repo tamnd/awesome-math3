@@ -8,7 +8,7 @@ Sau đại học. Trạng thái: đã lên kế hoạch. Độ dài: 450 trang.
 
 ## Trước và sau
 
-Đọc trước: [G14 Cohomology of Schemes](../volumes/G14-cohomology-of-schemes.md).
+Đọc trước: [G14 Đối đồng điều của lược đồ](../volumes/G14-cohomology-of-schemes.md).
 
 Đọc tiếp: [A26 Representations of Finite Groups of Lie Type](../volumes/A26-finite-groups-of-lie-type.md), [T12 Galois Representations](../volumes/T12-galois-representations.md), [X9 Motives](../volumes/X9-motives.md).
 
@@ -47,7 +47,7 @@ Milne, Étale Cohomology (1980); Milne, Lectures on Étale Cohomology (online); 
 
 Những người có công trình được tập này trích dẫn nhiều nhất, và những người được chọn cho tập này.
 
-- **James S. Milne** - Các tập: [F14](../volumes/F14-monoidal-categories.md), [G19](../volumes/G19-etale-cohomology.md), [T6](../volumes/T6-class-field-theory.md), [T10](../volumes/T10-abelian-varieties.md). Số công trình được trích dẫn: 6.
+- **James S. Milne** - Các tập: [F14](../volumes/F14-monoidal-categories.md), [A11](../volumes/A11-algebraic-groups.md), [G14](../volumes/G14-cohomology-of-schemes.md), [G19](../volumes/G19-etale-cohomology.md), [T6](../volumes/T6-class-field-theory.md), [T10](../volumes/T10-abelian-varieties.md). Số công trình được trích dẫn: 8.
 
 ## Nghiên cứu gần đây trong kế hoạch
 
@@ -61,4 +61,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

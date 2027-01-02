@@ -20,9 +20,9 @@ Reverse mathematics asks which axioms a theorem needs, and finds that most theor
 
 Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 
-- [Slicing the Truth: On the Computable and Reverse Mathematics of Combinatorial Principles](https://math.uchicago.edu/~drh/Papers/Papers/rm.pdf) - Denis R. Hirschfeldt, 2014, sách (miễn phí), World Scientific. [doi](https://doi.org/10.1142/9208). Lecture notes on computable and reverse mathematics, from König's lemma to Ramsey's theorem for pairs, with stability, cohesiveness, Mathias forcing and conservation results; the author gives a free preprint.
 - [Reverse Mathematics: Problems, Reductions, and Proofs](https://doi.org/10.1007/978-3-031-11367-3) - Damir D. Dzhafarov và Carl Mummert, 2022, sách, Springer. A textbook that treats theorems as problems and compares them by computable, Weihrauch and provability reductions, with a long part on Ramsey's theorem and its consequences.
-- [Subsystems of Second Order Arithmetic](https://doi.org/10.1017/CBO9780511581007) - Stephen G. Simpson, 2009, sách, Cambridge University Press. A book on reverse mathematics that sorts theorems of ordinary mathematics by the five subsystems of second order arithmetic that prove them, with the models of each system.
+- [Slicing the Truth: On the Computable and Reverse Mathematics of Combinatorial Principles](https://doi.org/10.1142/9208) - Denis R. Hirschfeldt, 2014, sách, World Scientific. Lecture notes on the strength of combinatorial theorems, above all the theorem of Ramsey for pairs.
+- [Subsystems of Second Order Arithmetic](https://doi.org/10.1017/CBO9780511581007) - Stephen G. Simpson, 2009, sách, Cambridge University Press. The second edition of the standard book on the five systems, their models and the theorems that are equivalent to them.
 
 ## Các chương trong kế hoạch
 
@@ -32,8 +32,8 @@ Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 
 Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập này.
 
-- [Slicing the Truth: On the Computable and Reverse Mathematics of Combinatorial Principles](https://math.uchicago.edu/~drh/Papers/Papers/rm.pdf) - Denis R. Hirschfeldt, 2014, sách (miễn phí), World Scientific. [doi](https://doi.org/10.1142/9208). Lecture notes on computable and reverse mathematics, from König's lemma to Ramsey's theorem for pairs, with stability, cohesiveness, Mathias forcing and conservation results; the author gives a free preprint.
-- [Subsystems of Second Order Arithmetic](https://doi.org/10.1017/CBO9780511581007) - Stephen G. Simpson, 2009, sách, Cambridge University Press. A book on reverse mathematics that sorts theorems of ordinary mathematics by the five subsystems of second order arithmetic that prove them, with the models of each system.
+- [Subsystems of Second Order Arithmetic](https://doi.org/10.1017/CBO9780511581007) - Stephen G. Simpson, 2009, sách, Cambridge University Press. The second edition of the standard book on the five systems, their models and the theorems that are equivalent to them.
+- [Slicing the Truth: On the Computable and Reverse Mathematics of Combinatorial Principles](https://doi.org/10.1142/9208) - Denis R. Hirschfeldt, 2014, sách, World Scientific. Lecture notes on the strength of combinatorial theorems, above all the theorem of Ramsey for pairs.
 - [Reverse Mathematics: Problems, Reductions, and Proofs](https://doi.org/10.1007/978-3-031-11367-3) - Damir D. Dzhafarov và Carl Mummert, 2022, sách, Springer. A textbook that treats theorems as problems and compares them by computable, Weihrauch and provability reductions, with a long part on Ramsey's theorem and its consequences.
 
 ## Nguồn trong kế hoạch
@@ -52,4 +52,4 @@ Little support. `Mathlib/Computability` gives the computable sets that build ω-
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

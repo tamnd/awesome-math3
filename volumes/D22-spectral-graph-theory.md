@@ -45,7 +45,7 @@ Spielman, Spectral and Algebraic Graph Theory (book draft, 2019); Chung, Spectra
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Daniel A. Spielman** - Volumes: [A17](../volumes/A17-matrix-analysis.md), [D5](../volumes/D5-coding-theory.md), [D22](../volumes/D22-spectral-graph-theory.md), [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md). Cited works: 8.
+- **Daniel A. Spielman** - Volumes: [A17](../volumes/A17-matrix-analysis.md), [D5](../volumes/D5-coding-theory.md), [D22](../volumes/D22-spectral-graph-theory.md), [P8](../volumes/P8-high-dimensional-probability.md), [C4](../volumes/C4-optimization.md), [C17](../volumes/C17-convex-analysis.md). Cited works: 8.
 - **Nikhil Srivastava** - Volumes: [A17](../volumes/A17-matrix-analysis.md), [D22](../volumes/D22-spectral-graph-theory.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 4.
 - **Adam W. Marcus** - Volumes: [A17](../volumes/A17-matrix-analysis.md), [D22](../volumes/D22-spectral-graph-theory.md). Cited works: 2.
 
@@ -67,4 +67,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

@@ -8,7 +8,7 @@ Nghiên cứu. Trạng thái: đã lên kế hoạch. Độ dài: 350 trang.
 
 ## Trước và sau
 
-Đọc trước: [D14 Độ phức tạp tính toán](../volumes/D14-computational-complexity.md), [D15 Randomized Algorithms](../volumes/D15-randomized-algorithms.md).
+Đọc trước: [D14 Độ phức tạp tính toán](../volumes/D14-computational-complexity.md), [D15 Thuật toán ngẫu nhiên](../volumes/D15-randomized-algorithms.md).
 
 ## Vì sao nên đọc
 
@@ -64,4 +64,4 @@ Little support.
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

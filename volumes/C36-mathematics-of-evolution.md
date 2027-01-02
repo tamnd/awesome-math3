@@ -22,7 +22,7 @@ The books that most chapters of this volume cite.
 
 - [Some Mathematical Models from Population Genetics](https://doi.org/10.1007/978-3-642-16632-7) - Alison Etheridge, 2011, book, Springer. Saint-Flour lecture notes on Wright-Fisher diffusions, Kingman's coalescent, selection, and spatial models such as the spatial Lambda-Fleming-Viot process.
 - [Probability Models for DNA Sequence Evolution](https://doi.org/10.1007/978-0-387-78168-6) - Richard Durrett, 2008, book, Springer. A text on the coalescent and its use with DNA data, with mutation, recombination, population structure, selection and the statistics of sequence samples.
-- [Evolutionary Games and Population Dynamics](https://doi.org/10.1017/CBO9781139173179) - Josef Hofbauer and Karl Sigmund, 1998, book, Cambridge University Press. A text on replicator dynamics, evolutionarily stable strategies, Lotka-Volterra systems and permanence, from the authors who built much of the theory.
+- [Evolutionary Games and Population Dynamics](https://doi.org/10.1017/CBO9781139173179) - Josef Hofbauer and Karl Sigmund, 1998, book, Cambridge University Press. A book on evolutionary game theory, replicator equations and the interactions between species in ecological communities. Metadata and description checked in Crossref; named here as further reading only.
 
 ## Chapters in the plan
 
@@ -32,7 +32,7 @@ The books that most chapters of this volume cite.
 
 Works that the handbook does not cite yet, chosen for this volume.
 
-- [Evolutionary Games and Population Dynamics](https://doi.org/10.1017/CBO9781139173179) - Josef Hofbauer and Karl Sigmund, 1998, book, Cambridge University Press. A text on replicator dynamics, evolutionarily stable strategies, Lotka-Volterra systems and permanence, from the authors who built much of the theory.
+- [Evolutionary Games and Population Dynamics](https://doi.org/10.1017/CBO9781139173179) - Josef Hofbauer and Karl Sigmund, 1998, book, Cambridge University Press. A book on evolutionary game theory, replicator equations and the interactions between species in ecological communities. Metadata and description checked in Crossref; named here as further reading only.
 - [Probability Models for DNA Sequence Evolution](https://doi.org/10.1007/978-0-387-78168-6) - Richard Durrett, 2008, book, Springer. A text on the coalescent and its use with DNA data, with mutation, recombination, population structure, selection and the statistics of sequence samples.
 - [Some Mathematical Models from Population Genetics](https://doi.org/10.1007/978-3-642-16632-7) - Alison Etheridge, 2011, book, Springer. Saint-Flour lecture notes on Wright-Fisher diffusions, Kingman's coalescent, selection, and spatial models such as the spatial Lambda-Fleming-Viot process.
 - [Recent progress in coalescent theory](https://ensaios.sbm.org.br/wp-content/uploads/sites/14/2019/04/EM_16.pdf) - Nathanaël Berestycki, 2009, article (free), Ensaios Matemáticos. [doi](https://doi.org/10.21711/217504322009/em161). Free lecture notes on exchangeable partitions, Kingman's coalescent, Lambda-coalescents, the Bolthausen-Sznitman coalescent and their links to population genetics and branching processes.
@@ -53,4 +53,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

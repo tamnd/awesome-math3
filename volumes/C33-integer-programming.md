@@ -34,7 +34,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 - [50 Years of Integer Programming 1958-2008](https://doi.org/10.1007/978-3-540-68279-0) - Michael Jünger, Thomas M. Liebling and others, 2010, book, Springer. An edited collection that reprints early integer programming papers with comments by their authors and adds surveys on the state of the field in 2008.
 - [Integer Programming](https://doi.org/10.1007/978-3-319-11008-0) - Michele Conforti, Gérard Cornuéjols and others, 2014, book, Springer. A graduate text on integer programming, with polyhedral theory, cutting planes, perfect formulations, extended formulations, lattices and Lenstra's algorithm in fixed dimension.
 - [The Subspace Flatness Conjecture and Faster Integer Programming](https://doi.org/10.1109/focs57990.2023.00060) - Victor Reis and Thomas Rothvoss, 2023, paper (free), 2023 IEEE 64th Annual Symposium on Foundations of Computer Science (FOCS). Proves the subspace flatness conjecture up to a constant in the exponent, by the reverse Minkowski theorem, and gives the (log n)^{O(n)} algorithm for integer programming named in the milestone.
-- [Integer Programming with a Fixed Number of Variables](https://doi.org/10.1287/moor.8.4.538) - Hendrik W. Lenstra Jr., 1983, article, Mathematics of Operations Research. The paper that proves the milestone of the volume, that integer programming in fixed dimension is solvable in polynomial time, by lattice basis reduction and a flatness argument.
+- [Integer programming with a fixed number of variables](https://doi.org/10.1287/moor.8.4.538) - H. W. Lenstra, 1983, article, Mathematics of Operations Research. Gives an algorithm in polynomial time for integer programs when the number of unknowns is fixed.
 
 ## Sources in the plan
 
@@ -58,4 +58,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

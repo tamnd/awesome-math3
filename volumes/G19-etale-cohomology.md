@@ -47,7 +47,7 @@ Milne, Étale Cohomology (1980); Milne, Lectures on Étale Cohomology (online); 
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **James S. Milne** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [G19](../volumes/G19-etale-cohomology.md), [T6](../volumes/T6-class-field-theory.md), [T10](../volumes/T10-abelian-varieties.md). Cited works: 6.
+- **James S. Milne** - Volumes: [F14](../volumes/F14-monoidal-categories.md), [A11](../volumes/A11-algebraic-groups.md), [G14](../volumes/G14-cohomology-of-schemes.md), [G19](../volumes/G19-etale-cohomology.md), [T6](../volumes/T6-class-field-theory.md), [T10](../volumes/T10-abelian-varieties.md). Cited works: 8.
 
 ## Recent research in the plan
 
@@ -61,4 +61,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

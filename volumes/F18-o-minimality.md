@@ -22,7 +22,7 @@ The books that most chapters of this volume cite.
 
 - [Point-Counting and the Zilber-Pink Conjecture](https://doi.org/10.1017/9781009170314) - Jonathan Pila, 2022, book, Cambridge University Press. Proves the Pila-Wilkie counting theorem for rational points on definable sets and uses it for the Manin-Mumford and André-Oort conjectures and for the conditional cases of Zilber-Pink.
 - [Some Problems of Unlikely Intersections in Arithmetic and Geometry](https://doi.org/10.1515/9781400842711) - Umberto Zannier, 2012, book, Princeton University Press. Lecture notes on unlikely intersections in tori, abelian varieties and Shimura varieties, with the point-counting method of Pila and Zannier and appendixes by David Masser.
-- [Tame Topology and O-minimal Structures](https://doi.org/10.1017/CBO9780511525919) - Lou van den Dries, 1998, book, Cambridge University Press. A book on o-minimal structures, with cell decomposition, dimension and Euler characteristic, and triangulation of definable sets.
+- [Tame Topology and O-minimal Structures](https://doi.org/10.1017/CBO9780511525919) - Lou van den Dries, 1998, book, Cambridge University Press. A book on o-minimal structures and their geometry.
 
 ## Chapters in the plan
 
@@ -32,7 +32,7 @@ The books that most chapters of this volume cite.
 
 Works that the handbook does not cite yet, chosen for this volume.
 
-- [Tame Topology and O-minimal Structures](https://doi.org/10.1017/CBO9780511525919) - Lou van den Dries, 1998, book, Cambridge University Press. A book on o-minimal structures, with cell decomposition, dimension and Euler characteristic, and triangulation of definable sets.
+- [Tame Topology and O-minimal Structures](https://doi.org/10.1017/CBO9780511525919) - Lou van den Dries, 1998, book, Cambridge University Press. A book on o-minimal structures and their geometry.
 - [Some Problems of Unlikely Intersections in Arithmetic and Geometry](https://doi.org/10.1515/9781400842711) - Umberto Zannier, 2012, book, Princeton University Press. Lecture notes on unlikely intersections in tori, abelian varieties and Shimura varieties, with the point-counting method of Pila and Zannier and appendixes by David Masser.
 - [Point-Counting and the Zilber-Pink Conjecture](https://doi.org/10.1017/9781009170314) - Jonathan Pila, 2022, book, Cambridge University Press. Proves the Pila-Wilkie counting theorem for rational points on definable sets and uses it for the Manin-Mumford and André-Oort conjectures and for the conditional cases of Zilber-Pink.
 
@@ -52,4 +52,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

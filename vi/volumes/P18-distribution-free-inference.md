@@ -31,7 +31,7 @@ Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập này.
 
 - [Algorithmic Learning in a Random World](https://doi.org/10.1007/978-3-031-06649-8) - Vladimir Vovk, Alexander Gammerman và cs., 2022, sách, Springer. A book on conformal prediction, with validity under exchangeability, conformal predictive distributions, Venn predictors and online testing of exchangeability.
-- [Controlling the false discovery rate via knockoffs](https://doi.org/10.1214/15-AOS1337) - Rina Foygel Barber và Emmanuel J. Candès, 2015, bài báo (miễn phí), The Annals of Statistics. Introduces the knockoff filter, which selects variables in linear regression with exact false discovery rate control in finite samples.
+- [Controlling the false discovery rate via knockoffs](https://doi.org/10.1214/15-AOS1337) - Rina Foygel Barber và Emmanuel J. Candès, 2015, bài báo (miễn phí), The Annals of Statistics. Builds a copy of each variable of a linear model and controls the false discovery rate in the selection of variables.
 - [Distribution-Free Predictive Inference for Regression](https://doi.org/10.1080/01621459.2017.1307116) - Jing Lei, Max G'Sell và cs., 2018, bài báo (miễn phí), Journal of the American Statistical Association. Studies full and split conformal prediction intervals for regression, proves their coverage and length properties and uses them for variable importance.
 - [Conformal Prediction: A Gentle Introduction](https://doi.org/10.1561/2200000101) - Anastasios N. Angelopoulos và Stephen Bates, 2023, bài báo (miễn phí), Foundations and Trends in Machine Learning. A hands-on introduction to split conformal prediction and conformal risk control, with worked examples and code for classification and regression.
 - [Game-Theoretic Statistics and Safe Anytime-Valid Inference](https://doi.org/10.1214/23-STS894) - Aaditya Ramdas, Peter Grünwald và cs., 2023, bài báo (miễn phí), Statistical Science. A survey of e-values, test martingales and confidence sequences, which give tests and intervals that stay valid when you stop sampling at any time.
@@ -66,4 +66,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

@@ -8,7 +8,7 @@ Nghiên cứu. Trạng thái: đã lên kế hoạch. Độ dài: 350 trang.
 
 ## Trước và sau
 
-Đọc trước: [D13 Posets, Lattices and Matroids](../volumes/D13-posets-lattices-matroids.md), [D15 Randomized Algorithms](../volumes/D15-randomized-algorithms.md).
+Đọc trước: [D13 Tập sắp thứ tự, dàn và matroid](../volumes/D13-posets-lattices-matroids.md), [D15 Thuật toán ngẫu nhiên](../volumes/D15-randomized-algorithms.md).
 
 ## Vì sao nên đọc
 
@@ -20,7 +20,7 @@ A finite poset is the simplest structure of incomplete information: some pairs a
 
 Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 
-- [Combinatorics and Partially Ordered Sets: Dimension Theory](https://doi.org/10.56021/9780801844256) - William T. Trotter, 1992, sách, Johns Hopkins University Press. The monograph on the dimension of finite posets, which links dimension to graph theory, Ramsey theory, probabilistic methods, hypergraphs and computational geometry.
+- [Combinatorics and Partially Ordered Sets: Dimension Theory](https://doi.org/10.56021/9780801844256) - William T. Trotter, 1992, sách, Johns Hopkins University Press. A monograph on the dimension theory of finite posets.
 
 ## Các chương trong kế hoạch
 
@@ -30,11 +30,11 @@ Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 
 Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập này.
 
-- [Combinatorics and Partially Ordered Sets: Dimension Theory](https://doi.org/10.56021/9780801844256) - William T. Trotter, 1992, sách, Johns Hopkins University Press. The monograph on the dimension of finite posets, which links dimension to graph theory, Ramsey theory, probabilistic methods, hypergraphs and computational geometry.
+- [Combinatorics and Partially Ordered Sets: Dimension Theory](https://doi.org/10.56021/9780801844256) - William T. Trotter, 1992, sách, Johns Hopkins University Press. A monograph on the dimension theory of finite posets.
 - [Sorting under partial information (without the ellipsoid algorithm)](https://doi.org/10.1007/s00493-013-2821-5) - Jean Cardinal, Samuel Fiorini và cs., 2013, bài báo (miễn phí), Combinatorica. Gives a polynomial algorithm that sorts a set with a known partial order with a count of comparisons within a constant factor of the information bound, the logarithm of the number of linear extensions.
-- [The extremals of the Alexandrov-Fenchel inequality for convex polytopes](https://doi.org/10.4310/ACTA.2023.v231.n1.a3) - Yair Shenfeld và Ramon van Handel, 2023, bài báo (miễn phí), Acta Mathematica. Finds the equality cases of the Alexandrov-Fenchel inequality for polytopes and, as an application, the equality cases of Stanley's inequality for linear extensions.
-- [Equality cases of the Alexandrov-Fenchel inequality are not in the polynomial hierarchy](https://doi.org/10.1017/fmp.2024.20) - Swee Hong Chan và Igor Pak, 2024, bài báo (miễn phí), Forum of Mathematics, Pi. Shows that the equality cases of some Stanley-type inequalities for linear extensions have no description in the polynomial hierarchy unless the hierarchy collapses.
-- [Two combinatorial applications of the Aleksandrov-Fenchel inequalities](https://doi.org/10.1016/0097-3165(81)90053-4) - Richard P. Stanley, 1981, bài báo, Journal of Combinatorial Theory, Series A. Derives from the Alexandrov-Fenchel inequality that the number of linear extensions with a fixed element in position k is log-concave in k, the inequality of the milestone.
+- [The extremals of the Alexandrov-Fenchel inequality for convex polytopes](https://doi.org/10.4310/acta.2023.v231.n1.a3) - Yair Shenfeld và Ramon van Handel, 2023, bài báo (miễn phí), Acta Mathematica. Finds all cases of equality in the Alexandrov-Fenchel inequality when the reference bodies are polytopes, and treats the equality cases of Stanley's inequality.
+- [Equality cases of the Alexandrov-Fenchel inequality are not in the polynomial hierarchy](https://doi.org/10.1017/fmp.2024.20) - Swee Hong Chan và Igor Pak, 2024, bài báo (miễn phí), Forum of Mathematics, Pi. Shows that the test for equality in the Alexandrov-Fenchel inequality and in Stanley's inequality is not in the polynomial hierarchy unless the hierarchy collapses.
+- [Two combinatorial applications of the Aleksandrov-Fenchel inequalities](https://doi.org/10.1016/0097-3165(81)90053-4) - Richard P. Stanley, 1981, bài báo, Journal of Combinatorial Theory, Series A. Proves that the numbers of linear extensions with a fixed element at height i form a log-concave sequence, with mixed volumes of order polytopes.
 - [Dimension and height for posets with planar cover graphs](https://doi.org/10.1016/j.ejc.2013.06.017) - Noah Streib và William T. Trotter, 2014, bài báo, European Journal of Combinatorics. Proves that posets of bounded height whose cover graphs are planar have bounded dimension.
 
 ## Nguồn trong kế hoạch
@@ -45,15 +45,15 @@ Trotter, Combinatorics and Partially Ordered Sets: Dimension Theory (1992); Stan
 
 Những người có công trình được tập này trích dẫn nhiều nhất, và những người được chọn cho tập này.
 
-- [Richard P. Stanley](https://math.mit.edu/~rstan/) - Sinh năm 1944, Enumerative and algebraic combinatorics. Wrote Enumerative Combinatorics and Catalan Numbers, the main sources of D2, and proved that the chromatic polynomial at -1 counts the acyclic orientations of a graph, a theorem of D3. Các tập: [A2](../volumes/A2-advanced-linear-algebra.md), [A9](../volumes/A9-lie-algebras.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md), [D3](../volumes/D3-graph-theory.md), [D11](../volumes/D11-olympiad-combinatorics.md), [D13](../volumes/D13-posets-lattices-matroids.md), [D20](../volumes/D20-linear-extensions-and-dimension.md). Số công trình được trích dẫn: 8.
-- **William T. Trotter** - Các tập: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D13](../volumes/D13-posets-lattices-matroids.md), [D14](../volumes/D14-computational-complexity.md), [D20](../volumes/D20-linear-extensions-and-dimension.md). Số công trình được trích dẫn: 6.
+- [Richard P. Stanley](https://math.mit.edu/~rstan/) - Sinh năm 1944, Enumerative and algebraic combinatorics. Wrote Enumerative Combinatorics and Catalan Numbers, the main sources of D2, and proved that the chromatic polynomial at -1 counts the acyclic orientations of a graph, a theorem of D3. Các tập: [A2](../volumes/A2-advanced-linear-algebra.md), [A9](../volumes/A9-lie-algebras.md), [G26](../volumes/G26-convex-geometry.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md), [D3](../volumes/D3-graph-theory.md), [D6](../volumes/D6-algebraic-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md) và 2 tập khác. Số công trình được trích dẫn: 11.
+- **William T. Trotter** - Các tập: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D13](../volumes/D13-posets-lattices-matroids.md), [D14](../volumes/D14-computational-complexity.md), [D20](../volumes/D20-linear-extensions-and-dimension.md). Số công trình được trích dẫn: 10.
 
 ## Kết quả gần đây
 
 Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi chú “Not refereed” thì chưa được một tạp chí bình duyệt.
 
-- [Equality cases of the Alexandrov-Fenchel inequality are not in the polynomial hierarchy](https://doi.org/10.1017/fmp.2024.20) - Swee Hong Chan và Igor Pak, 2024, bài báo (miễn phí), Forum of Mathematics, Pi. Shows that the equality cases of some Stanley-type inequalities for linear extensions have no description in the polynomial hierarchy unless the hierarchy collapses.
-- [The extremals of the Alexandrov-Fenchel inequality for convex polytopes](https://doi.org/10.4310/ACTA.2023.v231.n1.a3) - Yair Shenfeld và Ramon van Handel, 2023, bài báo (miễn phí), Acta Mathematica. Finds the equality cases of the Alexandrov-Fenchel inequality for polytopes and, as an application, the equality cases of Stanley's inequality for linear extensions.
+- [Equality cases of the Alexandrov-Fenchel inequality are not in the polynomial hierarchy](https://doi.org/10.1017/fmp.2024.20) - Swee Hong Chan và Igor Pak, 2024, bài báo (miễn phí), Forum of Mathematics, Pi. Shows that the test for equality in the Alexandrov-Fenchel inequality and in Stanley's inequality is not in the polynomial hierarchy unless the hierarchy collapses.
+- [The extremals of the Alexandrov-Fenchel inequality for convex polytopes](https://doi.org/10.4310/acta.2023.v231.n1.a3) - Yair Shenfeld và Ramon van Handel, 2023, bài báo (miễn phí), Acta Mathematica. Finds all cases of equality in the Alexandrov-Fenchel inequality when the reference bodies are polytopes, and treats the equality cases of Stanley's inequality.
 
 ## Nghiên cứu gần đây trong kế hoạch
 
@@ -67,4 +67,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

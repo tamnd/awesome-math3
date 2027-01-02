@@ -38,7 +38,7 @@ Martinsson and Tropp, "Randomized numerical linear algebra: foundations and algo
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **David P. Woodruff** - Volumes: [P5](../volumes/P5-information-theory.md), [C26](../volumes/C26-randomized-numerical-linear-algebra.md). Cited works: 3.
+- **David P. Woodruff** - Volumes: [D15](../volumes/D15-randomized-algorithms.md), [P5](../volumes/P5-information-theory.md), [C26](../volumes/C26-randomized-numerical-linear-algebra.md). Cited works: 4.
 
 ## Recent results
 
@@ -58,4 +58,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

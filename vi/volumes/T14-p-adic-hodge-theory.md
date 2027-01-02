@@ -33,8 +33,8 @@ Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập này.
 
 - [Berkeley Lectures on p-adic Geometry](https://doi.org/10.1515/9780691202150) - Peter Scholze và Jared Weinstein, 2020, sách, Princeton University Press. The lectures of Scholze at Berkeley in 2014 on perfectoid spaces, diamonds and the Fargues-Fontaine curve, written up with Weinstein.
+- [Prisms and prismatic cohomology](https://doi.org/10.4007/annals.2022.196.3.5) - Bhargav Bhatt và Peter Scholze, 2022, bài báo (miễn phí), Annals of Mathematics. Introduces prisms and the prismatic site of a p-adic formal scheme. A free version is on arXiv, number 1905.08229.
 - [Construction des représentations p-adiques semi-stables](https://doi.org/10.1007/s002220000042) - Pierre Colmez và Jean-Marc Fontaine, 2000, bài báo, Inventiones Mathematicae. In French. The proof that weakly admissible filtered modules are admissible, the milestone of the volume.
-- [Prisms and prismatic cohomology](https://doi.org/10.4007/annals.2022.196.3.5) - Bhargav Bhatt và Peter Scholze, 2022, bài báo, Annals of Mathematics. Defines prisms and prismatic cohomology, a p-adic cohomology that specializes to the crystalline, de Rham and étale theories.
 - [CMI Summer School notes on p-adic Hodge theory](https://math.stanford.edu/~conrad/papers/notes.pdf) - Olivier Brinon và Brian Conrad, 2009, bài giảng (miễn phí), Clay Mathematics Institute Summer School 2009, preliminary version. Free notes that build the period rings, Hodge-Tate, de Rham and crystalline representations and filtered phi-modules from the start, with many examples from Tate modules.
 
 ## Nguồn trong kế hoạch
@@ -51,7 +51,7 @@ Những người có công trình được tập này trích dẫn nhiều nhấ
 
 Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi chú “Not refereed” thì chưa được một tạp chí bình duyệt.
 
-- [Prisms and prismatic cohomology](https://doi.org/10.4007/annals.2022.196.3.5) - Bhargav Bhatt và Peter Scholze, 2022, bài báo, Annals of Mathematics. Defines prisms and prismatic cohomology, a p-adic cohomology that specializes to the crystalline, de Rham and étale theories.
+- [Prisms and prismatic cohomology](https://doi.org/10.4007/annals.2022.196.3.5) - Bhargav Bhatt và Peter Scholze, 2022, bài báo (miễn phí), Annals of Mathematics. Introduces prisms and the prismatic site of a p-adic formal scheme. A free version is on arXiv, number 1905.08229.
 
 ## Nghiên cứu gần đây trong kế hoạch
 
@@ -65,4 +65,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

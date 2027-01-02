@@ -8,7 +8,7 @@ Sau đại học. Trạng thái: đã lên kế hoạch. Độ dài: 500 trang.
 
 ## Trước và sau
 
-Đọc trước: [T6 Class Field Theory](../volumes/T6-class-field-theory.md), [T7 Modular Forms](../volumes/T7-modular-forms.md), [G12 Nhóm Lie](../volumes/G12-lie-groups.md), [N12 Lý thuyết phổ](../volumes/N12-spectral-theory.md), [A21 Representations of p-adic Groups](../volumes/A21-representations-of-p-adic-groups.md).
+Đọc trước: [T6 Lý thuyết trường lớp](../volumes/T6-class-field-theory.md), [T7 Modular Forms](../volumes/T7-modular-forms.md), [G12 Nhóm Lie](../volumes/G12-lie-groups.md), [N12 Lý thuyết phổ](../volumes/N12-spectral-theory.md), [A21 Representations of p-adic Groups](../volumes/A21-representations-of-p-adic-groups.md).
 
 Đọc tiếp: [T17 Automorphic L-Functions](../volumes/T17-automorphic-l-functions.md), [X3 The Langlands Program](../volumes/X3-langlands-program.md), [X14 Arithmetic Quantum Chaos](../volumes/X14-arithmetic-quantum-chaos.md).
 
@@ -66,4 +66,4 @@ Little support: `Mathlib/NumberTheory/NumberField/AdeleRing.lean`, `Mathlib/Numb
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

@@ -39,7 +39,7 @@ All 24 S volumes in order: number and place value (S1 to S4), fractions and the 
 
 ## 1. Pure mathematics major
 
-For: Pure mathematics major, to the end of a first graduate year. Goals: [A10 Homological Algebra](../volumes/A10-homological-algebra.md), [G8 Riemannian Geometry](../volumes/G8-riemannian-geometry.md), [G6 Riemann Surfaces](../volumes/G6-riemann-surfaces.md), [G7 Algebraic Varieties](../volumes/G7-algebraic-varieties.md), [T2 Algebraic Number Theory](../volumes/T2-algebraic-number-theory.md), [N8 Fourier Analysis](../volumes/N8-fourier-analysis.md), [A8 Representations of Finite Groups](../volumes/A8-representations-of-finite-groups.md), [A9 Lie Algebras](../volumes/A9-lie-algebras.md), [F3 Set Theory](../volumes/F3-set-theory.md), [P3 Probability Theory](../volumes/P3-probability-theory.md), [D3 Graph Theory](../volumes/D3-graph-theory.md). 33 volumes, about 14,433 pages.
+For: Pure mathematics major, to the end of a first graduate year. Goals: [A10 Homological Algebra](../volumes/A10-homological-algebra.md), [G8 Riemannian Geometry](../volumes/G8-riemannian-geometry.md), [G6 Riemann Surfaces](../volumes/G6-riemann-surfaces.md), [G7 Algebraic Varieties](../volumes/G7-algebraic-varieties.md), [T2 Algebraic Number Theory](../volumes/T2-algebraic-number-theory.md), [N8 Fourier Analysis](../volumes/N8-fourier-analysis.md), [A8 Representations of Finite Groups](../volumes/A8-representations-of-finite-groups.md), [A9 Lie Algebras](../volumes/A9-lie-algebras.md), [F3 Set Theory](../volumes/F3-set-theory.md), [P3 Probability Theory](../volumes/P3-probability-theory.md), [D3 Graph Theory](../volumes/D3-graph-theory.md). 33 volumes, about 14,580 pages.
 
 The first-year core, then the second-year and third-year spine of algebra, analysis and geometry, then the first graduate volumes A10 Homological Algebra and G8 Riemannian Geometry. A reader who goes on picks a research shelf and follows its goals from this file or from the shelf file.
 
@@ -79,7 +79,7 @@ The first-year core, then the second-year and third-year spine of algebra, analy
 
 ## 2. Applied mathematics
 
-For: Applied mathematics. Goals: [C10 Numerical PDE](../volumes/C10-numerical-pde.md), [C13 Monte Carlo Methods](../volumes/C13-monte-carlo-methods.md), [N17 Calculus of Variations](../volumes/N17-calculus-of-variations.md), [P6 Stochastic Calculus](../volumes/P6-stochastic-calculus.md), [C3 Numerical Linear Algebra](../volumes/C3-numerical-linear-algebra.md), [N10 Dynamical Systems](../volumes/N10-dynamical-systems.md), [C6 Signal Processing](../volumes/C6-signal-processing.md), [C24 Control Theory](../volumes/C24-control-theory.md), [C5 Data Analysis](../volumes/C5-data-analysis.md). 34 volumes, about 14,914 pages.
+For: Applied mathematics. Goals: [C10 Numerical PDE](../volumes/C10-numerical-pde.md), [C13 Monte Carlo Methods](../volumes/C13-monte-carlo-methods.md), [N17 Calculus of Variations](../volumes/N17-calculus-of-variations.md), [P6 Stochastic Calculus](../volumes/P6-stochastic-calculus.md), [C3 Numerical Linear Algebra](../volumes/C3-numerical-linear-algebra.md), [N10 Dynamical Systems](../volumes/N10-dynamical-systems.md), [C6 Signal Processing](../volumes/C6-signal-processing.md), [C24 Control Theory](../volumes/C24-control-theory.md), [C5 Data Analysis](../volumes/C5-data-analysis.md). 34 volumes, about 15,030 pages.
 
 Analysis and differential equations to elliptic equations, manifolds and classical mechanics for the calculus of variations, numerical analysis to the finite element method, optimization, signal processing, data analysis, stochastic processes to Itô calculus, Monte Carlo methods and control. It skips abstract algebra after A2.
 
@@ -115,12 +115,12 @@ Analysis and differential equations to elliptic equations, manifolds and classic
 30. [N17 Calculus of Variations](../volumes/N17-calculus-of-variations.md), planned.
 31. [P6 Stochastic Calculus](../volumes/P6-stochastic-calculus.md), being written.
 32. [C10 Numerical PDE](../volumes/C10-numerical-pde.md), planned.
-33. [C13 Monte Carlo Methods](../volumes/C13-monte-carlo-methods.md), planned.
-34. [C24 Control Theory](../volumes/C24-control-theory.md), planned.
+33. [C13 Monte Carlo Methods](../volumes/C13-monte-carlo-methods.md), being written.
+34. [C24 Control Theory](../volumes/C24-control-theory.md), being written.
 
 ## 3. Physicist
 
-For: Physicist. Goals: [C16 Quantum Field Theory](../volumes/C16-quantum-field-theory.md), [C15 General Relativity](../volumes/C15-general-relativity.md), [G16 Symplectic Geometry](../volumes/G16-symplectic-geometry.md), [G11 Characteristic Classes](../volumes/G11-characteristic-classes.md), [G12 Lie Groups](../volumes/G12-lie-groups.md), [C19 Statistical Mechanics](../volumes/C19-statistical-mechanics.md), [N12 Spectral Theory](../volumes/N12-spectral-theory.md), [N14 Operator Algebras](../volumes/N14-operator-algebras.md), [C8 Classical Mechanics](../volumes/C8-classical-mechanics.md). 35 volumes, about 15,456 pages.
+For: Physicist. Goals: [C16 Quantum Field Theory](../volumes/C16-quantum-field-theory.md), [C15 General Relativity](../volumes/C15-general-relativity.md), [G16 Symplectic Geometry](../volumes/G16-symplectic-geometry.md), [G11 Characteristic Classes](../volumes/G11-characteristic-classes.md), [G12 Lie Groups](../volumes/G12-lie-groups.md), [C19 Statistical Mechanics](../volumes/C19-statistical-mechanics.md), [N12 Spectral Theory](../volumes/N12-spectral-theory.md), [N14 Operator Algebras](../volumes/N14-operator-algebras.md), [C8 Classical Mechanics](../volumes/C8-classical-mechanics.md). 36 volumes, about 16,110 pages.
 
 The mathematics of classical mechanics, quantum mechanics, statistical mechanics, general relativity and quantum field theory, with Lie theory, Riemannian geometry, characteristic classes, symplectic geometry and operator algebras. A physicist who wants topological field theory adds X7, which brings A8, F6, F14, F25, A10, G9, G10, G17, G18 and X1.
 
@@ -152,17 +152,18 @@ The mathematics of classical mechanics, quantum mechanics, statistical mechanics
 26. [N12 Spectral Theory](../volumes/N12-spectral-theory.md), released.
 27. [N14 Operator Algebras](../volumes/N14-operator-algebras.md), planned.
 28. [G8 Riemannian Geometry](../volumes/G8-riemannian-geometry.md), released.
-29. [G11 Characteristic Classes](../volumes/G11-characteristic-classes.md), planned.
-30. [G12 Lie Groups](../volumes/G12-lie-groups.md), released.
-31. [G16 Symplectic Geometry](../volumes/G16-symplectic-geometry.md), being written.
-32. [C14 Quantum Mechanics](../volumes/C14-quantum-mechanics.md), planned.
-33. [C15 General Relativity](../volumes/C15-general-relativity.md), planned.
-34. [C19 Statistical Mechanics](../volumes/C19-statistical-mechanics.md), planned.
-35. [C16 Quantum Field Theory](../volumes/C16-quantum-field-theory.md), planned.
+29. [G9 Differential Topology](../volumes/G9-differential-topology.md), released.
+30. [G11 Characteristic Classes](../volumes/G11-characteristic-classes.md), being written.
+31. [G12 Lie Groups](../volumes/G12-lie-groups.md), released.
+32. [G16 Symplectic Geometry](../volumes/G16-symplectic-geometry.md), being written.
+33. [C14 Quantum Mechanics](../volumes/C14-quantum-mechanics.md), planned.
+34. [C15 General Relativity](../volumes/C15-general-relativity.md), planned.
+35. [C19 Statistical Mechanics](../volumes/C19-statistical-mechanics.md), planned.
+36. [C16 Quantum Field Theory](../volumes/C16-quantum-field-theory.md), planned.
 
 ## 4. Computer scientist
 
-For: Computer scientist. Goals: [D14 Computational Complexity](../volumes/D14-computational-complexity.md), [D15 Randomized Algorithms](../volumes/D15-randomized-algorithms.md), [F7 Type Theory](../volumes/F7-type-theory.md), [F5 Computability](../volumes/F5-computability.md), [C9 Cryptography](../volumes/C9-cryptography.md), [D4 Probabilistic Method](../volumes/D4-probabilistic-method.md), [C7 Combinatorial Optimization](../volumes/C7-combinatorial-optimization.md), [F6 Category Theory](../volumes/F6-category-theory.md), [D5 Coding Theory](../volumes/D5-coding-theory.md), [P5 Information Theory](../volumes/P5-information-theory.md). 35 volumes, about 15,103 pages.
+For: Computer scientist. Goals: [D14 Computational Complexity](../volumes/D14-computational-complexity.md), [D15 Randomized Algorithms](../volumes/D15-randomized-algorithms.md), [F7 Type Theory](../volumes/F7-type-theory.md), [F5 Computability](../volumes/F5-computability.md), [C9 Cryptography](../volumes/C9-cryptography.md), [D4 Probabilistic Method](../volumes/D4-probabilistic-method.md), [C7 Combinatorial Optimization](../volumes/C7-combinatorial-optimization.md), [F6 Category Theory](../volumes/F6-category-theory.md), [D5 Coding Theory](../volumes/D5-coding-theory.md), [P5 Information Theory](../volumes/P5-information-theory.md). 35 volumes, about 15,226 pages.
 
 Logic, Lean and type theory, discrete mathematics to the probabilistic method, algorithms to complexity and randomized algorithms, algebra and number theory to cryptography and coding theory, information theory and combinatorial optimization. F4 Formal Mathematics comes early: a computer scientist often meets Lean before abstract algebra.
 
@@ -197,14 +198,14 @@ Logic, Lean and type theory, discrete mathematics to the probabilistic method, a
 29. [D5 Coding Theory](../volumes/D5-coding-theory.md), released.
 30. [P4 Stochastic Processes](../volumes/P4-stochastic-processes.md), released.
 31. [C9 Cryptography](../volumes/C9-cryptography.md), released.
-32. [D14 Computational Complexity](../volumes/D14-computational-complexity.md), being written.
-33. [D15 Randomized Algorithms](../volumes/D15-randomized-algorithms.md), planned.
-34. [P5 Information Theory](../volumes/P5-information-theory.md), being written.
-35. [C7 Combinatorial Optimization](../volumes/C7-combinatorial-optimization.md), being written.
+32. [D14 Computational Complexity](../volumes/D14-computational-complexity.md), released.
+33. [D15 Randomized Algorithms](../volumes/D15-randomized-algorithms.md), being written.
+34. [P5 Information Theory](../volumes/P5-information-theory.md), released.
+35. [C7 Combinatorial Optimization](../volumes/C7-combinatorial-optimization.md), released.
 
 ## 5. Data scientist
 
-For: Data scientist. Goals: [C12 Mathematics of Machine Learning](../volumes/C12-mathematics-of-machine-learning.md), [P7 Mathematical Statistics](../volumes/P7-mathematical-statistics.md), [P8 High-Dimensional Probability](../volumes/P8-high-dimensional-probability.md), [C13 Monte Carlo Methods](../volumes/C13-monte-carlo-methods.md), [C5 Data Analysis](../volumes/C5-data-analysis.md), [P5 Information Theory](../volumes/P5-information-theory.md), [C17 Convex Analysis](../volumes/C17-convex-analysis.md). 26 volumes, about 11,483 pages.
+For: Data scientist. Goals: [C12 Mathematics of Machine Learning](../volumes/C12-mathematics-of-machine-learning.md), [P7 Mathematical Statistics](../volumes/P7-mathematical-statistics.md), [P8 High-Dimensional Probability](../volumes/P8-high-dimensional-probability.md), [C13 Monte Carlo Methods](../volumes/C13-monte-carlo-methods.md), [C5 Data Analysis](../volumes/C5-data-analysis.md), [P5 Information Theory](../volumes/P5-information-theory.md), [C17 Convex Analysis](../volumes/C17-convex-analysis.md). 26 volumes, about 11,603 pages.
 
 Linear algebra, probability and statistics, numerical linear algebra, optimization and convex analysis, data analysis, information theory, measure-theoretic and high-dimensional probability, mathematical statistics, Monte Carlo methods and the mathematics of machine learning.
 
@@ -228,18 +229,18 @@ Linear algebra, probability and statistics, numerical linear algebra, optimizati
 18. [C4 Optimization](../volumes/C4-optimization.md), released.
 19. [C5 Data Analysis](../volumes/C5-data-analysis.md), released.
 20. [P4 Stochastic Processes](../volumes/P4-stochastic-processes.md), released.
-21. [P5 Information Theory](../volumes/P5-information-theory.md), being written.
+21. [P5 Information Theory](../volumes/P5-information-theory.md), released.
 22. [P8 High-Dimensional Probability](../volumes/P8-high-dimensional-probability.md), released.
-23. [P7 Mathematical Statistics](../volumes/P7-mathematical-statistics.md), being written.
+23. [P7 Mathematical Statistics](../volumes/P7-mathematical-statistics.md), released.
 24. [C12 Mathematics of Machine Learning](../volumes/C12-mathematics-of-machine-learning.md), planned.
-25. [C13 Monte Carlo Methods](../volumes/C13-monte-carlo-methods.md), planned.
-26. [C17 Convex Analysis](../volumes/C17-convex-analysis.md), planned.
+25. [C13 Monte Carlo Methods](../volumes/C13-monte-carlo-methods.md), being written.
+26. [C17 Convex Analysis](../volumes/C17-convex-analysis.md), released.
 
 ## 6. Algebraic geometry
 
-For: Self-learner aiming at algebraic geometry. Goals: [G22 Birational Geometry](../volumes/G22-birational-geometry.md), [G23 Stacks and Moduli](../volumes/G23-stacks-and-moduli.md), [G19 Étale Cohomology](../volumes/G19-etale-cohomology.md), [G6 Riemann Surfaces](../volumes/G6-riemann-surfaces.md). 39 volumes, about 17,265 pages.
+For: Self-learner aiming at algebraic geometry. Goals: [G22 Birational Geometry](../volumes/G22-birational-geometry.md), [G23 Stacks and Moduli](../volumes/G23-stacks-and-moduli.md), [G19 Étale Cohomology](../volumes/G19-etale-cohomology.md), [G6 Riemann Surfaces](../volumes/G6-riemann-surfaces.md). 40 volumes, about 17,896 pages.
 
-The algebra line to schemes and their cohomology (A1 to A7, F6, A10, G7, G13, G14), the complex line to complex geometry (N5, G4, G5, G6, G8, G11, G15), then étale cohomology, birational geometry, and stacks and moduli. Stacks and moduli need A11 Algebraic Groups, which brings A8 and F14 Monoidal Categories. The shortest road to schemes, with nothing more, is the closure of G14: 17 volumes and 7,506 pages, with no analysis after N3.
+The algebra line to schemes and their cohomology (A1 to A7, F6, A10, G7, G13, G14), the complex line to complex geometry (N5, G4, G5, G6, G8, G11, G15), then étale cohomology, birational geometry, and stacks and moduli. Stacks and moduli need A11 Algebraic Groups, which brings A8 and F14 Monoidal Categories. The shortest road to schemes, with nothing more, is the closure of G14: 17 volumes and 7,569 pages, with no analysis after N3.
 
 1. [F1 Proofs](../volumes/F1-proofs.md), released.
 2. [A1 Linear Algebra](../volumes/A1-linear-algebra.md), released.
@@ -270,20 +271,21 @@ The algebra line to schemes and their cohomology (A1 to A7, F6, A10, G7, G13, G1
 27. [G7 Algebraic Varieties](../volumes/G7-algebraic-varieties.md), released.
 28. [F14 Monoidal Categories](../volumes/F14-monoidal-categories.md), being written.
 29. [A10 Homological Algebra](../volumes/A10-homological-algebra.md), released.
-30. [A11 Algebraic Groups](../volumes/A11-algebraic-groups.md), planned.
+30. [A11 Algebraic Groups](../volumes/A11-algebraic-groups.md), being written.
 31. [N11 Elliptic Equations](../volumes/N11-elliptic-equations.md), released.
 32. [G8 Riemannian Geometry](../volumes/G8-riemannian-geometry.md), released.
-33. [G11 Characteristic Classes](../volumes/G11-characteristic-classes.md), planned.
-34. [G13 Schemes](../volumes/G13-schemes.md), released.
-35. [G14 Cohomology of Schemes](../volumes/G14-cohomology-of-schemes.md), planned.
-36. [G15 Complex Geometry](../volumes/G15-complex-geometry.md), planned.
-37. [G19 Étale Cohomology](../volumes/G19-etale-cohomology.md), planned.
-38. [G22 Birational Geometry](../volumes/G22-birational-geometry.md), planned.
-39. [G23 Stacks and Moduli](../volumes/G23-stacks-and-moduli.md), planned.
+33. [G9 Differential Topology](../volumes/G9-differential-topology.md), released.
+34. [G11 Characteristic Classes](../volumes/G11-characteristic-classes.md), being written.
+35. [G13 Schemes](../volumes/G13-schemes.md), released.
+36. [G14 Cohomology of Schemes](../volumes/G14-cohomology-of-schemes.md), being written.
+37. [G15 Complex Geometry](../volumes/G15-complex-geometry.md), planned.
+38. [G19 Étale Cohomology](../volumes/G19-etale-cohomology.md), planned.
+39. [G22 Birational Geometry](../volumes/G22-birational-geometry.md), planned.
+40. [G23 Stacks and Moduli](../volumes/G23-stacks-and-moduli.md), planned.
 
 ## 7. Analysis of PDE
 
-For: Self-learner aiming at the analysis of PDE. Goals: [N18 Nonlinear Dispersive and Wave Equations](../volumes/N18-nonlinear-dispersive-wave-equations.md), [N19 Microlocal Analysis](../volumes/N19-microlocal-analysis.md), [N22 Evolution Equations](../volumes/N22-evolution-equations.md), [N11 Elliptic Equations](../volumes/N11-elliptic-equations.md), [N13 Harmonic Analysis](../volumes/N13-harmonic-analysis.md), [N12 Spectral Theory](../volumes/N12-spectral-theory.md), [N17 Calculus of Variations](../volumes/N17-calculus-of-variations.md). 23 volumes, about 10,252 pages.
+For: Self-learner aiming at the analysis of PDE. Goals: [N18 Nonlinear Dispersive and Wave Equations](../volumes/N18-nonlinear-dispersive-wave-equations.md), [N19 Microlocal Analysis](../volumes/N19-microlocal-analysis.md), [N22 Evolution Equations](../volumes/N22-evolution-equations.md), [N11 Elliptic Equations](../volumes/N11-elliptic-equations.md), [N13 Harmonic Analysis](../volumes/N13-harmonic-analysis.md), [N12 Spectral Theory](../volumes/N12-spectral-theory.md), [N17 Calculus of Variations](../volumes/N17-calculus-of-variations.md). 23 volumes, about 10,308 pages.
 
 Real, complex, measure, functional and Fourier analysis, then classical PDE, elliptic theory, harmonic analysis, spectral theory, classical mechanics and the calculus of variations, evolution equations, microlocal analysis, and nonlinear dispersive and wave equations at research level.
 
@@ -313,7 +315,7 @@ Real, complex, measure, functional and Fourier analysis, then classical PDE, ell
 
 ## 8. The Langlands program
 
-For: Number theorist aiming at the Langlands program. Goals: [X3 The Langlands Program](../volumes/X3-langlands-program.md). 43 volumes, about 19,148 pages.
+For: Number theorist aiming at the Langlands program. Goals: [X3 The Langlands Program](../volumes/X3-langlands-program.md). 43 volumes, about 19,302 pages.
 
 It reaches X3 through both of its sides: automorphic forms (T7, G12, N12, A21, T11) and Galois representations (T5, T6, G19, T12), with A11 for the dual group; A11 brings A8 and F14. Adding X2 Derived Algebraic Geometry and A12 Geometric Representation Theory then gives X4 Geometric Langlands.
 
@@ -346,16 +348,16 @@ It reaches X3 through both of its sides: automorphic forms (T7, G12, N12, A21, T
 27. [T2 Algebraic Number Theory](../volumes/T2-algebraic-number-theory.md), released.
 28. [F14 Monoidal Categories](../volumes/F14-monoidal-categories.md), being written.
 29. [A10 Homological Algebra](../volumes/A10-homological-algebra.md), released.
-30. [A11 Algebraic Groups](../volumes/A11-algebraic-groups.md), planned.
+30. [A11 Algebraic Groups](../volumes/A11-algebraic-groups.md), being written.
 31. [N12 Spectral Theory](../volumes/N12-spectral-theory.md), released.
 32. [G12 Lie Groups](../volumes/G12-lie-groups.md), released.
 33. [G13 Schemes](../volumes/G13-schemes.md), released.
-34. [G14 Cohomology of Schemes](../volumes/G14-cohomology-of-schemes.md), planned.
+34. [G14 Cohomology of Schemes](../volumes/G14-cohomology-of-schemes.md), being written.
 35. [G19 Étale Cohomology](../volumes/G19-etale-cohomology.md), planned.
 36. [T3 Analytic Number Theory](../volumes/T3-analytic-number-theory.md), released.
 37. [T5 Local Fields](../volumes/T5-local-fields.md), released.
 38. [A21 Representations of p-adic Groups](../volumes/A21-representations-of-p-adic-groups.md), planned.
-39. [T6 Class Field Theory](../volumes/T6-class-field-theory.md), planned.
+39. [T6 Class Field Theory](../volumes/T6-class-field-theory.md), being written.
 40. [T7 Modular Forms](../volumes/T7-modular-forms.md), planned.
 41. [T11 Automorphic Forms](../volumes/T11-automorphic-forms.md), planned.
 42. [T12 Galois Representations](../volumes/T12-galois-representations.md), planned.
@@ -363,7 +365,7 @@ It reaches X3 through both of its sides: automorphic forms (T7, G12, N12, A21, T
 
 ## 9. Probabilist
 
-For: Probabilist. Goals: [P9 Random Matrices](../volumes/P9-random-matrices.md), [P10 Percolation and Lattice Models](../volumes/P10-percolation-and-lattice-models.md), [P12 Schramm-Loewner Evolution and Liouville Quantum Gravity](../volumes/P12-sle-and-lqg.md), [P13 Interacting Particles and KPZ Universality](../volumes/P13-kpz-universality.md), [P14 Mixing Times](../volumes/P14-mixing-times.md). 23 volumes, about 10,008 pages.
+For: Probabilist. Goals: [P9 Random Matrices](../volumes/P9-random-matrices.md), [P10 Percolation and Lattice Models](../volumes/P10-percolation-and-lattice-models.md), [P12 Schramm-Loewner Evolution and Liouville Quantum Gravity](../volumes/P12-sle-and-lqg.md), [P13 Interacting Particles and KPZ Universality](../volumes/P13-kpz-universality.md), [P14 Mixing Times](../volumes/P14-mixing-times.md). 23 volumes, about 10,064 pages.
 
 Measure-theoretic probability, stochastic processes and calculus, and high-dimensional probability, then five research volumes: random matrices, percolation, SLE and Liouville quantum gravity, KPZ universality and mixing times.
 
@@ -393,7 +395,7 @@ Measure-theoretic probability, stochastic processes and calculus, and high-dimen
 
 ## 10. Logician
 
-For: Logician. Goals: [F16 Large Cardinals and Inner Models](../volumes/F16-large-cardinals.md), [F19 Stability and Neostability](../volumes/F19-neostability.md), [F20 Reverse Mathematics](../volumes/F20-reverse-mathematics.md), [F13 Proof Theory](../volumes/F13-proof-theory.md), [F8 Model Theory](../volumes/F8-model-theory.md), [F9 Forcing](../volumes/F9-forcing.md). 28 volumes, about 12,233 pages.
+For: Logician. Goals: [F16 Large Cardinals and Inner Models](../volumes/F16-large-cardinals.md), [F19 Stability and Neostability](../volumes/F19-neostability.md), [F20 Reverse Mathematics](../volumes/F20-reverse-mathematics.md), [F13 Proof Theory](../volumes/F13-proof-theory.md), [F8 Model Theory](../volumes/F8-model-theory.md), [F9 Forcing](../volumes/F9-forcing.md). 28 volumes, about 12,399 pages.
 
 Logic, set theory, computability, type theory and proof theory, then model theory and forcing, then large cardinals, stability theory and reverse mathematics. Stability theory needs D7 Extremal Combinatorics, because neostability uses Ramsey-type results; that brings D4 and P3 into the path.
 
@@ -418,9 +420,9 @@ Logic, set theory, computability, type theory and proof theory, then model theor
 19. [N6 Measure](../volumes/N6-measure.md), released.
 20. [P3 Probability Theory](../volumes/P3-probability-theory.md), released.
 21. [D4 Probabilistic Method](../volumes/D4-probabilistic-method.md), released.
-22. [F8 Model Theory](../volumes/F8-model-theory.md), being written.
+22. [F8 Model Theory](../volumes/F8-model-theory.md), released.
 23. [F9 Forcing](../volumes/F9-forcing.md), released.
-24. [F13 Proof Theory](../volumes/F13-proof-theory.md), being written.
+24. [F13 Proof Theory](../volumes/F13-proof-theory.md), released.
 25. [D7 Extremal Combinatorics](../volumes/D7-extremal-combinatorics.md), released.
 26. [F16 Large Cardinals and Inner Models](../volumes/F16-large-cardinals.md), planned.
 27. [F19 Stability and Neostability](../volumes/F19-neostability.md), planned.
@@ -428,7 +430,7 @@ Logic, set theory, computability, type theory and proof theory, then model theor
 
 ## 11. Topologist
 
-For: Topologist. Goals: [G34 Homotopy Groups of Spheres](../volumes/G34-homotopy-groups-of-spheres.md), [X10 Chromatic Homotopy Theory](../volumes/X10-chromatic-homotopy-theory.md), [G18 Low-Dimensional Topology](../volumes/G18-low-dimensional-topology.md), [G32 Knot Homology](../volumes/G32-knot-homology.md). 34 volumes, about 15,084 pages.
+For: Topologist. Goals: [G34 Homotopy Groups of Spheres](../volumes/G34-homotopy-groups-of-spheres.md), [X10 Chromatic Homotopy Theory](../volumes/X10-chromatic-homotopy-theory.md), [G18 Low-Dimensional Topology](../volumes/G18-low-dimensional-topology.md), [G32 Knot Homology](../volumes/G32-knot-homology.md). 34 volumes, about 15,140 pages.
 
 Algebraic and differential topology, homotopy theory, characteristic classes, geometric group theory and low-dimensional topology, then gauge theory, knot homology, the homotopy groups of spheres, and chromatic homotopy theory through X1 Higher Categories.
 
@@ -457,8 +459,8 @@ Algebraic and differential topology, homotopy theory, characteristic classes, ge
 23. [N11 Elliptic Equations](../volumes/N11-elliptic-equations.md), released.
 24. [G8 Riemannian Geometry](../volumes/G8-riemannian-geometry.md), released.
 25. [G9 Differential Topology](../volumes/G9-differential-topology.md), released.
-26. [G10 Homotopy Theory](../volumes/G10-homotopy-theory.md), planned.
-27. [G11 Characteristic Classes](../volumes/G11-characteristic-classes.md), planned.
+26. [G10 Homotopy Theory](../volumes/G10-homotopy-theory.md), being written.
+27. [G11 Characteristic Classes](../volumes/G11-characteristic-classes.md), being written.
 28. [G17 Geometric Group Theory](../volumes/G17-geometric-group-theory.md), released.
 29. [G18 Low-Dimensional Topology](../volumes/G18-low-dimensional-topology.md), planned.
 30. [G21 Gauge Theory](../volumes/G21-gauge-theory.md), planned.
@@ -469,7 +471,7 @@ Algebraic and differential topology, homotopy theory, characteristic classes, ge
 
 ## 12. Combinatorialist
 
-For: Combinatorialist. Goals: [D10 Structural Graph Theory](../volumes/D10-structural-graph-theory.md), [D17 Ramsey Theory](../volumes/D17-ramsey-theory.md), [D18 Random Graphs](../volumes/D18-random-graphs.md), [D21 Higher-Order Fourier Analysis](../volumes/D21-higher-order-fourier-analysis.md), [D22 Spectral Graph Theory and Expanders](../volumes/D22-spectral-graph-theory.md). 40 volumes, about 17,157 pages.
+For: Combinatorialist. Goals: [D10 Structural Graph Theory](../volumes/D10-structural-graph-theory.md), [D17 Ramsey Theory](../volumes/D17-ramsey-theory.md), [D18 Random Graphs](../volumes/D18-random-graphs.md), [D21 Higher-Order Fourier Analysis](../volumes/D21-higher-order-fourier-analysis.md), [D22 Spectral Graph Theory and Expanders](../volumes/D22-spectral-graph-theory.md). 40 volumes, about 17,280 pages.
 
 Graph theory, combinatorics, the probabilistic method, extremal and additive combinatorics, and pseudorandomness, then structural graph theory, Ramsey theory, random graphs, higher-order Fourier analysis and expanders. Higher-order Fourier analysis needs ergodic theory (N16), so the path goes deep into analysis.
 
@@ -504,9 +506,9 @@ Graph theory, combinatorics, the probabilistic method, extremal and additive com
 29. [P4 Stochastic Processes](../volumes/P4-stochastic-processes.md), released.
 30. [N16 Ergodic Theory](../volumes/N16-ergodic-theory.md), released.
 31. [D7 Extremal Combinatorics](../volumes/D7-extremal-combinatorics.md), released.
-32. [D14 Computational Complexity](../volumes/D14-computational-complexity.md), being written.
+32. [D14 Computational Complexity](../volumes/D14-computational-complexity.md), released.
 33. [D16 Pseudorandomness](../volumes/D16-pseudorandomness.md), planned.
-34. [P5 Information Theory](../volumes/P5-information-theory.md), being written.
+34. [P5 Information Theory](../volumes/P5-information-theory.md), released.
 35. [D8 Additive Combinatorics](../volumes/D8-additive-combinatorics.md), planned.
 36. [D10 Structural Graph Theory](../volumes/D10-structural-graph-theory.md), planned.
 37. [D17 Ramsey Theory](../volumes/D17-ramsey-theory.md), planned.
@@ -516,11 +518,11 @@ Graph theory, combinatorics, the probabilistic method, extremal and additive com
 
 ## 13. Olympiad student
 
-For: Olympiad student, after high school. Goals: [G24 Olympiad Geometry](../volumes/G24-olympiad-geometry.md), [D11 Olympiad Combinatorics](../volumes/D11-olympiad-combinatorics.md), [T1 Elementary Number Theory](../volumes/T1-elementary-number-theory.md), [D2 Combinatorics](../volumes/D2-combinatorics.md). 7 volumes, about 2,823 pages.
+For: Olympiad student, after high school. Goals: [G24 Olympiad Geometry](../volumes/G24-olympiad-geometry.md), [D11 Olympiad Combinatorics](../volumes/D11-olympiad-combinatorics.md), [T1 Elementary Number Theory](../volumes/T1-elementary-number-theory.md), [D2 Combinatorics](../volumes/D2-combinatorics.md). 7 volumes, about 2,827 pages.
 
 For a strong student at the end of high school: olympiad geometry, then proofs, discrete mathematics and olympiad combinatorics, elementary number theory and combinatorics. A1 is on the path because D2 Combinatorics uses linear algebra.
 
-1. [G24 Olympiad Geometry](../volumes/G24-olympiad-geometry.md), planned.
+1. [G24 Olympiad Geometry](../volumes/G24-olympiad-geometry.md), being written.
 2. [F1 Proofs](../volumes/F1-proofs.md), released.
 3. [A1 Linear Algebra](../volumes/A1-linear-algebra.md), released.
 4. [D1 Discrete Mathematics](../volumes/D1-discrete-mathematics.md), released.
@@ -530,4 +532,4 @@ For a strong student at the end of high school: olympiad geometry, then proofs, 
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

@@ -8,7 +8,7 @@ Nghiên cứu. Trạng thái: đã lên kế hoạch. Độ dài: 400 trang.
 
 ## Trước và sau
 
-Đọc trước: [A18 Noncommutative Rings](../volumes/A18-noncommutative-rings.md), [G14 Cohomology of Schemes](../volumes/G14-cohomology-of-schemes.md).
+Đọc trước: [A18 Vành không giao hoán](../volumes/A18-noncommutative-rings.md), [G14 Đối đồng điều của lược đồ](../volumes/G14-cohomology-of-schemes.md).
 
 ## Vì sao nên đọc
 
@@ -38,7 +38,7 @@ Rogalski, An introduction to noncommutative projective algebraic geometry (2016)
 Những người có công trình được tập này trích dẫn nhiều nhất, và những người được chọn cho tập này.
 
 - **M. Van den Bergh** - Các tập: [A29](../volumes/A29-noncommutative-projective-geometry.md). Số công trình được trích dẫn: 2.
-- **Michael Artin** - Các tập: [A29](../volumes/A29-noncommutative-projective-geometry.md), [N10](../volumes/N10-dynamical-systems.md), [G5](../volumes/G5-algebraic-topology.md). Số công trình được trích dẫn: 3.
+- **Michael Artin** - Các tập: [F10](../volumes/F10-topos-theory.md), [A29](../volumes/A29-noncommutative-projective-geometry.md), [N10](../volumes/N10-dynamical-systems.md), [G5](../volumes/G5-algebraic-topology.md). Số công trình được trích dẫn: 5.
 
 ## Nghiên cứu gần đây trong kế hoạch
 
@@ -52,4 +52,4 @@ Little support: `Mathlib/RingTheory/GradedAlgebra`, `Mathlib/RingTheory/OreLocal
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

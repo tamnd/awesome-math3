@@ -32,7 +32,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 - [Reversible Markov Chains and Random Walks on Graphs](https://www.stat.berkeley.edu/~aldous/RWG/book.html) - David Aldous và James Allen Fill, 2002, sách (miễn phí). A free draft book on reversible Markov chains and random walks on graphs, with hitting times, electrical networks, cover times, mixing times and many worked examples on special graphs.
 - [Cutoff phenomena for random walks on random regular graphs](https://arxiv.org/abs/0812.0060) - Eyal Lubetzky và Allan Sly, 2010, bài báo (miễn phí), Duke Mathematical Journal. [doi](https://doi.org/10.1215/00127094-2010-029). The paper that proves cutoff for the simple and the nonbacktracking random walk on a random regular graph, and finds the cutoff location and the window of the transition.
-- [Spectral Independence in High-Dimensional Expanders and Applications to the Hardcore Model](https://arxiv.org/abs/2001.00303) - Nima Anari, Kuikui Liu và cs., 2020, bài báo hội nghị (miễn phí), 2020 IEEE 61st Annual Symposium on Foundations of Computer Science (FOCS). [doi](https://doi.org/10.1109/focs46700.2020.00125). The paper that defines spectral independence and uses local spectral expanders to prove fast mixing of Glauber dynamics for the hardcore model up to the uniqueness threshold.
+- [Spectral independence in high-dimensional expanders and applications to the hardcore model](https://arxiv.org/abs/2001.00303) - Nima Anari, Kuikui Liu và cs., 2020, bài báo hội nghị (miễn phí), Proceedings of the 61st Annual IEEE Symposium on Foundations of Computer Science (FOCS 2020). [doi](https://doi.org/10.1109/focs46700.2020.00125). Introduces spectral independence and proves that Glauber dynamics for the hardcore model mixes in polynomial time for every λ below the uniqueness threshold.
 - [Mathematical Aspects of Mixing Times in Markov Chains](https://doi.org/10.1561/0400000003) - Ravi Montenegro và Prasad Tetali, 2006, bài báo, Foundations and Trends in Theoretical Computer Science. A survey of the analytic methods that bound the mixing time of a Markov chain, with spectral gap, conductance, log-Sobolev and Nash inequalities, evolving sets and their use for walks on groups and graphs.
 
 ## Nguồn trong kế hoạch
@@ -43,7 +43,7 @@ Levin and Peres, Markov Chains and Mixing Times (2nd ed., 2017); Aldous and Fill
 
 Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi chú “Not refereed” thì chưa được một tạp chí bình duyệt.
 
-- [Spectral Independence in High-Dimensional Expanders and Applications to the Hardcore Model](https://arxiv.org/abs/2001.00303) - Nima Anari, Kuikui Liu và cs., 2020, bài báo hội nghị (miễn phí), 2020 IEEE 61st Annual Symposium on Foundations of Computer Science (FOCS). [doi](https://doi.org/10.1109/focs46700.2020.00125). The paper that defines spectral independence and uses local spectral expanders to prove fast mixing of Glauber dynamics for the hardcore model up to the uniqueness threshold.
+- [Spectral independence in high-dimensional expanders and applications to the hardcore model](https://arxiv.org/abs/2001.00303) - Nima Anari, Kuikui Liu và cs., 2020, bài báo hội nghị (miễn phí), Proceedings of the 61st Annual IEEE Symposium on Foundations of Computer Science (FOCS 2020). [doi](https://doi.org/10.1109/focs46700.2020.00125). Introduces spectral independence and proves that Glauber dynamics for the hardcore model mixes in polynomial time for every λ below the uniqueness threshold.
 
 ## Nghiên cứu gần đây trong kế hoạch
 
@@ -57,4 +57,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

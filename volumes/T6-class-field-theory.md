@@ -4,7 +4,11 @@ This page in Vietnamese: [Tiếng Việt](../vi/volumes/T6-class-field-theory.md
 
 [Awesome Math 3.0](../README.md) / [Number theory](../shelves/T-number-theory.md) / T6
 
-Graduate. Status: planned. Size: 450 pages.
+Graduate. Status: being written. Size: 480 pages. 0 of 12 chapters written.
+
+## Read it
+
+- [Read online](https://math3.tamnd.com/read/t6/) - The handbook volume on the website, chapter by chapter.
 
 ## Before and after
 
@@ -27,7 +31,7 @@ The books that most chapters of this volume cite.
 
 ## Chapters in the plan
 
-1 Galois cohomology of local and global fields; 2 Tate cohomology and the cohomology of cyclic groups; 3 Local class field theory; 4 Lubin-Tate theory; 5 Adeles and ideles; 6 Global class field theory; 7 Artin reciprocity; 8 The Chebotarev density theorem; 9 The Hilbert class field and class field towers; 10 Brauer groups of local and global fields; 11 Tate duality and the Poitou-Tate sequence.
+1 Tate cohomology; 2 Cup products and class formations; 3 The cohomology of local fields; 4 Local class field theory; 5 Lubin-Tate theory; 6 Adeles and ideles; 7 The cohomology of ideles and the inequalities; 8 Artin reciprocity; 9 The existence theorem and the Hilbert class field; 10 Chebotarev's density theorem; 11 The Brauer group of a number field; 12 Tate duality.
 
 ## More works
 
@@ -41,7 +45,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 
 ## Sources in the plan
 
-Cassels and Fröhlich (editors), Algebraic Number Theory (2010); Artin and Tate, Class Field Theory (2009); Milne, Class Field Theory (lecture notes); Neukirch, Schmidt and Wingberg, Cohomology of Number Fields (2008).
+Milne, Class Field Theory (lecture notes, version 4.03, 2020); Milne, Arithmetic Duality Theorems (2006); Neukirch, Algebraic Number Theory (1999); Serre, Local Fields (1979); Artin and Tate, Class Field Theory (2009); Cassels and Fröhlich (editors), Algebraic Number Theory (2010); Cox, Primes of the Form x² + ny² (2013); Neukirch, Schmidt and Wingberg, Cohomology of Number Fields (2008).
 
 ## People
 
@@ -59,7 +63,7 @@ Papers, preprints and reports from 2020 on. A work marked not refereed has not y
 
 ## Recent research in the plan
 
-The Brumer-Stark conjecture (Dasgupta and Kakde, 2023) and their explicit class field theory for totally real fields, a form of Hilbert's twelfth problem; the Gross-Stark conjecture (Dasgupta, Kakde and Ventullo, 2018); rigid meromorphic cocycles of Darmon and Vonk, a conjectural explicit class field theory for real quadratic fields; the Fargues-Scholze geometrization (2021), in which local class field theory is the case of tori.
+The Brumer-Stark conjecture (Dasgupta and Kakde, 2023) and their explicit class field theory for totally real fields, a form of Hilbert's twelfth problem; the Gross-Stark conjecture (Dasgupta, Kakde and Ventullo, 2018); rigid meromorphic cocycles of Darmon and Vonk, a conjectural explicit class field theory for real quadratic fields; the geometrization of the local Langlands correspondence by Fargues and Scholze (2021, in Astérisque 2026), in which local class field theory is the case of tori.
 
 ## Formal mathematics
 
@@ -69,4 +73,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

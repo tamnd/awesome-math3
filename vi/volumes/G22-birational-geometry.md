@@ -8,7 +8,7 @@ Nghiên cứu. Trạng thái: đã lên kế hoạch. Độ dài: 400 trang.
 
 ## Trước và sau
 
-Đọc trước: [G14 Cohomology of Schemes](../volumes/G14-cohomology-of-schemes.md), [G15 Complex Geometry](../volumes/G15-complex-geometry.md).
+Đọc trước: [G14 Đối đồng điều của lược đồ](../volumes/G14-cohomology-of-schemes.md), [G15 Complex Geometry](../volumes/G15-complex-geometry.md).
 
 Đọc tiếp: [G40 K-Stability](../volumes/G40-k-stability.md).
 
@@ -48,7 +48,7 @@ Kollár and Mori, Birational Geometry of Algebraic Varieties (1998); Lazarsfeld,
 
 Những người có công trình được tập này trích dẫn nhiều nhất, và những người được chọn cho tập này.
 
-- **Robert Lazarsfeld** - Các tập: [G22](../volumes/G22-birational-geometry.md). Số công trình được trích dẫn: 2.
+- **Robert Lazarsfeld** - Các tập: [G14](../volumes/G14-cohomology-of-schemes.md), [G22](../volumes/G22-birational-geometry.md). Số công trình được trích dẫn: 3.
 
 ## Nghiên cứu gần đây trong kế hoạch
 
@@ -62,4 +62,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
