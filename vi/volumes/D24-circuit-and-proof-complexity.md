@@ -8,7 +8,7 @@ Nghiên cứu. Trạng thái: đã lên kế hoạch. Độ dài: 400 trang.
 
 ## Trước và sau
 
-Đọc trước: [D9 Boolean Functions](../volumes/D9-boolean-functions.md), [D14 Độ phức tạp tính toán](../volumes/D14-computational-complexity.md).
+Đọc trước: [D9 Hàm Boole](../volumes/D9-boolean-functions.md), [D14 Độ phức tạp tính toán](../volumes/D14-computational-complexity.md).
 
 ## Vì sao nên đọc
 
@@ -20,7 +20,6 @@ To prove P different from NP you must show that some function needs large circui
 
 Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 
-- [Proof Complexity](https://doi.org/10.1017/9781108242066) - Jan Krajíček, 2019, sách, Cambridge University Press. A monograph on propositional proof systems, from resolution and Frege systems to bounded arithmetic, feasible interpolation and lower bound methods.
 - [Boolean Function Complexity: Advances and Frontiers](https://doi.org/10.1007/978-3-642-24508-4) - Stasys Jukna, 2012, sách, Springer. A reference text on lower bounds for Boolean circuits, formulas, branching programs, communication protocols and proof systems.
 
 ## Các chương trong kế hoạch
@@ -32,10 +31,10 @@ Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập này.
 
 - [Boolean Function Complexity: Advances and Frontiers](https://doi.org/10.1007/978-3-642-24508-4) - Stasys Jukna, 2012, sách, Springer. A reference text on lower bounds for Boolean circuits, formulas, branching programs, communication protocols and proof systems.
-- [Proof Complexity](https://doi.org/10.1017/9781108242066) - Jan Krajíček, 2019, sách, Cambridge University Press. A monograph on propositional proof systems, from resolution and Frege systems to bounded arithmetic, feasible interpolation and lower bound methods.
 - [Nonuniform ACC Circuit Lower Bounds](https://doi.org/10.1145/2559903) - Ryan Williams, 2014, bài báo, Journal of the ACM. NEXP has no circuits of constant depth and polynomial size with AND, OR, NOT and MOD m gates.
 - [Automating Resolution is NP-Hard](https://doi.org/10.1145/3409472) - Albert Atserias và Moritz Müller, 2020, bài báo, Journal of the ACM. Proves that it is NP-hard to find resolution refutations of a size polynomial in the size of the shortest one.
 - [Superpolynomial Lower Bounds Against Low-Depth Algebraic Circuits](https://doi.org/10.1145/3734215) - Nutan Limaye, Srikanth Srinivasan và cs., 2025, bài báo, Journal of the ACM. The journal version of the first superpolynomial lower bounds for constant-depth algebraic circuits over fields of characteristic zero.
+- [The Cook-Reckhow definition](https://arxiv.org/abs/1909.03691) - Jan Krajíček, 2019, bản thảo (miễn phí). A survey of propositional proof systems and their comparison. Theorem 2.2 has the equivalence of extended Frege systems and extended resolution.
 - [A survey of lower bounds in arithmetic circuit complexity](https://github.com/dasarpmar/lowerbounds-survey) - Ramprasad Saptharishi, 2021, bài giảng (miễn phí). A free survey, written with other contributors, of lower bounds for arithmetic circuits, from depth-three and depth-four circuits to the 2021 bound for constant-depth circuits of Limaye, Srinivasan and Tavenas.
 
 ## Nguồn trong kế hoạch
@@ -62,4 +61,4 @@ Little support: `Mathlib/Computability` has Turing machines but no circuits or p
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

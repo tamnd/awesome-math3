@@ -43,7 +43,7 @@ Mazza, Voevodsky and Weibel, Lecture Notes on Motivic Cohomology (2006); André,
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Vladimir Voevodsky** - Volumes: [X9](../volumes/X9-motives.md). Cited works: 2.
+- **Vladimir Voevodsky** - Volumes: [F11](../volumes/F11-homotopy-type-theory.md), [X9](../volumes/X9-motives.md). Cited works: 3.
 
 ## Recent research in the plan
 
@@ -57,4 +57,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

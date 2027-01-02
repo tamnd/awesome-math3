@@ -8,7 +8,7 @@ Nghiên cứu. Trạng thái: đã lên kế hoạch. Độ dài: 450 trang.
 
 ## Trước và sau
 
-Đọc trước: [G10 Homotopy Theory](../volumes/G10-homotopy-theory.md).
+Đọc trước: [G10 Lý thuyết đồng luân](../volumes/G10-homotopy-theory.md).
 
 Đọc tiếp: [A33 Trace Methods](../volumes/A33-trace-methods.md), [X2 Derived Algebraic Geometry](../volumes/X2-derived-algebraic-geometry.md), [X7 Topological Field Theory](../volumes/X7-topological-field-theory.md), [X10 Chromatic Homotopy Theory](../volumes/X10-chromatic-homotopy-theory.md).
 
@@ -23,8 +23,8 @@ Derived categories forget too much: a cone is not functorial, and homotopy limit
 Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 
 - [Higher Categories and Homotopical Algebra](https://cisinski.app.uni-regensburg.de/CatLR.pdf) - Denis-Charles Cisinski, 2019, sách (miễn phí), Cambridge University Press. [doi](https://doi.org/10.1017/9781108588737). Develops infinity-categories from the Joyal model structure, with functors, adjunctions, limits and localization, and gives a second route through chapters 1 to 5; the author gives a free pre-publication version.
+- [Higher Topos Theory](https://arxiv.org/abs/math/0608040) - Jacob Lurie, 2009, sách (miễn phí), Princeton University Press. [doi](https://doi.org/10.1515/9781400830558). Develops the theory of (∞,1)-toposes, with a form of the theorem of Giraud for them. DOI checked with Crossref on 29 December 2026.
 - [Introduction to Infinity-Categories](https://doi.org/10.1007/978-3-030-61524-6) - Markus Land, 2021, sách, Birkhäuser. A textbook from Regensburg courses that goes from simplicial sets and Joyal's quasi-categories to Kan complexes, cocartesian fibrations, limits and colimits and adjunctions, and is a short first route through chapters 1 to 4.
-- [Higher Topos Theory](https://doi.org/10.1515/9781400830558) - Jacob Lurie, 2009, sách, Princeton University Press. Builds the theory of infinity-categories with quasicategories and defines infinity-toposes, which F10 meets as the higher form of a Grothendieck topos.
 
 ## Các chương trong kế hoạch
 
@@ -34,8 +34,8 @@ Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 
 Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập này.
 
+- [Higher Topos Theory](https://arxiv.org/abs/math/0608040) - Jacob Lurie, 2009, sách (miễn phí), Princeton University Press. [doi](https://doi.org/10.1515/9781400830558). Develops the theory of (∞,1)-toposes, with a form of the theorem of Giraud for them. DOI checked with Crossref on 29 December 2026.
 - [Higher Categories and Homotopical Algebra](https://cisinski.app.uni-regensburg.de/CatLR.pdf) - Denis-Charles Cisinski, 2019, sách (miễn phí), Cambridge University Press. [doi](https://doi.org/10.1017/9781108588737). Develops infinity-categories from the Joyal model structure, with functors, adjunctions, limits and localization, and gives a second route through chapters 1 to 5; the author gives a free pre-publication version.
-- [Higher Topos Theory](https://doi.org/10.1515/9781400830558) - Jacob Lurie, 2009, sách, Princeton University Press. Builds the theory of infinity-categories with quasicategories and defines infinity-toposes, which F10 meets as the higher form of a Grothendieck topos.
 - [Introduction to Infinity-Categories](https://doi.org/10.1007/978-3-030-61524-6) - Markus Land, 2021, sách, Birkhäuser. A textbook from Regensburg courses that goes from simplicial sets and Joyal's quasi-categories to Kan complexes, cocartesian fibrations, limits and colimits and adjunctions, and is a short first route through chapters 1 to 4.
 - [Higher Algebra](https://www.math.ias.edu/~lurie/papers/HA.pdf) - Jacob Lurie, 2017, bài giảng (miễn phí). Chapter 1 proves that the homotopy category of a stable infinity-category is triangulated and builds spectra, which is the milestone of the volume, and later chapters treat infinity-operads and E_n-algebras for chapters 7 to 9.
 
@@ -65,4 +65,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

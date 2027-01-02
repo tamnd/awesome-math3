@@ -8,7 +8,7 @@ Sau đại học. Trạng thái: đã lên kế hoạch. Độ dài: 450 trang.
 
 ## Trước và sau
 
-Đọc trước: [G6 Mặt Riemann](../volumes/G6-riemann-surfaces.md), [G11 Characteristic Classes](../volumes/G11-characteristic-classes.md), [N11 Phương trình eliptic](../volumes/N11-elliptic-equations.md).
+Đọc trước: [G6 Mặt Riemann](../volumes/G6-riemann-surfaces.md), [G11 Các lớp đặc trưng](../volumes/G11-characteristic-classes.md), [N11 Phương trình eliptic](../volumes/N11-elliptic-equations.md).
 
 Đọc tiếp: [N50 Pluripotential Theory and Complex Monge-Ampère Equations](../volumes/N50-pluripotential-theory-complex-monge-ampere.md), [G22 Birational Geometry](../volumes/G22-birational-geometry.md), [G37 Hodge Theory](../volumes/G37-hodge-theory.md), [X5 Mirror Symmetry](../volumes/X5-mirror-symmetry.md), [X11 Combinatorial Hodge Theory](../volumes/X11-combinatorial-hodge-theory.md).
 
@@ -54,4 +54,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

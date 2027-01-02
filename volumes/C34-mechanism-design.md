@@ -20,9 +20,8 @@ Auctions, matching markets and voting rules are games that someone designs, and 
 
 The books that most chapters of this volume cite.
 
-- [Twenty Lectures on Algorithmic Game Theory](https://doi.org/10.1017/CBO9781316779309) - Tim Roughgarden, 2016, book, Cambridge University Press. Short lectures on mechanism design, Myerson's lemma, revenue-maximizing auctions, spectrum auctions, the price of anarchy and smoothness, at the level of a first course.
 - [Auction Theory](https://doi.org/10.1016/C2009-0-22474-3) - Vijay Krishna, 2010, book, Academic Press. A graduate text on auctions, with revenue equivalence, Myerson's optimal auction, interdependent values, multi-unit auctions and the efficiency of the English auction.
-- [Algorithmic Game Theory](https://doi.org/10.1017/CBO9780511800481) - Noam Nisan, Tim Roughgarden and others, 2007, book, Cambridge University Press. An edited collection of survey chapters on equilibrium computation, algorithmic mechanism design, auctions, the price of anarchy and markets, written by the founders of the field.
+- [Algorithmic Game Theory](https://doi.org/10.1017/CBO9780511800481) - Noam Nisan, Tim Roughgarden and others, 2007, book, Cambridge University Press. The four names are the editors. Known to us from the abstract of the publisher in the Crossref record, which says that more than 40 researchers wrote its chapters, from basic chapters on algorithmic methods for equilibria, mechanism design and combinatorial auctions to applications.
 
 ## Chapters in the plan
 
@@ -32,9 +31,9 @@ The books that most chapters of this volume cite.
 
 Works that the handbook does not cite yet, chosen for this volume.
 
-- [Algorithmic Game Theory](https://doi.org/10.1017/CBO9780511800481) - Noam Nisan, Tim Roughgarden and others, 2007, book, Cambridge University Press. An edited collection of survey chapters on equilibrium computation, algorithmic mechanism design, auctions, the price of anarchy and markets, written by the founders of the field.
+- [Algorithmic Game Theory](https://doi.org/10.1017/CBO9780511800481) - Noam Nisan, Tim Roughgarden and others, 2007, book, Cambridge University Press. The four names are the editors. Known to us from the abstract of the publisher in the Crossref record, which says that more than 40 researchers wrote its chapters, from basic chapters on algorithmic methods for equilibria, mechanism design and combinatorial auctions to applications.
 - [Auction Theory](https://doi.org/10.1016/C2009-0-22474-3) - Vijay Krishna, 2010, book, Academic Press. A graduate text on auctions, with revenue equivalence, Myerson's optimal auction, interdependent values, multi-unit auctions and the efficiency of the English auction.
-- [Twenty Lectures on Algorithmic Game Theory](https://doi.org/10.1017/CBO9781316779309) - Tim Roughgarden, 2016, book, Cambridge University Press. Short lectures on mechanism design, Myerson's lemma, revenue-maximizing auctions, spectrum auctions, the price of anarchy and smoothness, at the level of a first course.
+- [Communication complexity (for algorithm designers)](https://arxiv.org/abs/1509.06257) - Tim Roughgarden, 2016, article (free), Foundations and Trends in Theoretical Computer Science. [doi](https://doi.org/10.1561/0400000076). Lower bounds of communication and their use for algorithms, with deterministic and randomized protocols.
 - [Mechanism Design and Approximation](https://jasonhartline.com/MDnA/) - Jason D. Hartline, 2025, lecture notes (free). A free book draft from a Northwestern graduate course that sets out Bayesian optimal mechanism design and the theory of approximately optimal mechanisms, such as posted prices and prior-independent auctions.
 
 ## Sources in the plan
@@ -45,7 +44,7 @@ Nisan, Roughgarden, Tardos and Vazirani (editors), *Algorithmic Game Theory* (20
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Tim Roughgarden** - Volumes: [C34](../volumes/C34-mechanism-design.md). Cited works: 2.
+- **Tim Roughgarden** - Volumes: [D15](../volumes/D15-randomized-algorithms.md), [C21](../volumes/C21-game-theory.md), [C34](../volumes/C34-mechanism-design.md). Cited works: 3.
 
 ## Recent results
 
@@ -65,4 +64,4 @@ Little support.
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

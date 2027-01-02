@@ -38,7 +38,7 @@ Martinsson and Tropp, "Randomized numerical linear algebra: foundations and algo
 
 Những người có công trình được tập này trích dẫn nhiều nhất, và những người được chọn cho tập này.
 
-- **David P. Woodruff** - Các tập: [P5](../volumes/P5-information-theory.md), [C26](../volumes/C26-randomized-numerical-linear-algebra.md). Số công trình được trích dẫn: 3.
+- **David P. Woodruff** - Các tập: [D15](../volumes/D15-randomized-algorithms.md), [P5](../volumes/P5-information-theory.md), [C26](../volumes/C26-randomized-numerical-linear-algebra.md). Số công trình được trích dẫn: 4.
 
 ## Kết quả gần đây
 
@@ -58,4 +58,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

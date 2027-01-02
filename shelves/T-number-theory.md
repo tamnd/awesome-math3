@@ -18,7 +18,7 @@ Shelf T holds number theory: elementary, algebraic, analytic and arithmetic, and
 
 - [T3 Analytic Number Theory](../volumes/T3-analytic-number-theory.md) - Graduate, released; needs T1, N5. Read: [Read online](https://math3.tamnd.com/read/t3/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T3-analytic-number-theory.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T3-analytic-number-theory.epub), [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T3-analytic-number-theory-vi.pdf), [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T3-analytic-number-theory-vi.epub). 58 works, 3 courses.
 - [T5 Local Fields](../volumes/T5-local-fields.md) - Graduate, released; needs T2, G1. Read: [Read online](https://math3.tamnd.com/read/t5/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T5-local-fields.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T5-local-fields.epub), [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T5-local-fields-vi.pdf), [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T5-local-fields-vi.epub). 88 works, 2 courses.
-- [T6 Class Field Theory](../volumes/T6-class-field-theory.md) - Graduate, planned; needs T5, A10. 5 works.
+- [T6 Class Field Theory](../volumes/T6-class-field-theory.md) - Graduate, being written; needs T5, A10. Read: [Read online](https://math3.tamnd.com/read/t6/). 5 works.
 - [T7 Modular Forms](../volumes/T7-modular-forms.md) - Graduate, planned; needs T3, G6. 5 works.
 - [T8 Diophantine Approximation](../volumes/T8-diophantine-approximation.md) - Graduate, released; needs T2, N6. Read: [Read online](https://math3.tamnd.com/read/t8/), [PDF](https://github.com/tamnd/math3-handbook/releases/latest/download/T8-diophantine-approximation.pdf), [EPUB](https://github.com/tamnd/math3-handbook/releases/latest/download/T8-diophantine-approximation.epub), [PDF in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T8-diophantine-approximation-vi.pdf), [EPUB in Vietnamese](https://github.com/tamnd/math3-handbook/releases/latest/download/T8-diophantine-approximation-vi.epub). 160 works, 1 course.
 - [T10 Abelian Varieties](../volumes/T10-abelian-varieties.md) - Graduate, planned; needs T4, G14. 5 works.
@@ -89,4 +89,4 @@ The people of this shelf are on the [people page](../topics/people.md#number-the
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

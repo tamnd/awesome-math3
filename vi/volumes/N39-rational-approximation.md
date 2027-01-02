@@ -35,8 +35,8 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 - [Rational Approximation of Real Functions](https://doi.org/10.1017/cbo9781107340756) - P. P. Petrushev và Vasil Atanasov Popov, 1988, sách, Cambridge University Press. The rates of best rational approximation of real functions, with the Newman theorem for the absolute value, direct and inverse theorems and the relation to spline approximation.
 - [Padé Approximants](https://doi.org/10.1017/CBO9780511530074) - George A. Baker và Peter Graves-Morris, 1996, sách, Cambridge University Press. A book on Padé approximants, with the Padé table, continued fractions, convergence theorems and applications in physics.
 - [Logarithmic Potentials with External Fields](https://doi.org/10.1007/978-3-662-03329-6) - Edward B. Saff và Vilmos Totik, 1997, sách, Springer. The weighted potential theory behind rational and polynomial approximation, with equilibrium measures in an external field, weighted polynomials and orthogonal polynomials.
-- [The AAA Algorithm for Rational Approximation](https://arxiv.org/abs/1612.00337) - Yuji Nakatsukasa, Olivier Sète và cs., 2018, bài báo (miễn phí), SIAM Journal on Scientific Computing. [doi](https://doi.org/10.1137/16m1106122). The AAA algorithm, which finds a rational approximation in barycentric form from sample data by greedy choice of support points and a least squares step.
-- [Best uniform rational approximation of x^α on \[0, 1\]](https://doi.org/10.1007/bf02392691) - Herbert R. Stahl, 2003, bài báo, Acta Mathematica. The exact strong asymptotics of the error of best uniform rational approximation of x^α on [0, 1], which includes the case of the absolute value on [-1, 1].
+- [Best uniform rational approximation of x^α on \[0, 1\]](https://doi.org/10.1007/bf02392691) - Herbert R. Stahl, 2003, bài báo (miễn phí), Acta Mathematica. The exact constant in the best error of rational functions for a power of x with a positive exponent.
+- [The AAA algorithm for rational approximation](https://doi.org/10.1137/16m1106122) - Yuji Nakatsukasa, Olivier Sète và cs., 2018, bài báo (miễn phí), SIAM Journal on Scientific Computing. Rational approximation in barycentric form, with support points that a greedy rule picks and weights from a least-squares problem. A preprint is on arXiv, 1612.00337.
 
 ## Nguồn trong kế hoạch
 
@@ -54,4 +54,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

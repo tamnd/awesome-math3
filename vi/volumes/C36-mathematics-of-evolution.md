@@ -8,7 +8,7 @@ Nghiên cứu. Trạng thái: đã lên kế hoạch. Độ dài: 400 trang.
 
 ## Trước và sau
 
-Đọc trước: [C23 Mathematical Biology](../volumes/C23-mathematical-biology.md), [P6 Giải tích ngẫu nhiên](../volumes/P6-stochastic-calculus.md).
+Đọc trước: [C23 Toán sinh học](../volumes/C23-mathematical-biology.md), [P6 Giải tích ngẫu nhiên](../volumes/P6-stochastic-calculus.md).
 
 ## Vì sao nên đọc
 
@@ -22,7 +22,7 @@ Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 
 - [Some Mathematical Models from Population Genetics](https://doi.org/10.1007/978-3-642-16632-7) - Alison Etheridge, 2011, sách, Springer. Saint-Flour lecture notes on Wright-Fisher diffusions, Kingman's coalescent, selection, and spatial models such as the spatial Lambda-Fleming-Viot process.
 - [Probability Models for DNA Sequence Evolution](https://doi.org/10.1007/978-0-387-78168-6) - Richard Durrett, 2008, sách, Springer. A text on the coalescent and its use with DNA data, with mutation, recombination, population structure, selection and the statistics of sequence samples.
-- [Evolutionary Games and Population Dynamics](https://doi.org/10.1017/CBO9781139173179) - Josef Hofbauer và Karl Sigmund, 1998, sách, Cambridge University Press. A text on replicator dynamics, evolutionarily stable strategies, Lotka-Volterra systems and permanence, from the authors who built much of the theory.
+- [Evolutionary Games and Population Dynamics](https://doi.org/10.1017/CBO9781139173179) - Josef Hofbauer và Karl Sigmund, 1998, sách, Cambridge University Press. A book on evolutionary game theory, replicator equations and the interactions between species in ecological communities. Metadata and description checked in Crossref; named here as further reading only.
 
 ## Các chương trong kế hoạch
 
@@ -32,7 +32,7 @@ Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 
 Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập này.
 
-- [Evolutionary Games and Population Dynamics](https://doi.org/10.1017/CBO9781139173179) - Josef Hofbauer và Karl Sigmund, 1998, sách, Cambridge University Press. A text on replicator dynamics, evolutionarily stable strategies, Lotka-Volterra systems and permanence, from the authors who built much of the theory.
+- [Evolutionary Games and Population Dynamics](https://doi.org/10.1017/CBO9781139173179) - Josef Hofbauer và Karl Sigmund, 1998, sách, Cambridge University Press. A book on evolutionary game theory, replicator equations and the interactions between species in ecological communities. Metadata and description checked in Crossref; named here as further reading only.
 - [Probability Models for DNA Sequence Evolution](https://doi.org/10.1007/978-0-387-78168-6) - Richard Durrett, 2008, sách, Springer. A text on the coalescent and its use with DNA data, with mutation, recombination, population structure, selection and the statistics of sequence samples.
 - [Some Mathematical Models from Population Genetics](https://doi.org/10.1007/978-3-642-16632-7) - Alison Etheridge, 2011, sách, Springer. Saint-Flour lecture notes on Wright-Fisher diffusions, Kingman's coalescent, selection, and spatial models such as the spatial Lambda-Fleming-Viot process.
 - [Recent progress in coalescent theory](https://ensaios.sbm.org.br/wp-content/uploads/sites/14/2019/04/EM_16.pdf) - Nathanaël Berestycki, 2009, bài báo (miễn phí), Ensaios Matemáticos. [doi](https://doi.org/10.21711/217504322009/em161). Free lecture notes on exchangeable partitions, Kingman's coalescent, Lambda-coalescents, the Bolthausen-Sznitman coalescent and their links to population genetics and branching processes.
@@ -53,4 +53,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

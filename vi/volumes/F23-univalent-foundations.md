@@ -8,7 +8,7 @@ Nghiên cứu. Trạng thái: đã lên kế hoạch. Độ dài: 400 trang.
 
 ## Trước và sau
 
-Đọc trước: [F10 Topos Theory](../volumes/F10-topos-theory.md), [F11 Homotopy Type Theory](../volumes/F11-homotopy-type-theory.md), [G10 Homotopy Theory](../volumes/G10-homotopy-theory.md).
+Đọc trước: [F10 Lý thuyết topos](../volumes/F10-topos-theory.md), [F11 Lý thuyết kiểu đồng luân](../volumes/F11-homotopy-type-theory.md), [G10 Lý thuyết đồng luân](../volumes/G10-homotopy-theory.md).
 
 ## Vì sao nên đọc
 
@@ -32,9 +32,9 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 - [Elements of ∞-Category Theory](https://emilyriehl.github.io/files/elements.pdf) - Emily Riehl và Dominic Verity, 2022, sách (miễn phí), Cambridge University Press. [doi](https://doi.org/10.1017/9781108936880). Develops ∞-category theory model-independently in an ∞-cosmos, with adjunctions, limits, fibrations and the Yoneda lemma; the authors give a free PDF of the first edition.
 - [A Mechanization of the Blakers-Massey Connectivity Theorem in Homotopy Type Theory](https://doi.org/10.1145/2933575.2934545) - Kuen-Bang Hou (Favonia), Eric Finster và cs., 2016, bài báo hội nghị (miễn phí), Proceedings of the 31st Annual ACM/IEEE Symposium on Logic in Computer Science. Proves the Blakers-Massey connectivity theorem in homotopy type theory and checks the proof in Agda, which is an example of classical homotopy theory done synthetically.
-- [On the homotopy groups of spheres in homotopy type theory](https://arxiv.org/abs/1606.05916) - Guillaume Brunerie, 2016, luận án (miễn phí). The PhD thesis that defines the Brunerie number and proves in homotopy type theory that the fourth homotopy group of the 3-sphere has order 2.
+- [On the homotopy groups of spheres in homotopy type theory](https://arxiv.org/abs/1606.05916) - Guillaume Brunerie, 2016, luận án (miễn phí), Université de Nice Sophia Antipolis. The PhD thesis that proves π_4(S^3) ≅ ℤ/2ℤ in homotopy type theory, by a constructive proof. Proposition 1.8.8 proves S^m * S^n ≃ S^(m+n+1), Section 1.9 states two cases of the flattening lemma without proof, and Proposition 2.5.5 uses S^1 * S^1 ≃ S^3 for the Hopf fibration.
 - [A type theory for synthetic infty-categories](https://arxiv.org/abs/1705.07442) - Emily Riehl và Michael Shulman, 2017, bản thảo (miễn phí). Adds shapes and directed paths to homotopy type theory, so that one can define and prove results about infinity-categories inside type theory.
-- [All (∞,1)-toposes have strict univalent universes](https://arxiv.org/abs/1904.07004) - Michael Shulman, 2019, bản thảo (miễn phí). Proves that every Grothendieck (∞,1)-topos has a Quillen model category that interprets homotopy type theory with strict univalent universes.
+- [All (∞,1)-toposes have strict univalent universes](https://arxiv.org/abs/1904.07004) - Michael Shulman, 2019, bản thảo (miễn phí). Shows that each Grothendieck (∞,1)-topos is presented by a model category that interprets homotopy type theory with strict univalent universes. First version of 15 April 2019, second version of 26 April 2019. The arXiv page named no journal on 29 December 2026, so the result is not refereed.
 
 ## Nguồn trong kế hoạch
 
@@ -44,8 +44,8 @@ Kapulkin and Lumsdaine, The Simplicial Model of Univalent Foundations (after Voe
 
 Những người có công trình được tập này trích dẫn nhiều nhất, và những người được chọn cho tập này.
 
-- **Emily Riehl** - Các tập: [F6](../volumes/F6-category-theory.md), [F11](../volumes/F11-homotopy-type-theory.md), [F14](../volumes/F14-monoidal-categories.md), [F23](../volumes/F23-univalent-foundations.md). Số công trình được trích dẫn: 3.
-- **Michael Shulman** - Các tập: [F7](../volumes/F7-type-theory.md), [F11](../volumes/F11-homotopy-type-theory.md), [F23](../volumes/F23-univalent-foundations.md). Số công trình được trích dẫn: 4.
+- **Emily Riehl** - Các tập: [F6](../volumes/F6-category-theory.md), [F10](../volumes/F10-topos-theory.md), [F11](../volumes/F11-homotopy-type-theory.md), [F14](../volumes/F14-monoidal-categories.md), [F23](../volumes/F23-univalent-foundations.md). Số công trình được trích dẫn: 3.
+- **Michael Shulman** - Các tập: [F7](../volumes/F7-type-theory.md), [F10](../volumes/F10-topos-theory.md), [F11](../volumes/F11-homotopy-type-theory.md), [F23](../volumes/F23-univalent-foundations.md). Số công trình được trích dẫn: 9.
 
 ## Nghiên cứu gần đây trong kế hoạch
 
@@ -59,4 +59,4 @@ The semantic side has a Lean target: `Mathlib/AlgebraicTopology/SimplicialSet` (
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

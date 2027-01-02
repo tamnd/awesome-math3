@@ -20,9 +20,10 @@ The coefficient 196884 of the $j$-function is one more than the dimension of the
 
 The books that most chapters of this volume cite.
 
+- [Moonshine beyond the Monster: The Bridge Connecting Algebra, Modular Forms and Physics](https://doi.org/10.1017/CBO9780511535116) - Terry Gannon, 2006, book, Cambridge University Press. A survey of moonshine and of the mathematics around it, with modular forms, affine algebras, vertex operator algebras and conformal field theory.
 - [Moonshine beyond the Monster](https://doi.org/10.1017/CBO9780511535116) - Terry Gannon, 2006, book, Cambridge University Press. A book on moonshine as it touches Lie theory, modular forms, vertex operator algebras and conformal field theory, with a chapter on monstrous moonshine, for chapters 1 and 6 to 8.
-- [Vertex Algebras for Beginners](https://doi.org/10.1090/ulect/010) - Victor Kac, 1998, book, American Mathematical Society. A short introduction to vertex algebras through formal distributions, locality and the Wightman axioms, with structure theory and lattice vertex algebras, for chapters 3 and 4.
-- **Vertex Operator Algebras and the Monster** - Igor Frenkel, James Lepowsky and others, 1988, book, Academic Press. The book that defines vertex operator algebras and constructs the moonshine module with the Monster as its automorphism group, the source for chapters 3 to 5.
+- **Vertex Algebras for Beginners** - Victor G. Kac, 1998, book, American Mathematical Society. An introduction to vertex algebras from formal distributions and locality, with the lattice vertex algebras and the affine and Virasoro vertex algebras. The first edition is of 1996.
+- **Vertex Operator Algebras and the Monster** - Igor Frenkel, James Lepowsky and others, 1988, book, Academic Press. Builds the moonshine module of the Monster from the Leech lattice by vertex operators, and the vertex operator algebra on it. Crossref lists the book with the publisher Elsevier.
 
 ## Chapters in the plan
 
@@ -32,10 +33,10 @@ The books that most chapters of this volume cite.
 
 Works that the handbook does not cite yet, chosen for this volume.
 
-- **Vertex Operator Algebras and the Monster** - Igor Frenkel, James Lepowsky and others, 1988, book, Academic Press. The book that defines vertex operator algebras and constructs the moonshine module with the Monster as its automorphism group, the source for chapters 3 to 5.
-- [Vertex Algebras for Beginners](https://doi.org/10.1090/ulect/010) - Victor Kac, 1998, book, American Mathematical Society. A short introduction to vertex algebras through formal distributions, locality and the Wightman axioms, with structure theory and lattice vertex algebras, for chapters 3 and 4.
+- **Vertex Operator Algebras and the Monster** - Igor Frenkel, James Lepowsky and others, 1988, book, Academic Press. Builds the moonshine module of the Monster from the Leech lattice by vertex operators, and the vertex operator algebra on it. Crossref lists the book with the publisher Elsevier.
+- **Vertex Algebras for Beginners** - Victor G. Kac, 1998, book, American Mathematical Society. An introduction to vertex algebras from formal distributions and locality, with the lattice vertex algebras and the affine and Virasoro vertex algebras. The first edition is of 1996.
+- [Moonshine beyond the Monster: The Bridge Connecting Algebra, Modular Forms and Physics](https://doi.org/10.1017/CBO9780511535116) - Terry Gannon, 2006, book, Cambridge University Press. A survey of moonshine and of the mathematics around it, with modular forms, affine algebras, vertex operator algebras and conformal field theory.
 - [Moonshine beyond the Monster](https://doi.org/10.1017/CBO9780511535116) - Terry Gannon, 2006, book, Cambridge University Press. A book on moonshine as it touches Lie theory, modular forms, vertex operator algebras and conformal field theory, with a chapter on monstrous moonshine, for chapters 1 and 6 to 8.
-- [Monstrous moonshine: the first twenty-five years](https://arxiv.org/abs/math/0402345) - Terry Gannon, 2006, article (free), Bulletin of the London Mathematical Society. [doi](https://doi.org/10.1112/S0024609305018217). A survey of the Conway-Norton conjecture, the moonshine module and Borcherds's proof, with an outlook on the open questions, for chapters 1, 5 and 7.
 - [Proof of the umbral moonshine conjecture](https://doi.org/10.1186/s40687-015-0044-7) - John F. R. Duncan, Michael J. Griffin and others, 2015, article (free), Research in the Mathematical Sciences. Proves that the umbral moonshine modules exist for all twenty-three Niemeier lattices, with the theory of mock modular forms.
 
 ## Sources in the plan
@@ -60,4 +61,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

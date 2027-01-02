@@ -20,7 +20,7 @@ A finite poset is the simplest structure of incomplete information: some pairs a
 
 The books that most chapters of this volume cite.
 
-- [Combinatorics and Partially Ordered Sets: Dimension Theory](https://doi.org/10.56021/9780801844256) - William T. Trotter, 1992, book, Johns Hopkins University Press. The monograph on the dimension of finite posets, which links dimension to graph theory, Ramsey theory, probabilistic methods, hypergraphs and computational geometry.
+- [Combinatorics and Partially Ordered Sets: Dimension Theory](https://doi.org/10.56021/9780801844256) - William T. Trotter, 1992, book, Johns Hopkins University Press. A monograph on the dimension theory of finite posets.
 
 ## Chapters in the plan
 
@@ -30,11 +30,11 @@ The books that most chapters of this volume cite.
 
 Works that the handbook does not cite yet, chosen for this volume.
 
-- [Combinatorics and Partially Ordered Sets: Dimension Theory](https://doi.org/10.56021/9780801844256) - William T. Trotter, 1992, book, Johns Hopkins University Press. The monograph on the dimension of finite posets, which links dimension to graph theory, Ramsey theory, probabilistic methods, hypergraphs and computational geometry.
+- [Combinatorics and Partially Ordered Sets: Dimension Theory](https://doi.org/10.56021/9780801844256) - William T. Trotter, 1992, book, Johns Hopkins University Press. A monograph on the dimension theory of finite posets.
 - [Sorting under partial information (without the ellipsoid algorithm)](https://doi.org/10.1007/s00493-013-2821-5) - Jean Cardinal, Samuel Fiorini and others, 2013, article (free), Combinatorica. Gives a polynomial algorithm that sorts a set with a known partial order with a count of comparisons within a constant factor of the information bound, the logarithm of the number of linear extensions.
-- [The extremals of the Alexandrov-Fenchel inequality for convex polytopes](https://doi.org/10.4310/ACTA.2023.v231.n1.a3) - Yair Shenfeld and Ramon van Handel, 2023, article (free), Acta Mathematica. Finds the equality cases of the Alexandrov-Fenchel inequality for polytopes and, as an application, the equality cases of Stanley's inequality for linear extensions.
-- [Equality cases of the Alexandrov-Fenchel inequality are not in the polynomial hierarchy](https://doi.org/10.1017/fmp.2024.20) - Swee Hong Chan and Igor Pak, 2024, article (free), Forum of Mathematics, Pi. Shows that the equality cases of some Stanley-type inequalities for linear extensions have no description in the polynomial hierarchy unless the hierarchy collapses.
-- [Two combinatorial applications of the Aleksandrov-Fenchel inequalities](https://doi.org/10.1016/0097-3165(81)90053-4) - Richard P. Stanley, 1981, article, Journal of Combinatorial Theory, Series A. Derives from the Alexandrov-Fenchel inequality that the number of linear extensions with a fixed element in position k is log-concave in k, the inequality of the milestone.
+- [The extremals of the Alexandrov-Fenchel inequality for convex polytopes](https://doi.org/10.4310/acta.2023.v231.n1.a3) - Yair Shenfeld and Ramon van Handel, 2023, article (free), Acta Mathematica. Finds all cases of equality in the Alexandrov-Fenchel inequality when the reference bodies are polytopes, and treats the equality cases of Stanley's inequality.
+- [Equality cases of the Alexandrov-Fenchel inequality are not in the polynomial hierarchy](https://doi.org/10.1017/fmp.2024.20) - Swee Hong Chan and Igor Pak, 2024, article (free), Forum of Mathematics, Pi. Shows that the test for equality in the Alexandrov-Fenchel inequality and in Stanley's inequality is not in the polynomial hierarchy unless the hierarchy collapses.
+- [Two combinatorial applications of the Aleksandrov-Fenchel inequalities](https://doi.org/10.1016/0097-3165(81)90053-4) - Richard P. Stanley, 1981, article, Journal of Combinatorial Theory, Series A. Proves that the numbers of linear extensions with a fixed element at height i form a log-concave sequence, with mixed volumes of order polytopes.
 - [Dimension and height for posets with planar cover graphs](https://doi.org/10.1016/j.ejc.2013.06.017) - Noah Streib and William T. Trotter, 2014, article, European Journal of Combinatorics. Proves that posets of bounded height whose cover graphs are planar have bounded dimension.
 
 ## Sources in the plan
@@ -45,15 +45,15 @@ Trotter, Combinatorics and Partially Ordered Sets: Dimension Theory (1992); Stan
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- [Richard P. Stanley](https://math.mit.edu/~rstan/) - Born 1944, Enumerative and algebraic combinatorics. Wrote Enumerative Combinatorics and Catalan Numbers, the main sources of D2, and proved that the chromatic polynomial at -1 counts the acyclic orientations of a graph, a theorem of D3. Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A9](../volumes/A9-lie-algebras.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md), [D3](../volumes/D3-graph-theory.md), [D11](../volumes/D11-olympiad-combinatorics.md), [D13](../volumes/D13-posets-lattices-matroids.md), [D20](../volumes/D20-linear-extensions-and-dimension.md). Cited works: 8.
-- **William T. Trotter** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D13](../volumes/D13-posets-lattices-matroids.md), [D14](../volumes/D14-computational-complexity.md), [D20](../volumes/D20-linear-extensions-and-dimension.md). Cited works: 6.
+- [Richard P. Stanley](https://math.mit.edu/~rstan/) - Born 1944, Enumerative and algebraic combinatorics. Wrote Enumerative Combinatorics and Catalan Numbers, the main sources of D2, and proved that the chromatic polynomial at -1 counts the acyclic orientations of a graph, a theorem of D3. Volumes: [A2](../volumes/A2-advanced-linear-algebra.md), [A9](../volumes/A9-lie-algebras.md), [G26](../volumes/G26-convex-geometry.md), [D1](../volumes/D1-discrete-mathematics.md), [D2](../volumes/D2-combinatorics.md), [D3](../volumes/D3-graph-theory.md), [D6](../volumes/D6-algebraic-combinatorics.md), [D11](../volumes/D11-olympiad-combinatorics.md) and 2 more. Cited works: 11.
+- **William T. Trotter** - Volumes: [D4](../volumes/D4-probabilistic-method.md), [D7](../volumes/D7-extremal-combinatorics.md), [D13](../volumes/D13-posets-lattices-matroids.md), [D14](../volumes/D14-computational-complexity.md), [D20](../volumes/D20-linear-extensions-and-dimension.md). Cited works: 10.
 
 ## Recent results
 
 Papers, preprints and reports from 2020 on. A work marked not refereed has not yet passed review by a journal.
 
-- [Equality cases of the Alexandrov-Fenchel inequality are not in the polynomial hierarchy](https://doi.org/10.1017/fmp.2024.20) - Swee Hong Chan and Igor Pak, 2024, article (free), Forum of Mathematics, Pi. Shows that the equality cases of some Stanley-type inequalities for linear extensions have no description in the polynomial hierarchy unless the hierarchy collapses.
-- [The extremals of the Alexandrov-Fenchel inequality for convex polytopes](https://doi.org/10.4310/ACTA.2023.v231.n1.a3) - Yair Shenfeld and Ramon van Handel, 2023, article (free), Acta Mathematica. Finds the equality cases of the Alexandrov-Fenchel inequality for polytopes and, as an application, the equality cases of Stanley's inequality for linear extensions.
+- [Equality cases of the Alexandrov-Fenchel inequality are not in the polynomial hierarchy](https://doi.org/10.1017/fmp.2024.20) - Swee Hong Chan and Igor Pak, 2024, article (free), Forum of Mathematics, Pi. Shows that the test for equality in the Alexandrov-Fenchel inequality and in Stanley's inequality is not in the polynomial hierarchy unless the hierarchy collapses.
+- [The extremals of the Alexandrov-Fenchel inequality for convex polytopes](https://doi.org/10.4310/acta.2023.v231.n1.a3) - Yair Shenfeld and Ramon van Handel, 2023, article (free), Acta Mathematica. Finds all cases of equality in the Alexandrov-Fenchel inequality when the reference bodies are polytopes, and treats the equality cases of Stanley's inequality.
 
 ## Recent research in the plan
 
@@ -67,4 +67,4 @@ Where the subject stands in [Mathlib](https://leanprover-community.github.io/mat
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

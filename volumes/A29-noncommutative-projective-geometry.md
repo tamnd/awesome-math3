@@ -38,7 +38,7 @@ Rogalski, An introduction to noncommutative projective algebraic geometry (2016)
 The people whose works this volume cites most, and the people chosen for it.
 
 - **M. Van den Bergh** - Volumes: [A29](../volumes/A29-noncommutative-projective-geometry.md). Cited works: 2.
-- **Michael Artin** - Volumes: [A29](../volumes/A29-noncommutative-projective-geometry.md), [N10](../volumes/N10-dynamical-systems.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 3.
+- **Michael Artin** - Volumes: [F10](../volumes/F10-topos-theory.md), [A29](../volumes/A29-noncommutative-projective-geometry.md), [N10](../volumes/N10-dynamical-systems.md), [G5](../volumes/G5-algebraic-topology.md). Cited works: 5.
 
 ## Recent research in the plan
 
@@ -52,4 +52,4 @@ Little support: `Mathlib/RingTheory/GradedAlgebra`, `Mathlib/RingTheory/OreLocal
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

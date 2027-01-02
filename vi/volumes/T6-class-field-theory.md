@@ -1,10 +1,14 @@
-# T6 Class Field Theory
+# T6 Lý thuyết trường lớp
 
 Trang này bằng tiếng Anh: [English](../../volumes/T6-class-field-theory.md).
 
 [Awesome Math 3.0](../README.md) / [Lý thuyết số](../shelves/T-number-theory.md) / T6
 
-Sau đại học. Trạng thái: đã lên kế hoạch. Độ dài: 450 trang.
+Sau đại học. Trạng thái: đang viết. Độ dài: 480 trang. Đã viết 0 trong số 12 chương.
+
+## Đọc tập này
+
+- [Đọc trực tuyến](https://math3.tamnd.com/vi/read/t6/) - Tập sách trên trang web, theo từng chương.
 
 ## Trước và sau
 
@@ -27,7 +31,7 @@ Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 
 ## Các chương trong kế hoạch
 
-1 Galois cohomology of local and global fields; 2 Tate cohomology and the cohomology of cyclic groups; 3 Local class field theory; 4 Lubin-Tate theory; 5 Adeles and ideles; 6 Global class field theory; 7 Artin reciprocity; 8 The Chebotarev density theorem; 9 The Hilbert class field and class field towers; 10 Brauer groups of local and global fields; 11 Tate duality and the Poitou-Tate sequence.
+1 Tate cohomology; 2 Cup products and class formations; 3 The cohomology of local fields; 4 Local class field theory; 5 Lubin-Tate theory; 6 Adeles and ideles; 7 The cohomology of ideles and the inequalities; 8 Artin reciprocity; 9 The existence theorem and the Hilbert class field; 10 Chebotarev's density theorem; 11 The Brauer group of a number field; 12 Tate duality.
 
 ## Thêm tài liệu
 
@@ -41,7 +45,7 @@ Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập
 
 ## Nguồn trong kế hoạch
 
-Cassels and Fröhlich (editors), Algebraic Number Theory (2010); Artin and Tate, Class Field Theory (2009); Milne, Class Field Theory (lecture notes); Neukirch, Schmidt and Wingberg, Cohomology of Number Fields (2008).
+Milne, Class Field Theory (lecture notes, version 4.03, 2020); Milne, Arithmetic Duality Theorems (2006); Neukirch, Algebraic Number Theory (1999); Serre, Local Fields (1979); Artin and Tate, Class Field Theory (2009); Cassels and Fröhlich (editors), Algebraic Number Theory (2010); Cox, Primes of the Form x² + ny² (2013); Neukirch, Schmidt and Wingberg, Cohomology of Number Fields (2008).
 
 ## Các nhà toán học
 
@@ -59,7 +63,7 @@ Bài báo, bản thảo và báo cáo từ năm 2020. Một tài liệu có ghi 
 
 ## Nghiên cứu gần đây trong kế hoạch
 
-The Brumer-Stark conjecture (Dasgupta and Kakde, 2023) and their explicit class field theory for totally real fields, a form of Hilbert's twelfth problem; the Gross-Stark conjecture (Dasgupta, Kakde and Ventullo, 2018); rigid meromorphic cocycles of Darmon and Vonk, a conjectural explicit class field theory for real quadratic fields; the Fargues-Scholze geometrization (2021), in which local class field theory is the case of tori.
+The Brumer-Stark conjecture (Dasgupta and Kakde, 2023) and their explicit class field theory for totally real fields, a form of Hilbert's twelfth problem; the Gross-Stark conjecture (Dasgupta, Kakde and Ventullo, 2018); rigid meromorphic cocycles of Darmon and Vonk, a conjectural explicit class field theory for real quadratic fields; the geometrization of the local Langlands correspondence by Fargues and Scholze (2021, in Astérisque 2026), in which local class field theory is the case of tori.
 
 ## Toán học hình thức
 
@@ -69,4 +73,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

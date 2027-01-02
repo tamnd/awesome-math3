@@ -20,7 +20,7 @@ A proof that a sequence converges often hides an explicit rate, even when it use
 
 Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 
-- [Applied Proof Theory: Proof Interpretations and Their Use in Mathematics](https://doi.org/10.1007/978-3-540-77533-1) - Ulrich Kohlenbach, 2008, sách, Springer. The textbook of proof mining, with modified realizability, functional interpretation and majorizability, and their use to extract bounds from proofs in approximation theory and fixed point theory.
+- [Applied Proof Theory: Proof Interpretations and Their Use in Mathematics](https://doi.org/10.1007/978-3-540-77533-1) - Ulrich Kohlenbach, 2008, sách, Springer. The textbook on proof mining. It treats realizability, the functional interpretation and its monotone form, with applications in analysis.
 - [Structure and Randomness: Pages from Year One of a Mathematical Blog](https://doi.org/10.1090/mbk/059) - Terence Tao, 2008, sách, American Mathematical Society. Essays from the first year of a mathematical blog, with posts on soft and hard analysis that turn infinitary convergence statements into finitary metastable ones, as proof mining does.
 
 ## Các chương trong kế hoạch
@@ -31,7 +31,7 @@ Những cuốn sách mà nhiều chương của tập này trích dẫn nhất.
 
 Những tài liệu mà bộ sách chưa trích dẫn, được chọn cho tập này.
 
-- [Applied Proof Theory: Proof Interpretations and Their Use in Mathematics](https://doi.org/10.1007/978-3-540-77533-1) - Ulrich Kohlenbach, 2008, sách, Springer. The textbook of proof mining, with modified realizability, functional interpretation and majorizability, and their use to extract bounds from proofs in approximation theory and fixed point theory.
+- [Applied Proof Theory: Proof Interpretations and Their Use in Mathematics](https://doi.org/10.1007/978-3-540-77533-1) - Ulrich Kohlenbach, 2008, sách, Springer. The textbook on proof mining. It treats realizability, the functional interpretation and its monotone form, with applications in analysis.
 - [Structure and Randomness: Pages from Year One of a Mathematical Blog](https://doi.org/10.1090/mbk/059) - Terence Tao, 2008, sách, American Mathematical Society. Essays from the first year of a mathematical blog, with posts on soft and hard analysis that turn infinitary convergence statements into finitary metastable ones, as proof mining does.
 - [Gödel's Functional ("Dialectica") Interpretation](https://doi.org/10.1016/S0049-237X(98)80020-7) - Jeremy Avigad và Solomon Feferman, 1998, chương sách, Handbook of Proof Theory. A survey of the Dialectica interpretation, with its definition for Heyting arithmetic in all finite types, its extensions to classical and stronger theories, and the bounds it gives.
 
@@ -51,4 +51,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

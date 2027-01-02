@@ -8,7 +8,7 @@ Nghiên cứu. Trạng thái: đã lên kế hoạch. Độ dài: 400 trang.
 
 ## Trước và sau
 
-Đọc trước: [F12 History of Mathematics](../volumes/F12-history-of-mathematics.md), [F5 Tính toán được](../volumes/F5-computability.md), [F6 Lý thuyết phạm trù](../volumes/F6-category-theory.md).
+Đọc trước: [F12 Lịch sử toán học](../volumes/F12-history-of-mathematics.md), [F5 Tính toán được](../volumes/F5-computability.md), [F6 Lý thuyết phạm trù](../volumes/F6-category-theory.md).
 
 ## Vì sao nên đọc
 
@@ -52,4 +52,4 @@ Little support for history as such; Lean statements of the theorems whose histor
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

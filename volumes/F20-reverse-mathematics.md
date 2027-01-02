@@ -20,9 +20,9 @@ Reverse mathematics asks which axioms a theorem needs, and finds that most theor
 
 The books that most chapters of this volume cite.
 
-- [Slicing the Truth: On the Computable and Reverse Mathematics of Combinatorial Principles](https://math.uchicago.edu/~drh/Papers/Papers/rm.pdf) - Denis R. Hirschfeldt, 2014, book (free), World Scientific. [doi](https://doi.org/10.1142/9208). Lecture notes on computable and reverse mathematics, from König's lemma to Ramsey's theorem for pairs, with stability, cohesiveness, Mathias forcing and conservation results; the author gives a free preprint.
 - [Reverse Mathematics: Problems, Reductions, and Proofs](https://doi.org/10.1007/978-3-031-11367-3) - Damir D. Dzhafarov and Carl Mummert, 2022, book, Springer. A textbook that treats theorems as problems and compares them by computable, Weihrauch and provability reductions, with a long part on Ramsey's theorem and its consequences.
-- [Subsystems of Second Order Arithmetic](https://doi.org/10.1017/CBO9780511581007) - Stephen G. Simpson, 2009, book, Cambridge University Press. A book on reverse mathematics that sorts theorems of ordinary mathematics by the five subsystems of second order arithmetic that prove them, with the models of each system.
+- [Slicing the Truth: On the Computable and Reverse Mathematics of Combinatorial Principles](https://doi.org/10.1142/9208) - Denis R. Hirschfeldt, 2014, book, World Scientific. Lecture notes on the strength of combinatorial theorems, above all the theorem of Ramsey for pairs.
+- [Subsystems of Second Order Arithmetic](https://doi.org/10.1017/CBO9780511581007) - Stephen G. Simpson, 2009, book, Cambridge University Press. The second edition of the standard book on the five systems, their models and the theorems that are equivalent to them.
 
 ## Chapters in the plan
 
@@ -32,8 +32,8 @@ The books that most chapters of this volume cite.
 
 Works that the handbook does not cite yet, chosen for this volume.
 
-- [Slicing the Truth: On the Computable and Reverse Mathematics of Combinatorial Principles](https://math.uchicago.edu/~drh/Papers/Papers/rm.pdf) - Denis R. Hirschfeldt, 2014, book (free), World Scientific. [doi](https://doi.org/10.1142/9208). Lecture notes on computable and reverse mathematics, from König's lemma to Ramsey's theorem for pairs, with stability, cohesiveness, Mathias forcing and conservation results; the author gives a free preprint.
-- [Subsystems of Second Order Arithmetic](https://doi.org/10.1017/CBO9780511581007) - Stephen G. Simpson, 2009, book, Cambridge University Press. A book on reverse mathematics that sorts theorems of ordinary mathematics by the five subsystems of second order arithmetic that prove them, with the models of each system.
+- [Subsystems of Second Order Arithmetic](https://doi.org/10.1017/CBO9780511581007) - Stephen G. Simpson, 2009, book, Cambridge University Press. The second edition of the standard book on the five systems, their models and the theorems that are equivalent to them.
+- [Slicing the Truth: On the Computable and Reverse Mathematics of Combinatorial Principles](https://doi.org/10.1142/9208) - Denis R. Hirschfeldt, 2014, book, World Scientific. Lecture notes on the strength of combinatorial theorems, above all the theorem of Ramsey for pairs.
 - [Reverse Mathematics: Problems, Reductions, and Proofs](https://doi.org/10.1007/978-3-031-11367-3) - Damir D. Dzhafarov and Carl Mummert, 2022, book, Springer. A textbook that treats theorems as problems and compares them by computable, Weihrauch and provability reductions, with a long part on Ramsey's theorem and its consequences.
 
 ## Sources in the plan
@@ -52,4 +52,4 @@ Little support. `Mathlib/Computability` gives the computable sets that build ω-
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

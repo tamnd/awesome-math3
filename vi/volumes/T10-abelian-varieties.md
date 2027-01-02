@@ -8,7 +8,7 @@ Sau đại học. Trạng thái: đã lên kế hoạch. Độ dài: 400 trang.
 
 ## Trước và sau
 
-Đọc trước: [T4 Đường cong eliptic](../volumes/T4-elliptic-curves.md), [G14 Cohomology of Schemes](../volumes/G14-cohomology-of-schemes.md).
+Đọc trước: [T4 Đường cong eliptic](../volumes/T4-elliptic-curves.md), [G14 Đối đồng điều của lược đồ](../volumes/G14-cohomology-of-schemes.md).
 
 Đọc tiếp: [T13 Rational Points](../volumes/T13-rational-points.md), [T21 Heights and Unlikely Intersections](../volumes/T21-heights-unlikely-intersections.md).
 
@@ -61,4 +61,4 @@ Little support: `Mathlib/AlgebraicGeometry/EllipticCurve` for dimension one, `Ma
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

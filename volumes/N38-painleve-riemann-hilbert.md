@@ -35,7 +35,7 @@ Works that the handbook does not cite yet, chosen for this volume.
 - [Orthogonal Polynomials and Random Matrices: A Riemann-Hilbert Approach](https://doi.org/10.1090/cln/003) - Percy Deift, 2000, book, American Mathematical Society. Lecture notes that go from orthogonal polynomials and random matrix ensembles to the Riemann-Hilbert problem and the steepest descent method for universality.
 - [Painlevé Transcendents: The Riemann-Hilbert Approach](https://doi.org/10.1090/surv/128) - Athanassios S. Fokas, Alexander R. Its and others, 2006, book, American Mathematical Society. Treats the Painlevé equations as isomonodromy deformations and finds the asymptotics of their solutions with the Riemann-Hilbert method and Bäcklund transformations.
 - [Combinatorics and Random Matrix Theory](https://doi.org/10.1090/gsm/172) - Jinho Baik, Percy Deift and others, 2016, book, American Mathematical Society. Works through the longest increasing subsequence problem and its Tracy-Widom limit, and teaches the Riemann-Hilbert and steepest descent tools on the way.
-- [Asymptotics of Toeplitz, Hankel, and Toeplitz+Hankel determinants with Fisher-Hartwig singularities](https://arxiv.org/abs/0905.0443) - Percy Deift, Alexander Its and others, 2011, article (free), Annals of Mathematics. [doi](https://doi.org/10.4007/annals.2011.174.2.12). Proves the Fisher-Hartwig asymptotics for Toeplitz and Hankel determinants with general singularities by a Riemann-Hilbert analysis of orthogonal polynomials on the circle.
+- [Asymptotics of Toeplitz, Hankel, and Toeplitz+Hankel determinants with Fisher-Hartwig singularities](https://doi.org/10.4007/annals.2011.174.2.12) - Percy Deift, Alexander Its and others, 2011, article (free), Annals of Mathematics. Proves the asymptotics of the determinants for symbols with a finite number of zeros and jumps on a smooth background, in the general form that Basor and Tracy conjectured. The introduction states the earlier theorem of Ehrhardt.
 
 ## Sources in the plan
 
@@ -45,7 +45,7 @@ Deift, *Orthogonal Polynomials and Random Matrices: A Riemann-Hilbert Approach* 
 
 The people whose works this volume cites most, and the people chosen for it.
 
-- **Percy Deift** - Volumes: [N38](../volumes/N38-painleve-riemann-hilbert.md), [D4](../volumes/D4-probabilistic-method.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 4.
+- **Percy Deift** - Volumes: [N23](../volumes/N23-special-functions-asymptotics-approximation.md), [N24](../volumes/N24-integral-equations.md), [N38](../volumes/N38-painleve-riemann-hilbert.md), [D4](../volumes/D4-probabilistic-method.md), [P8](../volumes/P8-high-dimensional-probability.md). Cited works: 6.
 
 ## Recent research in the plan
 
@@ -59,4 +59,4 @@ Little support.
 
 ---
 
-Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `185b47e`, 27 December 2026, release v0.1.62. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.
+Generated from [math3-handbook](https://github.com/tamnd/math3-handbook) at commit `90b7cc1`, 1 January 2027, release v0.1.98. Do not edit by hand: change `data/` or `tools/awesome.py` and run the build.

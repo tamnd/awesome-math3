@@ -43,7 +43,7 @@ Mazza, Voevodsky and Weibel, Lecture Notes on Motivic Cohomology (2006); André,
 
 Những người có công trình được tập này trích dẫn nhiều nhất, và những người được chọn cho tập này.
 
-- **Vladimir Voevodsky** - Các tập: [X9](../volumes/X9-motives.md). Số công trình được trích dẫn: 2.
+- **Vladimir Voevodsky** - Các tập: [F11](../volumes/F11-homotopy-type-theory.md), [X9](../volumes/X9-motives.md). Số công trình được trích dẫn: 3.
 
 ## Nghiên cứu gần đây trong kế hoạch
 
@@ -57,4 +57,4 @@ Vị trí của chủ đề này trong [Mathlib](https://leanprover-community.gi
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.

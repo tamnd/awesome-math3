@@ -8,7 +8,7 @@ Nghiên cứu. Trạng thái: đã lên kế hoạch. Độ dài: 400 trang.
 
 ## Trước và sau
 
-Đọc trước: [A15 Finite Group Theory](../volumes/A15-finite-group-theory.md), [D8 Additive Combinatorics](../volumes/D8-additive-combinatorics.md).
+Đọc trước: [A15 Lý thuyết nhóm hữu hạn](../volumes/A15-finite-group-theory.md), [D8 Additive Combinatorics](../volumes/D8-additive-combinatorics.md).
 
 ## Vì sao nên đọc
 
@@ -46,7 +46,7 @@ Lubotzky and Segal, Subgroup Growth (2003); Tao, Expansion in Finite Simple Grou
 
 Những người có công trình được tập này trích dẫn nhiều nhất, và những người được chọn cho tập này.
 
-- [Terence Tao](https://www.math.ucla.edu/~tao/) - Sinh năm 1975, Harmonic analysis, partial differential equations and combinatorics. Writes textbooks and lecture notes on real analysis, measure theory and harmonic analysis that the analysis volumes cite, and works on dispersive equations and additive combinatorics. Các tập: [S20](../volumes/S20-sequences-and-series.md), [F1](../volumes/F1-proofs.md), [F4](../volumes/F4-formal-mathematics.md), [F8](../volumes/F8-model-theory.md), [F22](../volumes/F22-proof-mining.md), [F24](../volumes/F24-large-scale-formalization.md), [A24](../volumes/A24-asymptotic-group-theory.md), [N3](../volumes/N3-real-analysis.md) và 19 tập khác. Số công trình được trích dẫn: 28.
+- [Terence Tao](https://www.math.ucla.edu/~tao/) - Sinh năm 1975, Harmonic analysis, partial differential equations and combinatorics. Writes textbooks and lecture notes on real analysis, measure theory and harmonic analysis that the analysis volumes cite, and works on dispersive equations and additive combinatorics. Các tập: [S20](../volumes/S20-sequences-and-series.md), [F1](../volumes/F1-proofs.md), [F4](../volumes/F4-formal-mathematics.md), [F8](../volumes/F8-model-theory.md), [F22](../volumes/F22-proof-mining.md), [F24](../volumes/F24-large-scale-formalization.md), [A2](../volumes/A2-advanced-linear-algebra.md), [A24](../volumes/A24-asymptotic-group-theory.md) và 20 tập khác. Số công trình được trích dẫn: 29.
 
 ## Nghiên cứu gần đây trong kế hoạch
 
@@ -60,4 +60,4 @@ Little support: `Mathlib/Combinatorics/Additive` (`ApproximateSubgroup.lean`), `
 
 ---
 
-Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `185b47e`, ngày 27 tháng 12 năm 2026, bản phát hành v0.1.62. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
+Được tạo từ [math3-handbook](https://github.com/tamnd/math3-handbook) tại commit `90b7cc1`, ngày 1 tháng 1 năm 2027, bản phát hành v0.1.98. Không sửa trang này bằng tay: hãy sửa `data/` hoặc `tools/awesome.py` rồi chạy lại bước build.
